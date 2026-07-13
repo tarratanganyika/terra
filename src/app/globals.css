@@ -1,0 +1,358 @@
+@import "tailwindcss";
+
+/* ============ Fonts (exact families from live site) ============ */
+@font-face {
+  font-family: Montserrat;
+  src: url(/assets/font/montserrat-1.woff2) format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Montserrat;
+  src: url(/assets/font/montserrat-1.woff2) format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: RocaOne-light;
+  src: url(/assets/font/RocaOne-Lt.woff2) format("woff2"),
+    url(/assets/font/RocaOne-Lt.woff) format("woff"),
+    url(/assets/font/RocaOne-Lt.ttf) format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: fontello;
+  src: url(/assets/font/fontello.woff2) format("woff2"),
+    url(/assets/font/fontello.woff) format("woff"),
+    url(/assets/font/fontello.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ============ Design tokens ============ */
+:root {
+  --nomad-red: #b2191a;
+  --nomad-logo-red: #b11a19;
+  --nomad-dark: #20373b; /* dark green/teal — headings, footer band */
+  --nomad-grey: #eee;
+  --nomad-light-grey: #f9f9f9;
+}
+
+/* ============ Base typography (from theme.min.css) ============ */
+html,
+body {
+  height: 100%;
+  -webkit-text-size-adjust: none;
+}
+body {
+  margin: 0;
+  min-width: 240px;
+  line-height: 1;
+  font-family: Montserrat, sans-serif;
+  font-size: 16px;
+  color: #20373b;
+  background: #fff;
+}
+a,
+li,
+p {
+  font-family: Montserrat, sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+a {
+  color: inherit;
+  transition: color 0.4s ease;
+  text-decoration: none;
+  outline: 0;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: RocaOne-light, serif;
+  font-size: 1.25em;
+  line-height: 1.3;
+  margin: 0 0 20px;
+  font-weight: 400;
+  font-style: normal;
+  color: #20373b;
+}
+h3,
+h4,
+h5,
+h6 {
+  font-family: Montserrat, sans-serif;
+  font-weight: 300;
+}
+h3.bold, h4.bold, h5.bold, h6.bold { font-weight: 600; }
+h3.uppercase, h4.uppercase, h5.uppercase, h6.uppercase {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+h3.heading-font, h4.heading-font, h5.heading-font, h6.heading-font {
+  font-family: RocaOne-light, serif;
+  font-weight: 400;
+}
+h1.white, h2.white, h3.white, h4.white, h5.white, h6.white { color: #fff; }
+h1.red, h2.red, h3.red, h4.red, h5.red, h6.red { color: #b2191a; }
+h1.no-margin, h2.no-margin, h3.no-margin, h4.no-margin, h5.no-margin, h6.no-margin { margin: 0; }
+h1 { font-size: 80px; margin: 0; }
+h1.small { font-size: 60px; }
+h1.like-heading-small { font-size: 42px; margin: 0 0 30px; line-height: 1.2; }
+h2 { font-size: 60px; margin: 0 0 30px; line-height: 1.2; }
+h2.small-margin { margin: 0 0 20px; }
+h2.big-margin { margin: 0 0 40px; }
+h2.medium { font-size: 50px; }
+h2.small { font-size: 42px; }
+h3 { font-size: 40px; margin: 0 0 30px; }
+h3.small-margin { margin: 0 0 20px; }
+h4 { font-size: 30px; }
+h4.small { font-size: 28px; }
+h4.x-small { font-size: 26px; line-height: 1.4; }
+h4.small-margin { margin: 0 0 10px; }
+h5 { font-size: 20px; }
+h5.small { font-size: 18px; }
+h5.xx-small { font-size: 16px; }
+@media all and (max-width: 1199px) {
+  h4 { font-size: 26px; }
+  h4.small, h4.x-small { font-size: 24px; }
+}
+@media all and (max-width: 1099px) {
+  a, li, p { font-size: 18px; }
+  h1 { font-size: 60px; }
+  h1.small { font-size: 50px; }
+  h1.like-heading-small { font-size: 36px; }
+  h2 { font-size: 50px; }
+  h2.medium { font-size: 40px; }
+  h2.small { font-size: 36px; }
+  h3 { font-size: 34px; }
+  h4 { font-size: 24px; }
+  h4.small, h4.x-small { font-size: 22px; }
+}
+@media all and (max-width: 900px) {
+  h1 { font-size: 50px; }
+  h1.small { font-size: 40px; }
+  h1.like-heading-small { font-size: 32px; }
+  h2 { font-size: 40px; margin: 0 0 20px; }
+  h2.big-margin { margin: 0 0 30px; }
+  h2.medium { font-size: 36px; }
+  h2.small { font-size: 32px; }
+  h3 { font-size: 30px; margin: 0 0 20px; }
+  h3.uppercase, h4.uppercase, h5.uppercase, h6.uppercase { letter-spacing: 2px; }
+}
+@media all and (max-width: 600px) {
+  a, li, p { font-size: 16px; }
+  h1 { font-size: 34px; }
+  h1.small { font-size: 30px; }
+  h1.like-heading-small { font-size: 26px; }
+  h2 { font-size: 30px; }
+  h2.big-margin { margin: 0 0 20px; }
+  h2.medium { font-size: 28px; }
+  h2.small { font-size: 26px; }
+  h3 { font-size: 26px; }
+  h3.uppercase, h4.uppercase, h5.uppercase, h6.uppercase { letter-spacing: 1px; }
+  h4 { font-size: 20px; }
+  h4.small, h4.x-small { font-size: 18px; }
+  h5 { font-size: 18px; margin: 0 0 15px; }
+  h5.small, h5.x-small { font-size: 16px; }
+  h5.xx-small { font-size: 14px; }
+}
+
+/* ============ Layout primitives ============ */
+.container {
+  width: 100%;
+  max-width: 1420px;
+  margin: 0 auto;
+  position: relative;
+  padding: 0 20px;
+  z-index: 2;
+}
+.container.xx-small { max-width: 640px; }
+.container.x-small { max-width: 880px; }
+.container.small { max-width: 940px; }
+.container.small-medium { max-width: 1100px; }
+.container.medium { max-width: 1280px; }
+.container.large { max-width: 1600px; }
+.container.center { text-align: center; }
+.container.no-pad { padding: 0; }
+
+.section { width: 100%; padding: 80px 0; }
+.section.no-pad { padding: 0; }
+.section.no-top { padding: 0 0 80px 0; }
+.section.no-bottom { padding: 80px 0 0 0; }
+.section.small-pad { padding: 60px 0; }
+.section.small-pad.no-top { padding: 0 0 60px 0; }
+.section.big-pad { padding: 100px 0; }
+.section.grey { background-color: #eee; }
+.section.light-grey { background-color: #f9f9f9; }
+
+.backgrounds {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* ============ Text helpers ============ */
+.standard-text { font-size: 20px; line-height: 1.7; }
+.standard-text p { margin-bottom: 20px; }
+.standard-text p:last-child { margin-bottom: 0; }
+.standard-text.white, .standard-text.white p { color: #fff; }
+.standard-text.medium-text, .standard-text.medium-text p { font-size: 18px; line-height: 1.8; }
+.standard-text.small-text, .standard-text.small-text p { font-size: 16px; line-height: 1.8; }
+.small-heading {
+  font-size: 24px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.small-heading.white { color: #fff; }
+.small-heading.extra-letter-spacing { letter-spacing: 6px; }
+.description { font-size: 20px; line-height: 1.6; }
+.white { color: #fff; }
+
+/* ============ Buttons ============ */
+.button {
+  appearance: none;
+  background-color: #b2191a;
+  border: 2px solid #b2191a;
+  border-radius: 50px;
+  color: #fff;
+  cursor: pointer;
+  display: inline-block;
+  font-family: Montserrat, sans-serif;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  font-weight: 600;
+  line-height: 1;
+  padding: 15px 40px;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.4s ease;
+  user-select: none;
+  vertical-align: middle;
+  white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.button:hover { background-color: transparent; color: #b2191a; }
+.button.unfilled { background-color: transparent; color: #b2191a; }
+.button.unfilled:hover { background-color: #b2191a; color: #fff; }
+.button.white-unfilled { background-color: transparent; color: #fff; border: 1px solid #fff; }
+.button.white-unfilled:hover { background-color: #fff; color: #20373b; }
+
+/* ============ Icon font (fontello) ============ */
+[class^="icon-"]:before,
+[class*=" icon-"]:before {
+  font-family: fontello;
+  font-style: normal;
+  font-weight: 400;
+  display: inline-block;
+  text-decoration: inherit;
+  text-align: center;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1em;
+  -webkit-font-smoothing: antialiased;
+}
+.icon-play:before { content: "\e800"; }
+.icon-down-open-mini:before { content: "\e801"; }
+.icon-arrow:before { content: "\e802"; }
+.icon-stop:before { content: "\e803"; }
+.icon-chev:before { content: "\e804"; }
+.icon-arrow-short:before { content: "\e806"; }
+.icon-plus-icon:before { content: "\e80a"; }
+.icon-minus-icon:before { content: "\e80b"; }
+.icon-search:before { content: "\e810"; }
+.icon-x:before { content: "\e812"; }
+.icon-youtube-play:before { content: "\f16a"; }
+.icon-instagram:before { content: "\f16d"; }
+.icon-twitter:before { content: "\f309"; }
+.icon-facebook:before { content: "\f30c"; }
+.icon-linkedin:before { content: "\f318"; }
+
+/* ============ Scroll reveal: block fade-in ============ */
+.fade-in {
+  will-change: opacity, transform;
+  opacity: 0;
+  transform: translateY(60px) translate3d(0, 0, 0);
+  transition: all 1s ease 0.4s;
+}
+.fade-in.left { transform: translateY(0) translateX(-70px) translate3d(0, 0, 0); }
+.fade-in.right { transform: translateY(0) translateX(70px) translate3d(0, 0, 0); }
+.fade-in.delay-1 { transition: all 1s ease 0s; }
+.fade-in.delay-2 { transition: all 1s ease 0.2s; }
+.fade-in.delay-3 { transition: all 1s ease 0.4s; }
+.fade-in.delay-4 { transition: all 1s ease 0.6s; }
+.fade-in.show-block { opacity: 1; transform: translateY(0) translate3d(0, 0, 0); }
+.fade-in.show-block.left,
+.fade-in.show-block.right { transform: translateY(0) translateX(0) translate3d(0, 0, 0); }
+@media all and (max-width: 600px) {
+  .fade-in { transition: all 0.6s ease; }
+}
+
+/* ============ Scroll reveal: char stagger (Splitting.js pattern) ============ */
+.char { display: inline-block; transition: all 0.25s ease; }
+.fade-animation .word { display: inline-block; white-space: nowrap; }
+.fade-animation .char { opacity: 0; transform: translate(-5px, -5px); }
+.fade-animation .char.show { opacity: 1; transform: translate(0, 0); }
+
+/* ============ Floating CTA ============ */
+.floating-cta {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 105px;
+  height: 100px;
+  z-index: 20;
+  transform: scale(1);
+  transition: all 0.5s ease;
+}
+.floating-cta:hover { transform: scale(1.1); }
+.floating-cta img { width: 100%; height: 100%; }
+
+/* ============ Slick dots (site overrides) ============ */
+.slick-dots {
+  position: absolute;
+  bottom: 0;
+  list-style: none;
+  display: block;
+  text-align: center;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+.slick-dots li {
+  position: relative;
+  display: inline-block;
+  height: 15px;
+  width: 15px;
+  margin: 0 5px;
+  padding: 0;
+  cursor: pointer;
+}
+.slick-dots li button {
+  border: 0;
+  background: 0 0;
+  display: block;
+  height: 20px;
+  width: 20px;
+  outline: 0;
+  line-height: 0;
+  font-size: 0;
+  color: transparent;
+  padding: 5px;
+  cursor: pointer;
+}
