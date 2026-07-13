@@ -1,0 +1,136 @@
+/* Ported verbatim from nomad-tanzania.com theme.min.css (.home-banner rules) */
+.home-banner {
+  position: relative;
+  min-height: 33vw;
+  display: flex;
+  align-items: flex-end;
+}
+.home-banner:after,
+.home-banner:before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  width: 100%;
+  height: 60%;
+}
+.home-banner:before {
+  top: 0;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0) 0, rgba(0, 0, 0, 0.4) 100%);
+}
+.home-banner:after {
+  bottom: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0, rgba(0, 0, 0, 0.4) 100%);
+}
+.home-banner .banner-video-wrapper {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.home-banner .banner-video-wrapper .banner-video,
+.home-banner .banner-video-wrapper iframe {
+  height: 57vw;
+  width: calc(100vw + 20px);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.home-banner .container {
+  z-index: 3;
+}
+.home-banner .home-banner-content {
+  padding: 600px 0 70px 0;
+  display: flex;
+  justify-content: space-between;
+}
+.home-banner .home-banner-content .home-banner-text-wrapper {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  padding-right: 40px;
+}
+.home-banner .home-banner-content .home-banner-text-wrapper .small-heading {
+  font-size: 25px;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  flex-basis: 100%;
+}
+.home-banner .home-banner-content .home-banner-text-wrapper .small-heading.extra-letter-spacing {
+  letter-spacing: 4px;
+}
+@media all and (max-width: 1920px) {
+  .home-banner {
+    min-height: 40vw;
+  }
+}
+@media all and (max-width: 1500px) {
+  .home-banner {
+    min-height: 50vw;
+  }
+  .home-banner .banner-video-wrapper .banner-video,
+  .home-banner .banner-video-wrapper iframe {
+    width: 150vw;
+    height: 70vw;
+  }
+}
+@media all and (max-width: 1400px) {
+  .home-banner .home-banner-content {
+    padding: 500px 0 70px 0;
+  }
+}
+@media all and (max-width: 1200px) {
+  .home-banner .banner-video-wrapper .banner-video,
+  .home-banner .banner-video-wrapper iframe {
+    height: 100vw;
+  }
+}
+@media all and (max-width: 1099px) {
+  .home-banner .home-banner-content {
+    padding: 400px 0 70px 0;
+  }
+  .home-banner .home-banner-content .home-banner-text-wrapper .small-heading {
+    font-size: 23px;
+  }
+}
+@media all and (max-width: 900px) {
+  .home-banner .banner-video-wrapper .banner-video,
+  .home-banner .banner-video-wrapper iframe {
+    width: 200vw;
+    height: 100vw;
+  }
+  .home-banner .home-banner-content {
+    padding: 250px 0 70px 0;
+  }
+  .home-banner .home-banner-content:not(.stay-apart-tablet) {
+    flex-wrap: wrap;
+  }
+  .home-banner .home-banner-content .home-banner-text-wrapper {
+    flex-basis: 100%;
+  }
+  .home-banner .home-banner-content .home-banner-text-wrapper .small-heading {
+    font-size: 21px;
+  }
+}
+@media all and (max-width: 700px) {
+  .home-banner {
+    min-height: inherit;
+  }
+  .home-banner .banner-video-wrapper .banner-video,
+  .home-banner .banner-video-wrapper iframe {
+    height: 150vw;
+    width: 250%;
+  }
+  .home-banner .home-banner-content {
+    padding: 170px 0 40px 0;
+    flex-wrap: wrap !important;
+  }
+  .home-banner .home-banner-content .home-banner-text-wrapper .small-heading {
+    font-size: 18px;
+  }
+}

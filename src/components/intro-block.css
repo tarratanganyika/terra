@@ -1,0 +1,26 @@
+/* Ported verbatim from nomad-tanzania.com theme.min.css (.intro-block rules) */
+.intro-block {
+  position: relative;
+  z-index: 3;
+}
+.intro-block .intro-text-icon {
+  width: 55px;
+  height: auto;
+  margin: 0 auto 40px auto;
+}
+.intro-block .heading {
+  font-family: Montserrat, sans-serif;
+  max-width: 750px;
+  margin: 0 auto 30px auto;
+}
+.intro-block .standard-text {
+  width: 100%;
+}
+@media all and (max-width: 600px) {
+  .intro-block .heading {
+    margin: 0 auto 25px auto;
+  }
+  .intro-block .intro-text-icon {
+    margin: 0 auto 25px auto;
+  }
+}

@@ -1,0 +1,189 @@
+.accommodation-slider {
+  overflow: hidden;
+}
+.accommodation-slider .accommodation-slider-wrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-slider-content {
+  -ms-flex-preferred-size: 42%;
+  flex-basis: 42%;
+  max-width: 42%;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-slider-content .accommodation-slider-content-wrapper {
+  padding: 120px 40px 120px 20px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  justify-content: flex-end;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-slider-content .accommodation-slider-content-wrapper .accommodation-slider-content-inner-wrapper {
+  width: 100%;
+  max-width: 497px;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-slider-content .accommodation-slider-content-wrapper .accommodation-slider-content-inner-wrapper .heading {
+  margin: 0 0 20px;
+  font-weight: 600;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper {
+  -ms-flex-preferred-size: 58%;
+  flex-basis: 58%;
+  max-width: 58%;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper.slick-initialized .accommodation-item:not(:first-child) {
+  display: inline-block;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .slick-list,
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .slick-slide,
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .slick-track {
+  height: 100%;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .slick-slide > div {
+  height: 100%;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .accommodation-item {
+  height: 100%;
+  position: relative;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .accommodation-item:not(:first-child) {
+  display: none;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .accommodation-item:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: -webkit-gradient(linear, left bottom, left top, from(rgba(0,0,0,.6)), color-stop(50%, rgba(0,0,0,.4)), to(rgba(0,0,0,0)));
+  background: linear-gradient(0deg, rgba(0,0,0,.6) 0, rgba(0,0,0,.4) 50%, rgba(0,0,0,0) 100%);
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .accommodation-item .accommodation-item-content {
+  height: 100%;
+  min-height: 600px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: end;
+  -ms-flex-align: end;
+  align-items: flex-end;
+  position: relative;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .accommodation-item .accommodation-item-content .accommodation-item-inner-content {
+  position: relative;
+  z-index: 2;
+  padding-bottom: 40px;
+  padding-left: 100px;
+  width: 100%;
+  max-width: 750px;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .accommodation-item .accommodation-item-content .accommodation-item-inner-content .accommodation-title {
+  margin: 0 0 15px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .accommodation-item .accommodation-item-content .accommodation-item-inner-content .description {
+  color: #fff;
+  width: 100%;
+  padding-bottom: 10px;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .accommodation-item .accommodation-item-content .accommodation-item-inner-content .arrow-icon {
+  color: #b2191a;
+  font-size: 22px;
+  pointer-events: none;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .accommodation-item .accommodation-item-content .accommodation-item-inner-content .arrow-icon:before {
+  -webkit-transform: translateY(0);
+  -ms-transform: translateY(0);
+  transform: translateY(0);
+  -webkit-transition: -webkit-transform .4s ease;
+  transition: -webkit-transform .4s ease;
+  transition: transform .4s ease;
+  transition: transform .4s ease, -webkit-transform .4s ease;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .accommodation-item:hover .accommodation-item-content .accommodation-item-inner-content .arrow-icon:before {
+  -webkit-transform: translateX(10px);
+  -ms-transform: translateX(10px);
+  transform: translateX(10px);
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .slick-dots {
+  bottom: 50px;
+  padding-right: 40px;
+  text-align: right;
+  right: 0;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .slick-dots li button:before {
+  border: 2px solid #fff;
+}
+.accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .slick-dots li.slick-active button:before {
+  background-color: #fff;
+}
+
+@media all and (max-width: 1600px) {
+  .accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .accommodation-item .accommodation-item-content .accommodation-item-inner-content {
+    padding-left: 40px;
+    max-width: 550px;
+  }
+}
+
+@media all and (max-width: 1099px) {
+  .accommodation-slider .accommodation-slider-wrapper {
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+  }
+  .accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper,
+  .accommodation-slider .accommodation-slider-wrapper .accommodation-slider-content {
+    -ms-flex-preferred-size: 100%;
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+  .accommodation-slider .accommodation-slider-wrapper .accommodation-slider-content {
+    -webkit-box-ordinal-group: 2;
+    -ms-flex-order: 1;
+    order: 1;
+  }
+  .accommodation-slider .accommodation-slider-wrapper .accommodation-slider-content .accommodation-slider-content-wrapper {
+    padding: 0 20px 60px 20px;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: flex-start;
+  }
+  .accommodation-slider .accommodation-slider-wrapper .accommodation-slider-content .accommodation-slider-content-wrapper .accommodation-slider-content-inner-wrapper {
+    max-width: 600px;
+  }
+  .accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper {
+    -webkit-box-ordinal-group: 3;
+    -ms-flex-order: 2;
+    order: 2;
+  }
+  .accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .accommodation-item .accommodation-item-content {
+    min-height: 60vw;
+  }
+  .accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .accommodation-item .accommodation-item-content .accommodation-item-inner-content {
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 80px;
+  }
+}
+
+@media all and (max-width: 600px) {
+  .accommodation-slider .accommodation-slider-wrapper {
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+  }
+  .accommodation-slider .accommodation-slider-wrapper .accommodation-slider-content .accommodation-slider-content-wrapper {
+    padding: 40px 20px;
+  }
+  .accommodation-slider .accommodation-slider-wrapper .accommodation-listing-wrapper .accommodation-item .accommodation-item-content .accommodation-item-inner-content .arrow-icon {
+    font-size: 18px;
+  }
+}
+
+/* Fontello glyph for the item arrow (theme.min.css: U+E807) */
+.icon-arrow-2-right:before {
+  content: "\e807";
+}
