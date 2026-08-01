@@ -1,4 +1,273 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-/* Phase 2 replaces this with asilia's token architecture, retokenised to the
-   Terra palette. See docs/superpowers/specs/2026-08-01-terra-asilia-redesign-design.md */
+@custom-variant dark (&:is(.dark *));
+
+/* ---------------------------------------------------------------------------
+   Terra Tanganyika design tokens.
+
+   The *architecture* is asilia's, ported verbatim: the rem type scale, the four
+   measured breakpoints, the radii, the motion durations, the `<em>`-switches-to-
+   script heading rule. Only the colour values are Terra's, lifted from the
+   Elementor kit in old/wp-content/uploads/elementor/css/ and independently
+   confirmed against the rendered live page in Phase 1.
+
+   Every pairing below is measured by scripts/contrast-audit.mjs, which is a
+   Phase 2 gate. Change a colour here and run it.
+
+   `static` because Tailwind v4 tree-shakes `@theme` down to the variables
+   something already references, and a design system's palette should not
+   disappear because no component has reached for a colour yet. Phase 2 caught
+   this the hard way: `--color-ink-muted` was defined, emitted nothing, and
+   `var(--color-ink-muted)` silently fell through to the inherited colour —
+   a token that reads as working while being absent. Costs a few hundred bytes.
+--------------------------------------------------------------------------- */
+@theme static {
+  /* --- palette ----------------------------------------------------------
+     Names are Terra-neutral. asilia's vocabulary (cream / sand / terracotta /
+     forest / teal-deep / navy) described colours Terra does not have, and
+     carrying it into a gold-and-brown site would misname every token. */
+
+  --color-paper: #f1f1f1; /* page background — Elementor 7fbea4f */
+  --color-stone: #dedede; /* secondary surface — 4a0cfef */
+  --color-stone-dark: #b1a7a6; /* borders, hairlines — cfd8e81 */
+
+  --color-gold: #c78c00; /* brand accent — 5 separate kit slots */
+  --color-gold-hover: #d9a21a; /* also: the AA-safe gold at body size on brown */
+
+  --color-ink: #161a1d; /* default body text — `secondary` */
+  --color-ink-muted: #7a7a7a; /* the live site's paragraph grey — `primary`.
+                                 3.80:1 on paper: fails AA, so it is NOT the
+                                 body default. Available for large/decorative
+                                 text only. See the audit. */
+  --color-slate: #242b30; /* headings, dark nav surfaces — 044b931 */
+
+  --color-brown: #523a14; /* deep panels — 638d055 */
+  --color-brown-deep: #2b1e0a; /* copyright bar. Derived, not from the kit:
+                                  picked so brown -> brown-deep separates at
+                                  1.53:1, matching the 1.49:1 asilia had between
+                                  forest and teal-deep. */
+
+  /* Three of asilia's colours have no Terra counterpart and collapse:
+       terracotta + gold      -> --color-gold      (buttons differ by fill, not hue)
+       forest    + teal-deep  -> brown + brown-deep (a lightness step replaces the hue step)
+       navy-deep + ink        -> --color-ink       (the kit gives both #161A1D)
+     The spec named the first two; the third was found while porting. There is
+     deliberately no `--color-accent` alias for gold — the shadcn layer below
+     already claims that name. */
+
+  /* --- type -------------------------------------------------------------
+     Display faces are asilia's (locked decision #4); the body sans is Terra's
+     own Open Sans, replacing asilia's system Helvetica stack. See fonts.ts. */
+  --font-display: var(--font-display-serif), Georgia, "Times New Roman", serif;
+  --font-script: var(--font-display-script), "Segoe Script", cursive;
+  --font-sans: var(--font-body-sans), "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+
+  /* Sizes are rem so the >=1800px root scale (x1.2) carries them. Display
+     line-height is a tight 1.1 throughout. h1 and h2 step down below 769px —
+     measured on the original, see the @media blocks below. */
+  --text-hero: 3.5rem; /* 56px  h1, >=769px */
+  --text-hero--line-height: 1.1; /* 61.6px */
+  --text-hero-md: 2.5rem; /* 40px  h1, 541-768px */
+  --text-hero-sm: 2.25rem; /* 36px  h1, <=540px */
+  --text-script: 4.9rem; /* 78.4px  <em> inside h1 (1.4em) */
+  --text-script--line-height: 1.1; /* 86.24px */
+  --text-h2: 3rem; /* 48px, >=769px */
+  --text-h2--line-height: 1.1; /* 52.8px */
+  --text-h2-sm: 2rem; /* 32px, <=768px */
+  --text-h3: 1.5rem; /* 24px */
+  --text-h3--line-height: 1.1667; /* 28px */
+  --text-lead: 1.25rem; /* 20px */
+  --text-lead--line-height: 1.2; /* 24px */
+  --text-body: 1rem; /* 16px */
+  --text-body--line-height: 1.75; /* 28px */
+  --text-small: 0.9rem; /* 14.4px */
+  --text-small--line-height: 1.3889; /* 20px */
+  --text-label: 0.75rem; /* 12px — the dominant UI text on the original */
+  --text-label--line-height: 2; /* 24px */
+
+  /* --- breakpoints ------------------------------------------------------
+     asilia's, measured to 1px. Tailwind's defaults match none of them, and
+     neither do Terra's own Elementor stock breakpoints (768 / 1025) — those are
+     recorded in findings.md for content-reflow reference only, since decision
+     #1 makes the design system asilia's. */
+  --breakpoint-phone: 541px; /* h1 36px -> 40px */
+  --breakpoint-tablet: 769px; /* two-col stacks split; h1/h2 step up */
+  --breakpoint-nav: 1241px; /* desktop nav appears; header 60px -> 77px */
+  --breakpoint-wide: 1800px; /* type scale x1.2 */
+
+  /* --- radii ------------------------------------------------------------ */
+  --radius-pill: 40px; /* buttons */
+  --radius-card: 6px;
+
+  /* --- motion ----------------------------------------------------------- */
+  --default-transition-duration: 250ms;
+  --duration-search: 300ms;
+  --duration-fade: 400ms;
+}
+
+/* shadcn/ui semantic tokens, re-pointed at the Terra palette so its components
+   inherit the right look. The site has no dark mode. */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-heading: var(--font-display);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+}
+
+:root {
+  --background: var(--color-paper);
+  --foreground: var(--color-ink);
+  --card: #ffffff;
+  --card-foreground: var(--color-ink);
+  --popover: #ffffff;
+  --popover-foreground: var(--color-ink);
+
+  /* asilia filled its primary button terracotta and set a white label. Terra's
+     primary is gold, and white on gold measures 2.92:1 — a fail. The label is
+     ink, at 5.98:1. This is the single most load-bearing line in the repaint. */
+  --primary: var(--color-gold);
+  --primary-foreground: var(--color-ink);
+
+  --secondary: var(--color-stone);
+  --secondary-foreground: var(--color-slate);
+  --muted: var(--color-stone);
+  --muted-foreground: #5a5a5a; /* 6.4:1 on paper — unlike --color-ink-muted, this clears AA */
+  --accent: var(--color-gold);
+  --accent-foreground: var(--color-ink); /* same reason as --primary-foreground */
+  --destructive: #b3261e;
+  --border: var(--color-stone-dark);
+  --input: var(--color-stone-dark);
+  --ring: var(--color-gold);
+  --radius: 6px;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    /* Next 16 no longer overrides scroll-behavior on navigation, so the root
+       layout also sets data-scroll-behavior="smooth" to keep route changes
+       jumping rather than smooth-scrolling. See findings.md. */
+    scroll-behavior: smooth;
+  }
+
+  /* The x1.2 type scale above 1800px. asilia scales `html` rather than `body`
+     because its scale is rem-based off the root; same architecture here. */
+  @media (width >= 1800px) {
+    html {
+      font-size: 120%;
+    }
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-size: var(--text-body);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  blockquote {
+    font-family: var(--font-display);
+    font-weight: 400;
+    color: var(--color-slate);
+    /* Bodoni Moda is variable on optical size and opsz drives stroke contrast.
+       The display cuts (opsz 40+) go too thin at these sizes; 11 holds the
+       hairlines. Calibrated in the asilia build. */
+    font-variation-settings: "opsz" 11;
+  }
+
+  /* h1 and h2 step down below 769px; line-height stays 1.1 at every step, so
+     only the size moves. h3 does not change at any width.
+       h1  36 (<=540) -> 40 (541-768) -> 56 (>=769)
+       h2  32 (<=768) -> 48 (>=769) */
+  h1 {
+    font-size: var(--text-hero-sm);
+    line-height: 1.1;
+  }
+  h2 {
+    font-size: var(--text-h2-sm);
+    line-height: 1.1;
+  }
+
+  @media (width >= 541px) {
+    h1 {
+      font-size: var(--text-hero-md);
+    }
+  }
+
+  @media (width >= 769px) {
+    h1 {
+      font-size: var(--text-hero);
+    }
+    h2 {
+      font-size: var(--text-h2);
+    }
+  }
+
+  h3 {
+    font-size: var(--text-h3);
+    line-height: 1.1667;
+  }
+
+  /* The design's core heading device: an <em> inside any heading switches to
+     the script face. Upscaled to 1.4em in h1 only; 1em in h2/h3/h4.
+     Which word takes the <em> is content, recorded per heading in
+     src/content/home.ts — a component cannot infer it. */
+  :is(h1, h2, h3, h4, blockquote) em {
+    font-family: var(--font-script);
+    font-style: normal;
+    font-variation-settings: normal;
+  }
+
+  h1 em {
+    font-size: 1.4em;
+    line-height: 1.1;
+  }
+}
+
+@layer components {
+  /* 12px/24px uppercase — nav, buttons, eyebrows. Weight 600 for interactive
+     text, 400 for plain labels. */
+  .label-ui {
+    font-family: var(--font-sans);
+    font-size: var(--text-label);
+    line-height: 2;
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+
+  .label-ui-light {
+    font-family: var(--font-sans);
+    font-size: var(--text-label);
+    line-height: 2;
+    font-weight: 400;
+    text-transform: uppercase;
+  }
+}
