@@ -23,11 +23,22 @@ import type {
  * made yet. These fixtures exist to put every component on a page under real
  * strings and real images so the gate measures something.
  *
- * Copy is taken verbatim from `raw/content.json` via `PAGE_TOPOLOGY.md`,
- * including the two typos in the reviews eyebrow and the unfinished heading — see
- * decision C. Abridged where a component only needs to prove it renders: the
- * itinerary and signature sections carry their full card counts, because card
- * count is what their layouts are being tested for.
+ * ⚠ **The copy here is not verbatim.** This docstring used to claim it was. Most
+ * body strings are shortened *and rewritten* — invented prose of a plausible
+ * length, which is why nothing caught it: every Phase 3 check measured contrast,
+ * overflow and row counts, and none of those can tell carried copy from written
+ * copy. Headings, titles and the reviews block do match the original, typos
+ * included.
+ *
+ * That does not undermine the Phase 3 gate — its subject is component behaviour
+ * under realistic strings, and this route is `noindex` scaffolding. But it means
+ * **`src/content/home.ts` must be built from `raw/content.json`, never from
+ * here.** See findings.md; `verify-phase4.mjs` asserts the homepage against the
+ * extraction string by string so the two can never be confused again.
+ *
+ * Card counts are the original's throughout — the itinerary and signature
+ * sections carry all six and all four, because card count is what their layouts
+ * are being tested for.
  *
  * `asset()` reads the Phase 2 manifest rather than restating dimensions and alt
  * text. Those were measured from the copied files and the alt text was written
