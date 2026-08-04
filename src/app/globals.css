@@ -252,6 +252,27 @@
   }
 }
 
+/* The hero's Ken Burns drift. The original declares `ken_burns: zoom in` in the
+   container's `data-settings` and Elementor restarts the zoom on every slide
+   change, phase-locked to its own timer.
+
+   This is a slow infinite alternate instead, deliberately: a restarting zoom has
+   to stay in phase with the JS timer that advances the slides, and a CSS
+   animation and a `setTimeout` drift apart over a long session — at which point
+   the zoom visibly snaps back mid-slide. Alternating never resets, so there is
+   no phase to lose and nothing to snap. The motion reads the same.
+
+   Held to 1.08 rather than a showier figure because the four hero images are
+   1521-3424px wide and upscaling past ~8% starts to show on a 1440px display. */
+@keyframes ken-burns-zoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.08);
+  }
+}
+
 @layer components {
   /* 12px/24px uppercase — nav, buttons, eyebrows. Weight 600 for interactive
      text, 400 for plain labels. */
