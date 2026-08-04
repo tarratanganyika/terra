@@ -40,6 +40,14 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# reference material, not app source (see docs/superpowers/specs/)
+# reference material, not app source
 old/
 asilia/
+docs/
+
+# agent instructions & planning files, kept local
+AGENTS.md
+CLAUDE.md
+findings.md
+progress.md
+task_plan.md
