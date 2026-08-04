@@ -32,9 +32,14 @@ export function TrustLogoStrip({ content }: TrustLogoStripProps) {
   return (
     <section className="w-full bg-stone">
       <div className="mx-auto flex max-w-[1280px] flex-col items-center gap-8 px-[5%] py-10 text-center tablet:flex-row tablet:justify-between tablet:gap-12 tablet:py-8 tablet:text-left">
-        <h3 className="max-w-[420px] shrink-0">
+        {/* `h2` styled at `text-h3`. It is a section heading like every other
+            one on the page, and as an `h3` it followed the hero's `h1` directly
+            — a skipped level, which is what a screen-reader user hears as a
+            missing section rather than a smaller one. The tag carries the
+            structure; the utility carries the size, which is unchanged. */}
+        <h2 className="max-w-[420px] shrink-0 text-h3">
           <SplitHeadingRuns heading={content.heading} />
-        </h3>
+        </h2>
 
         <ul className="flex flex-wrap items-center justify-center gap-8 tablet:flex-nowrap tablet:gap-12">
           {content.logos.map((logo) => (

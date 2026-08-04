@@ -54,7 +54,17 @@ function Tile({ tile, offset }: { tile: SignatureTile; offset: boolean }) {
         className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
       />
 
-      <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-slate/85 via-slate/25 to-transparent" />
+      {/* Strengthened in Phase 5 from `from-slate/85 via-slate/25 to-transparent`.
+          That ramp was set against Phase 3's fixture copy, which was paraphrased
+          and shorter; the real bodies run to three lines and push the text up
+          into the part of the gradient that was still nearly clear, where the
+          pixel probe measured 2.59–4.18:1 against a 4.5 requirement. The scrim
+          is load-bearing for legibility here, not atmosphere — see `HeroSlider`,
+          which learned the same thing about its own. */}
+      <div
+        aria-hidden
+        className="absolute inset-0 bg-gradient-to-t from-slate/95 via-slate/70 to-slate/20"
+      />
 
       {/* `data-over-media` — the gate samples the pixels behind this copy rather
           than walking CSS backgrounds, because the ground is a gradient over a

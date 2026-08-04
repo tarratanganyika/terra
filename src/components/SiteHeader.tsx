@@ -171,8 +171,16 @@ export function SiteHeader({ content, onOpenDrawer }: SiteHeaderProps) {
             />
           </a>
 
-          {/* Desktop nav — the <ul> is inline-block and centred in its 1fr column */}
-          <nav aria-label="Primary" className="hidden text-center nav:block">
+          {/* Desktop nav — the <ul> is inline-block and centred in its 1fr column.
+
+              `data-over-media` because at rest the header is transparent and
+              these nine white labels sit on the hero photograph, not on any CSS
+              colour. The DOM-walking contrast probe cannot see that: it walks up
+              from the link, finds no background until <body>, and reports white
+              on `paper` at 1.13:1 — a real-sounding number for a pairing that
+              never appears on screen. The pixel probe samples what is actually
+              behind them. */}
+          <nav aria-label="Primary" data-over-media className="hidden text-center nav:block">
             <ul className="inline-block">
               {content.nav.map((item) => (
                 <NavLink key={`${item.label}-${item.href}`} item={item} sticky={sticky} />

@@ -186,6 +186,28 @@ export function ChevronIcon({
   );
 }
 
+/**
+ * Pause / play, for the hero slideshow's WCAG 2.2.2 control. Two bars and a
+ * triangle, drawn rather than pulled from an icon font like the other eleven —
+ * the original has no such control, so there was no glyph to redraw.
+ */
+export function PauseIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" width={14} height={14} fill="currentColor" aria-hidden {...props}>
+      <rect x="6" y="5" width="4" height="14" rx="1" />
+      <rect x="14" y="5" width="4" height="14" rx="1" />
+    </svg>
+  );
+}
+
+export function PlayIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" width={14} height={14} fill="currentColor" aria-hidden {...props}>
+      <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.8-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+    </svg>
+  );
+}
+
 export function ArrowRightIcon(props: IconProps) {
   return (
     <svg

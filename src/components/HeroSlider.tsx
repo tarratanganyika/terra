@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import { useEffect, useState } from 'react';
 import { CtaButton } from '@/components/Button';
+import { PauseIcon, PlayIcon } from '@/components/icons';
 import { SplitHeadingRuns } from '@/components/SplitHeadingRuns';
 import { cn } from '@/lib/utils';
 import type { HeroContent } from '@/types/content';
@@ -39,6 +40,19 @@ import type { HeroContent } from '@/types/content';
  * slideshow there is no second state for the user to navigate *to*. The dots are
  * still rendered, because a four-image slideshow that cannot be paged is worse
  * than one that can.
+ *
+ * **Phase 5 added the pause control, and it is not decoration.** WCAG 2.2.2
+ * (Pause, Stop, Hide, Level A) applies to anything that moves, starts by itself,
+ * runs longer than five seconds and sits alongside other content — which is this
+ * section exactly, with a block of copy over it. The dots re-target the
+ * slideshow; they do not stop it, so before this a reader had the photograph
+ * cross-fading under the words for as long as they stayed. The original is in the
+ * same position and offers nothing, so this is a place the rebuild is
+ * deliberately better than what it replaces rather than faithful to it.
+ *
+ * `prefers-reduced-motion` stops the advance outright: the Ken Burns drift was
+ * already `motion-safe:` gated, but a 1.5-second cross-fade every five seconds is
+ * the larger motion of the two and was running regardless.
  */
 
 export interface HeroSliderProps {
@@ -48,15 +62,30 @@ export interface HeroSliderProps {
 export function HeroSlider({ content }: HeroSliderProps) {
   const { eyebrow, heading, tagline, cta, slides, timing } = content;
   const [index, setIndex] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const [reduced, setReduced] = useState(false);
   const slideCount = slides.length;
   const cycle = timing.slideDuration + timing.transitionDuration;
+
+  /* Read in an effect, not at render: `window` does not exist on the server, and
+     the query has to be *subscribed* to rather than sampled, because the setting
+     can change mid-session on every platform that offers it. */
+  useEffect(() => {
+    const query = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const sync = () => setReduced(query.matches);
+    sync();
+    query.addEventListener('change', sync);
+    return () => query.removeEventListener('change', sync);
+  }, []);
+
+  const running = slideCount > 1 && !paused && !reduced;
 
   /* Re-armed on every index change, so a dot click restarts the dwell rather
      than letting a stale timer fire early — the same pattern asilia's
      ReviewsCarousel uses, and for the same reason. `loop` is honoured: without
      it the timer stops on the last slide. */
   useEffect(() => {
-    if (slideCount < 2) return;
+    if (!running) return;
     const timer = setTimeout(() => {
       setIndex((i) => {
         const next = i + 1;
@@ -65,7 +94,7 @@ export function HeroSlider({ content }: HeroSliderProps) {
       });
     }, cycle);
     return () => clearTimeout(timer);
-  }, [index, slideCount, cycle, timing.loop]);
+  }, [index, running, slideCount, cycle, timing.loop]);
 
   return (
     <section className="relative h-screen w-full overflow-hidden">
@@ -101,8 +130,18 @@ export function HeroSlider({ content }: HeroSliderProps) {
       ))}
 
       {/* See the note above: legibility, not decoration. A flat wash plus a
-          bottom-weighted gradient, because the copy sits centre-low. */}
-      <div aria-hidden className="absolute inset-0 bg-slate/45" />
+          bottom-weighted gradient, because the copy sits centre-low.
+
+          The wash went 45% -> 60% in Phase 5. The eyebrow is 12px, so it needs
+          4.5:1 rather than the 3:1 the h1 and the tagline get as large text, and
+          on two of the four slides — the dawn plain and the hazy summit — it was
+          measuring 3.19 and 3.38 at the 5th percentile, with pure-white cloud
+          behind parts of it. 45% slate over a blown-out sky lands near 156/255,
+          and 4.5:1 against white type needs ~119; 60% gets there with margin on
+          every slide. The number is derived from the requirement, not chosen by
+          eye — which matters, because the failing element is the smallest text
+          in the section and the easiest to look straight past. */}
+      <div aria-hidden className="absolute inset-0 bg-slate/60" />
       <div
         aria-hidden
         className="absolute inset-0 bg-gradient-to-t from-slate/70 via-transparent to-slate/30"
@@ -115,7 +154,11 @@ export function HeroSlider({ content }: HeroSliderProps) {
             contrast probe: there is no CSS background behind this copy, only a
             scrim over a photograph, so the DOM-walking probe cannot resolve a
             ground colour for it. See scripts/verify-phase3.mjs. */}
-        <div data-over-media className="max-w-[900px] text-center leading-[24px] text-white">
+        {/* Named, because the gate re-measures this subtree once per background
+            slide. The four photographs range from a night sky to a hazy summit,
+            so measuring whichever one autoplay had reached is one observation
+            standing in for four. */}
+        <div data-over-media="hero" className="max-w-[900px] text-center leading-[24px] text-white">
           {eyebrow ? <p className="label-ui pb-4 text-white">{eyebrow}</p> : null}
 
           {/* No local size overrides — globals.css owns the h1 ladder
@@ -141,7 +184,7 @@ export function HeroSlider({ content }: HeroSliderProps) {
       </div>
 
       {slideCount > 1 ? (
-        <div className="absolute bottom-8 left-0 z-10 flex w-full justify-center">
+        <div className="absolute bottom-8 left-0 z-10 flex w-full items-center justify-center gap-3">
           {slides.map((slide, i) => (
             <button
               key={slide.src}
@@ -155,6 +198,23 @@ export function HeroSlider({ content }: HeroSliderProps) {
               )}
             />
           ))}
+
+          {/* WCAG 2.2.2 — see the note at the top. Hidden when the reader has
+              already asked for reduced motion: nothing is moving, so a control
+              offering to stop it would be a lie. `aria-pressed` rather than a
+              label that only changes: the button is a toggle and should read as
+              one whether or not the name is heard. */}
+          {!reduced ? (
+            <button
+              type="button"
+              aria-label={paused ? 'Play slideshow' : 'Pause slideshow'}
+              aria-pressed={paused}
+              onClick={() => setPaused((p) => !p)}
+              className="ml-1 flex size-7 cursor-pointer items-center justify-center rounded-full bg-white/15 text-white transition-all hover:bg-white hover:text-ink"
+            >
+              {paused ? <PlayIcon /> : <PauseIcon />}
+            </button>
+          ) : null}
         </div>
       ) : null}
     </section>
