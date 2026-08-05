@@ -43,10 +43,18 @@ npm run cf:typegen   # regenerate cloudflare-env.d.ts after changing bindings
 
 Cloudflare Workers Builds runs the same two steps on push:
 
-| Setting        | Value                            |
-| -------------- | -------------------------------- |
-| Build command  | `npx opennextjs-cloudflare build` |
-| Deploy command | `npx opennextjs-cloudflare deploy` |
+| Setting                            | Value                              |
+| ---------------------------------- | ---------------------------------- |
+| Build command                      | `npx opennextjs-cloudflare build`  |
+| Deploy command                     | `npx opennextjs-cloudflare deploy` |
+| Non-production branch deploy       | `npx opennextjs-cloudflare upload` |
+
+All three must be the adapter's own commands. `npm run build` stops at `next
+build` and never writes `.open-next/`, so a following `npx wrangler deploy`
+fails on the `main` that `wrangler.jsonc` points at — the worker file does not
+exist. `upload` publishes a version **without** promoting it, which is what a
+non-production branch wants; `deploy` there would put a feature branch straight
+into production.
 
 **The Worker name in `wrangler.jsonc` must stay `terra`.** The `WORKER_SELF_REFERENCE`
 service binding points the Worker at itself by name, so a mismatch fails the deploy
