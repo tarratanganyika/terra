@@ -295,7 +295,9 @@ export const welcome: MediaTextContent = {
     'At Terra Tanganyika, we specialize in crafting extraordinary and authentic safari adventures that immerse you in the heart of Tanzania’s stunning landscapes, rich wildlife, and diverse cultures. Whether you’re seeking the thrill of witnessing the Great Migration, exploring the iconic Serengeti, or discovering hidden gems like the unspoiled beaches of Zanzibar, our tours are designed to offer personalized and unforgettable experiences.',
   ],
   image: img.magazine,
-  imageSide: 'left',
+  /* Stacked, not split: heading and body first, the magazine spread below it,
+     the three cards under that. `imageSide` does not apply. */
+  layout: 'stacked',
   /* **Decision F.** The live site renders four icon-boxes, of which the fourth
      (`6b3bafcb`) repeats the first (`5aa11bb0`) word for word — same title, same
      description. Three unique cards ship. The duplicate is an editing slip, not

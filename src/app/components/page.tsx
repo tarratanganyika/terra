@@ -75,6 +75,11 @@ export default function ComponentGallery() {
           <MediaTextSection content={{ ...fixtures.welcome, imageSide: 'right' }} />
         </section>
 
+        <Label id="mediatext-stacked">MediaTextSection — stacked</Label>
+        <section data-component="MediaTextSection-stacked">
+          <MediaTextSection content={{ ...fixtures.welcome, layout: 'stacked' }} />
+        </section>
+
         <Label id="experiences">ExperienceCarousel</Label>
         <section data-component="ExperienceCarousel">
           <ExperienceCarousel content={fixtures.experiences} />

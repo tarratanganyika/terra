@@ -436,13 +436,24 @@ const main = async () => {
      * So: drive them into the viewport, then require every image to have actually
      * decoded. `complete && naturalWidth === 0` tests for a *failed* load;
      * `naturalWidth > 0` tests for a successful one, which is the claim being made.
+     *
+     * ⚠ `behavior: 'instant'` is load-bearing. `globals.css` sets
+     * `html { scroll-behavior: smooth }`, which applies to programmatic
+     * `scrollTo` as well as to anchor clicks — so a bare `scrollTo(0, y)` starts
+     * an *animation* the next 120ms tick does not wait for. Each step then
+     * retargets an animation still in flight, and the sweep chases the page
+     * without ever arriving: on a 7532px document the loop asked for y=7200 and
+     * left `scrollY` at 2686, some 4000px short of the newsletter band. The last
+     * lazy image was never brought within range, and the check reported
+     * `plane.jpg (not decoded)` for an image that loads perfectly well the moment
+     * anything actually scrolls to it. Sweeps jump; they do not glide.
      */
     await page.evaluate(async () => {
       for (let y = 0; y < document.body.scrollHeight; y += 600) {
-        window.scrollTo(0, y);
+        window.scrollTo({ top: y, behavior: 'instant' });
         await new Promise((r) => setTimeout(r, 120));
       }
-      window.scrollTo(0, 0);
+      window.scrollTo({ top: 0, behavior: 'instant' });
     });
     await page.waitForLoadState('networkidle');
 
@@ -535,13 +546,14 @@ const main = async () => {
        re-picks a `srcset` candidate per width, so the widths visited above may
        have queued fetches this one has not made. A full-page screenshot does not
        trigger them by itself — that is how the previous run produced a reference
-       image with empty mosaic tiles. */
+       image with empty mosaic tiles. `behavior: 'instant'` for the reason given
+       on the first sweep. */
     await page.evaluate(async () => {
       for (let y = 0; y < document.body.scrollHeight; y += 600) {
-        window.scrollTo(0, y);
+        window.scrollTo({ top: y, behavior: 'instant' });
         await new Promise((r) => setTimeout(r, 120));
       }
-      window.scrollTo(0, 0);
+      window.scrollTo({ top: 0, behavior: 'instant' });
     });
     await page.waitForLoadState('networkidle');
     await page.waitForTimeout(400);

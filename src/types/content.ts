@@ -154,6 +154,13 @@ export interface MediaTextContent {
   image?: ImageAsset;
   /** Which side the image sits on at >=769px. Alternates between sections. */
   imageSide?: 'left' | 'right';
+  /**
+   * `split` (default) is the two-column shape: image one side, everything else
+   * the other. `stacked` runs the blocks down the page instead — copy, then
+   * image, then cards full-width — which is what § 3 asks for. `imageSide` has
+   * no meaning under `stacked`.
+   */
+  layout?: 'split' | 'stacked';
   cards?: FeatureCard[];
   cta?: CtaLink;
 }

@@ -19,8 +19,8 @@
  *
  * Checks:
  *    1. responsive — 11 widths, each measured breakpoint visited at n-1 and n:
- *       the type ladder, header height, nav mode, cards per view, the two-column
- *       stack, and no horizontal overflow at any of them
+ *       the type ladder, header height, nav mode, cards per view, § 3's stack
+ *       and its card row, and no horizontal overflow at any of them
  *    2. document semantics — lang, landmarks, one h1, no skipped heading levels
  *    3. keyboard — tab order follows DOM order and every stop is visibly focused
  *    4. accessible names on every interactive element
@@ -79,8 +79,14 @@ const expected = (w) => ({
   navInline: w >= 1241,
   /* `basis-full tablet:basis-1/2 nav:basis-1/3` on `CarouselItem`. */
   perView: w >= 1241 ? 3 : w >= 769 ? 2 : 1,
-  /* `MediaTextSection` splits into two columns at `tablet:`. */
-  twoColumn: w >= 769,
+  /* § 3 is `layout: 'stacked'` — copy, then image, then cards, each spanning
+     the container. It never puts the image beside the copy, at any width.
+     `MediaTextSection`'s other shape still splits at `tablet:`; § 3 is just no
+     longer the section that proves it. */
+  twoColumn: false,
+  /* What replaces it as § 3's responsive subject: the card row is
+     `grid-cols-1 phone:grid-cols-2 tablet:grid-cols-3`. */
+  welcomeCards: w <= 540 ? 1 : w <= 768 ? 2 : 3,
   /* The header's phone number is `hidden wide:flex`. */
   headerContacts: w >= 1800,
 });
@@ -288,6 +294,16 @@ const main = async () => {
           sideBySide = a.right <= b.left + 1 || b.right <= a.left + 1;
         }
 
+        /* Cards per row, counted the same way — by box, not by class. The items
+           sharing the first item's top edge are the first row. */
+        const cardItems = [...(welcome?.querySelectorAll('ul > li') ?? [])];
+        const firstTop = cardItems.length
+          ? Math.round(cardItems[0].getBoundingClientRect().top)
+          : null;
+        const welcomeCards = cardItems.length
+          ? cardItems.filter((li) => Math.round(li.getBoundingClientRect().top) === firstTop).length
+          : null;
+
         /* `hidden` is `display: none`, which removes the box and leaves the text
            in the DOM. A `textContent` test therefore reports the header's phone
            number present at 390px, where nobody can see it — the same class of
@@ -319,6 +335,7 @@ const main = async () => {
             : 0,
           perView,
           sideBySide,
+          welcomeCards,
           headerContacts: contacts,
           overflow:
             document.documentElement.scrollWidth - document.documentElement.clientWidth,
@@ -340,6 +357,8 @@ const main = async () => {
         problems.push(`${got.perView} cards per view, want ${want.perView}`);
       if (got.sideBySide !== want.twoColumn)
         problems.push(`sideBySide ${got.sideBySide} want ${want.twoColumn}`);
+      if (got.welcomeCards !== want.welcomeCards)
+        problems.push(`${got.welcomeCards} cards per row, want ${want.welcomeCards}`);
       if (got.headerContacts !== want.headerContacts)
         problems.push(`header contacts ${got.headerContacts} want ${want.headerContacts}`);
       if (got.overflow > 1) problems.push(`${got.overflow}px horizontal overflow`);
@@ -349,7 +368,7 @@ const main = async () => {
       check(
         `${width}px — h1 ${got.h1} · h2 ${got.h2} · header ${got.header} · ` +
           `${want.navInline ? 'inline nav' : 'drawer'} · ${got.perView}-up · ` +
-          `${got.sideBySide ? 'two-col' : 'stacked'}`,
+          `${got.sideBySide ? 'two-col' : 'stacked'} · ${got.welcomeCards} cards/row`,
         problems.length === 0,
         problems.join('; '),
       );
@@ -984,12 +1003,16 @@ const main = async () => {
     );
 
     await page.setViewportSize({ width: 390, height: 844 });
+    /* `behavior: 'instant'` because `html` is `scroll-behavior: smooth` and a
+       bare `scrollTo` animates: the sweep would chase the page without reaching
+       the bottom, and the screenshot would show unloaded lazy images. Phase 4
+       carries the full account. */
     await page.evaluate(async () => {
       for (let y = 0; y < document.body.scrollHeight; y += 500) {
-        window.scrollTo(0, y);
+        window.scrollTo({ top: y, behavior: 'instant' });
         await new Promise((r) => setTimeout(r, 120));
       }
-      window.scrollTo(0, 0);
+      window.scrollTo({ top: 0, behavior: 'instant' });
     });
     await page.waitForLoadState('networkidle');
     await page.waitForTimeout(400);
