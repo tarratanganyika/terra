@@ -31,19 +31,29 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 ## Deploy
 
-A stock Next.js build — no platform adapter:
+A static export — no platform adapter, no server:
 
 ```bash
-npm run build   # next build, output in .next/
-npm run start   # next start, serves the production build on :3000
+npm run build      # next build, writes out/
+npx serve out      # preview the export locally
 ```
 
-Any host that runs Node.js works: give it `npm ci && npm run build` as the build
-command and `npm run start` as the start command. Node 20 or newer.
+Every route is prerendered, so `output: "export"` in `next.config.ts` turns the
+build into a directory of HTML/CSS/JS. Upload `out/` anywhere that serves static
+files — S3, Netlify, GitHub Pages, nginx, a Cloudflare Pages project. On a host
+that builds for you: `npm ci && npm run build`, publish directory `out`.
 
-Every route on the site is statically prerendered, so `next build` writes plain
-HTML for all of them and `next start` is only serving files plus `next/image`
-resizing. Nothing here needs ISR, route handlers or a runtime environment.
+`npm run start` does **not** apply here; `next start` needs a server build.
+
+Two consequences of exporting, both currently fine and both worth knowing before
+adding a page:
+
+- **`next/image` is unoptimized.** A static export has no `/_next/image`
+  endpoint, so `images.unoptimized` is on and the ~5 MB in `public/assets` ships
+  at full size to every viewport. A `loader: "custom"` pointing at an image CDN
+  is the upgrade path.
+- **Nothing may need a request.** No ISR, no route handlers, no middleware, no
+  `cookies()`/`headers()` — the build fails on any of them.
 
 One thing a clean checkout needs: `docs/research/terratanganyikasafaris.com/raw/public-assets.json`
 is a **build input**, imported by `src/app/foundation/page.tsx` and
