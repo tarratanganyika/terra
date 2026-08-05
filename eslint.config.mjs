@@ -12,6 +12,11 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Cloudflare adapter build output.
+    ".open-next/**",
+    // Reference material, not app source. See .gitignore.
+    "asilia/**",
+    "old/**",
   ]),
 ]);
 

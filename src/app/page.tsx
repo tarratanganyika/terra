@@ -1,65 +1,80 @@
-import Image from "next/image";
+import type { Metadata } from 'next';
+import { CopyrightBar } from '@/components/CopyrightBar';
+import { CtaBand } from '@/components/CtaBand';
+import { ExperienceCarousel } from '@/components/ExperienceCarousel';
+import { HeroSlider } from '@/components/HeroSlider';
+import { ItineraryCarousel } from '@/components/ItineraryCarousel';
+import { MediaTextSection } from '@/components/MediaTextSection';
+import { NewsletterBand } from '@/components/NewsletterBand';
+import { ReviewsCarousel } from '@/components/ReviewsCarousel';
+import { SignatureMosaic } from '@/components/SignatureMosaic';
+import { SiteChrome } from '@/components/SiteChrome';
+import { SiteFooter } from '@/components/SiteFooter';
+import { TrustLogoStrip } from '@/components/TrustLogoStrip';
+import * as content from '@/content/home';
+
+/**
+ * The Terra Tanganyika homepage.
+ *
+ * Section order is the live site's, measured in Phase 1 and recorded in
+ * `docs/research/terratanganyikasafaris.com/PAGE_TOPOLOGY.md`. Nine body
+ * sections: the eight the live site renders, plus the plan CTA that decision A
+ * switched back on. Two containers stay off — "Your Trust, Our Commitment…"
+ * (lorem ipsum, decision A) and the counters (Elementor demo defaults, decision
+ * B). Both remain typed in `types/content.ts`.
+ *
+ * Everything here is a server component except `SiteChrome`, which owns the two
+ * pieces of page-level state — the drawer and the enquiry modal. No section
+ * needs a client boundary of its own; the carousels take their interactivity
+ * from `Carousel`, which is the client leaf.
+ *
+ * All copy lives in `src/content/home.ts`. Nothing on this page is a string.
+ */
+export const metadata: Metadata = {
+  title: 'Terra Tanganyika Safaris — Remarkable Safari Territory',
+  description:
+    'Terra Tanganyika crafts extraordinary and authentic safari adventures across Tanzania — the Great Migration, the Serengeti, Kilimanjaro and Zanzibar.',
+};
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+    <>
+      <SiteChrome content={content.header} enquiry={content.enquiry} />
+
+      <main>
+        {/* § 1 — full-height, sits under the header's transparent state. */}
+        <HeroSlider content={content.hero} />
+
+        {/* § 2 */}
+        <TrustLogoStrip content={content.trustStrip} />
+
+        {/* § 3 — `id` because it is the first section under the hero and the
+            hero's own CTA is the only thing above it. */}
+        <MediaTextSection content={content.welcome} id="welcome" />
+
+        {/* § 4 */}
+        <ExperienceCarousel content={content.experiences} />
+
+        {/* § 5 */}
+        <ItineraryCarousel content={content.itineraries} />
+
+        {/* § 6 — the live site's two hidden containers sit between § 5 and § 6,
+            leaving no vertical gap. Nothing is missing here. */}
+        <SignatureMosaic content={content.signature} />
+
+        {/* § 7 */}
+        <ReviewsCarousel content={content.reviews} />
+
+        {/* § 8 — decision A. Hidden on the live site; real copy, so it renders.
+            No background image: the original's container has none. */}
+        <CtaBand content={content.planCta} />
+
+        {/* § 9 — inside the footer template on the original, its own band here. */}
+        <NewsletterBand content={content.newsletter} image={content.newsletterImage} />
       </main>
-    </div>
+
+      <SiteFooter content={content.footer} />
+      <CopyrightBar copyright={content.footer.copyright} />
+    </>
   );
 }

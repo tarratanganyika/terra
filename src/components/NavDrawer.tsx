@@ -1,0 +1,338 @@
+'use client';
+
+import Image from 'next/image';
+/* Aliased: the Escape handler below binds a *DOM* listener and needs the global
+   `KeyboardEvent`, while the focus trap is a React prop and needs React's
+   synthetic one. Importing the synthetic type unaliased shadows the global and
+   breaks `addEventListener`'s overload — which `tsc` catches and the build does
+   not, since a type-only mistake compiles fine until it does not. */
+import { useEffect, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from 'react';
+import { CtaButton } from '@/components/Button';
+import { ChevronIcon, CloseIcon } from '@/components/icons';
+import { cn } from '@/lib/utils';
+import type { ContactItem, CtaLink, ImageAsset, NavItem } from '@/types/content';
+
+/**
+ * The off-canvas nav. Ported from asilia's `NavDrawer`, which keeps its two most
+ * interesting structural decisions and drops one reproduced defect.
+ *
+ * **Kept: the second level is not an accordion.** `.sidenav ul ul` is its own
+ * fixed panel, full height, parked flush against the right edge of level 1. Shut,
+ * it sits *behind* the opaque level-1 list, so opening one looks like it slides
+ * out from under it. Terra has exactly one parent item (ABOUT US → Terra
+ * Tanganyika, FAQ's), so this could have collapsed to an accordion — but the
+ * remaining 22 pages in Phase B will bring more, and the mechanism is already
+ * measured.
+ *
+ * **Changed: the panels are dark.** asilia's are sand and cream with a navy
+ * wordmark. The drawer carries its own copy of the logo, and Terra's wordmark is
+ * white, so a light panel erases it — the same constraint decision D resolved for
+ * the header, reaching the same answer. Level 1 is `slate`, level 2 is `brown`.
+ * That pairing is also where the spec asked for the forest/teal-deep → brown
+ * collapse to be sanity-checked: two panels that were distinct hues on asilia are
+ * distinct *surfaces* here, and they still read as two panels.
+ *
+ * **Dropped: the clipped footer button.** asilia's level-1 `ul` is `height: 100%`
+ * with a 145px top offset, so it overflows its own `overflow: hidden` panel and
+ * pushes the START HERE button permanently off the bottom — reproduced there as
+ * measured, with a note. Terra has 11 items against asilia's 6; reproducing it
+ * would clip the site's only mobile call to action at every viewport height. The
+ * list scrolls and the CTA is pinned instead. This is the one place the port
+ * deliberately fixes the original rather than matching it.
+ *
+ * **Added in Phase 5: it behaves like the modal it already looked like.** The
+ * drawer dims the page and locks body scroll, so it *is* modal — but it said so
+ * to nobody and trapped nobody. Phase 5's gate tabbed 22 times from inside it
+ * and walked straight out onto the itinerary links behind the dimmer. Four
+ * behaviours `EnquiryModal` gets free from `<dialog>`, implemented here because
+ * this one is a div stack:
+ *
+ *   role / aria-modal / name   it announces itself, and is named "Site menu"
+ *   focus in                   moves to the dialog on open
+ *   focus trap                 Tab and Shift+Tab cycle within both panels
+ *   focus restore              returns to whatever opened it
+ *
+ * It is not a `<dialog>` itself: `showModal()` promotes the element to the top
+ * layer, and the off-canvas slide — the entire point of the component — animates
+ * from a parked position outside the viewport, which the top layer does not
+ * preserve.
+ */
+
+/** `.sidenav li > a` — 24px/28px display serif, right gutter for the chevron. */
+const ITEM = "block font-display text-h3 text-white [font-variation-settings:'opsz'_11]";
+
+/** Tabbable descendants, in DOM order. The `[inert]` subtrees this filters are
+ *  the parked level-2 panels: present in the markup, reachable by nobody. */
+const FOCUSABLE =
+  'a[href], button:not(:disabled), input, textarea, select, [tabindex]:not([tabindex="-1"])';
+
+/** Ties a level-1 toggle to the level-2 panel it controls, for `aria-controls`.
+ *  Keyed by index rather than by label, which is content and may repeat. */
+const submenuId = (index: number) => `nav-submenu-${index}`;
+
+export interface NavDrawerProps {
+  /** Parent-owned; `SiteHeader`'s hamburger sets it. */
+  open: boolean;
+  onClose: () => void;
+  items: NavItem[];
+  cta: CtaLink;
+  logo: ImageAsset;
+  homeHref: string;
+  contacts: ContactItem[];
+}
+
+export function NavDrawer({
+  open,
+  onClose,
+  items,
+  cta,
+  logo,
+  homeHref,
+  contacts,
+}: NavDrawerProps) {
+  /** Index of the level-1 item whose second panel is out; only one at a time. */
+  const [active, setActive] = useState<number | null>(null);
+  const dialog = useRef<HTMLDivElement>(null);
+  /** Whatever held focus when the drawer opened, so it can be handed back. */
+  const restoreTo = useRef<HTMLElement | null>(null);
+
+  /* Closing the drawer closes both levels. Adjusted during render rather than in
+     an effect — the reset has to land in the same commit as the `open` change,
+     or the panel flashes on the way out. */
+  const [wasOpen, setWasOpen] = useState(open);
+  if (wasOpen !== open) {
+    setWasOpen(open);
+    if (!open) setActive(null);
+  }
+
+  /* Escape closes, exactly like the close button and the dimmer. */
+  useEffect(() => {
+    if (!open) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') onClose();
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, [open, onClose]);
+
+  /* The original adds `.no-scroll` to <body>; it is one `overflow: hidden`.
+     Restored on close and on unmount. */
+  useEffect(() => {
+    if (!open) return;
+    const previous = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = previous;
+    };
+  }, [open]);
+
+  /* Focus moves to the dialog itself rather than to its first link: focusing the
+     container is what makes a screen reader announce the role and the name
+     before it starts reading the list. Handed back on close — a keyboard user
+     who opens a menu, closes it, and finds focus reset to <body> has lost their
+     place in the page entirely. */
+  useEffect(() => {
+    if (!open) return;
+    restoreTo.current = document.activeElement as HTMLElement | null;
+    dialog.current?.focus();
+    return () => {
+      restoreTo.current?.focus?.();
+      restoreTo.current = null;
+    };
+  }, [open]);
+
+  /* The trap. Both panels sit inside the dialog element, so one query covers
+     level 1 and whichever level-2 panel is out; the parked ones are `inert` and
+     filtered out. Wrapping at both ends rather than blocking Tab, so the drawer
+     stays traversable in both directions.
+
+     `getClientRects().length` rather than `offsetParent !== null`: the panels are
+     `position: fixed`, for which `offsetParent` is null even when the element is
+     plainly on screen, so that idiom would filter out every stop there is. */
+  const trapTab = (event: ReactKeyboardEvent<HTMLDivElement>) => {
+    if (event.key !== 'Tab') return;
+    const root = dialog.current;
+    if (!root) return;
+    const stops = [...root.querySelectorAll<HTMLElement>(FOCUSABLE)].filter(
+      (el) => !el.closest('[inert]') && el.getClientRects().length > 0,
+    );
+    if (stops.length === 0) return;
+
+    const first = stops[0];
+    const last = stops[stops.length - 1];
+    const focused = document.activeElement;
+
+    if (event.shiftKey && (focused === first || focused === root)) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && focused === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  };
+
+  /* >=1241px the panels animate on `left` (-400 -> 0); below it on `translateX`
+     (-390 -> 0) at 390px wide. Each breakpoint zeroes the other's property. */
+  const panelSlide = open ? 'translate-x-0' : '-translate-x-full nav:translate-x-0 nav:left-[-400px]';
+
+  return (
+    <>
+      <div
+        aria-hidden
+        onClick={onClose}
+        className={cn(
+          'fixed inset-0 z-[100003] bg-slate/75 transition-opacity',
+          open ? 'opacity-100' : 'pointer-events-none opacity-0',
+        )}
+      />
+
+      {/* Both levels live inside one dialog element so a single focus trap covers
+          them. The wrapper is unstyled and takes no space: every child is
+          `fixed`, so it contributes no box of its own to the flow. `inert` moved
+          here from the level-1 panel — it now covers level 2 as well, which it
+          always should have. */}
+      <div
+        ref={dialog}
+        role="dialog"
+        aria-modal="true"
+        aria-label="Site menu"
+        tabIndex={-1}
+        inert={!open}
+        onKeyDown={trapTab}
+        className="outline-none"
+      >
+        {/* Level 2 — one fixed panel per parent, z one below the level-1 panel so
+            the parked state is hidden behind it rather than drawn over it. */}
+        {items.map((item, index) =>
+          item.children?.length ? (
+            <div
+              key={`sub-${item.label}`}
+              id={submenuId(index)}
+              inert={active !== index}
+              className={cn(
+                'fixed top-0 left-0 z-[100004] h-full w-[390px] bg-brown px-6 pt-[125px] transition-all nav:w-[400px]',
+                !open
+                  ? '-translate-x-full nav:translate-x-0 nav:left-[-400px]'
+                  : active === index
+                    ? 'translate-x-full nav:translate-x-0 nav:left-[400px]'
+                    : '-translate-x-full nav:translate-x-0 nav:left-0',
+              )}
+            >
+              <ul>
+                {item.children.map((child) => (
+                  <li key={`${child.label}-${child.href}`} className="h-[55px] px-4">
+                    {/* No chevron gutter — level 2 has no children. */}
+                    <a href={child.href ?? '#'} className={cn(ITEM, 'py-[13.5px] hover:text-gold')}>
+                      {child.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null,
+        )}
+
+        {/* Level 1 */}
+        <div
+          className={cn(
+            'fixed top-0 left-0 z-[100005] flex h-full w-[390px] flex-col bg-slate transition-all nav:w-[400px]',
+            panelSlide,
+          )}
+        >
+          <a
+            href={homeHref}
+            aria-label="Terra Tanganyika — home"
+            className="block shrink-0 px-6 pt-4 pb-6"
+          >
+            <Image
+              src={logo.src}
+              alt={logo.alt}
+              width={logo.width}
+              height={logo.height}
+              className="h-auto w-[174px]"
+            />
+          </a>
+
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label="Close menu"
+            className="absolute top-0 right-0 z-[999] flex size-[50px] items-center justify-center text-white transition-all hover:text-gold"
+          >
+            {/* CloseIcon's viewBox pads the cross to half the box, so 26px of box
+                draws the 13px of ink the original's 24px glyph produces. */}
+            <CloseIcon className="size-[26px]" />
+          </button>
+
+          {/* `flex-1` + `overflow-y-auto` is the deviation described above: 11
+              items at a 55px pitch overflow a 390x844 phone, and the CTA below
+              must survive that. */}
+          <ul className="flex-1 overflow-y-auto">
+            {items.map((item, index) => {
+              const hasChildren = Boolean(item.children?.length);
+              return (
+                <li key={`${item.label}-${item.href}`} className="relative h-[55px] px-4">
+                  {hasChildren ? (
+                    <button
+                      type="button"
+                      aria-expanded={active === index}
+                      aria-controls={submenuId(index)}
+                      onClick={() => setActive(active === index ? null : index)}
+                      className={cn(
+                        ITEM,
+                        'relative w-full cursor-pointer py-[13.5px] pr-14 text-left transition-all duration-300 hover:text-gold',
+                      )}
+                    >
+                      {item.label}
+                      <ChevronIcon className="pointer-events-none absolute top-1/2 right-[15px] -translate-y-1/2" />
+                    </button>
+                  ) : (
+                    <a
+                      href={item.href ?? '#'}
+                      className={cn(
+                        ITEM,
+                        'py-[13.5px] pr-14 transition-all duration-300 hover:text-gold',
+                      )}
+                    >
+                      {item.label}
+                    </a>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+
+          {/* The contact lines the header cannot carry. `SiteHeader` shows the
+              phone only, and only at 1800px and up — nine nav items and a contact
+              strip do not both fit, and the measurement is in that component's
+              note. Here there is room, and the drawer is reachable at every width,
+              so this is where the full list lives outside the footer. */}
+          {contacts.length > 0 ? (
+            <ul className="shrink-0 border-t border-white/15 px-6 py-5">
+              {contacts.map((contact) => (
+                <li
+                  key={`${contact.kind}-${contact.label}`}
+                  className="py-1 text-small text-white/85"
+                >
+                  {contact.href ? (
+                    <a href={contact.href} className="no-underline transition-all hover:text-gold">
+                      {contact.label}
+                    </a>
+                  ) : (
+                    contact.label
+                  )}
+                </li>
+              ))}
+            </ul>
+          ) : null}
+
+          {/* `line-height: 1` so the button lands at asilia's measured 34.41px
+              rather than inheriting the drawer's leading. */}
+          <div className="m-6 shrink-0 leading-none">
+            <CtaButton cta={cta} />
+          </div>
+        </div>
+      </div>
+    </>
+  );
+}

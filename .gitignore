@@ -36,7 +36,24 @@ yarn-error.log*
 # vercel
 .vercel
 
+# cloudflare / opennext
+/.open-next/
+/.wrangler/
+cloudflare-env.d.ts
+.dev.vars*
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# reference material, not app source
 old/
+asilia/
+docs/
+
+# agent instructions & planning files, kept local
+AGENTS.md
+CLAUDE.md
+findings.md
+progress.md
+task_plan.md

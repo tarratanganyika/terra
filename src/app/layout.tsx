@@ -1,19 +1,17 @@
-import type { Metadata } from "next";
-import "./globals.css";
+import type { Metadata } from 'next';
+import { displaySerif, displayScript, bodySans } from './fonts';
+import './globals.css';
 
 export const metadata: Metadata = {
-  title: "Nomad | Real wilderness. True adventure. Positive impact.",
+  title: 'Terra Tanganyika Safaris',
   description:
-    "Nomad Tanzania offers luxury safari experiences, private guided adventures, and exclusive camps across Tanzania's wildest places.",
-  icons: {
-    icon: [
-      { url: "/favicon/favicon-32x32.png", sizes: "32x32", type: "image/png" },
-      { url: "/favicon/favicon-16x16.png", sizes: "16x16", type: "image/png" },
-      { url: "/favicon/favicon.ico" },
-    ],
-    apple: "/favicon/apple-touch-icon.png",
+    'Tanzania safaris, Kilimanjaro treks and Zanzibar holidays with Terra Tanganyika Safaris.',
+  openGraph: {
+    title: 'Terra Tanganyika Safaris',
+    description:
+      'Tanzania safaris, Kilimanjaro treks and Zanzibar holidays with Terra Tanganyika Safaris.',
+    type: 'website',
   },
-  manifest: "/favicon/site.webmanifest",
 };
 
 export default function RootLayout({
@@ -22,8 +20,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="h-full">
-      <body className="min-h-full">{children}</body>
+    <html
+      lang="en"
+      // globals.css sets `scroll-behavior: smooth` on <html>, which Next 16 no
+      // longer overrides during navigation. Without this attribute a route
+      // change would smooth-scroll the whole page instead of jumping.
+      data-scroll-behavior="smooth"
+      className={`${displaySerif.variable} ${displayScript.variable} ${bodySans.variable} h-full antialiased`}
+    >
+      <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
 }
