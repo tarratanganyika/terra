@@ -29,8 +29,26 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+## Deploy on Cloudflare Workers
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The site runs on Cloudflare Workers through the
+[OpenNext adapter](https://opennext.js.org/cloudflare). `wrangler.jsonc` holds
+the Worker config and `open-next.config.ts` the adapter config.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run cf:preview   # build, then serve the real Worker locally on :8787
+npm run cf:deploy    # build, then push to the "terra" Worker
+npm run cf:typegen   # regenerate cloudflare-env.d.ts after changing bindings
+```
+
+Cloudflare Workers Builds runs the same two steps on push:
+
+| Setting        | Value                            |
+| -------------- | -------------------------------- |
+| Build command  | `npx opennextjs-cloudflare build` |
+| Deploy command | `npx opennextjs-cloudflare deploy` |
+
+**The Worker name in `wrangler.jsonc` must stay `terra`.** The `WORKER_SELF_REFERENCE`
+service binding points the Worker at itself by name, so a mismatch fails the deploy
+with `Service binding 'WORKER_SELF_REFERENCE' references Worker '…' which was not found`.
+Renaming the Worker means changing `name` and that `service` value together.
