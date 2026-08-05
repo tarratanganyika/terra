@@ -36,12 +36,6 @@ yarn-error.log*
 # vercel
 .vercel
 
-# cloudflare / opennext
-/.open-next/
-/.wrangler/
-cloudflare-env.d.ts
-.dev.vars*
-
 # typescript
 *.tsbuildinfo
 next-env.d.ts
@@ -49,7 +43,22 @@ next-env.d.ts
 # reference material, not app source
 old/
 asilia/
-docs/
+
+# `docs/` is reference material too, with one exception: `public-assets.json` is
+# a *build input*, imported by src/app/foundation/page.tsx and
+# src/app/components/fixtures.ts. Ignoring it builds fine here — the file is on
+# disk — and fails on every clean checkout with `Module not found`, which is
+# exactly how it broke the first Workers deploy. Git will not descend into an
+# ignored directory, so re-including one file means unignoring each parent on
+# the way down.
+docs/*
+!docs/research/
+docs/research/*
+!docs/research/terratanganyikasafaris.com/
+docs/research/terratanganyikasafaris.com/*
+!docs/research/terratanganyikasafaris.com/raw/
+docs/research/terratanganyikasafaris.com/raw/*
+!docs/research/terratanganyikasafaris.com/raw/public-assets.json
 
 # agent instructions & planning files, kept local
 AGENTS.md

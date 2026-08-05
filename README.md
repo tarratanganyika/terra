@@ -29,26 +29,23 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Cloudflare Workers
+## Deploy
 
-The site runs on Cloudflare Workers through the
-[OpenNext adapter](https://opennext.js.org/cloudflare). `wrangler.jsonc` holds
-the Worker config and `open-next.config.ts` the adapter config.
+A stock Next.js build — no platform adapter:
 
 ```bash
-npm run cf:preview   # build, then serve the real Worker locally on :8787
-npm run cf:deploy    # build, then push to the "terra" Worker
-npm run cf:typegen   # regenerate cloudflare-env.d.ts after changing bindings
+npm run build   # next build, output in .next/
+npm run start   # next start, serves the production build on :3000
 ```
 
-Cloudflare Workers Builds runs the same two steps on push:
+Any host that runs Node.js works: give it `npm ci && npm run build` as the build
+command and `npm run start` as the start command. Node 20 or newer.
 
-| Setting        | Value                            |
-| -------------- | -------------------------------- |
-| Build command  | `npx opennextjs-cloudflare build` |
-| Deploy command | `npx opennextjs-cloudflare deploy` |
+Every route on the site is statically prerendered, so `next build` writes plain
+HTML for all of them and `next start` is only serving files plus `next/image`
+resizing. Nothing here needs ISR, route handlers or a runtime environment.
 
-**The Worker name in `wrangler.jsonc` must stay `terra`.** The `WORKER_SELF_REFERENCE`
-service binding points the Worker at itself by name, so a mismatch fails the deploy
-with `Service binding 'WORKER_SELF_REFERENCE' references Worker '…' which was not found`.
-Renaming the Worker means changing `name` and that `service` value together.
+One thing a clean checkout needs: `docs/research/terratanganyikasafaris.com/raw/public-assets.json`
+is a **build input**, imported by `src/app/foundation/page.tsx` and
+`src/app/components/fixtures.ts`. It is committed (see the exception in
+`.gitignore`) — without it the build fails with `Module not found`.

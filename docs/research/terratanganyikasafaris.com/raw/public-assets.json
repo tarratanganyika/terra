@@ -1,0 +1,351 @@
+{
+  "generatedAt": "2026-08-01T09:52:44.408Z",
+  "generatedBy": "scripts/copy-assets.mjs",
+  "outDir": "public/assets",
+  "totals": {
+    "manifestReferences": 23,
+    "extraAdditions": 1,
+    "filesWritten": 24,
+    "bytes": 5569770
+  },
+  "assets": {
+    "6.jpg": {
+      "src": "/assets/6.jpg",
+      "alt": "",
+      "decorative": true,
+      "width": 1280,
+      "height": 853,
+      "bytes": 11892,
+      "source": "2024/09/6.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "dom-css-bg"
+      ],
+      "note": "an abstract dark low-poly gradient, not a photograph — a leftover theme placeholder used as a CSS background"
+    },
+    "chair.jpg": {
+      "src": "/assets/chair.jpg",
+      "alt": "A canvas safari chair set out on a grassy floodplain, with visitors and palms beside the water beyond",
+      "decorative": false,
+      "width": 3424,
+      "height": 2280,
+      "bytes": 244957,
+      "source": "2024/09/Chair.jpg",
+      "resolvedVia": "size-stripped",
+      "referencedBy": [
+        "section-5(8ffb412) · image-box",
+        "dom-img"
+      ]
+    },
+    "elephants-at-tarangire.jpg": {
+      "src": "/assets/elephants-at-tarangire.jpg",
+      "alt": "A family of elephants crossing the shallows in Tarangire National Park",
+      "decorative": false,
+      "width": 1571,
+      "height": 933,
+      "bytes": 233219,
+      "source": "2024/09/elephants-at-tarangire.jpg",
+      "resolvedVia": "size-stripped",
+      "referencedBy": [
+        "section-5(8ffb412) · image-box",
+        "dom-img"
+      ]
+    },
+    "from-serengeti.jpg": {
+      "src": "/assets/from-serengeti.jpg",
+      "alt": "A safari vehicle among a herd of buffalo on the open Serengeti plains, sunlight breaking through cloud",
+      "decorative": false,
+      "width": 1696,
+      "height": 978,
+      "bytes": 212739,
+      "source": "2024/09/From-Serengeti.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-1(4b6e8d06) · hero-slideshow",
+        "dom-css-bg"
+      ]
+    },
+    "girrafe-at-tarangire.jpg": {
+      "src": "/assets/girrafe-at-tarangire.jpg",
+      "alt": "A group of giraffes standing in dry grass among acacia in Tarangire National Park",
+      "decorative": false,
+      "width": 1222,
+      "height": 932,
+      "bytes": 220711,
+      "source": "2024/09/girrafe-at-tarangire.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-8(79a9f82d) · call-to-action (bg)",
+        "dom-css-bg"
+      ]
+    },
+    "hipo-at-mahale.jpg": {
+      "src": "/assets/hipo-at-mahale.jpg",
+      "alt": "A hippo surfacing in the shallows at Mahale Mountains National Park",
+      "decorative": false,
+      "width": 1194,
+      "height": 810,
+      "bytes": 177313,
+      "source": "2024/09/hipo-at-mahale.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-9(288035ef) · image",
+        "dom-img"
+      ]
+    },
+    "image-65.jpg": {
+      "src": "/assets/image-65.jpg",
+      "alt": "Wildebeest plunging into the river during a Great Migration crossing, the herd massed on the far bank",
+      "decorative": false,
+      "width": 1521,
+      "height": 1012,
+      "bytes": 429156,
+      "source": "2024/09/Image-65.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-5(8ffb412) · image-box",
+        "dom-img"
+      ]
+    },
+    "image-69.jpg": {
+      "src": "/assets/image-69.jpg",
+      "alt": "Maasai men in traditional shukas performing the adumu jumping dance at a village",
+      "decorative": false,
+      "width": 1521,
+      "height": 1013,
+      "bytes": 239554,
+      "source": "2024/09/Image-69.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-5(8ffb412) · image-box",
+        "dom-img"
+      ]
+    },
+    "kilimanjaro.jpg": {
+      "src": "/assets/kilimanjaro.jpg",
+      "alt": "The snow-capped peak of Kilimanjaro rising above forested slopes",
+      "decorative": false,
+      "width": 3424,
+      "height": 2280,
+      "bytes": 132973,
+      "source": "2024/09/Kilimanjaro.jpg",
+      "resolvedVia": "original",
+      "referencedBy": [
+        "section-1(4b6e8d06) · hero-slideshow",
+        "dom-css-bg"
+      ]
+    },
+    "logo-tanapa.png": {
+      "src": "/assets/logo-tanapa.png",
+      "alt": "Tanzania National Parks (TANAPA)",
+      "decorative": false,
+      "width": 769,
+      "height": 859,
+      "bytes": 461895,
+      "source": "2024/09/kisspng-serengeti-national-park-tarangire-national-park-ki-5bf10656b80775.8963544215425224547538.png",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-2(551cdd64) · image-carousel slide",
+        "dom-img"
+      ]
+    },
+    "logo-tato.png": {
+      "src": "/assets/logo-tato.png",
+      "alt": "Tanzania Association of Tour Operators (TATO)",
+      "decorative": false,
+      "width": 330,
+      "height": 330,
+      "bytes": 72277,
+      "source": "2024/09/tato.png",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-2(551cdd64) · image-carousel slide",
+        "dom-img"
+      ]
+    },
+    "logo-ttb.png": {
+      "src": "/assets/logo-ttb.png",
+      "alt": "Tanzania Tourist Board",
+      "decorative": false,
+      "width": 600,
+      "height": 431,
+      "bytes": 149684,
+      "source": "2024/09/ttb.png",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-2(551cdd64) · image-carousel slide",
+        "dom-img"
+      ]
+    },
+    "maasai-2-at-ngorongoro.jpg": {
+      "src": "/assets/maasai-2-at-ngorongoro.jpg",
+      "alt": "A Maasai guide and two visitors looking out over the Ngorongoro highlands from a grassy ridge",
+      "decorative": false,
+      "width": 1191,
+      "height": 784,
+      "bytes": 86278,
+      "source": "2024/09/maasai-2-at-ngorongoro.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-9(288035ef) · image",
+        "dom-img"
+      ]
+    },
+    "mafia-5.jpg": {
+      "src": "/assets/mafia-5.jpg",
+      "alt": "Aerial view of a small forested island ringed by white sand and turquoise reef, with a long jetty and moored boats",
+      "decorative": false,
+      "width": 900,
+      "height": 505,
+      "bytes": 544828,
+      "source": "2024/09/mafia-5.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-5(8ffb412) · image-box",
+        "dom-img"
+      ]
+    },
+    "magazine.jpg": {
+      "src": "/assets/magazine.jpg",
+      "alt": "A newspaper spread from L'Eco di Bergamo reporting a study partnership between the Orobie Alps and Kilimanjaro",
+      "decorative": false,
+      "width": 1600,
+      "height": 1131,
+      "bytes": 475474,
+      "source": "2025/07/Magazine.jpg",
+      "resolvedVia": "size-stripped",
+      "referencedBy": [
+        "section-3(6cc34c09) · image",
+        "dom-img"
+      ]
+    },
+    "mkomazi-rhino-2.jpg": {
+      "src": "/assets/mkomazi-rhino-2.jpg",
+      "alt": "A rhino grazing in long grass beneath an acacia in Mkomazi National Park",
+      "decorative": false,
+      "width": 1280,
+      "height": 853,
+      "bytes": 303466,
+      "source": "2024/09/Mkomazi-rhino-2.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-1(4b6e8d06) · hero-slideshow",
+        "dom-css-bg"
+      ]
+    },
+    "plane.jpg": {
+      "src": "/assets/plane.jpg",
+      "alt": "A light safari aircraft parked on a red-earth bush airstrip at sunset",
+      "decorative": false,
+      "width": 3424,
+      "height": 2280,
+      "bytes": 140982,
+      "source": "2024/09/plane.jpg",
+      "resolvedVia": "original",
+      "referencedBy": [
+        "dom-css-bg"
+      ]
+    },
+    "rongai-1.jpg": {
+      "src": "/assets/rongai-1.jpg",
+      "alt": "Porters and trekkers crossing the rocky alpine desert of Kilimanjaro with the summit ahead",
+      "decorative": false,
+      "width": 960,
+      "height": 642,
+      "bytes": 111664,
+      "source": "2024/09/Rongai-1.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-8(79a9f82d) · call-to-action (bg)",
+        "dom-css-bg"
+      ]
+    },
+    "terra-logo-web.png": {
+      "src": "/assets/terra-logo-web.png",
+      "alt": "Terra Tanganyika Safaris",
+      "decorative": false,
+      "width": 629,
+      "height": 170,
+      "bytes": 64653,
+      "source": "2024/09/Terra-tanganyika-Logo-web-1.png",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "header · image",
+        "section-0(2b949343) · image",
+        "section-12(a053b) · image",
+        "footer · image",
+        "dom-img"
+      ]
+    },
+    "terra-logo.png": {
+      "src": "/assets/terra-logo.png",
+      "alt": "Terra Tanganyika Safaris",
+      "decorative": false,
+      "width": 4961,
+      "height": 1572,
+      "bytes": 566445,
+      "source": "2024/09/Terra-tanganyika-Logo.png",
+      "resolvedVia": "explicit",
+      "referencedBy": [
+        "phase-2 addition"
+      ],
+      "note": "master artwork, 4961x1572. Replaces the 629x170 copy the live site serves. Wordmark is white — see open decision D."
+    },
+    "umbwe-1.jpg": {
+      "src": "/assets/umbwe-1.jpg",
+      "alt": "Trekkers on a moorland path with the snow-capped Kibo massif of Kilimanjaro ahead",
+      "decorative": false,
+      "width": 704,
+      "height": 421,
+      "bytes": 87931,
+      "source": "2024/09/umbwe-1.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-5(8ffb412) · image-box",
+        "dom-img"
+      ]
+    },
+    "wildbeest-serengeti.jpg": {
+      "src": "/assets/wildbeest-serengeti.jpg",
+      "alt": "A column of wildebeest raising dust as it descends a dry riverbank during the migration",
+      "decorative": false,
+      "width": 1280,
+      "height": 647,
+      "bytes": 169309,
+      "source": "2024/09/Wildbeest-Serengeti.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-1(4b6e8d06) · hero-slideshow",
+        "dom-css-bg"
+      ]
+    },
+    "zanzibar-3.jpg": {
+      "src": "/assets/zanzibar-3.jpg",
+      "alt": "Aerial view of a Zanzibar beach: thatched parasols and palms above white sand, turquoise surf breaking along the shore",
+      "decorative": false,
+      "width": 1443,
+      "height": 960,
+      "bytes": 301581,
+      "source": "2024/09/Zanzibar-3.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-8(79a9f82d) · call-to-action (bg)",
+        "dom-css-bg"
+      ]
+    },
+    "zebra-at-mikumi.jpg": {
+      "src": "/assets/zebra-at-mikumi.jpg",
+      "alt": "A zebra standing in golden grass in Mikumi National Park",
+      "decorative": false,
+      "width": 1243,
+      "height": 822,
+      "bytes": 130789,
+      "source": "2024/09/zebra-at-mikumi.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-8(79a9f82d) · call-to-action (bg)",
+        "dom-css-bg"
+      ]
+    }
+  }
+}
