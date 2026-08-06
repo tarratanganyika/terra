@@ -10,9 +10,10 @@
  */
 import { readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import { rawDir } from './lib/paths.mjs';
+import { rawDir, shotsDir } from './lib/paths.mjs';
 
 const RAW = rawDir();
+const SHOTS = shotsDir();
 
 const INVENTORY = [
   'Terra Tanganyika Safaris',
@@ -105,12 +106,12 @@ for (const f of [
   `${RAW}/dom.html`,
   'docs/research/terratanganyikasafaris.com/PAGE_TOPOLOGY.md',
   'docs/research/terratanganyikasafaris.com/BEHAVIORS.md',
-  'docs/design-references/terratanganyikasafaris.com/desktop-1440-full.png',
-  'docs/design-references/terratanganyikasafaris.com/desktop-1440-viewport.png',
-  'docs/design-references/terratanganyikasafaris.com/tablet-768-full.png',
-  'docs/design-references/terratanganyikasafaris.com/tablet-768-viewport.png',
-  'docs/design-references/terratanganyikasafaris.com/mobile-390-full.png',
-  'docs/design-references/terratanganyikasafaris.com/mobile-390-viewport.png',
+  `${SHOTS}/desktop-1440-full.png`,
+  `${SHOTS}/desktop-1440-viewport.png`,
+  `${SHOTS}/tablet-768-full.png`,
+  `${SHOTS}/tablet-768-viewport.png`,
+  `${SHOTS}/mobile-390-full.png`,
+  `${SHOTS}/mobile-390-viewport.png`,
 ]) {
   const ok = existsSync(f);
   if (!ok) fail++;

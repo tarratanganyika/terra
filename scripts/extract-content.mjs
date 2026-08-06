@@ -61,6 +61,27 @@ function extractContent() {
       (s) => !s.classList.contains('swiper-slide-duplicate')
     );
 
+  /**
+   * The authored string behind a rendered one, when the stylesheet changed it.
+   *
+   * `innerText` applies `text-transform`, so every eyebrow, button label, nav
+   * item and role caption on this site reads back SHOUTING — the design
+   * uppercases them in CSS. Phase 4 hit this from the gate side ("Read more of
+   * us" compared as "READ MORE OF US") and fixed the gate, but the *extraction*
+   * has carried transformed copy since Phase 1: `home.ts` ships
+   * "WELCOME TO YOUR SAFARI PARTNER IN AFRICA" as content, and the page then
+   * uppercases an already-uppercase string.
+   *
+   * Returns `null` when the two agree, so a `…Source` field appearing at all
+   * means "the stylesheet rewrote this". Additive on purpose: the homepage gate
+   * derives its expectations from these files at run time, and changing `text`
+   * under it would break a green gate over a defect it is not measuring.
+   */
+  const sourceOf = (el, rendered) => {
+    const raw = clean(el?.textContent);
+    return raw && raw !== rendered ? raw : null;
+  };
+
   /** One Elementor widget → structured content, keyed on its declared type. */
   const readWidget = (w) => {
     const type = w.getAttribute('data-widget_type');
@@ -69,10 +90,12 @@ function extractContent() {
     switch (type) {
       case 'heading.default': {
         const h = w.querySelector('h1,h2,h3,h4,h5,h6,.elementor-heading-title');
+        const text = clean(h?.innerText || h?.textContent);
         return {
           ...base,
           tag: h?.tagName.toLowerCase() ?? null,
-          text: clean(h?.innerText || h?.textContent),
+          text,
+          textSource: sourceOf(h, text),
           link: h?.querySelector('a') ? linkOf(h.querySelector('a')) : null,
         };
       }
@@ -92,9 +115,12 @@ function extractContent() {
       }
       case 'button.default': {
         const a = w.querySelector('a.elementor-button, a, button');
+        const label = w.querySelector('.elementor-button-text') ?? a;
+        const text = clean(w.querySelector('.elementor-button-text')?.innerText || a?.innerText);
         return {
           ...base,
-          text: clean(w.querySelector('.elementor-button-text')?.innerText || a?.innerText),
+          text,
+          textSource: sourceOf(label, text),
           href: abs(a?.getAttribute('href')),
           target: a?.getAttribute('target') || null,
         };
@@ -103,10 +129,16 @@ function extractContent() {
         return { ...base, image: imgOf(w.querySelector('img')), link: w.querySelector('a') ? linkOf(w.querySelector('a')) : null };
       }
       case 'icon-box.default': {
+        const titleEl = w.querySelector('.elementor-icon-box-title');
+        const descEl = w.querySelector('.elementor-icon-box-description');
+        const title = clean(titleEl?.innerText);
+        const description = clean(descEl?.innerText);
         return {
           ...base,
-          title: clean(w.querySelector('.elementor-icon-box-title')?.innerText),
-          description: clean(w.querySelector('.elementor-icon-box-description')?.innerText),
+          title,
+          titleSource: sourceOf(titleEl, title),
+          description,
+          descriptionSource: sourceOf(descEl, description),
           icon: w.querySelector('.elementor-icon i')?.className || null,
           iconSvg: w.querySelector('.elementor-icon svg')?.outerHTML?.slice(0, 600) ?? null,
           link: w.querySelector('a') ? linkOf(w.querySelector('a')) : null,

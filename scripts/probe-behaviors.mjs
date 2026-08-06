@@ -11,7 +11,7 @@
  */
 import { chromium } from 'playwright';
 import { writeFile, mkdir } from 'node:fs/promises';
-import { rawDir, pageUrl } from './lib/paths.mjs';
+import { rawDir, shotsDir, pageUrl } from './lib/paths.mjs';
 
 const URL = pageUrl();
 const RAW = rawDir();
@@ -192,7 +192,7 @@ const report = {};
   });
 
   report.mobileNav = { before, after, opens: before.dropdownHeight !== after.dropdownHeight };
-  await page.screenshot({ path: 'docs/design-references/terratanganyikasafaris.com/mobile-390-nav-open.png' });
+  await page.screenshot({ path: `${shotsDir()}/mobile-390-nav-open.png` });
   await ctx.close();
 }
 

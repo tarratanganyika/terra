@@ -15,6 +15,7 @@
  */
 
 const SITE = 'docs/research/terratanganyikasafaris.com';
+const SHOTS = 'docs/design-references/terratanganyikasafaris.com';
 
 /** Every page the pipeline knows how to extract: slug → live URL. */
 export const PAGES = {
@@ -48,6 +49,21 @@ export function pageUrl(slug = pageSlug()) {
 /** Artefact directory for a slug, e.g. `…/raw/about`. */
 export function rawDir(slug = pageSlug()) {
   return `${SITE}/raw/${slug}`;
+}
+
+/**
+ * Captures of the **live site** for a slug, e.g. `…/terratanganyikasafaris.com/about`.
+ *
+ * Namespaced for the same reason `rawDir` is: `recon.mjs` names its output by
+ * viewport (`desktop-1440-full.png`), so a second page would overwrite the first
+ * page's reference images while every filename stayed valid.
+ *
+ * Screenshots of **our build** (`phase4-homepage.png` and friends) stay at the
+ * top level — they are named by phase, not by viewport, and already collide with
+ * nothing.
+ */
+export function shotsDir(slug = pageSlug()) {
+  return `${SHOTS}/${slug}`;
 }
 
 /**

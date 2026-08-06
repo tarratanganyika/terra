@@ -1,0 +1,127 @@
+{
+  "generatedAt": "2026-08-06T06:00:29.246Z",
+  "generatedBy": "scripts/copy-assets.mjs",
+  "outDir": "public/assets",
+  "totals": {
+    "manifestReferences": 7,
+    "extraAdditions": 1,
+    "filesWritten": 8,
+    "bytes": 2144960
+  },
+  "assets": {
+    "from-serengeti.jpg": {
+      "src": "/assets/from-serengeti.jpg",
+      "alt": "A safari vehicle among a herd of buffalo on the open Serengeti plains, sunlight breaking through cloud",
+      "decorative": false,
+      "width": 1696,
+      "height": 978,
+      "bytes": 212739,
+      "source": "2024/09/From-Serengeti.jpg",
+      "resolvedVia": "size-stripped",
+      "referencedBy": [
+        "section-2(2b1e16ec) · image",
+        "dom-img"
+      ]
+    },
+    "hadzabe.jpg": {
+      "src": "/assets/hadzabe.jpg",
+      "alt": "A Hadzabe man drawing on a carved stone pipe, exhaling smoke, in bright sun outside a thatched dwelling",
+      "decorative": false,
+      "width": 1447,
+      "height": 962,
+      "bytes": 175213,
+      "source": "2024/09/Hadzabe.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-7(5cfa3e0c) · image",
+        "dom-img"
+      ]
+    },
+    "image-30.jpg": {
+      "src": "/assets/image-30.jpg",
+      "alt": "A breeding herd of elephants, several calves among them, feeding in long grass beneath acacia on the Serengeti",
+      "decorative": false,
+      "width": 1521,
+      "height": 1011,
+      "bytes": 393512,
+      "source": "2024/09/Image-30.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-1(420f3b9e) · section-bg",
+        "dom-css-bg"
+      ]
+    },
+    "open-vehicle-safari.jpg": {
+      "src": "/assets/open-vehicle-safari.jpg",
+      "alt": "The view forward from an open safari vehicle: a bull elephant standing at the edge of a dirt track, the rest of the herd walking away down it",
+      "decorative": false,
+      "width": 1522,
+      "height": 976,
+      "bytes": 229966,
+      "source": "2024/09/Open-vehicle-safari.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-3(2e86ee12) · section-bg",
+        "dom-css-bg"
+      ]
+    },
+    "plane.jpg": {
+      "src": "/assets/plane.jpg",
+      "alt": "A light safari aircraft parked on a red-earth bush airstrip at sunset",
+      "decorative": false,
+      "width": 3424,
+      "height": 2280,
+      "bytes": 140982,
+      "source": "2024/09/plane.jpg",
+      "resolvedVia": "original",
+      "referencedBy": [
+        "dom-css-bg"
+      ]
+    },
+    "terra-logo-web.png": {
+      "src": "/assets/terra-logo-web.png",
+      "alt": "Terra Tanganyika Safaris",
+      "decorative": false,
+      "width": 629,
+      "height": 170,
+      "bytes": 64653,
+      "source": "2024/09/Terra-tanganyika-Logo-web-1.png",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "header · image",
+        "section-0(2b949343) · image",
+        "section-9(a053b) · image",
+        "footer · image",
+        "dom-img"
+      ]
+    },
+    "terra-logo.png": {
+      "src": "/assets/terra-logo.png",
+      "alt": "Terra Tanganyika Safaris",
+      "decorative": false,
+      "width": 4961,
+      "height": 1572,
+      "bytes": 566445,
+      "source": "2024/09/Terra-tanganyika-Logo.png",
+      "resolvedVia": "explicit",
+      "referencedBy": [
+        "phase-2 addition"
+      ],
+      "note": "master artwork, 4961x1572. Replaces the 629x170 copy the live site serves. Wordmark is white — see open decision D."
+    },
+    "vehicle-with-elephants.jpg": {
+      "src": "/assets/vehicle-with-elephants.jpg",
+      "alt": "A safari vehicle on a red-earth track in Tsavo, a long line of dust-reddened elephants crossing the golden grass behind it beneath escarpment hills",
+      "decorative": false,
+      "width": 1806,
+      "height": 1015,
+      "bytes": 361450,
+      "source": "2024/09/Vehicle-With-elephants.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-5(be23e3a) · section-bg",
+        "dom-css-bg"
+      ]
+    }
+  }
+}

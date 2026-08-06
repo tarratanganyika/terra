@@ -5,10 +5,10 @@
 // Usage: node scripts/recon.mjs [url]
 import { chromium } from 'playwright';
 import { mkdir, writeFile } from 'node:fs/promises';
-import { rawDir, pageUrl, positionals } from './lib/paths.mjs';
+import { rawDir, shotsDir, pageUrl, positionals } from './lib/paths.mjs';
 
 const URL = positionals()[0] ?? pageUrl();
-const SHOTS = 'docs/design-references/terratanganyikasafaris.com';
+const SHOTS = shotsDir();
 const RAW = rawDir();
 
 const VIEWPORTS = [
@@ -245,6 +245,7 @@ function extractAssets() {
 const main = async () => {
   await mkdir(SHOTS, { recursive: true });
   await mkdir(RAW, { recursive: true });
+  await mkdir(SHOTS, { recursive: true });
 
   const browser = await chromium.launch();
   const netlog = [];

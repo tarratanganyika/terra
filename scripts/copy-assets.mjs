@@ -120,6 +120,23 @@ const ALT = {
 
   // Referenced by a CSS background only, with no section attribution
   'plane.jpg': 'A light safari aircraft parked on a red-earth bush airstrip at sunset',
+
+  // Phase B — the About Us page. All four are Elementor CSS backgrounds on the
+  // live site, so nothing in its markup describes them and the manifest found
+  // them only by reading `post-26.css`.
+  'image-30.jpg':
+    'A breeding herd of elephants, several calves among them, feeding in long grass beneath acacia on the Serengeti',
+  'open-vehicle-safari.jpg':
+    'The view forward from an open safari vehicle: a bull elephant standing at the edge of a dirt track, the rest of the herd walking away down it',
+  'vehicle-with-elephants.jpg':
+    'A safari vehicle on a red-earth track in Tsavo, a long line of dust-reddened elephants crossing the golden grass behind it beneath escarpment hills',
+
+  // Not used by the About page: decision G drops the team photographs, because
+  // the live site repeats this one documentary portrait under four *named*
+  // employees. Kept in the manifest because it is genuine cultural photography
+  // the Cultural page has an honest use for.
+  'hadzabe.jpg':
+    'A Hadzabe man drawing on a carved stone pipe, exhaling smoke, in bright sun outside a thatched dwelling',
 };
 
 /**
