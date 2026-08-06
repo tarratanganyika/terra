@@ -57,7 +57,7 @@ import type {
 /**
  * Dimensions and alt text are Phase 2's, measured from the copied files with
  * every image opened. They are restated here rather than imported from
- * `raw/public-assets.json` because production content may not reach outside
+ * `raw/home/public-assets.json` because production content may not reach outside
  * `src` into the research tree — `fixtures.ts` may, and says so, but it is a
  * scaffold under a `noindex` route.
  *

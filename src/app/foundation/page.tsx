@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import assets from '../../../docs/research/terratanganyikasafaris.com/raw/public-assets.json';
+import assets from '../../../docs/research/terratanganyikasafaris.com/raw/home/public-assets.json';
 import { icons, socialIcons } from '@/components/icons';
 import type { IconKey, SocialNetwork } from '@/types/content';
 

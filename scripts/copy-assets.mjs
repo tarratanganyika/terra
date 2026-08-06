@@ -27,8 +27,9 @@ import { readFile, writeFile, mkdir, copyFile, stat } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { imageSize } from './lib/image-size.mjs';
+import { rawDir } from './lib/paths.mjs';
 
-const RAW = 'docs/research/terratanganyikasafaris.com/raw';
+const RAW = rawDir();
 const UPLOADS = 'old/wp-content/uploads';
 const OUT_DIR = 'public/assets';
 

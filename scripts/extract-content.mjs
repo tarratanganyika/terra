@@ -18,9 +18,10 @@
  */
 import { chromium } from 'playwright';
 import { mkdir, writeFile } from 'node:fs/promises';
+import { rawDir, pageUrl, positionals } from './lib/paths.mjs';
 
-const URL = process.argv[2] ?? 'https://terratanganyikasafaris.com/';
-const RAW = 'docs/research/terratanganyikasafaris.com/raw';
+const URL = positionals()[0] ?? pageUrl();
+const RAW = rawDir();
 
 /** Runs in page context. Returns the full structured content tree. */
 function extractContent() {

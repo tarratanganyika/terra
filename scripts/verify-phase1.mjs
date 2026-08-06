@@ -10,8 +10,9 @@
  */
 import { readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
+import { rawDir } from './lib/paths.mjs';
 
-const RAW = 'docs/research/terratanganyikasafaris.com/raw';
+const RAW = rawDir();
 
 const INVENTORY = [
   'Terra Tanganyika Safaris',

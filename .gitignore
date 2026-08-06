@@ -58,7 +58,12 @@ docs/research/*
 docs/research/terratanganyikasafaris.com/*
 !docs/research/terratanganyikasafaris.com/raw/
 docs/research/terratanganyikasafaris.com/raw/*
-!docs/research/terratanganyikasafaris.com/raw/public-assets.json
+# Artefacts are namespaced per page (`raw/home/`, `raw/about/`), so the
+# re-include is written against the page level rather than a fixed slug — a new
+# page's build input is tracked without editing this file.
+!docs/research/terratanganyikasafaris.com/raw/*/
+docs/research/terratanganyikasafaris.com/raw/*/*
+!docs/research/terratanganyikasafaris.com/raw/*/public-assets.json
 
 # agent instructions & planning files, kept local
 AGENTS.md

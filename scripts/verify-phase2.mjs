@@ -21,13 +21,14 @@
  *
  * Usage: node scripts/verify-phase2.mjs   (builds nothing; run `npm run build` first)
  */
-import { spawn } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
+import { rawDir } from './lib/paths.mjs';
+import { startStaticServer } from './lib/server.mjs';
 
 const PORT = 3111;
 const BASE = `http://127.0.0.1:${PORT}`;
-const RAW = 'docs/research/terratanganyikasafaris.com/raw';
+const RAW = rawDir();
 
 const results = [];
 const check = (name, pass, detail = '') => {
@@ -60,55 +61,17 @@ const LADDER = [
   { width: 1800, h1: 67.2, h2: 57.6, h3: 28.8, body: 19.2 },
 ];
 
-const waitForServer = async (url, timeoutMs = 60000) => {
-  const deadline = Date.now() + timeoutMs;
-  while (Date.now() < deadline) {
-    try {
-      const res = await fetch(url, { signal: AbortSignal.timeout(2000) });
-      if (res.ok) return true;
-    } catch {
-      /* not up yet */
-    }
-    await new Promise((r) => setTimeout(r, 400));
-  }
-  return false;
-};
-
 const main = async () => {
   const assetRecord = JSON.parse(await readFile(`${RAW}/public-assets.json`, 'utf8'));
 
-  // Refuse to test a server this script did not start. A leftover `next start`
-  // from an earlier run keeps serving the build it booted with, so it hands out
-  // a page referencing chunk hashes the newest build has already replaced —
-  // which shows up as a pile of 500s on CSS and images and reads like a real
-  // regression. Cost one debugging cycle in Phase 2; now it is an explicit error.
-  try {
-    const res = await fetch(BASE, { signal: AbortSignal.timeout(1500) });
-    if (res.ok || res.status < 500) {
-      console.error(
-        `something is already listening on ${BASE}. It will be serving a stale build.\n` +
-          `Stop it first:  fuser -k ${PORT}/tcp`,
-      );
-      process.exit(1);
-    }
-  } catch {
-    /* nothing there — good */
-  }
-
-  const server = spawn('npx', ['next', 'start', '-p', String(PORT)], {
-    stdio: ['ignore', 'pipe', 'pipe'],
-  });
-  let serverLog = '';
-  server.stdout.on('data', (d) => (serverLog += d));
-  server.stderr.on('data', (d) => (serverLog += d));
+  // The stale-server refusal, the staleness check on `out/` and the lifecycle
+  // all live in `lib/server.mjs` now. They had to move: `output: "export"` made
+  // `next start` refuse to run at all, so this gate's own copy stopped working
+  // in a commit that never re-ran it.
+  const server = await startStaticServer(PORT);
 
   const browser = await chromium.launch();
   try {
-    if (!(await waitForServer(BASE))) {
-      console.error('server never came up:\n' + serverLog);
-      process.exit(1);
-    }
-
     const page = await browser.newPage({ viewport: { width: 1440, height: 1200 } });
     const failedRequests = [];
     page.on('requestfailed', (r) => failedRequests.push(r.url()));
@@ -300,13 +263,7 @@ const main = async () => {
     });
   } finally {
     await browser.close();
-    // SIGTERM alone left the port held on at least one run; wait for the exit
-    // and escalate, so the next invocation does not meet a stale server.
-    server.kill('SIGTERM');
-    await Promise.race([
-      new Promise((r) => server.once('exit', r)),
-      new Promise((r) => setTimeout(() => (server.kill('SIGKILL'), r()), 5000)),
-    ]);
+    await server.close();
   }
 
   const failed = results.filter((r) => !r.pass);

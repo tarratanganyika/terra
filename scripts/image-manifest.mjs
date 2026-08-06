@@ -16,8 +16,9 @@ import { readFile, writeFile, mkdir, stat, readdir } from 'node:fs/promises';
 import { imageSize } from './lib/image-size.mjs';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
+import { rawDir } from './lib/paths.mjs';
 
-const RAW = 'docs/research/terratanganyikasafaris.com/raw';
+const RAW = rawDir();
 const UPLOADS = 'old/wp-content/uploads';
 
 /** `…/wp-content/uploads/2024/09/Foo-300x212.jpg?ver=2` → `2024/09/Foo-300x212.jpg` */

@@ -44,9 +44,10 @@ import { readFileSync } from 'node:fs';
 import { chromium } from 'playwright';
 import { CONTRAST_PROBE, measureOverMedia } from './lib/contrast-probe.mjs';
 import { withServer } from './lib/server.mjs';
+import { rawDir } from './lib/paths.mjs';
 
 const PORT = 3115;
-const RESEARCH = 'docs/research/terratanganyikasafaris.com/raw';
+const RESEARCH = rawDir();
 const ORIGIN = 'https://terratanganyikasafaris.com';
 
 const results = [];

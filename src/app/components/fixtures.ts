@@ -1,4 +1,4 @@
-import manifest from '@/../docs/research/terratanganyikasafaris.com/raw/public-assets.json';
+import manifest from '@/../docs/research/terratanganyikasafaris.com/raw/home/public-assets.json';
 import type {
   EnquiryContent,
   ExperiencesContent,

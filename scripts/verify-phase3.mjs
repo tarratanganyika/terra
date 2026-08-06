@@ -24,7 +24,6 @@
  *
  * Usage: node scripts/verify-phase3.mjs   (run `npm run build` first)
  */
-import { spawn } from 'node:child_process';
 import { chromium } from 'playwright';
 /* Both probes moved to scripts/lib/ in Phase 5, which needs the same two
    measurements against `/` rather than against this gallery. Re-implementing
@@ -32,6 +31,7 @@ import { chromium } from 'playwright';
    `oklab()` parse that reported white-on-white as 1:1, and an unalpha'd glyph
    colour. Behaviour here is unchanged; this gate was re-run to prove it. */
 import { CONTRAST_PROBE, measureOverMedia } from './lib/contrast-probe.mjs';
+import { startStaticServer } from './lib/server.mjs';
 
 const PORT = 3113;
 const BASE = `http://127.0.0.1:${PORT}`;
@@ -57,48 +57,15 @@ const COMPONENTS = [
   ['SiteFooter', 'Get In Touch'],
 ];
 
-const waitForServer = async (url, timeoutMs = 60000) => {
-  const deadline = Date.now() + timeoutMs;
-  while (Date.now() < deadline) {
-    try {
-      const res = await fetch(url, { signal: AbortSignal.timeout(2000) });
-      if (res.ok) return true;
-    } catch {
-      /* not up yet */
-    }
-    await new Promise((r) => setTimeout(r, 400));
-  }
-  return false;
-};
-
 const main = async () => {
-  try {
-    const res = await fetch(BASE, { signal: AbortSignal.timeout(1500) });
-    if (res.ok || res.status < 500) {
-      console.error(
-        `something is already listening on ${BASE}. It will be serving a stale build.\n` +
-          `Stop it first:  fuser -k ${PORT}/tcp`,
-      );
-      process.exit(1);
-    }
-  } catch {
-    /* nothing there — good */
-  }
-
-  const server = spawn('npx', ['next', 'start', '-p', String(PORT)], {
-    stdio: ['ignore', 'pipe', 'pipe'],
-  });
-  let serverLog = '';
-  server.stdout.on('data', (d) => (serverLog += d));
-  server.stderr.on('data', (d) => (serverLog += d));
+  // Was a local `next start` lifecycle carrying a known process-group leak,
+  // deliberately left alone while it was green. `output: "export"` then made
+  // `next start` refuse to run, so it was no longer green — it was unrunnable.
+  // Both the leak and the refusal are gone with the child process itself.
+  const server = await startStaticServer(PORT);
 
   const browser = await chromium.launch();
   try {
-    if (!(await waitForServer(BASE))) {
-      console.error('server never came up:\n' + serverLog);
-      process.exit(1);
-    }
-
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
     const failedRequests = [];
     page.on('requestfailed', (r) => failedRequests.push(r.url()));
@@ -440,11 +407,7 @@ const main = async () => {
     });
   } finally {
     await browser.close();
-    server.kill('SIGTERM');
-    await Promise.race([
-      new Promise((r) => server.once('exit', r)),
-      new Promise((r) => setTimeout(() => (server.kill('SIGKILL'), r()), 5000)),
-    ]);
+    await server.close();
   }
 
   const failed = results.filter((r) => !r.pass);

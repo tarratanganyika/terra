@@ -5,10 +5,11 @@
 // Usage: node scripts/recon.mjs [url]
 import { chromium } from 'playwright';
 import { mkdir, writeFile } from 'node:fs/promises';
+import { rawDir, pageUrl, positionals } from './lib/paths.mjs';
 
-const URL = process.argv[2] ?? 'https://terratanganyikasafaris.com/';
+const URL = positionals()[0] ?? pageUrl();
 const SHOTS = 'docs/design-references/terratanganyikasafaris.com';
-const RAW = 'docs/research/terratanganyikasafaris.com/raw';
+const RAW = rawDir();
 
 const VIEWPORTS = [
   { name: 'desktop', width: 1440, height: 900 },

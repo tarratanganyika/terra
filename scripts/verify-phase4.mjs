@@ -31,13 +31,14 @@
  *
  * Usage: node scripts/verify-phase4.mjs   (run `npm run build` first)
  */
-import { spawn } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { chromium } from 'playwright';
+import { rawDir } from './lib/paths.mjs';
+import { startStaticServer } from './lib/server.mjs';
 
 const PORT = 3114;
 const BASE = `http://127.0.0.1:${PORT}`;
-const RESEARCH = 'docs/research/terratanganyikasafaris.com/raw';
+const RESEARCH = rawDir();
 
 const content = JSON.parse(readFileSync(`${RESEARCH}/content.json`, 'utf8'));
 const manifest = JSON.parse(readFileSync(`${RESEARCH}/public-assets.json`, 'utf8'));
@@ -152,60 +153,16 @@ const stringsOf = (section) => {
   return out;
 };
 
-const waitForServer = async (url, timeoutMs = 60000) => {
-  const deadline = Date.now() + timeoutMs;
-  while (Date.now() < deadline) {
-    try {
-      const res = await fetch(url, { signal: AbortSignal.timeout(2000) });
-      if (res.ok) return true;
-    } catch {
-      /* not up yet */
-    }
-    await new Promise((r) => setTimeout(r, 400));
-  }
-  return false;
-};
-
 const main = async () => {
-  /* A previous run's `next start` outliving SIGTERM served a stale build through
-     the whole of Phase 2's gate and produced convincing fake failures. */
-  try {
-    const res = await fetch(BASE, { signal: AbortSignal.timeout(1500) });
-    if (res.ok || res.status < 500) {
-      console.error(
-        `something is already listening on ${BASE}. It will be serving a stale build.\n` +
-          `Stop it first:  fuser -k ${PORT}/tcp`,
-      );
-      process.exit(1);
-    }
-  } catch {
-    /* nothing there — good */
-  }
-
-  /**
-   * `detached` so the server gets its own process group, and the teardown below
-   * signals the group rather than the child.
-   *
-   * `npx` is a shim: it spawns the real `next start` as a grandchild and does
-   * not forward SIGTERM. Killing the child leaves the server listening, which is
-   * exactly the stale-server failure Phase 2 spent a run diagnosing — and this
-   * script hit it on its own second run, with the pre-flight check catching it.
-   */
-  const server = spawn('npx', ['next', 'start', '-p', String(PORT)], {
-    stdio: ['ignore', 'pipe', 'pipe'],
-    detached: true,
-  });
-  let serverLog = '';
-  server.stdout.on('data', (d) => (serverLog += d));
-  server.stderr.on('data', (d) => (serverLog += d));
+  /* The stale-server pre-flight, the `npx`/SIGTERM process-group dance and the
+     wait-for-up loop all lived here. `output: "export"` retired the premise:
+     there is no `next start` to outlive its signal, because the gate now serves
+     the exported `out/` from this process. `lib/server.mjs` keeps the pre-flight
+     and adds a staleness check on the export itself. */
+  const server = await startStaticServer(PORT);
 
   const browser = await chromium.launch();
   try {
-    if (!(await waitForServer(BASE))) {
-      console.error('server never came up:\n' + serverLog);
-      process.exit(1);
-    }
-
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
     const failedRequests = [];
     const thirdParty = [];
@@ -564,30 +521,7 @@ const main = async () => {
     });
   } finally {
     await browser.close();
-    /* Negative pid = the whole process group, so the real `next start` behind
-       the `npx` shim goes too. */
-    const stop = (signal) => {
-      try {
-        process.kill(-server.pid, signal);
-      } catch {
-        /* already gone */
-      }
-    };
-    stop('SIGTERM');
-    await Promise.race([
-      new Promise((r) => server.once('exit', r)),
-      new Promise((r) => setTimeout(() => (stop('SIGKILL'), r()), 5000)),
-    ]);
-    /* Do not return until the port is actually free, or the next run trips its
-       own pre-flight check. */
-    for (let i = 0; i < 20; i += 1) {
-      try {
-        await fetch(BASE, { signal: AbortSignal.timeout(500) });
-      } catch {
-        break;
-      }
-      await new Promise((r) => setTimeout(r, 250));
-    }
+    await server.close();
   }
 
   const failed = results.filter((r) => !r.pass);

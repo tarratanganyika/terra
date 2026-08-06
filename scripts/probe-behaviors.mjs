@@ -11,9 +11,10 @@
  */
 import { chromium } from 'playwright';
 import { writeFile, mkdir } from 'node:fs/promises';
+import { rawDir, pageUrl } from './lib/paths.mjs';
 
-const URL = 'https://terratanganyikasafaris.com/';
-const RAW = 'docs/research/terratanganyikasafaris.com/raw';
+const URL = pageUrl();
+const RAW = rawDir();
 const WATCH_MS = 45_000;
 const SAMPLE_MS = 250;
 
