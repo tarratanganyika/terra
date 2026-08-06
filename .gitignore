@@ -65,9 +65,15 @@ docs/research/terratanganyikasafaris.com/raw/*
 docs/research/terratanganyikasafaris.com/raw/*/*
 !docs/research/terratanganyikasafaris.com/raw/*/public-assets.json
 
-# agent instructions & planning files, kept local
+# Agent instructions, kept local.
 AGENTS.md
 CLAUDE.md
-findings.md
-progress.md
-task_plan.md
+
+# The planning files are tracked deliberately. They were local through Phase A,
+# which meant a clone got the code and none of the reasoning behind it:
+# `findings.md` holds the measured research the whole build rests on — the real
+# breakpoints, the palette collapses, every defect and why it was not what it
+# first looked like — and `task_plan.md` records which decisions are locked and
+# what they cost. Losing that turns deliberate choices into arbitrary ones for
+# the next person to read the code.
+#   findings.md · progress.md · task_plan.md
