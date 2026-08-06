@@ -1,16 +1,22 @@
 import type { Metadata } from 'next';
+import * as about from '@/content/about';
 import { CopyrightBar } from '@/components/CopyrightBar';
+import { CounterStrip } from '@/components/CounterStrip';
 import { CtaBand } from '@/components/CtaBand';
 import { ExperienceCarousel } from '@/components/ExperienceCarousel';
 import { HeroSlider } from '@/components/HeroSlider';
 import { ItineraryCarousel } from '@/components/ItineraryCarousel';
 import { MediaTextSection } from '@/components/MediaTextSection';
 import { NewsletterBand } from '@/components/NewsletterBand';
+import { PageBanner } from '@/components/PageBanner';
 import { ReviewsCarousel } from '@/components/ReviewsCarousel';
 import { SignatureMosaic } from '@/components/SignatureMosaic';
 import { SiteChrome } from '@/components/SiteChrome';
 import { SiteFooter } from '@/components/SiteFooter';
+import { StatementSection } from '@/components/StatementSection';
+import { TeamGrid } from '@/components/TeamGrid';
 import { TrustLogoStrip } from '@/components/TrustLogoStrip';
+import { VisionMission } from '@/components/VisionMission';
 import * as fixtures from './fixtures';
 
 /**
@@ -27,6 +33,19 @@ import * as fixtures from './fixtures';
  * heading, and which decision-gated sections appear are all Phase 4's, and this
  * route deliberately renders things Phase 4 may not — `CtaBand` in particular is
  * still open decision A.
+ *
+ * **Phase 8's five components render `src/content/about.ts`, not fixtures.** The
+ * plan asked for verbatim fixtures this time, after Phase 4 found `fixtures.ts`
+ * claimed verbatim copy and was paraphrased — invented prose of a plausible
+ * length, which three Phase 3 gates passed straight over because contrast,
+ * overflow and row-count checks cannot tell carried copy from written copy. The
+ * stronger answer than "write them verbatim" is that there is **no second
+ * copy**: a fixture that *is* the content cannot drift from it, and Phase 7
+ * already asserts that content against the extraction string by string.
+ *
+ * The homepage's fixtures are deliberately left alone — still paraphrased, still
+ * `noindex` scaffolding. Rewriting them is a Phase A change and would need a
+ * Phase A gate run behind it.
  *
  * `noindex` because it is a scaffold, not a page.
  */
@@ -103,6 +122,44 @@ export default function ComponentGallery() {
         <Label id="ctaband">CtaBand — decision A, not yet on the homepage</Label>
         <section data-component="CtaBand">
           <CtaBand content={fixtures.planCta} />
+        </section>
+
+        {/* ---------------------------------------------------------------
+            Phase B / Phase 8 — the About page's five new components, under the
+            real content module. See the note at the top of this file.
+            --------------------------------------------------------------- */}
+
+        <Label id="pagebanner">PageBanner — About Us</Label>
+        <section data-component="PageBanner">
+          <PageBanner content={about.banner} />
+        </section>
+
+        <Label id="visionmission">VisionMission — visual order, no row-reverse</Label>
+        <section data-component="VisionMission">
+          <VisionMission content={about.visionMission} />
+        </section>
+
+        <Label id="statement">StatementSection</Label>
+        <section data-component="StatementSection">
+          <StatementSection content={about.sustainability} />
+        </section>
+
+        {/* The counter strip overlaps the band above it by -4em, and that
+            overlap is the whole design. Rendering it under anything else — or
+            under a gallery label — measures a strip, not the section. So the
+            About page's own CTA band goes immediately above it, in the order the
+            page assembles them. */}
+        <Label id="counters">CtaBand (About, with background) + CounterStrip</Label>
+        <section data-component="CtaBand-about">
+          <CtaBand content={about.planCta} />
+        </section>
+        <section data-component="CounterStrip">
+          <CounterStrip items={about.counters} />
+        </section>
+
+        <Label id="team">TeamGrid — monogram tiles, decision G</Label>
+        <section data-component="TeamGrid">
+          <TeamGrid content={about.team} />
         </section>
 
         <Label id="newsletter">NewsletterBand</Label>

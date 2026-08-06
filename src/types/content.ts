@@ -1,15 +1,21 @@
 /**
- * Content shapes for the Terra Tanganyika homepage.
+ * Content shapes for the Terra Tanganyika site.
  *
- * Every string, href and alt on the page lives in `src/content/home.ts` and
+ * Every string, href and alt on a page lives in `src/content/<page>.ts` and
  * reaches a component through these types. No copy lives in a component — that
- * separation is what makes the remaining 22 pages cheap to add later.
+ * separation is what makes the remaining pages cheap to add.
  *
- * The shapes are modelled on what Phase 1 actually extracted
- * (`docs/research/terratanganyikasafaris.com/raw/content.json`), not on the
- * pre-extraction section inventory. All thirteen containers are typed, including
- * the three the live site has switched off and the enquiry popup, so turning any
- * of them on in Phase 4 is a content edit rather than a type change.
+ * The shapes are modelled on what the extraction actually recorded
+ * (`docs/research/terratanganyikasafaris.com/raw/<page>/content.json`), not on a
+ * pre-extraction inventory. For the homepage all thirteen containers are typed,
+ * including the three the live site has switched off and the enquiry popup, so
+ * turning any of them on is a content edit rather than a type change.
+ *
+ * **Phase B (Phase 7) appended the About page's five new shapes** — `PageBanner`,
+ * `VisionMission`, `Statement`, `Team` and the page interface. Nothing in the
+ * homepage's section was changed to accommodate them: the About page's Welcome
+ * and CTA bands are `MediaTextContent` as-is, and its counters use the
+ * `CounterItem` Phase 2 typed and never used.
  *
  * See `docs/research/terratanganyikasafaris.com/PAGE_TOPOLOGY.md`.
  */
@@ -206,13 +212,20 @@ export interface ItinerariesContent {
 }
 
 /* -------------------------------------------------------------------------- */
-/* § 7 Counters — hidden on the live site                                     */
+/* § 7 Counters — hidden on the homepage, real on the About page              */
 /* -------------------------------------------------------------------------- */
 
 /**
- * Found only because the extractor un-hides disabled containers. Untouched
- * Elementor template defaults ("Amazing Project 135+"), which is why it is
- * typed but gated behind decision B.
+ * Found on the homepage only because the extractor un-hides disabled
+ * containers, and declined there by **decision B**: all four were untouched
+ * Elementor template defaults ("Amazing Project 135+").
+ *
+ * The **About page's** four are the same widget type carrying real copy
+ * ("2 Years of Experience", "12+ Tour Destinations"), so this type is finally
+ * used. Decision B stays correct — it declined that content, not this shape.
+ *
+ * The live site renders every counter as `0` and animates up from
+ * `data-to-value`, so `to` is the only place the real figure exists.
  */
 export interface CounterItem {
   label: string;
@@ -319,6 +332,105 @@ export interface FooterContent {
   copyright: string;
 }
 
+/* ========================================================================== */
+/* Phase B — the About Us page (`/terra-tanganyika/`)                         */
+/* ========================================================================== */
+
+/* -------------------------------------------------------------------------- */
+/* § 1 Page banner                                                            */
+/* -------------------------------------------------------------------------- */
+
+/**
+ * A page title over a full-bleed photograph — the shape every interior page
+ * opens with, where the homepage opens with `HeroContent`.
+ *
+ * No CTA, no eyebrow, no slideshow: the original is one `h1` over one CSS
+ * background image, and this is not generalised beyond that (**decision I** —
+ * the other 21 pages have not been measured).
+ */
+export interface PageBannerContent {
+  heading: SplitHeading;
+  image: ImageAsset;
+}
+
+/* -------------------------------------------------------------------------- */
+/* § 3 Vision + Mission                                                       */
+/* -------------------------------------------------------------------------- */
+
+export interface VisionMissionPanel {
+  id: string;
+  heading: SplitHeading;
+  body: string;
+}
+
+/**
+ * Two columns of copy over one photograph.
+ *
+ * ⚠ **`panels` is in visual order, left to right.** The original's parent
+ * container carries `--flex-direction:row-reverse`, so its DOM order is
+ * Mission, Vision while it *renders* Vision, Mission. Transcribing from the
+ * screenshot puts the copy in the wrong column; transcribing from the HTML
+ * renders it in the wrong order. Storing visual order and letting the component
+ * own the reversal is the only reading that is wrong in neither direction.
+ *
+ * Exactly two panels: the original's grid is two 50% columns (55% at tablet),
+ * and a third would have nowhere to go.
+ */
+export interface VisionMissionContent {
+  panels: [VisionMissionPanel, VisionMissionPanel];
+  image: ImageAsset;
+}
+
+/* -------------------------------------------------------------------------- */
+/* § 4 Statement                                                              */
+/* -------------------------------------------------------------------------- */
+
+/**
+ * A centred heading and a measure-constrained body on a flat ground. No image,
+ * no CTA, no cards — which is what separates it from `MediaTextContent`, whose
+ * every field would be absent here.
+ */
+export interface StatementContent {
+  eyebrow?: string;
+  heading: SplitHeading;
+  body: string[];
+}
+
+/* -------------------------------------------------------------------------- */
+/* § 7 Team                                                                   */
+/* -------------------------------------------------------------------------- */
+
+/**
+ * **Decision G: `image` is optional and the About page supplies none.**
+ *
+ * The live site gives all four members the same photograph, `Hadzabe.jpg` — a
+ * close-up of an identifiable Hadzabe man drawing on a stone pipe, captioned as
+ * four different named employees. That is not a portrait reused; it is
+ * documentary photography of an unrelated person under real staff names, so the
+ * cards ship typographic. The field stays on the type because real headshots
+ * should be a content edit later rather than a rebuild.
+ *
+ * `monogram` is **chosen, not extracted** — the only field on this page with no
+ * source in `content.json`. It exists because the rule that would derive it
+ * (first letter of the name) collides: "Eng. Isam" and "Isam" are two people and
+ * both would render "I". Written out per member so the choice is visible in the
+ * content layer and assertable by the gate.
+ */
+export interface TeamMember {
+  id: string;
+  name: string;
+  role: string;
+  /** 1–2 letters for the typographic tile that stands in for a portrait. */
+  monogram: string;
+  image?: ImageAsset;
+}
+
+export interface TeamContent {
+  eyebrow: string;
+  heading: SplitHeading;
+  members: TeamMember[];
+}
+
 /* -------------------------------------------------------------------------- */
 /* Icons                                                                      */
 /* -------------------------------------------------------------------------- */
@@ -367,4 +479,29 @@ export interface HomePageContent {
   planCta?: MediaTextContent;
   /** Rendered on trigger, not in the page flow. */
   enquiry?: EnquiryContent;
+}
+
+/**
+ * The About page, in live-site render order.
+ *
+ * `header`, `newsletter`, `footer` and `enquiry` are the same global Elementor
+ * templates the homepage renders — the extraction confirms every string matches
+ * — so `src/content/about.ts` imports them rather than restating them. They are
+ * named here so the page's full shape is readable in one place.
+ *
+ * Every field is required: unlike the homepage, this page has no containers the
+ * editor switched off.
+ */
+export interface AboutPageContent {
+  header: HeaderContent;
+  banner: PageBannerContent;
+  welcome: MediaTextContent;
+  visionMission: VisionMissionContent;
+  sustainability: StatementContent;
+  planCta: MediaTextContent;
+  counters: CounterItem[];
+  team: TeamContent;
+  newsletter: NewsletterContent;
+  footer: FooterContent;
+  enquiry: EnquiryContent;
 }

@@ -149,10 +149,14 @@ const main = async () => {
       const nav = await page.evaluate(() => {
         const list = document.querySelector('header nav ul');
         if (!list) return null;
-        const tops = new Set(
-          [...list.querySelectorAll('li')].map((li) => Math.round(li.getBoundingClientRect().top)),
-        );
-        return { rows: tops.size, items: list.querySelectorAll('li').length };
+        /* `:scope > li` — this check exists because the bar silently wrapped to
+           two rows at 1440, and Phase 10 then gave ABOUT US a dropdown whose two
+           items are `li` in this same list, parked below the bar on purpose. A
+           descendant query turned "does the bar wrap" into "is anything below
+           anything" and reported 11 items on 3 rows. */
+        const items = [...list.querySelectorAll(':scope > li')];
+        const tops = new Set(items.map((li) => Math.round(li.getBoundingClientRect().top)));
+        return { rows: tops.size, items: items.length };
       });
       check(
         `desktop nav is one row at ${width}px`,

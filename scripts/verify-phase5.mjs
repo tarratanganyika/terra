@@ -327,9 +327,14 @@ const main = async () => {
           header: header ? Math.round(header.getBoundingClientRect().height) : null,
           navVisible,
           burgerVisible: burger ? burger.getBoundingClientRect().width > 0 : false,
+          /* `:scope > li` — Phase 10 gave ABOUT US a header dropdown, whose two
+             items are `li` inside this same list and sit below the bar by
+             design. This check's subject is whether the top-level bar wraps, and
+             a descendant query answers a different question. See the same note
+             in `verify-phase10.mjs`. */
           navRows: navVisible
             ? new Set(
-                [...navList.querySelectorAll('li')].map((li) =>
+                [...navList.querySelectorAll(':scope > li')].map((li) =>
                   Math.round(li.getBoundingClientRect().top),
                 ),
               ).size
@@ -515,8 +520,13 @@ const main = async () => {
       escaped.slice(0, 3).join(' | '),
     );
 
-    const submenu = await page.evaluate(() => {
-      const button = document.querySelector('button[aria-expanded]');
+    /* Scoped to the drawer. Phase 10 gave the header a disclosure of its own,
+       and at 390px it is `display: none` — which `querySelector` does not care
+       about, so the unscoped selector this used to carry silently retargeted
+       both of these checks at a control that is not on screen. It reported
+       `expanded=false` on a drawer panel that had visibly slid out. */
+    const submenu = await page.evaluate((selector) => {
+      const button = document.querySelector(selector)?.querySelector('button[aria-expanded]');
       if (!button) return { present: false };
       const controls = button.getAttribute('aria-controls');
       return {
@@ -525,7 +535,7 @@ const main = async () => {
         controls,
         resolves: controls ? Boolean(document.getElementById(controls)) : false,
       };
-    });
+    }, DRAWER);
     check(
       'the submenu toggle carries aria-expanded and a resolving aria-controls',
       submenu.present && submenu.expanded === 'false' && submenu.resolves,
@@ -534,15 +544,15 @@ const main = async () => {
 
     await page.getByRole('button', { name: 'ABOUT US' }).click();
     await page.waitForTimeout(450);
-    const expanded = await page.evaluate(() => {
-      const button = document.querySelector('button[aria-expanded]');
+    const expanded = await page.evaluate((selector) => {
+      const button = document.querySelector(selector)?.querySelector('button[aria-expanded]');
       const id = button?.getAttribute('aria-controls');
       const panel = id ? document.getElementById(id) : null;
       return {
         expanded: button?.getAttribute('aria-expanded'),
         panelOnScreen: panel ? panel.getBoundingClientRect().left >= 0 : false,
       };
-    });
+    }, DRAWER);
     check(
       'opening the submenu flips aria-expanded and slides its panel out',
       expanded.expanded === 'true' && expanded.panelOnScreen,

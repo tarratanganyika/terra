@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { usePathname } from 'next/navigation';
 /* Aliased: the Escape handler below binds a *DOM* listener and needs the global
    `KeyboardEvent`, while the focus trap is a React prop and needs React's
    synthetic one. Importing the synthetic type unaliased shadows the global and
@@ -10,6 +11,7 @@ import { useEffect, useRef, useState, type KeyboardEvent as ReactKeyboardEvent }
 import { CtaButton } from '@/components/Button';
 import { ChevronIcon, CloseIcon } from '@/components/icons';
 import { cn } from '@/lib/utils';
+import { isCurrentPath } from '@/lib/nav';
 import type { ContactItem, CtaLink, ImageAsset, NavItem } from '@/types/content';
 
 /**
@@ -59,7 +61,19 @@ import type { ContactItem, CtaLink, ImageAsset, NavItem } from '@/types/content'
  */
 
 /** `.sidenav li > a` — 24px/28px display serif, right gutter for the chevron. */
-const ITEM = "block font-display text-h3 text-white [font-variation-settings:'opsz'_11]";
+const ITEM = "block font-display text-h3 [font-variation-settings:'opsz'_11]";
+
+/**
+ * The current page's link, in the original's own active colour.
+ *
+ * Gold is legal here where it is not legal in the header, and the difference is
+ * the ground rather than the taste: both drawer panels are flat and dark —
+ * `slate` at level 1, `brown` at level 2 — where gold measures 4.78:1 and
+ * 3.64:1 against 24px display type that needs 3:1. The header's labels sit on a
+ * photograph at rest, where the same gold is 1.7:1, which is why `SiteHeader`
+ * marks the current item with a white rule instead. See `verify-phase10.mjs`.
+ */
+const CURRENT = 'text-gold';
 
 /** Tabbable descendants, in DOM order. The `[inert]` subtrees this filters are
  *  the parked level-2 panels: present in the markup, reachable by nobody. */
@@ -92,6 +106,7 @@ export function NavDrawer({
 }: NavDrawerProps) {
   /** Index of the level-1 item whose second panel is out; only one at a time. */
   const [active, setActive] = useState<number | null>(null);
+  const pathname = usePathname();
   const dialog = useRef<HTMLDivElement>(null);
   /** Whatever held focus when the drawer opened, so it can be handed back. */
   const restoreTo = useRef<HTMLElement | null>(null);
@@ -219,14 +234,25 @@ export function NavDrawer({
               )}
             >
               <ul>
-                {item.children.map((child) => (
-                  <li key={`${child.label}-${child.href}`} className="h-[55px] px-4">
-                    {/* No chevron gutter — level 2 has no children. */}
-                    <a href={child.href ?? '#'} className={cn(ITEM, 'py-[13.5px] hover:text-gold')}>
-                      {child.label}
-                    </a>
-                  </li>
-                ))}
+                {item.children.map((child) => {
+                  const current = isCurrentPath(child.href, pathname);
+                  return (
+                    <li key={`${child.label}-${child.href}`} className="h-[55px] px-4">
+                      {/* No chevron gutter — level 2 has no children. */}
+                      <a
+                        href={child.href ?? '#'}
+                        aria-current={current ? 'page' : undefined}
+                        className={cn(
+                          ITEM,
+                          'py-[13.5px] hover:text-gold',
+                          current ? CURRENT : 'text-white',
+                        )}
+                      >
+                        {child.label}
+                      </a>
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           ) : null,
@@ -270,6 +296,12 @@ export function NavDrawer({
           <ul className="flex-1 overflow-y-auto">
             {items.map((item, index) => {
               const hasChildren = Boolean(item.children?.length);
+              /* A parent whose *child* is the current page is not itself the
+                 current page — the original agrees: WordPress puts
+                 `current-menu-ancestor` on the parent and `aria-current="page"`
+                 only on the item you are actually on. So the disclosure is left
+                 unmarked and the child inside it carries the state. */
+              const current = isCurrentPath(item.href, pathname);
               return (
                 <li key={`${item.label}-${item.href}`} className="relative h-[55px] px-4">
                   {hasChildren ? (
@@ -280,7 +312,7 @@ export function NavDrawer({
                       onClick={() => setActive(active === index ? null : index)}
                       className={cn(
                         ITEM,
-                        'relative w-full cursor-pointer py-[13.5px] pr-14 text-left transition-all duration-300 hover:text-gold',
+                        'relative w-full cursor-pointer py-[13.5px] pr-14 text-left text-white transition-all duration-300 hover:text-gold',
                       )}
                     >
                       {item.label}
@@ -289,9 +321,11 @@ export function NavDrawer({
                   ) : (
                     <a
                       href={item.href ?? '#'}
+                      aria-current={current ? 'page' : undefined}
                       className={cn(
                         ITEM,
                         'py-[13.5px] pr-14 transition-all duration-300 hover:text-gold',
+                        current ? CURRENT : 'text-white',
                       )}
                     >
                       {item.label}

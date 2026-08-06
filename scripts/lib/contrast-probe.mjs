@@ -140,11 +140,26 @@ const lum = (r, g, b) => 0.2126 * srgb(r) + 0.7152 * srgb(g) + 0.0722 * srgb(b);
  *   narrows it to the hero so the same copy can be re-measured against each of
  *   the four background slides, which differ enough in brightness that measuring
  *   whichever one happened to be showing is not a measurement.
- * @returns {Promise<{sections: number, measured: number, failures: object[]}>}
+ * @returns {Promise<{sections: number, measured: number, failures: object[], runs: object[]}>}
+ *
+ * `runs` lists every run that was actually sampled, not only the failing ones.
+ * Added in Phase 8, because "0 below threshold" is equally true of a scrim that
+ * works and of a selector that matched nothing — and a caller cannot tell those
+ * apart from a failure count. Phase 7's walker returned 23 strings where the
+ * content held 26 and every check passed; incompleteness reads as success. A
+ * caller that declares a subtree can now assert its own copy was measured.
+ *
+ * Additive: `sections`, `measured` and `failures` are unchanged, so the Phase 3
+ * and Phase 5 gates see exactly what they saw before.
  */
 export async function measureOverMedia(page, selector = '[data-over-media]') {
   const sections = await page.$$(selector);
   const failures = [];
+  /* Not `runs`: the loop below already binds that name to the element handles it
+     iterates, and pushing into *that* array mid-`for...of` extends the sequence
+     being walked — the next value yielded is a plain result object with no
+     `.evaluate` on it. */
+  const sampled = [];
   let measured = 0;
 
   for (const section of sections) {
@@ -168,9 +183,24 @@ export async function measureOverMedia(page, selector = '[data-over-media]') {
            ink against a sky. That pairing is gold/ink, it is fixed by the
            palette, and `contrast-audit.mjs` and the Phase 3 gate both assert it
            at 5.98:1. */
-        const own = cs.backgroundColor.match(/rgba?\(([^)]+)\)/);
-        const alpha = own ? Number(own[1].split(/[\s,/]+/).filter(Boolean)[3] ?? 1) : 0;
-        if (alpha === 1) return { text: '' };
+        const opaqueFill = (el) => {
+          const m = getComputedStyle(el).backgroundColor.match(/rgba?\(([^)]+)\)/);
+          return m ? Number(m[1].split(/[\s,/]+/).filter(Boolean)[3] ?? 1) === 1 : false;
+        };
+        if (opaqueFill(el)) return { text: '' };
+        /* Not displayed is not "on the photograph" either. Phase 10's header
+           dropdown is `visibility: hidden` at rest and **still has client
+           rects**, so without this it would be sampled: a real number for text
+           nobody can see, which is the Phase 5 nav finding in a new place. */
+        if (cs.visibility === 'hidden' || cs.opacity === '0') return { text: '' };
+        /* The same argument as the own-fill rule, one level out: a run inside an
+           opaque panel sits on that panel, whatever the panel sits on. The
+           dropdown's links are on `slate` even though the nav around them is
+           over an elephant. Walk stops at the `data-over-media` root, so the
+           marker itself never counts as the covering ground. */
+        for (let p = el.parentElement; p && !p.hasAttribute('data-over-media'); p = p.parentElement) {
+          if (opaqueFill(p)) return { text: '' };
+        }
         /* Tailwind's `/85` opacity syntax computes to `oklab(... / 0.85)`, not to
            `rgba()`. Scraping numbers out of that string with a regex reads oklab
            components as if they were 0-255 sRGB and produces nonsense — it
@@ -256,15 +286,15 @@ export async function measureOverMedia(page, selector = '[data-over-media]') {
       const p5 = ratios[Math.floor(ratios.length * 0.05)];
 
       measured += 1;
-      if (p5 < info.min) {
-        failures.push({
-          ...info,
-          ratio: Math.round(p5 * 100) / 100,
-          worst: Math.round(worst * 100) / 100,
-        });
-      }
+      const result = {
+        ...info,
+        ratio: Math.round(p5 * 100) / 100,
+        worst: Math.round(worst * 100) / 100,
+      };
+      sampled.push(result);
+      if (p5 < info.min) failures.push(result);
     }
   }
 
-  return { sections: sections.length, measured, failures };
+  return { sections: sections.length, measured, failures, runs: sampled };
 }

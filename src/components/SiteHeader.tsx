@@ -1,10 +1,12 @@
 'use client';
 
 import Image from 'next/image';
-import { useEffect, useState } from 'react';
+import { usePathname } from 'next/navigation';
+import { useEffect, useRef, useState } from 'react';
 import { CtaButton } from '@/components/Button';
 import { ChevronIcon, MailIcon, MenuIcon, PhoneIcon } from '@/components/icons';
 import { cn } from '@/lib/utils';
+import { isCurrentPath } from '@/lib/nav';
 import type { ContactItem, HeaderContent, NavItem } from '@/types/content';
 
 /**
@@ -71,19 +73,152 @@ function ContactLine({ contact }: { contact: ContactItem }) {
 /**
  * A top-level nav entry. `href` is `null` on the original for items that only
  * open a submenu — ABOUT US is the one — so those render as a non-navigating
- * label with a chevron. The submenu itself is the drawer's job at every width:
- * reproducing Elementor's hover dropdown would be a second nav implementation
- * for two child links.
+ * **button** that opens the dropdown below it.
+ *
+ * ## The dropdown is state-driven, not `:hover`
+ *
+ * The original is an Elementor hover menu, and a CSS-only `group-hover` panel
+ * would have reproduced it in three lines. It would also have been unreachable
+ * without a mouse, and — worse for a gate — it would have left `aria-expanded`
+ * saying `false` while the panel was on screen, which is a lie told to exactly
+ * the readers who cannot see that it is one.
+ *
+ * So one piece of state drives everything: pointer enter/leave, focus entering
+ * and leaving the subtree, click, and Escape. `aria-expanded` therefore always
+ * describes what is actually rendered, and `verify-phase10.mjs` asserts it in
+ * both directions rather than trusting the class list.
+ *
+ * Escape restores focus to the toggle, matching `NavDrawer` and `EnquiryModal`:
+ * every dismissible thing in this build hands focus back to whatever opened it,
+ * because Phase 5 found the drawer dropping it to `<body>`.
+ *
+ * ## The current page keeps its underline, and the underline is white
+ *
+ * The centre-out rule is already the hover affordance, so the cheapest honest
+ * "you are here" is that rule drawn permanently. It is **white** rather than the
+ * hover gold, and that is measured rather than chosen: at rest the header is
+ * transparent (decision D) and these labels sit on the banner photograph, where
+ * `verify-phase10.mjs` measures white at p5 4.94:1. Gold on that same ground is
+ * 1.7:1, under the 3:1 WCAG 1.4.11 asks of a mark that identifies a state —
+ * legal on the original only because *its* header is solid dark at every scroll
+ * position. The drawer, whose ground is flat slate, does use the original's gold.
  */
-function NavLink({ item, sticky }: { item: NavItem; sticky: boolean }) {
+function NavLink({
+  item,
+  sticky,
+  current,
+  index,
+  pathname,
+}: {
+  item: NavItem;
+  sticky: boolean;
+  current: boolean;
+  index: number;
+  pathname: string | null;
+}) {
   const hasChildren = Boolean(item.children?.length);
+  const [open, setOpen] = useState(false);
+  const toggle = useRef<HTMLButtonElement>(null);
+  const submenuId = `header-submenu-${index}`;
 
   const inner = (
     <>
       {item.label}
-      {hasChildren ? <ChevronIcon width={7} height={12} className="ml-1 inline-block rotate-90" /> : null}
+      {hasChildren ? (
+        <ChevronIcon
+          width={7}
+          height={12}
+          className={cn('ml-1 inline-block transition-transform', open ? '-rotate-90' : 'rotate-90')}
+        />
+      ) : null}
     </>
   );
+
+  if (hasChildren) {
+    return (
+      <li
+        className={cn(
+          /* The same centre-out rule the other items carry, so the disclosure
+             does not read as a different kind of thing — and drawn while the
+             panel is open, not only on hover, because a keyboard user who
+             pressed Enter has the panel open with no pointer over it. */
+          'relative mx-[3.6px] inline-block py-2 text-center whitespace-nowrap',
+          "after:absolute after:bottom-0 after:h-[2px] after:bg-gold after:transition-all after:content-['']",
+          'hover:after:left-2 hover:after:w-[calc(100%-16px)]',
+          open ? 'after:left-2 after:w-[calc(100%-16px)]' : 'after:left-1/2 after:w-0',
+        )}
+        onMouseEnter={() => setOpen(true)}
+        onMouseLeave={() => setOpen(false)}
+        /* Deliberately **not** `onFocus={() => setOpen(true)}`. Opening on focus
+           reads well until Escape: that handler closes the panel and returns
+           focus to the toggle, the focus event bubbles straight back to this
+           element, and the panel reopens — measured, with `aria-expanded`
+           reporting `true` on a panel the reader had just dismissed. A toggle
+           that cannot be closed by the key that closes things is worse than one
+           that needs Enter to open, so this is the plain disclosure: click or
+           Enter opens, hover opens, and focus only *keeps* it open.
+
+           `onBlur` fires before focus lands, so `relatedTarget` is where it is
+           going. Closing on any blur would shut the panel the instant Tab moved
+           from the toggle into the first child — the panel's own first stop. */
+        onBlur={(event) => {
+          if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setOpen(false);
+        }}
+        onKeyDown={(event) => {
+          if (event.key !== 'Escape' || !open) return;
+          setOpen(false);
+          toggle.current?.focus();
+        }}
+      >
+        <button
+          ref={toggle}
+          type="button"
+          aria-expanded={open}
+          aria-controls={submenuId}
+          onClick={() => setOpen((was) => !was)}
+          className={cn(
+            'label-ui block cursor-pointer px-[7.2px] py-[5.6px] leading-none transition-all hover:text-gold',
+            open && 'text-gold',
+          )}
+        >
+          {inner}
+        </button>
+        {/* Kept in the DOM and hidden, rather than unmounted: `aria-controls`
+            must resolve to something for a reader to be told what the toggle
+            controls, and Phase 10's gate checks that it resolves. */}
+        <ul
+          id={submenuId}
+          className={cn(
+            'absolute top-full left-0 z-[100002] min-w-[220px] bg-slate py-2 text-left shadow-lg transition-all',
+            open ? 'visible opacity-100' : 'invisible opacity-0',
+          )}
+        >
+          {item.children?.map((child) => {
+            const childCurrent = isCurrentPath(child.href, pathname);
+            return (
+              <li key={`${child.label}-${child.href}`}>
+                <a
+                  href={child.href ?? '#'}
+                  aria-current={childCurrent ? 'page' : undefined}
+                  /* Gold is legal here and not on the bar above: this panel is
+                     flat `slate`, where gold is 4.78:1, while the bar at rest is
+                     transparent over a photograph, where it is 1.7:1. Same
+                     reasoning as `NavDrawer`, same ground. */
+                  className={cn(
+                    'block px-5 py-3 text-small no-underline transition-all hover:text-gold',
+                    childCurrent ? 'text-gold' : 'text-white',
+                  )}
+                  tabIndex={open ? undefined : -1}
+                >
+                  {child.label}
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </li>
+    );
+  }
 
   return (
     <li
@@ -92,16 +227,19 @@ function NavLink({ item, sticky }: { item: NavItem; sticky: boolean }) {
         // `whitespace-nowrap` because "MT-TREKKING" is one word to a reader and
         // breaking it at the hyphen is worse than dropping an item to the drawer.
         'relative mx-[3.6px] inline-block py-2 text-center whitespace-nowrap',
-        "after:absolute after:bottom-0 after:left-1/2 after:h-[2px] after:w-0 after:transition-all after:content-['']",
+        "after:absolute after:bottom-0 after:h-[2px] after:transition-all after:content-['']",
         'hover:after:left-2 hover:after:w-[calc(100%-16px)]',
-        // Both header states are dark, so the rule stays white at all times —
+        // Both header states are dark, so the rule stays visible at all times —
         // this is the branch asilia needed and decision D removed.
-        'after:bg-gold',
+        current
+          ? 'after:left-2 after:w-[calc(100%-16px)] after:bg-white'
+          : 'after:left-1/2 after:w-0 after:bg-gold',
       )}
     >
       {item.href ? (
         <a
           href={item.href}
+          aria-current={current ? 'page' : undefined}
           className="label-ui block px-[7.2px] py-[5.6px] leading-none no-underline transition-all hover:text-gold"
         >
           {inner}
@@ -117,6 +255,7 @@ function NavLink({ item, sticky }: { item: NavItem; sticky: boolean }) {
 
 export function SiteHeader({ content, onOpenDrawer }: SiteHeaderProps) {
   const [sticky, setSticky] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     const onScroll = () => setSticky(window.scrollY > 20);
@@ -182,8 +321,15 @@ export function SiteHeader({ content, onOpenDrawer }: SiteHeaderProps) {
               behind them. */}
           <nav aria-label="Primary" data-over-media className="hidden text-center nav:block">
             <ul className="inline-block">
-              {content.nav.map((item) => (
-                <NavLink key={`${item.label}-${item.href}`} item={item} sticky={sticky} />
+              {content.nav.map((item, index) => (
+                <NavLink
+                  key={`${item.label}-${item.href}`}
+                  item={item}
+                  index={index}
+                  pathname={pathname}
+                  sticky={sticky}
+                  current={isCurrentPath(item.href, pathname)}
+                />
               ))}
             </ul>
           </nav>
