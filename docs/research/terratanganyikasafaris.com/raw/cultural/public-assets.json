@@ -1,0 +1,63 @@
+{
+  "recordedAt": "2026-08-21",
+  "generatedBy": "cultural page source reconciliation",
+  "outDir": "public/assets",
+  "totals": {
+    "files": 4,
+    "bytes": 572857
+  },
+  "assets": {
+    "hadzabe.jpg": {
+      "src": "/assets/hadzabe.jpg",
+      "alt": "A Hadzabe man drawing on a carved stone pipe, exhaling smoke, in bright sun outside a thatched dwelling",
+      "decorative": false,
+      "width": 1447,
+      "height": 962,
+      "bytes": 175213,
+      "source": "2024/09/Hadzabe.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "lake-eyasi media section"
+      ]
+    },
+    "image-69.jpg": {
+      "src": "/assets/image-69.jpg",
+      "alt": "Maasai men in traditional shukas performing the adumu jumping dance at a village",
+      "decorative": true,
+      "width": 1521,
+      "height": 1013,
+      "bytes": 239554,
+      "source": "2024/09/Image-69.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "plan CTA decorative background"
+      ]
+    },
+    "maasai-2-at-ngorongoro.jpg": {
+      "src": "/assets/maasai-2-at-ngorongoro.jpg",
+      "alt": "A Maasai guide and two visitors looking out over the Ngorongoro highlands from a grassy ridge",
+      "decorative": false,
+      "width": 1191,
+      "height": 784,
+      "bytes": 86278,
+      "source": "2024/09/maasai-2-at-ngorongoro.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "ngorongoro media section"
+      ]
+    },
+    "maasai-at-ngorongoro.jpg": {
+      "src": "/assets/maasai-at-ngorongoro.jpg",
+      "alt": "A Maasai guide carrying a spear looks over the Ngorongoro Crater from the highland rim",
+      "decorative": false,
+      "width": 1399,
+      "height": 930,
+      "bytes": 71812,
+      "source": "2024/09/maasai-at-ngorongoro.jpg",
+      "resolvedVia": "explicit",
+      "referencedBy": [
+        "cultural page banner"
+      ]
+    }
+  }
+}
