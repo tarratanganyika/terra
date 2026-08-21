@@ -17,7 +17,7 @@ Page copy will be concise and grounded in facts already present in the current s
 
 The route is a server component assembled from current shared primitives. Page-specific text and image declarations live in `src/content/cultural.ts`; the route contains no authored marketing strings. Site-wide header, newsletter, footer, copyright, contact, and enquiry data continue to use the current shared exports.
 
-No new presentational component is required. The existing `PageBanner`, `StatementSection`, `MediaTextSection`, `CtaBand`, `NewsletterBand`, and `SiteChrome` interfaces cover the complete page. A small `CulturalPageContent` aggregate type may be added if it improves compile-time completeness, but existing section types must not be widened for speculative reuse.
+No new presentational component or aggregate page type is required. The existing `PageBanner`, `StatementSection`, `MediaTextSection`, `CtaBand`, `NewsletterBand`, and `SiteChrome` interfaces cover the complete page, and the concurrently edited shared types file remains untouched.
 
 ## Page Structure
 
@@ -36,7 +36,7 @@ The first viewport shows the Terra brand through the current header and a litera
 
 `maasai-at-ngorongoro.jpg` is copied from the local archive into `public/assets/` with measured intrinsic dimensions and a descriptive alt string in the asset manifest. The existing `maasai-2-at-ngorongoro.jpg`, `hadzabe.jpg`, and `image-69.jpg` files are reused.
 
-Images beside text receive concise descriptive alt text. Banner and CTA imagery are decorative because adjacent headings provide the section purpose, so their components retain empty alt text. Copy avoids presenting people as spectacle, avoids unsupported promises about community benefit, and identifies places and hosts specifically where the archive supports that identification.
+Images beside text receive concise descriptive alt text. `PageBanner` treats its photograph as informative and exposes the supplied description; `CtaBand` treats its background image as decorative and retains empty alt text. Copy avoids presenting people as spectacle, avoids unsupported promises about community benefit, and identifies places and hosts specifically where the archive supports that identification.
 
 ## Interaction And Responsive Behavior
 
@@ -48,7 +48,7 @@ At 768px and below, split sections stack using the existing `MediaTextSection` b
 
 - Exactly one `h1` identifies the route; subsequent sections use `h2`, and feature titles use `h3` through the existing component.
 - Existing keyboard, focus trap, escape, scroll lock, and focus restoration behavior for `EnquiryModal` must remain unchanged and work from the cultural CTA.
-- Every informative image has manifest-backed alt text; decorative background-equivalent images expose `alt=""`.
+- Every informative image, including the banner, has manifest-backed alt text; the decorative CTA image exposes `alt=""`.
 - Text-over-image sections retain the current contrast probes and scrims. The new banner photograph must be checked rather than assumed to meet the About page's contrast result.
 - No form submission backend is added. Existing inert-form validation behavior remains the visible failure boundary.
 - The page makes no third-party requests and hotlinks no archive media.
