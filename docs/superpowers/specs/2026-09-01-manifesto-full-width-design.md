@@ -1,60 +1,56 @@
-# Manifesto full-width design
+# Manifesto shared-container typography design
 
 ## Objective
 
-Widen only the homepage manifesto headed “Tanzania is beyond.” so it reads as a
-near-full-width editorial moment. At desktop widths, its six destination
-examples must form one uninterrupted visual line. Other homepage sections,
-other routes, and shared site chrome must keep their current geometry.
+Keep the homepage manifesto headed “Tanzania is beyond.” on the existing
+homepage frame while giving its destination examples the same body typography
+as surrounding page copy. The examples may wrap onto a second line. Other
+homepage sections, routes, and shared site chrome keep their current geometry.
 
 The authoritative desktop acceptance criterion is:
 
-> At 1241px and above, the manifesto heading, destination examples, photograph,
-> and closing copy share the same `calc(100% - 40px)` centered frame. The
-> destination list has no additional `max-width`, does not wrap, and must fit
-> within that frame without horizontal overflow.
+> Do not create a new `calc(100% - 40px)` manifesto frame. Keep the manifesto
+> heading, destination examples, photograph, and closing copy on
+> `HOME_WIDE_CONTAINER`. Use the normal page body font size and allow the
+> destination list to wrap onto a second line without horizontal overflow.
 
 ## Current cause
 
-`ManifestoSection` uses `HOME_WIDE_CONTAINER`, the same 90%/1440px frame used by
-multiple homepage sections. Its examples list also has a `max-w-[68ch]` readable
-measure and five separators with `before:px-3` padding. The frame and measure
-produce the unwanted multi-line desktop result.
+`ManifestoSection` already uses `HOME_WIDE_CONTAINER`, the same 90%/1440px frame
+used by the other homepage sections. Its examples list also has a
+`max-w-[68ch]` readable measure, which produces the unwanted three-line desktop
+result.
 
 The complete run measures 1771px unwrapped in the loaded project font at normal
-desktop scale. Widening the frame alone is insufficient, so the solution must
-coordinate the section frame, desktop list size, and separator spacing.
+desktop scale, so normal-sized unchanged copy cannot fit on one line inside the
+1117–1440px shared frame. The approved resolution is two lines, not compressed
+type or a new width system.
 
 ## Design
 
-### Section-local frame
+### Shared frame
 
-Do not change `HOME_WIDE_CONTAINER`. Add a manifesto-only frame that preserves
-the existing layout below the `nav` breakpoint and becomes near-full width from
-1241px upward. On desktop, the top copy, photograph, and closing copy use the
-same centered frame with 20px gutters on each side and no maximum-width cap.
-Express the desktop width as `calc(100% - 40px)`.
+Do not change or override `HOME_WIDE_CONTAINER`. The top copy, photograph, and
+closing copy use it at every width where the photograph is contained. No
+manifesto-specific container constant is introduced.
 
 The photograph keeps its 2:1 aspect ratio, bottom crop, and desktop corner
-radius. Its intrinsic dimensions and alternative text do not change. Update its
-responsive `sizes` description to match the new rendered width.
+radius. Its intrinsic dimensions, alternative text, and responsive `sizes`
+description remain aligned with the shared 90%/1440px frame.
 
-### One-line destination run
+### Destination run
 
 Below 1241px, preserve the existing readable measure and natural wrapping. From
 1241px upward:
 
 - remove the 68ch maximum from the list;
-- prevent wrapping;
-- size the run with `clamp(0.75rem, 1vw, 1.125rem)`; and
-- set each separator's horizontal padding to
-  `clamp(0.25rem, 0.4vw, 0.5rem)` so the slashes remain distinct without
-  consuming 120px.
+- keep the standard `text-body` size used by surrounding content;
+- preserve natural wrapping; and
+- preserve the existing slash separators and spacing.
 
 The copy, emphasis, semantic `<ul>`/`<li>` structure, and decorative slash
-implementation stay unchanged. At the 1241px boundary the fluid text is about
-12.4px and grows to exactly 18px at 1800px; this is the necessary range for all six
-unchanged phrases to fit without clipping or horizontal scrolling.
+implementation stay unchanged. The six phrases render on two lines at 1241,
+1440, and 1800px, at 18px on ordinary desktop and 19px at the wide type step.
 
 ## Component and data boundaries
 
@@ -66,7 +62,8 @@ There is no new state, data flow, client-side behavior, or error path.
 
 - **Below 769px:** keep the current 5% copy inset and edge-to-edge photograph.
 - **769–1240px:** keep the current 90% section frame and natural list wrapping.
-- **1241px and above:** use the manifesto-only 20px gutters and one-line list.
+- **1241px and above:** keep `HOME_WIDE_CONTAINER`, remove only the list's 68ch
+  cap, and allow at most two lines at the normal body size.
 - At every width, the page must have no horizontal overflow.
 
 ## Regression testing
@@ -74,15 +71,15 @@ There is no new state, data flow, client-side behavior, or error path.
 Add a rendered-layout assertion before changing the component and confirm it
 fails for the current implementation. Measure 390, 768, 1241, 1440, and 1800px:
 
-- at 1241px and above, the examples list has one rendered line;
+- at 1241px and above, the examples list uses the same computed font size as
+  other `text-body` copy and renders in at most two lines;
 - the list's scroll width does not exceed its client width;
-- the manifesto's top copy, image, and bottom copy share the 20px desktop
-  gutters;
+- the manifesto's top copy, list, image, and bottom copy all use
+  `HOME_WIDE_CONTAINER`;
 - at 390 and 768px, existing copy and image alignment is unchanged;
 - no viewport has horizontal page overflow; and
-- a neighboring homepage section still uses `HOME_WIDE_CONTAINER`, proving the
-  change did not widen the rest of the page.
+- a neighboring homepage section resolves to the same frame.
 
 Then run the focused layout gate, lint, build, and the existing homepage
-wide-container regression gate. Update only assertions whose old manifesto
-geometry is intentionally superseded by this approved design.
+wide-container regression gate. The existing shared-frame assertions remain
+authoritative; there is no manifesto width exception.

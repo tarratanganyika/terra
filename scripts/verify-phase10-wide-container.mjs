@@ -227,27 +227,10 @@ for (const viewport of VIEWPORTS.filter(({ width }) => width >= 1241)) {
   const measured = widths[viewport.width];
   const width = Math.min(viewport.width * 0.9, 1440);
   const expected = { left: (viewport.width - width) / 2, right: (viewport.width + width) / 2 };
-  // The manifesto left the shared frame by design on 2026-09-01. Its three
-  // entries are asserted against their own expectation immediately below rather
-  // than dropped, so the section is still pinned to a geometry — an exception
-  // that stops being measured is indistinguishable from a regression.
-  // Spec: docs/superpowers/specs/2026-09-01-manifesto-full-width-design.md
-  const manifestoExpected = { left: 20, right: viewport.width - 20 };
   for (const [name, frame] of [
     ['manifesto lead', measured.frames.manifestoTop.border],
     ['Natron image', measured.frames.natron],
     ['manifesto statement', measured.frames.manifestoBottom.border],
-  ]) {
-    check(
-      aligned(frame, manifestoExpected),
-      `${viewport.width}: ${name} uses the manifesto frame`,
-      frame
-        ? `${frame.left}..${frame.right}; expected ${manifestoExpected.left}..${manifestoExpected.right}`
-        : 'missing',
-    );
-  }
-
-  for (const [name, frame] of [
     ['Beyond the Iconic', measured.frames.beyond],
     ['Four Tanzanias', measured.frames.destinations],
     ['Experiences', measured.frames.experiences],

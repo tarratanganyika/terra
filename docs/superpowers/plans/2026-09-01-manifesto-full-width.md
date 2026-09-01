@@ -1,5 +1,11 @@
 # Manifesto Full-Width Implementation Plan
 
+> **Superseded after implementation:** The user later required the manifesto to
+> keep `HOME_WIDE_CONTAINER` and approved normal body-size copy wrapping onto a
+> second line. The final acceptance criteria live in
+> `docs/superpowers/specs/2026-09-01-manifesto-full-width-design.md`; do not
+> execute the obsolete 20px-frame steps below.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Give only the homepage manifesto a `calc(100% - 40px)` desktop frame and keep its destination run on one line without overflow from 1241px upward.

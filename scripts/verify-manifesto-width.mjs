@@ -8,20 +8,19 @@
  *
  * ## Why this is a rendered gate and not a class-string grep
  *
- * The subject is a *geometry*, and the geometry is produced by three rules that
- * do not compose in the source: the section-local frame, the list's measure cap,
- * and the separator padding. The failure the spec exists to fix — six place
+ * The subject is a *geometry*, and the geometry is produced by the shared frame,
+ * the list's measure cap, and its typography. The failure the spec exists to
+ * fix — six place
  * names setting on three lines at 1440px — is invisible to every check that
  * reads `ManifestoSection.tsx` as text, because no single class in that file is
  * wrong on its own. Only the composed layout says whether the run fits.
  *
- * ## The one-line measurement
+ * ## The line-count measurement
  *
  * Line count comes from the client rects of the list's text nodes: an inline
  * run spanning a line break returns one rect per fragment, so the number of
- * distinct rect tops *is* the number of rendered lines. The `<ul>`'s height
- * would have to be divided by a line-height the spec makes fluid, and would
- * round the wrong way at the 1241px boundary where the clamp floor is ~12.4px.
+ * distinct rect tops *is* the number of rendered lines. Counting fragment tops
+ * is more direct than inferring the answer from the `<ul>`'s rounded height.
  *
  * Tops are clustered with a 2px tolerance rather than counted with a `Set` of
  * exact values. The six items share one font-size, so their fragments *should*
@@ -32,11 +31,10 @@
  * ## The widths
  *
  * 390 and 768 hold the preserved narrow-screen composition. **1240 and 1241 are
- * the `--breakpoint-nav` pair — n-1 and n.** The whole design changes across
- * that edge, and a gate sampling only 1241 cannot tell a correct boundary from
- * a desktop rule that leaked down into tablet. 1440 and 1800 are the two desktop
- * steps the wide-container gate already measures; 1800 is where the fluid type
- * reaches its 18px cap.
+ * the `--breakpoint-nav` pair — n-1 and n.** The full-measure treatment changes
+ * across that edge, and a gate sampling only 1241 cannot tell a correct boundary
+ * from a desktop rule that leaked down into tablet. 1440 and 1800 are the two
+ * desktop steps the wide-container gate already measures.
  *
  * ⚠ The photograph's narrow-screen treatment changes at `tablet` (769px), not
  * at `nav`. Below 769 it is edge to edge; from 769 to 1240 it sits in the shared
@@ -50,14 +48,11 @@ import { withServer } from './lib/server.mjs';
 
 const PORT = 3262;
 
-/** Below `nav`: the old composition. At and above it: the approved frame. */
+/** Below `nav`: readable measure. At and above it: shared-frame measure. */
 const NAV = 1241;
 
 /** Where the photograph joins the shared frame. `--breakpoint-tablet`. */
 const TABLET = 769;
-
-/** The spec's desktop gutter, one side. The frame is `calc(100% - 40px)`. */
-const GUTTER = 20;
 
 const VIEWPORTS = [
   { width: 390, height: 844 },
@@ -121,6 +116,9 @@ const probe = () => {
     }, []).length;
 
   const neighbor = document.querySelector('[data-home-section="experiences"] section > div');
+  const bodyReference = document.querySelector(
+    '[data-home-section="beyond-iconic"] .text-body',
+  );
 
   return {
     viewport: window.innerWidth,
@@ -130,12 +128,14 @@ const probe = () => {
     figure: box(figure),
     bottom: box(bottom),
     neighbor: box(neighbor),
+    bodyFontSize: bodyReference ? getComputedStyle(bodyReference).fontSize : null,
     list: list
       ? {
           box: box(list),
           clientWidth: list.clientWidth,
           scrollWidth: list.scrollWidth,
           lineCount,
+          fontSize: getComputedStyle(list).fontSize,
           maxWidth: getComputedStyle(list).maxWidth,
           whiteSpace: getComputedStyle(list).whiteSpace,
         }
@@ -197,25 +197,30 @@ for (const { width } of VIEWPORTS) {
     continue;
   }
 
-  const frame = { left: GUTTER, right: width - GUTTER };
-  check(aligned(measured.top, frame), `${width}: manifesto heading uses the 20px frame`, span(measured.top));
-  check(aligned(measured.list?.box, frame), `${width}: destination list uses the 20px frame`, span(measured.list?.box));
-  check(aligned(measured.figure, frame), `${width}: photograph uses the 20px frame`, span(measured.figure));
-  check(aligned(measured.bottom, frame), `${width}: closing copy uses the 20px frame`, span(measured.bottom));
+  const frame = sharedFrame(width);
+  check(aligned(measured.top, frame), `${width}: manifesto heading uses HOME_WIDE_CONTAINER`, span(measured.top));
+  check(aligned(measured.list?.box, frame), `${width}: destination list uses HOME_WIDE_CONTAINER`, span(measured.list?.box));
+  check(aligned(measured.figure, frame), `${width}: photograph uses HOME_WIDE_CONTAINER`, span(measured.figure));
+  check(aligned(measured.bottom, frame), `${width}: closing copy uses HOME_WIDE_CONTAINER`, span(measured.bottom));
   check(
     measured.list?.maxWidth === 'none',
     `${width}: destination list has no max-width`,
     String(measured.list?.maxWidth),
   );
   check(
-    measured.list?.whiteSpace === 'nowrap',
-    `${width}: destination list does not wrap`,
+    measured.list?.whiteSpace === 'normal',
+    `${width}: destination list wraps naturally`,
     String(measured.list?.whiteSpace),
   );
   check(
-    measured.list?.lineCount === 1,
-    `${width}: destination list renders on one line`,
+    measured.list && measured.list.lineCount >= 1 && measured.list.lineCount <= 2,
+    `${width}: destination list uses at most two lines`,
     `${measured.list?.lineCount} lines`,
+  );
+  check(
+    measured.list?.fontSize === measured.bodyFontSize,
+    `${width}: destination list uses the page body font size`,
+    `${measured.list?.fontSize} vs ${measured.bodyFontSize}`,
   );
   check(
     measured.list && measured.list.scrollWidth <= measured.list.clientWidth + 1,

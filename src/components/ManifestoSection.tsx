@@ -8,22 +8,6 @@ export interface ManifestoSectionProps {
 }
 
 /**
- * The manifesto's own frame, and the one place on the homepage that leaves the
- * shared one.
- *
- * `HOME_WIDE_CONTAINER` is unchanged and still governs every other interior
- * moment; this adds a `nav`-and-up override on top of it, so the section keeps
- * the shared geometry everywhere below 1241px and takes 20px gutters above it.
- * Widening the shared constant instead would have moved eight other sections
- * that nobody asked to move.
- *
- * `nav:max-w-none` is not decoration. Without it the 1440px cap still binds at
- * 1800px and the frame would stop growing exactly where the run most needs the
- * room.
- */
-const MANIFESTO_CONTAINER = `${HOME_WIDE_CONTAINER} nav:w-[calc(100%-40px)] nav:max-w-none`;
-
-/**
  * Moment 2: the compact manifesto. One dominant idea, one photograph, ≤1.5vh.
  *
  * ## What this replaces
@@ -44,8 +28,8 @@ const MANIFESTO_CONTAINER = `${HOME_WIDE_CONTAINER} nav:w-[calc(100%-40px)] nav:
  * repeated units reading as a template, which is what the brief objects to in
  * the first place. Set as one continuous run separated by a thin rule glyph,
  * they read as a single breath of copy. Below `nav` they wrap inside a readable
- * measure; from 1241px up they set on one line, which is the approved design and
- * the reason the run is sized fluidly rather than capped.
+ * measure; from 1241px up they use the complete shared frame and settle onto two
+ * lines at the normal body size.
  * The `<ul>`/`<li>` markup survives underneath because it *is* a list
  * semantically and a screen reader should say so; only the visual treatment is
  * inline. `list-none` plus `inline` on the items is what makes those two facts
@@ -60,8 +44,8 @@ const MANIFESTO_CONTAINER = `${HOME_WIDE_CONTAINER} nav:w-[calc(100%-40px)] nav:
  * the height budget is the reason. A full-bleed 16:9 frame at 1440px is 810px
  * on its own, which spends 60% of a 1,350px budget on one picture and leaves
  * the statement nowhere to go. It sits instead as a wide band under the copy —
- * `aspect-[2/1]` in the section frame, 90% of the viewport below `nav` and
- * `calc(100% - 40px)` above it — so the moment keeps a photograph without the
+ * `aspect-[2/1]` in `HOME_WIDE_CONTAINER` — 90% of the viewport until the
+ * shared 1440px cap binds — so the moment keeps a photograph without the
  * photograph becoming the moment. The full-bleed cinematic share the palette
  * budget asks for is paid by the hero and by Travel With Purpose, which are the
  * two moments typed as cinematic photography.
@@ -119,7 +103,7 @@ export function ManifestoSection({ content }: ManifestoSectionProps) {
           shared step would put ~190px of nothing between this moment and Beyond
           the Iconic — the exact complaint `src/lib/section.ts` was created to
           answer, one section earlier. */}
-      <div className={`${MANIFESTO_CONTAINER} pt-16 pb-10 tablet:pt-18 tablet:pb-12`}>
+      <div className={`${HOME_WIDE_CONTAINER} pt-16 pb-10 tablet:pt-18 tablet:pb-12`}>
         <p className="label-ui pb-4 text-slate">{eyebrow}</p>
 
         {/* `text-display`, and it used to be `text-hero`.
@@ -141,44 +125,18 @@ export function ManifestoSection({ content }: ManifestoSectionProps) {
         {/* 68ch below `nav`, and nothing above it.
             The readable measure is right for a wrapping run: unconstrained at
             1280px it sets ~110 characters, well past the 85 the composition gate
-            holds Beyond the Iconic to. But the approved design asks for the six
-            places on *one* line from 1241px up, and a measure cap and a one-line
-            requirement cannot both hold — 68ch is what put the run on three
-            lines at 1440. Above `nav` the cap goes, wrapping is off, and the run
-            is sized to fit instead of wrapped to fit.
-
-            The fluid size is the whole trick. Measured in the loaded project
-            font, the unwrapped run is 1771px at 1241–1545px and 1885.9px at the
-            1800px wide-type step — wider than the frame at every desktop width,
-            so widening alone could never have delivered one line. `clamp` sizes
-            it at ~12.4px where the frame is narrowest and reaches exactly the
-            18px body size at 1800, which is the range in which all six unchanged
-            phrases fit without clipping.
-
-            The separators are the other half. Five of them at `before:px-3`
-            spend 120px on padding alone; the fluid step gives that back on the
-            narrow end without letting the slashes close up.
-
-            ⚠ **`nav:overflow-x-auto`, and it is load-bearing.** The clamp is
-            tuned to the six phrases `home.ts` ships; it is not a rule that fits
-            arbitrary copy, because no CSS length can shrink to an unknown
-            string. `whitespace-nowrap` without containment therefore pushes any
-            longer run straight through the frame and out into the document —
-            which is exactly what `/components/homepage` does, since that route
-            exists to hand every section copy *longer* than it ships with. It
-            overflowed the page by 469px at 1440 and 633px at 1800 before this
-            was added. The run now scrolls inside its own box instead of widening
-            the document; on the shipping copy it fits to the pixel and the
-            scroll never engages. A longer future run degrades to a scrollable
-            line rather than a horizontal scrollbar on the whole homepage. */}
-        <ul className="max-w-[68ch] list-none pt-8 text-body text-ink nav:max-w-none nav:overflow-x-auto nav:whitespace-nowrap nav:text-[clamp(0.75rem,1vw,1.125rem)]">
+            holds Beyond the Iconic to. From 1241px the cap goes so the run can
+            use the complete shared frame, while retaining the same `text-body`
+            size and natural wrapping as other page copy. The six unchanged
+            phrases settle onto two lines rather than being compressed into one. */}
+        <ul className="max-w-[68ch] list-none pt-8 text-body text-ink nav:max-w-none">
           {examples.map((example, index) => (
             <li
               key={example.id}
               className={
                 index === 0
                   ? 'inline'
-                  : "inline before:px-3 before:text-stone-dark before:content-['/'] nav:before:px-[clamp(0.25rem,0.4vw,0.5rem)]"
+                  : "inline before:px-3 before:text-stone-dark before:content-['/']"
               }
             >
               <span className="font-semibold">{example.place}</span> {example.detail}
@@ -188,13 +146,12 @@ export function ManifestoSection({ content }: ManifestoSectionProps) {
       </div>
 
       {/* Natron remains edge to edge below `tablet`, matching Beyond's stacked
-          narrow-screen treatment. From `tablet` to 1240 it uses the shared body
-          frame; from `nav` up it takes the manifesto's own 20px gutters with the
-          heading and the closing copy, so all four align on one edge. The radius
-          returns only when the photograph no longer touches the viewport edge. */}
+          narrow-screen treatment. From `tablet` up it uses the same shared body
+          frame as the heading and closing copy. The radius returns only when the
+          photograph no longer touches the viewport edge. */}
       <figure
         className={cn(
-          MANIFESTO_CONTAINER,
+          HOME_WIDE_CONTAINER,
           'relative w-full overflow-hidden tablet:w-[90%] tablet:rounded-card',
         )}
       >
@@ -204,12 +161,12 @@ export function ManifestoSection({ content }: ManifestoSectionProps) {
           width={image.width}
           height={image.height}
           loading="lazy"
-          sizes="(max-width: 768px) 100vw, (max-width: 1240px) 90vw, calc(100vw - 40px)"
+          sizes="(max-width: 768px) 100vw, (max-width: 1600px) 90vw, 1440px"
           className="aspect-[2/1] h-full w-full object-cover object-bottom"
         />
       </figure>
 
-      <div className={`${MANIFESTO_CONTAINER} pt-10 pb-16 tablet:pt-12 tablet:pb-18`}>
+      <div className={`${HOME_WIDE_CONTAINER} pt-10 pb-16 tablet:pt-12 tablet:pb-18`}>
         {/* `--text-statement`, the tier Phase 2 added for exactly this line.
             ⚠ The figure is sourced — findings §30, World Bank `AG.SRF.TOTL.K2` —
             and `src/content/home.ts` carries the citation beside the string. An
