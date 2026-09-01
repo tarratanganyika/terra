@@ -157,8 +157,21 @@ export function ManifestoSection({ content }: ManifestoSectionProps) {
 
             The separators are the other half. Five of them at `before:px-3`
             spend 120px on padding alone; the fluid step gives that back on the
-            narrow end without letting the slashes close up. */}
-        <ul className="max-w-[68ch] list-none pt-8 text-body text-ink nav:max-w-none nav:whitespace-nowrap nav:text-[clamp(0.75rem,1vw,1.125rem)]">
+            narrow end without letting the slashes close up.
+
+            ⚠ **`nav:overflow-x-auto`, and it is load-bearing.** The clamp is
+            tuned to the six phrases `home.ts` ships; it is not a rule that fits
+            arbitrary copy, because no CSS length can shrink to an unknown
+            string. `whitespace-nowrap` without containment therefore pushes any
+            longer run straight through the frame and out into the document —
+            which is exactly what `/components/homepage` does, since that route
+            exists to hand every section copy *longer* than it ships with. It
+            overflowed the page by 469px at 1440 and 633px at 1800 before this
+            was added. The run now scrolls inside its own box instead of widening
+            the document; on the shipping copy it fits to the pixel and the
+            scroll never engages. A longer future run degrades to a scrollable
+            line rather than a horizontal scrollbar on the whole homepage. */}
+        <ul className="max-w-[68ch] list-none pt-8 text-body text-ink nav:max-w-none nav:overflow-x-auto nav:whitespace-nowrap nav:text-[clamp(0.75rem,1vw,1.125rem)]">
           {examples.map((example, index) => (
             <li
               key={example.id}
