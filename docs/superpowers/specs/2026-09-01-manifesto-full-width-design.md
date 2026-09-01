@@ -7,6 +7,13 @@ near-full-width editorial moment. At desktop widths, its six destination
 examples must form one uninterrupted visual line. Other homepage sections,
 other routes, and shared site chrome must keep their current geometry.
 
+The authoritative desktop acceptance criterion is:
+
+> At 1241px and above, the manifesto heading, destination examples, photograph,
+> and closing copy share the same `calc(100% - 40px)` centered frame. The
+> destination list has no additional `max-width`, does not wrap, and must fit
+> within that frame without horizontal overflow.
+
 ## Current cause
 
 `ManifestoSection` uses `HOME_WIDE_CONTAINER`, the same 90%/1440px frame used by
