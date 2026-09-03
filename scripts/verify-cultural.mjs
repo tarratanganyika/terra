@@ -201,7 +201,13 @@ async function main() {
       missingCopy.join(' | '),
     );
 
-    const sectionIds = await page.locator('main > section[id]').evaluateAll((sections) =>
+    /* `main section[id]`, not `main > section[id]`. The animation pass wraps each
+       revealed section in a `Reveal` div, which is the shape the homepage has
+       always had — its ten moments sit inside `[data-home-section]` wrappers —
+       so a direct-child selector was pinning an arrangement peculiar to this
+       route rather than a contract of the site. The assertion is unchanged:
+       these ids, in this order. Verified to still fail on a reordered page. */
+    const sectionIds = await page.locator('main section[id]').evaluateAll((sections) =>
       sections.map((section) => section.id),
     );
     const positions = EXPECTED_SECTIONS.map((id) => sectionIds.indexOf(id));
@@ -425,10 +431,12 @@ async function main() {
       const banner = document.querySelector('main > section:first-child');
       const subtitle = banner?.querySelector('[data-over-media] p');
 
-      /* The CTA band carries no id — it is the only `main > section` whose copy
-         is the CTA heading. Matching on the heading rather than on position
-         keeps this assertion honest if the order ever changes. */
-      const ctaBand = [...document.querySelectorAll('main > section')].find((section) =>
+      /* The CTA band carries no id — it is the only section on the page whose
+         copy is the CTA heading. Matching on the heading rather than on position
+         keeps this assertion honest if the order ever changes, and it is why the
+         descendant selector here loses nothing: the band is found by what it
+         says, and the reveal wrapper only changed what it is nested in. */
+      const ctaBand = [...document.querySelectorAll('main section')].find((section) =>
         section.querySelector('h2')?.textContent?.includes('Add culture to'),
       );
       const ctaImage = ctaBand?.querySelector('img') ?? null;

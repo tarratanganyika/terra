@@ -39,7 +39,7 @@ function Card({ card, inverted, cta }: { card: ExperienceCard; inverted: boolean
   return (
     <article
       className={cn(
-        'flex h-full flex-col rounded-card p-8 transition-all tablet:p-10',
+        'flex h-full flex-col rounded-card p-8 tablet:p-10',
         inverted ? 'bg-ink text-white' : 'bg-white text-ink',
       )}
     >

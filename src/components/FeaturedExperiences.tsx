@@ -109,7 +109,9 @@ function Story({ item, beat }: { item: ExperienceFeature; beat: (typeof BEATS)[n
     <li data-experience={item.id}>
       <a
         href={item.href}
-        className="group grid grid-cols-1 items-center gap-6 rounded-card focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink nav:grid-cols-12 nav:gap-10"
+        /* `card-press` — the press feedback touch gets in place of the zoom,
+           which is gated to fine pointers. See globals.css. */
+        className="card-press group grid grid-cols-1 items-center gap-6 rounded-card focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink nav:grid-cols-12 nav:gap-10"
       >
         <figure className={cn('overflow-hidden rounded-card', beat.figure)}>
           <Image
@@ -119,7 +121,7 @@ function Story({ item, beat }: { item: ExperienceFeature; beat: (typeof BEATS)[n
             height={item.image.height}
             loading="lazy"
             sizes={beat.sizes}
-            className="aspect-[3/2] w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none"
+            className="aspect-[3/2] w-full object-cover transition-transform duration-300 motion-safe:pointer-fine:group-hover:scale-105"
           />
         </figure>
 

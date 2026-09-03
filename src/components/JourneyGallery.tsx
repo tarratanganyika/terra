@@ -63,8 +63,12 @@ export interface JourneyGalleryProps {
  *
  * ## Hover has to change the anchor, not only its children
  *
- * The first build's hover moved the photograph (`group-hover:scale-105`) and the
- * arrow (`group-hover:translate-x-1`) and left the `<a>` itself untouched.
+ * The first build's hover moved the photograph (a 5% scale) and the arrow (a
+ * 1px nudge) and left the `<a>` itself untouched. Both are written here in
+ * prose rather than as class strings on purpose: Tailwind v4 scans this file
+ * for candidates and does not know a comment from markup, so a utility quoted
+ * in a docblock is emitted as a live rule even after nothing uses it — the
+ * same way `.planning/` prose was reaching the stylesheet before D16.
  * `verify-phase5` samples four affordances and reads the **hovered element's
  * own** computed style, so it reported `journey card link` as giving no
  * feedback — and it was right in a way that matters more than the check: a
@@ -114,7 +118,12 @@ function Card({ card }: { card: JourneyCard }) {
     <li data-journey={card.id} className="h-full">
       <a
         href={card.href}
-        className="group flex h-full flex-col rounded-card text-slate transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink"
+        /* `card-press` carries both timings this card needs — the hover colour
+           crossfade at the site default and the 160ms press — because an element
+           has one transition-property list and the colour utility, being in the
+           utilities layer, would win against a shorthand written in components.
+           The crossfade is unchanged; it moved, it did not go. See globals.css. */
+        className="card-press group flex h-full flex-col rounded-card text-slate hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink"
       >
         <div className="relative overflow-hidden rounded-card bg-ink">
           <Image
@@ -124,7 +133,7 @@ function Card({ card }: { card: JourneyCard }) {
             height={card.image.height}
             loading="lazy"
             sizes="(max-width: 768px) 90vw, (max-width: 1240px) 45vw, 30vw"
-            className="aspect-[16/9] w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none"
+            className="aspect-[16/9] w-full object-cover transition-transform duration-300 motion-safe:pointer-fine:group-hover:scale-105"
           />
 
           {/* Corner wash rather than a foot band — see the docblock. `color-mix`

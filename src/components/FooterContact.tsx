@@ -50,7 +50,7 @@ export function FooterContact({ heading, contacts }: FooterContactProps) {
               {contact.href ? (
                 <a
                   href={contact.href}
-                  className="flex items-start gap-3 no-underline transition-all hover:text-gold"
+                  className="flex items-start gap-3 no-underline transition-colors hover:text-gold"
                 >
                   {line}
                 </a>

@@ -85,7 +85,7 @@ export function CarouselItem({
 }
 
 const ARROW =
-  'flex h-10 w-10 cursor-pointer items-center justify-center rounded-[30px] transition-all disabled:cursor-default disabled:opacity-35';
+  'flex h-10 w-10 cursor-pointer items-center justify-center rounded-[30px] transition-[color,background-color,opacity] disabled:cursor-default disabled:opacity-35';
 
 export function Carousel({ children, label, ground = 'light' }: CarouselProps) {
   const { trackRef, page, pages, atStart, atEnd, scrollPrev, scrollNext, scrollToPage, onKeyDown } =
@@ -148,7 +148,23 @@ export function Carousel({ children, label, ground = 'light' }: CarouselProps) {
                 aria-current={i === page}
                 onClick={() => scrollToPage(i)}
                 className={cn(
-                  'mx-[4px] h-[8px] w-[8px] cursor-pointer rounded-full transition-opacity',
+                  'relative mx-[4px] h-[8px] w-[8px] cursor-pointer rounded-full transition-opacity',
+                  /* 8px is what is painted; the finger gets 16 x 44. This
+                     carousel is the mobile presentation of `JourneyGallery` and
+                     `ExperienceCarousel`, so the dots are primarily a touch
+                     control, and an 8px target is a fifth of the 44px guidance.
+
+                     The hit box is a transparent pseudo-element rather than
+                     padding on the button, because padding would grow the
+                     controls row from the arrows' 40px to 44px and push every
+                     pixel below the carousel down the page — geometry four
+                     homepage gates measure. A pseudo-element hit-tests as part
+                     of its originating element and takes no space at all.
+
+                     16 wide is exactly the dot pitch (8 painted + 4 each side),
+                     so neighbouring boxes meet without overlapping and no dot
+                     can steal a tap aimed at the next one. */
+                  "before:absolute before:top-1/2 before:left-1/2 before:h-11 before:w-4 before:-translate-x-1/2 before:-translate-y-1/2 before:content-['']",
                   dotTone,
                   i === page ? 'opacity-100' : 'opacity-40',
                 )}

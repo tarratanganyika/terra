@@ -3,6 +3,7 @@ import { CopyrightBar } from '@/components/CopyrightBar';
 import { CtaBand } from '@/components/CtaBand';
 import { FaqAccordion } from '@/components/FaqAccordion';
 import { PageBanner } from '@/components/PageBanner';
+import { Reveal } from '@/components/Reveal';
 import { SiteChrome } from '@/components/SiteChrome';
 import { SiteFooter } from '@/components/SiteFooter';
 import * as content from '@/content/faqs';
@@ -71,13 +72,17 @@ export default function Faqs() {
         {/* § 2 — the page. Sixteen disclosures in one column; see `FaqAccordion`
             for decisions L, M and N and for why the toggler is a button inside a
             real heading rather than the original's bare link. */}
-        <FaqAccordion content={content.faqs} />
+        <Reveal>
+          <FaqAccordion content={content.faqs} />
+        </Reveal>
 
         {/* § 3 — the plan CTA again, over `mkomazi-rhino-2.jpg`. The photograph
             is the one that made Phase 13 re-derive this band's scrim; the button
             reads "Contact Us" here and "Reach to Us" on the homepage, which is
             the live site's inconsistency carried as found. */}
-        <CtaBand content={content.planCta} />
+        <Reveal>
+          <CtaBand content={content.planCta} />
+        </Reveal>
 
       </main>
 

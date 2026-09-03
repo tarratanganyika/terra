@@ -196,7 +196,9 @@ function Chapter({ chapter, slot }: { chapter: ChapterTile; slot: (typeof SLOTS)
     <li data-chapter={chapter.id} className={slot.span}>
       <a
         href={chapter.href}
-        className="group relative block h-full w-full overflow-hidden rounded-card bg-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink"
+        /* `card-press` — the press feedback touch gets in place of the zoom,
+           which is gated to fine pointers. See globals.css. */
+        className="card-press group relative block h-full w-full overflow-hidden rounded-card bg-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink"
       >
         <Image
           src={chapter.image.src}
@@ -205,7 +207,7 @@ function Chapter({ chapter, slot }: { chapter: ChapterTile; slot: (typeof SLOTS)
           height={chapter.image.height}
           loading="lazy"
           sizes={slot.sizes}
-          className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none"
+          className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 motion-safe:pointer-fine:group-hover:scale-105"
         />
 
         {/* 0.86 held flat across the bottom `--scrim-band` — the region

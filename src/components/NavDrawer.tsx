@@ -135,13 +135,55 @@ export function NavDrawer({
   }, [open, onClose]);
 
   /* The original adds `.no-scroll` to <body>; it is one `overflow: hidden`.
-     Restored on close and on unmount. */
+     That is a faithful port and it does not lock iOS Safari, which ignores
+     `overflow: hidden` on <body> as a scroll lock. The page kept scrolling
+     behind the open drawer under a touch drag, so the panel's 500ms slide
+     played over a moving background and closing it returned the reader to
+     wherever the drag had left them.
+
+     The position-fixed lock is the form that holds everywhere: pinning the body
+     at `-scrollY` freezes the page *and* keeps it looking unmoved, and the
+     scroll position is handed back on close.
+
+     Two details are load-bearing:
+
+     - **`behavior: 'instant'` on the restore.** <html> carries
+       `scroll-behavior: smooth` (globals.css:342), which applies to
+       programmatic scrolls too, so a bare `scrollTo` would animate the page
+       back to where it already appeared to be — reintroducing the travelling
+       background this fix exists to remove. `instant` overrides the root for
+       this one call.
+     - **The restore runs before paint.** The cleanup is synchronous inside the
+       effect teardown, so the unpin and the re-scroll land in the same frame
+       and the page never renders at the top.
+
+     `overflow: hidden` is kept alongside `position: fixed`: the fixed body is
+     what stops the touch drag, the overflow is what stops a desktop wheel from
+     scrolling the (now viewport-height) body's own overflow.
+
+     `EnquiryModal` needs none of this — `showModal()` on a native <dialog>
+     locks scroll itself. */
   useEffect(() => {
     if (!open) return;
-    const previous = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
+    const body = document.body;
+    const y = window.scrollY;
+    const previous = {
+      position: body.style.position,
+      top: body.style.top,
+      left: body.style.left,
+      right: body.style.right,
+      width: body.style.width,
+      overflow: body.style.overflow,
+    };
+    body.style.position = 'fixed';
+    body.style.top = `-${y}px`;
+    body.style.left = '0';
+    body.style.right = '0';
+    body.style.width = '100%';
+    body.style.overflow = 'hidden';
     return () => {
-      document.body.style.overflow = previous;
+      Object.assign(body.style, previous);
+      window.scrollTo({ top: y, left: 0, behavior: 'instant' });
     };
   }, [open]);
 
@@ -203,9 +245,21 @@ export function NavDrawer({
     }
   };
 
-  /* >=1241px the panels animate on `left` (-400 -> 0); below it on `translateX`
-     (-390 -> 0) at 390px wide. Each breakpoint zeroes the other's property. */
-  const panelSlide = open ? 'translate-x-0' : '-translate-x-full nav:translate-x-0 nav:left-[-400px]';
+  /* One property at both breakpoints: `translateX`, parked at -100% of the
+     panel's own width. The old split animated `left` above 1241px and
+     `translateX` below it, so each branch had to zero the other's property —
+     and rotating a tablet across 1241px with the drawer open swapped the
+     animating property mid-flight.
+
+     Under reduced motion the panel does not travel: `transition-opacity`
+     replaces `transition-transform`, so the transform snaps and only the fade
+     is animated. That leaves the closed panel sitting over the viewport at
+     `opacity: 0` rather than parked outside it, so the hidden branches carry
+     `pointer-events-none` themselves. `inert` on the wrapper would cover it,
+     but not load-bearingly enough to rest a whole unclickable page on. */
+  const panelSlide = open
+    ? 'translate-x-0'
+    : '-translate-x-full motion-reduce:translate-x-0 motion-reduce:opacity-0 motion-reduce:pointer-events-none';
 
   return (
     <>
@@ -213,7 +267,7 @@ export function NavDrawer({
         aria-hidden
         onClick={onClose}
         className={cn(
-          'fixed inset-0 z-[100003] bg-slate/75 transition-opacity',
+          'fixed inset-0 z-[100003] bg-slate/75 transition-opacity duration-500 ease-out',
           open ? 'opacity-100' : 'pointer-events-none opacity-0',
         )}
       />
@@ -245,12 +299,12 @@ export function NavDrawer({
               id={submenuId(index)}
               inert={active !== index}
               className={cn(
-                'fixed top-0 left-0 h-full w-[390px] bg-brown px-6 pt-[104px] transition-all nav:w-[400px]',
+                'fixed top-0 left-0 h-full w-[min(390px,88vw)] bg-brown px-6 pt-[104px] transition-transform duration-500 ease-drawer motion-reduce:transition-opacity nav:w-[400px]',
                 !open
-                  ? 'z-[100004] -translate-x-full nav:translate-x-0 nav:left-[-400px]'
+                  ? 'z-[100004] -translate-x-full motion-reduce:translate-x-0 motion-reduce:opacity-0 motion-reduce:pointer-events-none'
                   : active === index
-                    ? 'z-[100006] translate-x-0 nav:translate-x-0 nav:left-[400px]'
-                    : 'z-[100004] -translate-x-full nav:translate-x-0 nav:left-0',
+                    ? 'z-[100006] translate-x-0 nav:translate-x-full'
+                    : 'z-[100004] -translate-x-full motion-reduce:translate-x-0 motion-reduce:opacity-0 motion-reduce:pointer-events-none nav:translate-x-0',
               )}
             >
               <div className="absolute inset-x-0 top-0 flex h-20 items-center justify-between border-b border-white/15 px-6">
@@ -261,7 +315,7 @@ export function NavDrawer({
                     setActive(null);
                     requestAnimationFrame(() => parentButtons.current[index]?.focus());
                   }}
-                  className="label-ui flex cursor-pointer items-center gap-3 text-white transition-all hover:text-gold"
+                  className="label-ui flex cursor-pointer items-center gap-3 text-white transition-colors hover:text-gold"
                 >
                   <ChevronIcon className="size-3 rotate-180" />
                   Main menu
@@ -270,7 +324,7 @@ export function NavDrawer({
                   type="button"
                   onClick={onClose}
                   aria-label="Close menu"
-                  className="flex size-[50px] cursor-pointer items-center justify-center text-white transition-all hover:text-gold"
+                  className="flex size-[50px] cursor-pointer items-center justify-center text-white transition-colors hover:text-gold"
                 >
                   <CloseIcon className="size-[26px]" />
                 </button>
@@ -305,7 +359,7 @@ export function NavDrawer({
         <div
           inert={active !== null}
           className={cn(
-            'fixed top-0 left-0 z-[100005] flex h-full w-[390px] flex-col bg-slate transition-all nav:w-[400px]',
+            'fixed top-0 left-0 z-[100005] flex h-full w-[min(390px,88vw)] flex-col bg-slate transition-transform duration-500 ease-drawer motion-reduce:transition-opacity nav:w-[400px]',
             panelSlide,
           )}
         >
@@ -327,7 +381,7 @@ export function NavDrawer({
             type="button"
             onClick={onClose}
             aria-label="Close menu"
-            className="absolute top-0 right-0 z-[999] flex size-[50px] items-center justify-center text-white transition-all hover:text-gold"
+            className="absolute top-0 right-0 z-[999] flex size-[50px] items-center justify-center text-white transition-colors hover:text-gold"
           >
             {/* CloseIcon's viewBox pads the cross to half the box, so 26px of box
                 draws the 13px of ink the original's 24px glyph produces. */}
@@ -359,7 +413,7 @@ export function NavDrawer({
                       onClick={() => setActive(active === index ? null : index)}
                       className={cn(
                         ITEM,
-                        'relative w-full cursor-pointer py-[13.5px] pr-14 text-left text-white transition-all duration-300 hover:text-gold',
+                        'relative w-full cursor-pointer py-[13.5px] pr-14 text-left text-white transition-colors duration-300 hover:text-gold',
                       )}
                     >
                       {item.label}
@@ -371,7 +425,7 @@ export function NavDrawer({
                       aria-current={current ? 'page' : undefined}
                       className={cn(
                         ITEM,
-                        'py-[13.5px] pr-14 transition-all duration-300 hover:text-gold',
+                        'py-[13.5px] pr-14 transition-colors duration-300 hover:text-gold',
                         current ? CURRENT : 'text-white',
                       )}
                     >
@@ -396,7 +450,7 @@ export function NavDrawer({
                   className="py-1 text-small text-white/85"
                 >
                   {contact.href ? (
-                    <a href={contact.href} className="no-underline transition-all hover:text-gold">
+                    <a href={contact.href} className="no-underline transition-colors hover:text-gold">
                       {contact.label}
                     </a>
                   ) : (

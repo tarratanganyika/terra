@@ -3,6 +3,7 @@ import { CopyrightBar } from '@/components/CopyrightBar';
 import { CtaBand } from '@/components/CtaBand';
 import { MediaTextSection } from '@/components/MediaTextSection';
 import { PageBanner } from '@/components/PageBanner';
+import { Reveal } from '@/components/Reveal';
 import { SiteChrome } from '@/components/SiteChrome';
 import { SiteFooter } from '@/components/SiteFooter';
 import { StatementSection } from '@/components/StatementSection';
@@ -28,13 +29,23 @@ export default function CulturalExperiences() {
             `#F1F1F1` — 59% of the page with no change of ground anywhere in it.
             Alternating makes each section register as a new beat without
             touching the order, which the user rated 9/10 and asked to keep. */}
-        <StatementSection content={content.introduction} id="cultural-introduction" />
-        <MediaTextSection content={content.ngorongoro} id="ngorongoro" ground="white" />
-        <MediaTextSection content={content.lakeEyasi} id="lake-eyasi" />
-        <MediaTextSection content={content.principles} id="travel-principles" ground="white" />
+        <Reveal>
+          <StatementSection content={content.introduction} id="cultural-introduction" />
+        </Reveal>
+        <Reveal>
+          <MediaTextSection content={content.ngorongoro} id="ngorongoro" ground="white" />
+        </Reveal>
+        <Reveal>
+          <MediaTextSection content={content.lakeEyasi} id="lake-eyasi" />
+        </Reveal>
+        <Reveal>
+          <MediaTextSection content={content.principles} id="travel-principles" ground="white" />
+        </Reveal>
 
         {/* 15%: the default centre crop cut the dancers off at the neck. */}
-        <CtaBand content={content.planCta} focalY={0.15} />
+        <Reveal>
+          <CtaBand content={content.planCta} focalY={0.15} />
+        </Reveal>
       </main>
 
       <SiteFooter content={content.footer} />

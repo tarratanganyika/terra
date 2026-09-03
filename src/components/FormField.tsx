@@ -29,7 +29,7 @@ export interface TextFieldProps {
 export function TextField({ field, className }: TextFieldProps) {
   const id = `field-${field.name}`;
   const shared = cn(
-    'w-full border px-5 py-3 text-body outline-none transition-all focus:ring-2 focus:ring-gold/40',
+    'w-full border px-5 py-3 text-body outline-none transition-[border-color,box-shadow] focus:ring-2 focus:ring-gold/40',
     TEXT_FIELD_CLASS,
     className,
   );

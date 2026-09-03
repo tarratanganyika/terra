@@ -40,7 +40,7 @@ import type { ContactItem, HeaderContent, NavItem } from '@/types/content';
 
 /** 40x40 pill, `border-radius: 25px`. Inverts against the header, as asilia's does. */
 const TOGGLE_BASE =
-  'flex h-10 w-10 cursor-pointer items-center justify-center rounded-[25px] transition-all';
+  'flex h-10 w-10 cursor-pointer items-center justify-center rounded-[25px] transition-colors';
 
 export interface SiteHeaderProps {
   content: HeaderContent;
@@ -60,7 +60,7 @@ function ContactLine({ contact }: { contact: ContactItem }) {
   return (
     <li className="flex items-center gap-2 text-small whitespace-nowrap">
       {contact.href ? (
-        <a href={contact.href} className="flex items-center gap-2 no-underline transition-all hover:text-gold">
+        <a href={contact.href} className="flex items-center gap-2 no-underline transition-colors hover:text-gold">
           {body}
         </a>
       ) : (
@@ -142,9 +142,9 @@ function NavLink({
              panel is open, not only on hover, because a keyboard user who
              pressed Enter has the panel open with no pointer over it. */
           'relative mx-[3.6px] inline-block py-2 text-center whitespace-nowrap',
-          "after:absolute after:bottom-0 after:h-[2px] after:bg-gold after:transition-all after:content-['']",
-          'hover:after:left-2 hover:after:w-[calc(100%-16px)]',
-          open ? 'after:left-2 after:w-[calc(100%-16px)]' : 'after:left-1/2 after:w-0',
+          "after:absolute after:bottom-0 after:left-2 after:h-[2px] after:w-[calc(100%-16px)] after:origin-center after:bg-gold after:transition-transform after:content-[''] motion-reduce:after:transition-none",
+          'hover:after:scale-x-100',
+          open ? 'after:scale-x-100' : 'after:scale-x-0',
         )}
         onMouseEnter={() => setOpen(true)}
         onMouseLeave={() => setOpen(false)}
@@ -176,7 +176,7 @@ function NavLink({
           aria-controls={submenuId}
           onClick={() => setOpen((was) => !was)}
           className={cn(
-            'label-ui block cursor-pointer px-[7.2px] py-[5.6px] leading-none transition-all hover:text-gold',
+            'label-ui block cursor-pointer px-[7.2px] py-[5.6px] leading-none transition-colors hover:text-gold',
             open && 'text-gold',
           )}
         >
@@ -188,7 +188,7 @@ function NavLink({
         <ul
           id={submenuId}
           className={cn(
-            'absolute top-full left-0 z-[100002] min-w-[220px] bg-slate py-2 text-left shadow-lg transition-all',
+            'absolute top-full left-0 z-[100002] min-w-[220px] bg-slate py-2 text-left shadow-lg transition-[opacity,visibility] ease-out',
             open ? 'visible opacity-100' : 'invisible opacity-0',
           )}
         >
@@ -204,7 +204,7 @@ function NavLink({
                      transparent over a photograph, where it is 1.7:1. Same
                      reasoning as `NavDrawer`, same ground. */
                   className={cn(
-                    'block px-5 py-3 text-small no-underline transition-all hover:text-gold',
+                    'block px-5 py-3 text-small no-underline transition-colors hover:text-gold',
                     childCurrent ? 'text-gold' : 'text-white',
                   )}
                   tabIndex={open ? undefined : -1}
@@ -222,27 +222,32 @@ function NavLink({
   return (
     <li
       className={cn(
-        // Centre-out underline, asilia's: width 0 @left 50% -> 100%-16px @left 8px.
+        // Centre-out underline, asilia's. The bar is always laid out at its full
+        // size (left 8px, width 100%-16px) and drawn by scaling x from 0 to 1
+        // about its centre, which puts the closed state at exactly the midpoint
+        // the old `left:50%; width:0` pair described — identical to the eye,
+        // and off the compositor-hostile `left`/`width` pair the old rule
+        // animated on every frame of every nav hover. See decision D17.
         // `whitespace-nowrap` because a top-level label is one word to a reader:
         // it kept "MT-TREKKING" off its hyphen on the archived menu, and it now
         // keeps "TRAVEL WITH PURPOSE" — three words, the longest label this
         // header has carried — off its spaces. Wrapping an item is worse than
         // dropping one to the drawer.
         'relative mx-[3.6px] inline-block py-2 text-center whitespace-nowrap',
-        "after:absolute after:bottom-0 after:h-[2px] after:transition-all after:content-['']",
-        'hover:after:left-2 hover:after:w-[calc(100%-16px)]',
+        "after:absolute after:bottom-0 after:left-2 after:h-[2px] after:w-[calc(100%-16px)] after:origin-center after:transition-transform after:content-[''] motion-reduce:after:transition-none",
+        'hover:after:scale-x-100',
         // Both header states are dark, so the rule stays visible at all times —
         // this is the branch asilia needed and decision D removed.
         current
-          ? 'after:left-2 after:w-[calc(100%-16px)] after:bg-white'
-          : 'after:left-1/2 after:w-0 after:bg-gold',
+          ? 'after:scale-x-100 after:bg-white'
+          : 'after:scale-x-0 after:bg-gold',
       )}
     >
       {item.href ? (
         <a
           href={item.href}
           aria-current={current ? 'page' : undefined}
-          className="label-ui block px-[7.2px] py-[5.6px] leading-none no-underline transition-all hover:text-gold"
+          className="label-ui block px-[7.2px] py-[5.6px] leading-none no-underline transition-colors hover:text-gold"
         >
           {inner}
         </a>
@@ -271,7 +276,7 @@ export function SiteHeader({ content, onOpenDrawer }: SiteHeaderProps) {
   return (
     <header
       className={cn(
-        'fixed inset-x-0 top-0 z-[1001] h-[60px] py-[10px] text-white transition-all nav:h-[77px]',
+        'fixed inset-x-0 top-0 z-[1001] h-[60px] py-[10px] text-white transition-[background-color,box-shadow] nav:h-[77px]',
         sticky ? 'bg-slate shadow-[0_0_5px_0_rgba(0,0,0,0.2)]' : 'bg-transparent',
       )}
     >

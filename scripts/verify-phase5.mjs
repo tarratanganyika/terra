@@ -596,7 +596,15 @@ const main = async () => {
     );
 
     await page.getByRole('button', { name: 'ABOUT US', exact: true }).click();
-    await page.waitForTimeout(450);
+    /* 450ms here was 250ms of drawer transition plus margin, and the animation
+       pass took the panel to a deliberate 500ms — the top of the 200-500ms band,
+       which is where a sheet travelling its own full width belongs. At 450ms the
+       panel is still in flight, so `left >= 0` below reported a false negative on
+       a drawer that arrives correctly. The assertion is "it ends on screen", not
+       "it arrives inside 450ms"; the wait has to clear the transition for that
+       to be what gets measured. Coupled to `--ease-drawer`'s 500ms in
+       `NavDrawer.tsx` — move one and this moves with it. */
+    await page.waitForTimeout(750);
     const expanded = await page.evaluate(({ selector, label }) => {
       const root = document.querySelector(selector);
       const button = [...(root?.querySelectorAll('button[aria-expanded]') ?? [])].find(

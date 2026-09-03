@@ -52,7 +52,7 @@ function Tile({ tile, offset }: { tile: SignatureTile; offset: boolean }) {
         height={tile.image.height}
         loading="lazy"
         sizes="(max-width: 768px) 90vw, 45vw"
-        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+        className="h-full w-full object-cover transition-transform duration-300 motion-safe:pointer-fine:group-hover:scale-105"
       />
 
       {/* Now a brown-deep ramp, and a much steeper one: `via` at /88 and the top

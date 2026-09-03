@@ -96,8 +96,11 @@ const VARIANTS: Record<ButtonVariant, string> = {
   'text-arrow': TEXT_ARROW,
 };
 
+/* `btn-motion` rather than `transition-colors`: the hover crossfade and the
+   0.97 press want different durations and different curves, which one
+   `transition-property` list cannot express as utilities. See globals.css. */
 const BASE =
-  'relative inline-block align-middle min-w-[130px] cursor-pointer rounded-pill text-center text-[0.9rem] font-normal uppercase no-underline transition-all';
+  'relative inline-block align-middle min-w-[130px] cursor-pointer rounded-pill text-center text-[0.9rem] font-normal uppercase no-underline btn-motion';
 
 export interface ButtonProps {
   label: string;

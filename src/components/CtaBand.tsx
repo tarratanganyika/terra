@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { BTN_CONTAINER_MARGIN, CtaButton } from '@/components/Button';
+import { Reveal } from '@/components/Reveal';
 import { SplitHeadingRuns } from '@/components/SplitHeadingRuns';
 import { HOME_WIDE_CONTAINER, SECTION_PADDING } from '@/lib/section';
 import type { MediaTextContent } from '@/types/content';
@@ -244,7 +245,18 @@ function CinematicScreen({ content, focalY }: { content: MediaTextContent; focal
           had to fall off across; they are now just the inset that keeps this from
           being a full-bleed bar. Shrinking them does not save contrast any more —
           it only takes photograph away. */}
-      <div className={`${HOME_WIDE_CONTAINER} relative pb-[10vh] pt-[18vh]`}>
+      {/* **The reveal attaches here, to the copy block, not to the section.**
+
+          The section is `min-h-screen`. At 390x844 it is at least as tall as the
+          viewport, so it is already covering the whole screen by the time its own
+          top edge has cleared any threshold — a section-level entrance there
+          fires on content the reader is already reading, which is a flash rather
+          than an arrival. The panel is the thing that can still be entered.
+
+          This is the one place on the homepage where the two differ. The other
+          eight revealed moments are shorter than a screen and take the reveal on
+          their `data-home-section` wrapper. Findings 9.7. */}
+      <Reveal className={`${HOME_WIDE_CONTAINER} relative pb-[10vh] pt-[18vh]`}>
         {/* **The panel, and it is the whole of decision D-2.**
 
             `--panel-alpha` is one number on one box. Contrast here is a property
@@ -312,7 +324,7 @@ function CinematicScreen({ content, focalY }: { content: MediaTextContent; focal
             ) : null}
           </div>
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 }

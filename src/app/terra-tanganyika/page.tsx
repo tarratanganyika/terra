@@ -4,6 +4,7 @@ import { CounterStrip } from '@/components/CounterStrip';
 import { CtaBand } from '@/components/CtaBand';
 import { MediaTextSection } from '@/components/MediaTextSection';
 import { PageBanner } from '@/components/PageBanner';
+import { Reveal } from '@/components/Reveal';
 import { SiteChrome } from '@/components/SiteChrome';
 import { SiteFooter } from '@/components/SiteFooter';
 import { StatementSection } from '@/components/StatementSection';
@@ -71,26 +72,38 @@ export default function AboutUs() {
             `id` for the same reason the homepage gives it one: it is the first
             section under the banner, and the gate needs a stable anchor for the
             type-ladder measurement that is *not* shared with the homepage. */}
-        <MediaTextSection content={content.welcome} id="welcome" />
+        <Reveal>
+          <MediaTextSection content={content.welcome} id="welcome" />
+        </Reveal>
 
         {/* § 3 — Vision, then Mission. Visual order; see the note above. */}
-        <VisionMission content={content.visionMission} />
+        <Reveal>
+          <VisionMission content={content.visionMission} />
+        </Reveal>
 
         {/* § 4 */}
-        <StatementSection content={content.sustainability} id="sustainability" />
+        <Reveal>
+          <StatementSection content={content.sustainability} id="sustainability" />
+        </Reveal>
 
         {/* § 5 — the homepage's plan CTA again, with a background photograph and
             a "Contact Us" button where the homepage says "Reach to Us". Both
             differences are the extraction's, not ours. */}
-        <CtaBand content={content.planCta} />
-
-        {/* § 6 — overlaps § 5 above it by -4em (-1em at mobile). That overlap is
-            the section's entire visual signature, so this pair is ordered and
-            adjacent by design: anything inserted between them removes it. */}
-        <CounterStrip items={content.counters} />
+        {/* § 5 and § 6 take **one** reveal between them, not one each. § 6
+            overlaps § 5 above it by -4em (-1em at mobile) and that overlap is the
+            section's entire visual signature, so this pair is ordered and
+            adjacent by design: anything inserted between them removes it. Two
+            reveals would also fade the two halves of one shape independently,
+            and the strip's own count-up would run behind its fade. */}
+        <Reveal>
+          <CtaBand content={content.planCta} />
+          <CounterStrip items={content.counters} />
+        </Reveal>
 
         {/* § 7 — decision G: monogram tiles, no photographs. */}
-        <TeamGrid content={content.team} id="team" />
+        <Reveal>
+          <TeamGrid content={content.team} id="team" />
+        </Reveal>
 
       </main>
 

@@ -1,6 +1,16 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
+/* Tailwind v4 auto-detects sources from the project root and skips only what is
+   gitignored. `.planning/` is untracked but not ignored, so every archived DOM
+   dump and every phase document in it was being scanned as source — 404MB of it
+   — and class strings quoted inside those files were emitted as real utilities.
+   The blanket `all` utility survived in the stylesheet after its last use left
+   `src/`, purely because plan documents quote it. So did `.w-[N%]`, from a
+   template placeholder. A grep gate over `src/` cannot see this: it is the
+   shipped CSS that is wrong, not the source — and a gate written over source
+   would also flag this very comment. */
+@source not "../../.planning";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -199,10 +209,44 @@
   --radius-pill: 40px; /* buttons */
   --radius-card: 6px;
 
-  /* --- motion ----------------------------------------------------------- */
+  /* --- motion ------------------------------------------------------------
+     The durations are asilia's, ported. The easings are new, and they replace
+     Tailwind's rather than sitting beside them.
+
+     Tailwind v4 ships `--ease-out` and `--ease-in-out` (theme.css:434-436) plus
+     a `--default-transition-timing-function` of `cubic-bezier(0.4, 0, 0.2, 1)`,
+     and all three are the same shallow curve at different tilts. Shallow is
+     survivable at 150ms and not at 500ms: the drawer travels its own full width,
+     and on a near-linear curve that reads as a panel being dragged at constant
+     speed rather than one that was released and settled.
+
+     Overriding the two built-in *names* rather than adding `--ease-exit`
+     alongside them, so `ease-out` in a className means one thing on this site.
+     A parallel set next to the utility names is how a codebase ends up with two
+     curves that differ by 40ms of perceived weight and no rule for choosing.
+     The only caller today is FaqAccordion.tsx:169, which gets the stronger
+     settle — a deliberate change, not a side effect.
+
+     `--default-transition-timing-function` is deliberately NOT overridden. Bare
+     `transition-colors` should stay on the symmetric built-in: a colour
+     crossfade has no direction to decelerate into, and easing it out only makes
+     a hover feel slow to let go. Entrances and exits name their curve. */
   --default-transition-duration: 250ms;
-  --duration-search: 300ms;
+  --duration-search: 300ms; /* unreferenced, kept — see SiteHeader.tsx:26 */
   --duration-fade: 400ms;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1); /* expo-out. The workhorse:
+                             everything that enters, every backdrop fade. Nearly
+                             all of the distance is covered in the first third,
+                             so a 300ms move reads as *arrived* rather than
+                             stopped. */
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1); /* expo-in-out. Symmetric, for
+                             the few things that leave and return along the same
+                             path and would look lopsided easing only one end. */
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1); /* the iOS sheet curve, as used
+                             by Vaul. Reserved for the nav panel: over 390px of
+                             travel expo-out's tail is long enough to read as
+                             drag, and this one lands harder without snapping. */
 }
 
 /* shadcn/ui semantic tokens, re-pointed at the Terra palette so its components
@@ -379,27 +423,6 @@
   }
 }
 
-/* The hero's Ken Burns drift. The original declares `ken_burns: zoom in` in the
-   container's `data-settings` and Elementor restarts the zoom on every slide
-   change, phase-locked to its own timer.
-
-   This is a slow infinite alternate instead, deliberately: a restarting zoom has
-   to stay in phase with the JS timer that advances the slides, and a CSS
-   animation and a `setTimeout` drift apart over a long session — at which point
-   the zoom visibly snaps back mid-slide. Alternating never resets, so there is
-   no phase to lose and nothing to snap. The motion reads the same.
-
-   Held to 1.08 rather than a showier figure because the four hero images are
-   1521-3424px wide and upscaling past ~8% starts to show on a 1440px display. */
-@keyframes ken-burns-zoom {
-  from {
-    transform: scale(1);
-  }
-  to {
-    transform: scale(1.08);
-  }
-}
-
 @layer components {
   /* 12px/24px uppercase — nav, buttons, eyebrows. Weight 600 for interactive
      text, 400 for plain labels. */
@@ -417,5 +440,298 @@
     line-height: 2;
     font-weight: 400;
     text-transform: uppercase;
+  }
+
+  /* --- the enquiry modal's enter and exit ---------------------------------
+     `EnquiryModal` is a native `<dialog>` opened with `showModal()`, and that
+     is why this rule is here rather than in a className. Three of the four
+     things it needs have no utility form:
+
+     - `display` and `overlay` are *discrete* properties. They flip in a single
+       frame and take the panel out of the top layer with them, so a plain
+       `transition-opacity` on the element animates nothing on the way out — the
+       element is already gone by the second frame. `allow-discrete` holds both
+       until the transition finishes.
+     - `@starting-style` supplies the from-state on the way in. Without it there
+       is no previous computed style to interpolate from on the frame the dialog
+       first renders, so the entrance is a hard cut no matter what is declared.
+     - `::backdrop` is not reachable from a class on the element. The `backdrop:`
+       variant on the dialog sets the dimmer's *paint*; its transition has to be
+       written here.
+
+     250ms and `--ease-out` on both halves, so the dimmer and the panel read as
+     one surface arriving rather than two things that happen to move together.
+
+     0.96 is a floor, not a taste: a modal is the one surface with no trigger to
+     grow out of, so its origin is the centre of the screen and the scale is
+     doing nothing but softening the arrival. Smaller reads as flying in from
+     somewhere, and there is nowhere for it to have come from. */
+  .dialog-motion,
+  .dialog-motion::backdrop {
+    opacity: 0;
+    transition-property: opacity, transform, display, overlay;
+    transition-duration: 250ms;
+    transition-timing-function: var(--ease-out);
+    transition-behavior: allow-discrete;
+  }
+
+  .dialog-motion {
+    transform: scale(0.96);
+  }
+
+  .dialog-motion[open],
+  .dialog-motion[open]::backdrop {
+    opacity: 1;
+  }
+
+  .dialog-motion[open] {
+    transform: scale(1);
+  }
+
+  @starting-style {
+    .dialog-motion[open],
+    .dialog-motion[open]::backdrop {
+      opacity: 0;
+    }
+
+    .dialog-motion[open] {
+      transform: scale(0.96);
+    }
+  }
+
+  /* Fewer and gentler, not none. The crossfade stays — a modal appearing with
+     no transition at all is the jarring change this phase exists to remove, and
+     opacity is not motion. Only the scale goes. */
+  @media (prefers-reduced-motion: reduce) {
+    .dialog-motion,
+    .dialog-motion[open] {
+      transform: none;
+    }
+
+    @starting-style {
+      .dialog-motion[open] {
+        transform: none;
+      }
+    }
+  }
+
+  /* --- the button press ---------------------------------------------------
+     `Button`'s BASE. Here rather than in a className for the same reason
+     `.dialog-motion` is: it cannot be said with utilities.
+
+     A button does two different things and they want two different curves. The
+     hover is a colour crossfade, which by the rule in the motion token block
+     above stays on the symmetric built-in — easing a colour out only makes a
+     hover feel slow to let go. The press is motion, and takes `--ease-out`.
+     An element has exactly one `transition-property` list, so `transition-colors`
+     and a 160ms transform cannot both be written as classes on the same element;
+     the per-property shorthand is the only form that carries two timings. The
+     colour half is spelled with the same two variables Tailwind's own
+     `transition-colors` reads, so it stays pinned to the site default (250ms)
+     rather than forking a second value.
+
+     160ms and 0.97 are the Button press recipe (RECIPES.md:9). This is the
+     near-imperceptible tier — pressed tens of times a day — so the press should
+     register in the hand and never read as the button shrinking.
+
+     No `hover: hover` gating, unlike the card zooms: `:active` is a real press
+     on touch, and this is the only press feedback a button gets there.
+     `cursor-pointer` is already in BASE, which is what makes `:active` fire on
+     iOS Safari at all. */
+  .btn-motion {
+    transition:
+      color var(--default-transition-duration) var(--default-transition-timing-function),
+      background-color var(--default-transition-duration) var(--default-transition-timing-function),
+      border-color var(--default-transition-duration) var(--default-transition-timing-function),
+      transform 160ms var(--ease-out);
+  }
+
+  .btn-motion:active {
+    transform: scale(0.97);
+  }
+
+  /* The colour crossfade stays, the movement goes — the same split
+     `.dialog-motion` makes. */
+  @media (prefers-reduced-motion: reduce) {
+    .btn-motion {
+      transition-property: color, background-color, border-color;
+    }
+
+    .btn-motion:active {
+      transform: none;
+    }
+  }
+
+  /* --- the card press -----------------------------------------------------
+     The other half of Phase 5. Gating the card image zooms behind
+     `(hover: hover) and (pointer: fine)` was right and it left touch with no
+     signal at all that a card is tappable — the zoom had been the only one.
+     `:active` is the press, and it is the feedback touch can actually have.
+
+     A component class rather than utilities, for the reason `.btn-motion` is
+     one (D18): `JourneyGallery`'s card crossfades its title colour on hover
+     *and* presses, an element has exactly one `transition-property` list, and
+     Tailwind's colour-transition utility sits in the utilities layer where it
+     would win against any shorthand written here. The colour half is spelled
+     with the same two variables that utility reads, so it stays pinned to the
+     site default; on the two callers that never change colour it is inert.
+
+     0.98, not the button's 0.97: a card is a much larger box and the same
+     ratio reads as a bigger movement across it. 160ms `--ease-out` is the press
+     tier, shared with the button so one press feels like one thing site-wide.
+
+     **Not gated behind `hover: hover`, and no `cursor: pointer` needed.** All
+     three callers are `<a href>`, which every engine — iOS Safari included —
+     already treats as clickable and already gives `cursor: pointer` from the UA
+     sheet. `.btn-motion` needs the explicit `cursor-pointer` in `Button`'s BASE
+     because `Button` renders a `<button>`; a link does not.
+
+     No resting `transform` is declared, only the `:active` one. Same reason the
+     reveal's settled state declares no `translate` (D22): a non-`none` transform
+     makes the element a containing block for `fixed` descendants, and these
+     cards would hold one permanently for the sake of an identity matrix. */
+  .card-press {
+    transition:
+      color var(--default-transition-duration) var(--default-transition-timing-function),
+      transform 160ms var(--ease-out);
+  }
+
+  .card-press:active {
+    transform: scale(0.98);
+  }
+
+  /* The colour crossfade stays, the movement goes — as everywhere else here. */
+  @media (prefers-reduced-motion: reduce) {
+    .card-press {
+      transition-property: color;
+    }
+
+    .card-press:active {
+      transform: none;
+    }
+  }
+
+  /* --- the editorial scroll reveal ----------------------------------------
+     `Reveal.tsx` is the trigger; these are the states. Everything hangs off
+     `data-reveal`, which only ever exists once JavaScript has run, so the
+     served HTML is the settled page and this block adds nothing to it.
+
+     **The transition is declared on the destination state, not on the wrapper.**
+     `.reveal[data-reveal]` would match `hidden` too, and the first thing the
+     effect does is set `hidden` — the section would animate *out* over 600ms in
+     front of the reader before it ever animated in. Declaring the timing on
+     `shown` alone makes the initial hide instant by construction rather than by
+     a `requestAnimationFrame` dance in the component.
+
+     `translate` rather than `transform`, matching how Tailwind v4 writes its own
+     translate utilities, and it is declared **only in the hidden state**: a
+     `translate` of `0 0` is still not `none`, and any non-`none` value makes the
+     element a containing block for `fixed` descendants. Left declared on the
+     settled state, ten wrappers would permanently reparent anything `fixed`
+     inside them. Transitioning to the undeclared `none` interpolates from
+     identity, so the motion is unaffected and the containing block ends with the
+     transition.
+
+     This is also why the reveal fades and does not wipe. The recipe's
+     `clip-path` version has the same containing-block behaviour with no way to
+     drop it afterwards, and this page has a `fixed` header and a `fixed` drawer
+     over it — decision D3.
+
+     600ms and `--ease-out` — the entrance tier. 12px, because the translate is
+     there to give the fade a direction, not to move the section anywhere. */
+  .reveal[data-reveal='hidden'] {
+    opacity: 0;
+    translate: 0 12px;
+  }
+
+  .reveal[data-reveal='shown'] {
+    transition:
+      opacity 600ms var(--ease-out),
+      translate 600ms var(--ease-out);
+  }
+
+  /* The cascade, for the four sections whose content is a grid of cards.
+
+     **Opacity only — the cards do not move independently of each other.** The
+     first version of this rule staggered a 10px `translate`, which reads well
+     and is wrong: for the ~750ms it plays, every card in a row sits at a
+     different `y`. Any measurement of the grid taken in that window sees the
+     row split — `verify-homepage-journey`'s "the chapter gallery stays
+     asymmetric" check, which groups tiles by rounded `top`, reported **4 rows
+     instead of 3 in one run out of ten**. A page whose geometry is only true
+     between animations is a page every geometric gate on this site can catch out
+     intermittently, and an intermittent gate is worse than a failing one.
+
+     Staggering the *fade* keeps the cascade and leaves the boxes alone: the
+     wrapper's own translate moves the whole grid as one, so the cards never move
+     relative to one another. The cost is that the wrapper is crossfading them
+     while they crossfade themselves — two nested opacities multiply, and a late
+     card is fractionally dimmer in the middle of its own fade than it would be
+     alone. Measured at 60fps that is a curve nobody can name, and it buys a page
+     that is measurable at any instant.
+
+     Capped at the sixth item: 50ms steps are a cascade for as long as the eye
+     can still group them, and a queue after that. Everything from the seventh on
+     shares the sixth's delay, so the tail of a long grid never waits.
+
+     `:where()` keeps the descendant selector at zero specificity, so a card that
+     wants its own opacity can still take it with a plain utility. */
+  .reveal-stagger[data-reveal='hidden'] :where(li) {
+    opacity: 0;
+  }
+
+  .reveal-stagger[data-reveal='shown'] :where(li) {
+    transition: opacity 600ms var(--ease-out);
+  }
+
+  .reveal-stagger[data-reveal='shown'] :where(li:nth-child(2)) {
+    transition-delay: 50ms;
+  }
+
+  .reveal-stagger[data-reveal='shown'] :where(li:nth-child(3)) {
+    transition-delay: 100ms;
+  }
+
+  .reveal-stagger[data-reveal='shown'] :where(li:nth-child(4)) {
+    transition-delay: 150ms;
+  }
+
+  .reveal-stagger[data-reveal='shown'] :where(li:nth-child(5)) {
+    transition-delay: 200ms;
+  }
+
+  .reveal-stagger[data-reveal='shown'] :where(li:nth-child(6)) {
+    transition-delay: 250ms;
+  }
+
+  .reveal-stagger[data-reveal='shown'] :where(li:nth-child(n + 7)) {
+    transition-delay: 300ms;
+  }
+
+  /* Reduced motion keeps the entrance and drops the movement — the same split
+     `.dialog-motion` and `.btn-motion` make. A section still arrives rather than
+     appearing mid-scroll, which is the purpose the reveal was allowed for; what
+     goes is the travel, and the cascade with it, because a staggered fade of
+     cards is a sequence of things moving whether or not any of them translates.
+     300ms, because with no distance to cover 600 reads as a slow screen. */
+  @media (prefers-reduced-motion: reduce) {
+    .reveal[data-reveal='hidden'] {
+      translate: none;
+    }
+
+    /* The cards fade with the section rather than after it, so nothing arrives
+       in sequence — the cascade is the part that reads as movement even when
+       nothing moves. */
+    .reveal-stagger[data-reveal='hidden'] :where(li) {
+      opacity: 1;
+    }
+
+    .reveal[data-reveal='shown'] {
+      transition: opacity 300ms var(--ease-out);
+    }
+
+    .reveal-stagger[data-reveal='shown'] :where(li) {
+      transition: none;
+    }
   }
 }

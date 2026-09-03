@@ -29,7 +29,7 @@ export interface FooterConnectProps {
 }
 
 const MARK =
-  'flex size-10 items-center justify-center rounded-full border border-white/25 text-white transition-all';
+  'flex size-10 items-center justify-center rounded-full border border-white/25 text-white transition-colors';
 
 export function FooterConnect({ heading, blurb, socials }: FooterConnectProps) {
   return (

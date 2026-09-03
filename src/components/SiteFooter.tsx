@@ -56,7 +56,7 @@ export function SiteFooter({ content }: SiteFooterProps) {
                   <li key={`${link.label}-${link.href}`}>
                     <a
                       href={link.href ?? '#'}
-                      className="text-body text-white/85 no-underline transition-all hover:text-gold"
+                      className="text-body text-white/85 no-underline transition-colors hover:text-gold"
                     >
                       {link.label}
                     </a>

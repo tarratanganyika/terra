@@ -26,6 +26,12 @@ import type { EnquiryContent } from '@/types/content';
  *
  * `::backdrop` cannot be reached from a Tailwind utility on the element, so the
  * dimmer is the `backdrop:` variant — the same `slate/75` the drawer uses.
+ *
+ * **The enter and exit are `.dialog-motion` in `globals.css`**, not classes
+ * here. A top-layer element leaves by way of `display` and `overlay`, both
+ * discrete, and comes in with no previous style to interpolate from, so the
+ * transition needs `allow-discrete` and `@starting-style` — neither has a
+ * utility form. The rule is commented there.
  */
 
 export interface EnquiryModalProps {
@@ -59,14 +65,14 @@ export function EnquiryModal({ content, open, onClose }: EnquiryModalProps) {
       onClick={(event) => {
         if (event.target === dialog.current) onClose();
       }}
-      className="m-auto w-[calc(100%-2rem)] max-w-[560px] rounded-card bg-paper p-0 text-ink backdrop:bg-slate/75"
+      className="dialog-motion m-auto w-[calc(100%-2rem)] max-w-[560px] rounded-card bg-paper p-0 text-ink backdrop:bg-slate/75"
     >
       <div className="relative p-8 tablet:p-10">
         <button
           type="button"
           onClick={onClose}
           aria-label="Close"
-          className="absolute top-3 right-3 flex size-10 cursor-pointer items-center justify-center text-ink transition-all hover:text-gold"
+          className="absolute top-3 right-3 flex size-10 cursor-pointer items-center justify-center text-ink transition-colors hover:text-gold"
         >
           <CloseIcon className="size-5" />
         </button>
