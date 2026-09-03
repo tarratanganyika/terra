@@ -4,9 +4,8 @@ import type { SocialLink } from '@/types/content';
 /**
  * The footer's right-hand column: "Follow Our Social Media", a blurb, and the
  * four network marks. Ported from asilia's `FooterConnect` with its newsletter
- * CTA and B Corp lockup removed — Terra's newsletter is its own full-bleed
- * section (§ 8) rather than a button in the footer, and there is no B Corp
- * certification to lock up.
+ * CTA and B Corp lockup removed; this build has no newsletter section, and
+ * there is no B Corp certification to lock up.
  *
  * ⚠ **All four `href`s are `null` on the live site.** The icons render and link
  * nowhere. **Decision F** resolved that in the content layer, not here: the

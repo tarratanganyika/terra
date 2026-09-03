@@ -162,7 +162,7 @@ const REVIVED = ['+39 371 176 4350', 'info@terratanganyikasafaris.com'];
 /* What the page is expected to say                                           */
 /* -------------------------------------------------------------------------- */
 
-/** Every top-level container, in live-site DOM order. All ten render. */
+/** Current top-level containers in document order. The source newsletter is omitted. */
 const RENDERED = [
   '2b949343', // header  — global template, shared with the homepage
   '420f3b9e', // page banner
@@ -172,7 +172,6 @@ const RENDERED = [
   'be23e3a', //  plan CTA
   '92e59b2', //  counters
   '5cfa3e0c', // team
-  '7df635', //   newsletter — global template
   'a053b', //    footer — global template
 ];
 
@@ -199,10 +198,31 @@ const NOT_CARRIED = new Map([
     'Copyright © 2024 Terra Tanganyika, All rights reserved.',
     'decision F — stale year, carried forward from the homepage as 2026',
   ],
+  [
+    'Enquire',
+    /* The shared header's CTA label, relabelled in Phase 2. Same string, same
+       reason and same treatment as `verify-phase4.mjs` — this page renders the
+       same global template. */
+    'Phase 2 — the header CTA is relabelled `PLAN MY JOURNEY`; one verb for one action, and the modal it opens is unchanged (popup 842)',
+  ],
 ]);
 
-/** Nav labels: the widget emits the 11-item menu, caps then title case. */
-const NAV_LABELS = [
+/**
+ * The archived WordPress menu: 11 items, caps then title case.
+ *
+ * **Superseded by Phase 2's navigation redesign, and no longer required on the
+ * page.** Same reasoning and same treatment as `verify-phase4.mjs`: demanding
+ * these labels would fail this gate on a decision rather than a defect, while
+ * deleting them outright would quietly shrink what it covers. They move out of
+ * the required set, and `APPROVED_NAV` — the menu that actually ships, asserted
+ * just as strictly — moves in.
+ *
+ * The About page renders the same shared header as the homepage, so this list
+ * and phase 4's are the same list twice. They are deliberately not shared: each
+ * gate reads its own page's extraction, and a gate that imports its expectation
+ * from another gate stops being independent evidence.
+ */
+const ARCHIVED_NAV_LABELS = [
   'HOME',
   'ABOUT US',
   'Terra Tanganyika',
@@ -214,6 +234,29 @@ const NAV_LABELS = [
   'ARTICLES',
   'GALLERY',
   'CONTACTS',
+];
+
+/** The menu that ships, exactly as `src/content/site.ts` declares it. */
+const APPROVED_NAV = [
+  'DESTINATIONS',
+  'Northern Tanzania',
+  'Southern Tanzania',
+  'Western Tanzania',
+  'Coast & Islands',
+  'EXPERIENCES',
+  'The Great Migration',
+  'Climbing Kilimanjaro',
+  'Chimpanzee Trekking',
+  'Walking Safaris',
+  'Cultural Journeys',
+  'Reef & Coast',
+  'ITINERARIES',
+  'TRAVEL WITH PURPOSE',
+  'Save the Mountains',
+  'ABOUT US',
+  'Terra Tanganyika',
+  'FAQs',
+  'CONTACT',
 ];
 
 /**
@@ -270,7 +313,8 @@ const stringsOf = (section) => {
         for (const i of w.items ?? []) if (i.text) out.push(i.text);
         break;
       case 'nav-menu.default':
-        out.push(...NAV_LABELS);
+        /* Superseded — see `ARCHIVED_NAV_LABELS`. The approved menu is asserted
+           by its own check below instead. */
         break;
       default:
         break; // image, social-icons and divider carry no copy
@@ -283,18 +327,34 @@ const stringsOf = (section) => {
  * Internal destinations this build does not ship yet, pinned rather than
  * tolerated.
  *
- * Every one is a page from the live site's nav that Phase B has not built. They
- * are expected to 404 against `out/`, and listing them here is what makes check
- * 11 meaningful: a link to anything *not* on this list either resolves or fails
- * the gate, so the next page to land cannot quietly acquire a dead link.
+ * Every one is a page from the live site's nav that this build has not shipped.
+ * They are expected to 404 against `out/`, and listing them here is what makes
+ * check 11 meaningful: a link to anything *not* on this list either resolves or
+ * fails the gate, so the next page to land cannot quietly acquire a dead link.
+ *
+ * ⚠ **The list shrinks as pages land, and shrinking it must be deliberate.**
+ * `/faqs/` left in Phase 14 and `/cultural/` with it. The mechanism only works
+ * if a pinned destination that *starts* resolving fails the gate — see the
+ * tautology note at check 11, which is where this list stopped meaning anything
+ * for two phases.
  */
 const NOT_BUILT_YET = new Set([
-  '/faqs/',
-  '/wildlife/',
-  '/mt-trekking/',
-  '/zanzibar/',
-  '/cultural/',
-  '/articles/',
+  /* Declared by `site.ts` before their pages exist — decision C defers the two
+     trees, and Phase 5 builds Save the Mountains. Ten of the sixteen leaves.
+     `/cultural/` is deliberately absent: it shipped from another branch of work
+     and resolves, which is exactly the case the tautology note at check 11
+     describes. */
+  '/destinations/northern-tanzania/',
+  '/destinations/southern-tanzania/',
+  '/destinations/western-tanzania/',
+  '/destinations/coast-and-islands/',
+  '/experiences/great-migration/',
+  '/experiences/kilimanjaro/',
+  '/experiences/chimpanzee-trekking/',
+  '/experiences/walking-safaris/',
+  '/experiences/reef-and-coast/',
+  '/itineraries/',
+  '/travel-with-purpose/save-the-mountains/',
   '/gallery/',
   '/contacts/',
 ]);
@@ -356,9 +416,13 @@ const main = async () => {
     await page.keyboard.press('Escape');
     await page.waitForTimeout(300);
 
+    /* Phase 2 relabelled the header CTA `Enquire` → `PLAN MY JOURNEY`. A stale
+       needle here finds no button, leaves `modalText` empty, and fails the
+       popup-842 check with a message about missing copy rather than a missing
+       button — so it is worth being explicit about what this string is. */
     await page.evaluate(() => {
       const btn = [...document.querySelectorAll('a,button')].find(
-        (b) => b.textContent.trim() === 'Enquire',
+        (b) => b.textContent.trim() === 'PLAN MY JOURNEY',
       );
       btn?.click();
     });
@@ -450,6 +514,28 @@ const main = async () => {
       REVIVED.filter((s) => !allText.includes(s)).join(' | '),
     );
 
+    /* --------------------------- 2b. the approved navigation renders here too */
+    const navMissing = APPROVED_NAV.filter((label) => !allText.includes(norm(label)));
+    check(
+      `approved navigation — all ${APPROVED_NAV.length} labels render on the About page's shared header`,
+      navMissing.length === 0,
+      navMissing.join(' | '),
+    );
+    const RETIRED = ARCHIVED_NAV_LABELS.filter(
+      (label) => !['HOME', 'ABOUT US', 'Terra Tanganyika', 'GALLERY'].includes(label),
+    );
+    const resurrected = RETIRED.filter((label) => allText.includes(norm(label)));
+    check(
+      `approved navigation — none of the ${RETIRED.length} retired labels render`,
+      resurrected.length === 0,
+      resurrected.join(' | '),
+    );
+    check(
+      'approved navigation — GALLERY left the menu for the footer',
+      !allText.includes('GALLERY') && pageSource.includes('Gallery'),
+      allText.includes('GALLERY') ? 'still in the menu' : 'not in the footer',
+    );
+
     /* --------------------------------------------- 3. popup 842 */
     const popup = content.popups?.[0];
     const popupStrings = [
@@ -473,7 +559,6 @@ const main = async () => {
       ['plan CTA', 'Help me plan My next safari Adventure!'],
       ['counters', 'Years of Experience'],
       ['team', 'Meet Our Team'],
-      ['newsletter', 'Subscribe to Our Newsletter'],
       ['footer', 'Get In Touch'],
     ];
     /**
@@ -501,6 +586,17 @@ const main = async () => {
       `section order — ${ORDER.length} sections in live-site order`,
       absent.length === 0 && ascending,
       absent.length ? `absent: ${absent.join(', ')}` : ascending ? '' : 'out of order',
+    );
+
+    const liveNewsletterStrings = stringsOf(byEid['7df635']).map(norm).filter(Boolean);
+    const mainText = norm(
+      await page.evaluate(() => document.querySelector('main')?.innerText ?? ''),
+    );
+    check(
+      'Phase 8 — the extracted newsletter remains accounted for but none of its copy renders',
+      liveNewsletterStrings.length > 0 &&
+        liveNewsletterStrings.every((text) => !mainText.includes(text)),
+      liveNewsletterStrings.filter((text) => mainText.includes(text)).join(' | '),
     );
 
     /* --------------------------------------------- 5. Vision before Mission */
@@ -763,11 +859,31 @@ const main = async () => {
         (await fetch(`${BASE}/`)).status === 200,
     );
 
+    /**
+     * ⚠ **This check used to be a tautology, and it was the load-bearing one.**
+     *
+     * It filtered the page's hrefs down to those *in* `NOT_BUILT_YET` and then
+     * asserted every member of that filtered list was in `NOT_BUILT_YET`, which
+     * is true by construction. Nothing was fetched. So the pin never verified
+     * that a pinned destination actually 404s — which is the entire mechanism
+     * the list exists for: "a destination that starts resolving has to be a
+     * deliberate edit". `/cultural/` landed from another branch of work and this
+     * gate stayed green with a stale pin.
+     *
+     * Now each pinned destination is **requested**. If one resolves, the pin is
+     * out of date and the gate says so by name.
+     */
     const dead = hrefs.filter((h) => NOT_BUILT_YET.has(h));
+    const stalePins = [];
+    for (const href of NOT_BUILT_YET) {
+      if ((await fetch(`${BASE}${href}`)).status === 200) stalePins.push(href);
+    }
     check(
-      `links — the ${dead.length} destinations that 404 are exactly the known not-yet-built set`,
-      dead.every((h) => NOT_BUILT_YET.has(h)),
-      dead.join(', '),
+      `links — all ${NOT_BUILT_YET.size} pinned destinations really do 404`,
+      stalePins.length === 0,
+      stalePins.length
+        ? `NOW RESOLVING, un-pin them: ${stalePins.join(', ')}`
+        : `${dead.length} of them are linked from this page`,
     );
 
     /* --------------------------------------------- 12. third party */

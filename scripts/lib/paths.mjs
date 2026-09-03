@@ -23,6 +23,9 @@ export const PAGES = {
   // "About Us" is a nav dropdown *parent*; the page itself is this slug.
   // `/about-us/` is a 404.
   about: 'https://terratanganyikasafaris.com/terra-tanganyika/',
+  // `/faq/` and `/faqs` both 301 here, so the trailing slash is canonical —
+  // which is the form `trailingSlash: true` already emits.
+  faqs: 'https://terratanganyikasafaris.com/faqs/',
 };
 
 /**

@@ -25,12 +25,23 @@ const MANIFEST_PATH =
 
 const EXPECTED_COPY = [
   'Cultural Experiences',
+  'Time with Maasai and Hadzabe hosts, woven into a tailor-made safari.',
   'Every landscape carries a living story',
-  'See the highlands through local knowledge',
+  'See the highlands through local eyes',
   'Make time to listen and learn',
   'Travel with curiosity and respect',
+  'Local Expertise',
+  'Tailored Experiences',
+  'Responsible Tourism',
+  'PLAN WITH US',
   'Add culture to your safari',
   'Start planning',
+];
+
+const EXPECTED_PRINCIPLES = [
+  'Local Expertise',
+  'Tailored Experiences',
+  'Responsible Tourism',
 ];
 
 const EXPECTED_SECTIONS = [
@@ -39,6 +50,43 @@ const EXPECTED_SECTIONS = [
   'lake-eyasi',
   'travel-principles',
 ];
+
+/**
+ * The grounds, in order. Both shared section components hard-coded `bg-paper`,
+ * which put four consecutive sections — 59% of the page — on one unbroken
+ * 2,907px field of `#F1F1F1` — now `#FCF6EC`, the warm off-white the homepage
+ * refinement moved `--color-paper` to. No other page runs more than two.
+ * Pinned as a sequence rather than per section: the property that matters is
+ * that no two adjacent editorial sections share a ground, and asserting the
+ * literal colours alone would pass a page that had them all white.
+ */
+const EXPECTED_GROUNDS = {
+  'cultural-introduction': 'rgb(252, 246, 236)',
+  ngorongoro: 'rgb(255, 255, 255)',
+  'lake-eyasi': 'rgb(252, 246, 236)',
+  'travel-principles': 'rgb(255, 255, 255)',
+};
+
+/**
+ * Desktop section padding, in px. 72, down from the 96 that shipped — a 25% cut
+ * the user asked for after measuring 212/231/239px gaps between the editorial
+ * sections on the assembled page. Pinned here because `py-16 tablet:py-24` was
+ * an idiom repeated in nine places across nine components rather than a value
+ * with a home, and the next such request should not have to find all nine.
+ */
+const SECTION_PADDING_DESKTOP = 72;
+
+/** The banner's subtitle, which the page shipped without. */
+const EXPECTED_SUBTITLE =
+  'Time with Maasai and Hadzabe hosts, woven into a tailor-made safari.';
+
+/**
+ * `object-position` on the CTA band's photograph. The shipped centre crop cut
+ * the adumu dancers off at the neck; 15% keeps every head in frame down to a
+ * 2560px viewport. `derive-scrim.mjs` measures the cost: the reframed window
+ * needs alpha 0.40 against the centre crop's 0.37, and the band ships 0.72.
+ */
+const EXPECTED_CTA_FOCAL = '50% 15%';
 
 const results = [];
 const check = (name, pass, detail = '') => {
@@ -164,6 +212,13 @@ async function main() {
       sectionIds.join(' → '),
     );
 
+    const principleHeadings = await page.locator('#travel-principles h3').allTextContents();
+    check(
+      'structure — all three cultural principles render as feature headings',
+      JSON.stringify(principleHeadings.map(norm)) === JSON.stringify(EXPECTED_PRINCIPLES),
+      principleHeadings.map(norm).join(' | '),
+    );
+
     const headings = await page.locator('main h1, main h2, main h3, main h4, main h5, main h6')
       .evaluateAll((elements) =>
         elements
@@ -196,14 +251,28 @@ async function main() {
         const rendered = await page.locator(`img[src$="${asset.src}"]`).evaluateAll((images) =>
           images.map((image) => ({
             alt: image.getAttribute('alt'),
-            width: image.naturalWidth,
-            height: image.naturalHeight,
+            naturalWidth: image.naturalWidth,
+            naturalHeight: image.naturalHeight,
+            declaredWidth: Number(image.getAttribute('width')),
+            declaredHeight: Number(image.getAttribute('height')),
           })),
         );
         check(
           `images — ${name} renders and decodes`,
-          rendered.length > 0 && rendered.every((image) => image.width > 0 && image.height > 0),
+          rendered.length > 0 &&
+            rendered.every((image) => image.naturalWidth > 0 && image.naturalHeight > 0),
           JSON.stringify(rendered),
+        );
+        check(
+          `images — ${name} declares its manifest dimensions`,
+          rendered.length > 0 &&
+            rendered.every(
+              (image) =>
+                image.declaredWidth === asset.width && image.declaredHeight === asset.height,
+            ),
+          rendered
+            .map((image) => `${image.declaredWidth}x${image.declaredHeight}`)
+            .join(', '),
         );
         check(
           `images — ${name} uses its declared accessibility role`,
@@ -281,8 +350,10 @@ async function main() {
       const correct = measurement.sections.every(({ figure, copy }) => {
         if (!figure || !copy) return false;
         if (width < 769) return figure.bottom <= copy.top + 1;
+        const figureCenter = (figure.top + figure.bottom) / 2;
+        const copyCenter = (copy.top + copy.bottom) / 2;
         return (
-          Math.abs(figure.top - copy.top) <= 2 &&
+          Math.abs(figureCenter - copyCenter) <= 2 &&
           (figure.right <= copy.left + 1 || copy.right <= figure.left + 1)
         );
       });
@@ -295,6 +366,185 @@ async function main() {
 
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+    await page.waitForTimeout(250);
+
+    /* ---------------------------------------------------------------------- */
+    /* Arrangement — the review of the assembled page                          */
+    /* ---------------------------------------------------------------------- */
+
+    const arrangement = await page.evaluate((ids) => {
+      /**
+       * How many **visual lines** a run of text sets in.
+       *
+       * Not `new Set(rects.map(r => r.top)).size`, which is what this counted
+       * first and which is wrong on exactly the headings it exists to measure.
+       * A `SplitHeading` puts a serif run and a script `<em>` on one line; the
+       * two faces have different metrics, so their rects start 5px apart while
+       * sitting on the same line box. That reported a two-line heading as three.
+       *
+       * Rects are clustered by centre instead, with the computed `line-height`
+       * as the tolerance: anything within half a line of an existing cluster is
+       * on that line.
+       */
+      const rowsOf = (element) => {
+        if (!element) return null;
+        const lineHeight = parseFloat(getComputedStyle(element).lineHeight) || 0;
+        if (!lineHeight) return null;
+        const range = document.createRange();
+        range.selectNodeContents(element);
+        const centres = [...range.getClientRects()]
+          .filter((rect) => rect.width > 0 && rect.height > 0)
+          .map((rect) => rect.top + rect.height / 2)
+          .sort((a, b) => a - b);
+        const lines = [];
+        for (const centre of centres) {
+          if (!lines.length || centre - lines[lines.length - 1] > lineHeight * 0.5) {
+            lines.push(centre);
+          }
+        }
+        return lines.length;
+      };
+
+      const sections = ids.map((id) => {
+        const section = document.getElementById(id);
+        const inner = section?.firstElementChild;
+        const style = section ? getComputedStyle(section) : null;
+        const innerStyle = inner ? getComputedStyle(inner) : null;
+        return {
+          id,
+          ground: style?.backgroundColor ?? null,
+          padTop: innerStyle ? Math.round(parseFloat(innerStyle.paddingTop)) : null,
+          padBottom: innerStyle ? Math.round(parseFloat(innerStyle.paddingBottom)) : null,
+        };
+      });
+
+      const principles = document.getElementById('travel-principles');
+      const items = [...(principles?.querySelectorAll('ul > li') ?? [])];
+      const cardRows = new Set(items.map((li) => Math.round(li.getBoundingClientRect().top)));
+
+      const banner = document.querySelector('main > section:first-child');
+      const subtitle = banner?.querySelector('[data-over-media] p');
+
+      /* The CTA band carries no id — it is the only `main > section` whose copy
+         is the CTA heading. Matching on the heading rather than on position
+         keeps this assertion honest if the order ever changes. */
+      const ctaBand = [...document.querySelectorAll('main > section')].find((section) =>
+        section.querySelector('h2')?.textContent?.includes('Add culture to'),
+      );
+      const ctaImage = ctaBand?.querySelector('img') ?? null;
+
+      return {
+        sections,
+        cardCount: items.length,
+        cardRows: cardRows.size,
+        subtitle: subtitle?.textContent?.trim() ?? null,
+        ctaFocal: ctaImage ? getComputedStyle(ctaImage).objectPosition : null,
+        ngorongoroHeadingRows: rowsOf(document.querySelector('#ngorongoro h2')),
+      };
+    }, EXPECTED_SECTIONS);
+
+    for (const section of arrangement.sections) {
+      check(
+        `arrangement — ${section.id} sits on its approved ground`,
+        section.ground === EXPECTED_GROUNDS[section.id],
+        `${section.ground} (want ${EXPECTED_GROUNDS[section.id]})`,
+      );
+    }
+
+    const adjacentSameGround = arrangement.sections
+      .slice(1)
+      .map((section, i) => [arrangement.sections[i].id, section.id, section.ground])
+      .filter(([, , ground], i) => arrangement.sections[i].ground === ground);
+    check(
+      'arrangement — no two adjacent editorial sections share a ground',
+      adjacentSameGround.length === 0,
+      adjacentSameGround.map(([a, b]) => `${a}/${b}`).join(' | '),
+    );
+
+    const badPadding = arrangement.sections.filter(
+      (section) =>
+        section.padTop !== SECTION_PADDING_DESKTOP ||
+        section.padBottom !== SECTION_PADDING_DESKTOP,
+    );
+    check(
+      `arrangement — editorial sections pad ${SECTION_PADDING_DESKTOP}px at 1440`,
+      badPadding.length === 0,
+      badPadding.map((s) => `${s.id} ${s.padTop}/${s.padBottom}`).join(' | '),
+    );
+
+    check(
+      'arrangement — the three principles cards read as one row of three',
+      arrangement.cardCount === 3 && arrangement.cardRows === 1,
+      `${arrangement.cardCount} cards over ${arrangement.cardRows} row(s)`,
+    );
+
+    check(
+      'arrangement — the banner carries its subtitle',
+      arrangement.subtitle === EXPECTED_SUBTITLE,
+      String(arrangement.subtitle),
+    );
+
+    check(
+      'arrangement — the CTA photograph is reframed off centre',
+      arrangement.ctaFocal === EXPECTED_CTA_FOCAL,
+      `${arrangement.ctaFocal} (want ${EXPECTED_CTA_FOCAL})`,
+    );
+
+    check(
+      'arrangement — the Ngorongoro heading sets in at most two lines at 1440',
+      arrangement.ngorongoroHeadingRows !== null && arrangement.ngorongoroHeadingRows <= 2,
+      `${arrangement.ngorongoroHeadingRows} lines`,
+    );
+
+    /* The same heading again above the 1800px type step, and this is the
+       measurement that matters. `globals.css` scales the root x1.2 at >=1800px,
+       so `text-h2` grows from 48px to 57.6px while its column keeps the same
+       pixel width — fewer characters per line on a wider screen. The heading
+       this gate was written for set in two lines at 1440 and three at 1912, so
+       measuring only at 1440 would have passed the defect that prompted it.
+       Nothing else in this gate looked above 1440 either. */
+    await page.setViewportSize({ width: 1920, height: 1000 });
+    await page.waitForTimeout(250);
+
+    const wide = await page.evaluate(() => {
+      const h2 = document.querySelector('#ngorongoro h2');
+      const lineHeight = parseFloat(getComputedStyle(h2).lineHeight) || 0;
+      const range = document.createRange();
+      range.selectNodeContents(h2);
+      const centres = [...range.getClientRects()]
+        .filter((rect) => rect.width > 0 && rect.height > 0)
+        .map((rect) => rect.top + rect.height / 2)
+        .sort((a, b) => a - b);
+      const lines = [];
+      for (const centre of centres) {
+        if (!lines.length || centre - lines[lines.length - 1] > lineHeight * 0.5) {
+          lines.push(centre);
+        }
+      }
+      return {
+        rows: lines.length,
+        fontSize: getComputedStyle(h2).fontSize,
+        overflow: document.documentElement.scrollWidth - window.innerWidth,
+      };
+    });
+
+    check(
+      'arrangement — the wide type step is actually in force at 1920',
+      parseFloat(wide.fontSize) > 48,
+      `h2 ${wide.fontSize} (48px below the step)`,
+    );
+    check(
+      'arrangement — the Ngorongoro heading still sets in at most two lines at 1920',
+      wide.rows <= 2,
+      `${wide.rows} lines at ${wide.fontSize}`,
+    );
+    check(
+      'responsive — no horizontal overflow at 1920px',
+      wide.overflow <= 1,
+      `${wide.overflow}px`,
+    );
+
+    await page.setViewportSize({ width: 1440, height: 900 });
     await page.waitForTimeout(250);
 
     const flatContrast = await page.evaluate(CONTRAST_PROBE);

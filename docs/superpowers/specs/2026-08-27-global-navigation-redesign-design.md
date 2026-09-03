@@ -1,5 +1,14 @@
 # Terra Tanganyika Global Navigation Redesign
 
+> ## ⛔ SUPERSEDED — 2026-08-28
+>
+> The menu this document specifies was replaced before it was verified. See
+> `.planning/2026-08-27-global-navigation-redesign/task_plan.md` for the full
+> reason, and `.planning/2026-08-27-homepage-nav-redesign/` Phase 2 for the
+> taxonomy that shipped instead. The behavioural design here — the state-driven
+> disclosure, ARIA, focus handling and the drawer's second level — was kept
+> verbatim; only labels, children and routes changed.
+
 **Date:** 2026-08-27
 
 **Status:** Interaction and content design approved; written-spec review pending

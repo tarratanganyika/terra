@@ -1,12 +1,13 @@
 {
-  "generatedAt": "2026-08-01T09:52:44.408Z",
-  "generatedBy": "scripts/copy-assets.mjs",
+  "generatedAt": "2026-08-28T13:28:19.816Z",
+  "generatedBy": "scripts/copy-assets.mjs + scripts/intake-supplied.mjs",
   "outDir": "public/assets",
   "totals": {
     "manifestReferences": 23,
-    "extraAdditions": 1,
-    "filesWritten": 24,
-    "bytes": 5569770
+    "extraAdditions": 5,
+    "filesWritten": 33,
+    "bytes": 8786702,
+    "suppliedAdditions": 5
   },
   "assets": {
     "6.jpg": {
@@ -37,6 +38,21 @@
         "dom-img"
       ]
     },
+    "chimpanzee-at-mahale.jpg": {
+      "src": "/assets/chimpanzee-at-mahale.jpg",
+      "alt": "Two chimpanzees sitting together in green undergrowth in the forest at Mahale Mountains National Park",
+      "decorative": false,
+      "width": 1552,
+      "height": 873,
+      "bytes": 203495,
+      "source": ".planning/2026-08-27-homepage-nav-redesign/assets/mahale chimpanzee.png",
+      "resolvedVia": "supplied",
+      "intake": "supplied",
+      "referencedBy": [
+        "phase-4 editorial redesign"
+      ],
+      "note": "Supplied by the user. Decision K cleared — source and licence confirmed. Cropped from (48,27) of the 1600×900 original to remove a burned-in © glyph measured at x 13–23, y 12–22; the crop lands on exactly 16:9. Smallest of the supplied set and the only one without retina headroom — keep it out of a full-bleed band. Replaces hipo-at-mahale.jpg in every chimpanzee context; that file stays correct where it is genuinely a hippo."
+    },
     "elephants-at-tarangire.jpg": {
       "src": "/assets/elephants-at-tarangire.jpg",
       "alt": "A family of elephants crossing the shallows in Tarangire National Park",
@@ -50,6 +66,21 @@
         "section-5(8ffb412) · image-box",
         "dom-img"
       ]
+    },
+    "flamingos-at-lake-natron.jpg": {
+      "src": "/assets/flamingos-at-lake-natron.jpg",
+      "alt": "A dense flock of flamingos on the shallows of Lake Natron, grey juveniles among the adults and one bird in flight",
+      "decorative": false,
+      "width": 2048,
+      "height": 1366,
+      "bytes": 278989,
+      "source": ".planning/2026-08-27-homepage-nav-redesign/assets/lake natron.png",
+      "resolvedVia": "supplied",
+      "intake": "supplied",
+      "referencedBy": [
+        "phase-4 editorial redesign"
+      ],
+      "note": "Supplied by the user, re-supplied 2026-08-28 at 2048px. Decision K cleared — source and licence confirmed."
     },
     "from-serengeti.jpg": {
       "src": "/assets/from-serengeti.jpg",
@@ -121,6 +152,49 @@
         "dom-img"
       ]
     },
+    "katavi.jpg": {
+      "src": "/assets/katavi.jpg",
+      "alt": "Two giraffes standing tail to tail in long grass at Katavi, doum palms and green woodland behind them",
+      "decorative": false,
+      "width": 1920,
+      "height": 1080,
+      "bytes": 312581,
+      "source": ".planning/2026-08-27-homepage-nav-redesign/assets/katavi.png",
+      "resolvedVia": "supplied",
+      "intake": "supplied",
+      "referencedBy": [
+        "phase-4 editorial redesign"
+      ],
+      "note": "Supplied by the user. Decision K cleared. Arrives at exact 16:9 and needs no crop. Not placed in any homepage section yet — available, not orphaned."
+    },
+    "kilimanjaro-ascent.jpg": {
+      "src": "/assets/kilimanjaro-ascent.jpg",
+      "alt": "Porters and trekkers strung out along a path across the high moorland of Kilimanjaro, the Kibo cone ahead under cloud",
+      "decorative": false,
+      "width": 1920,
+      "height": 1280,
+      "bytes": 340353,
+      "source": "2024/09/rongai-new-1.jpg",
+      "resolvedVia": "explicit",
+      "referencedBy": [
+        "phase-2 addition"
+      ],
+      "note": "Phase 4 editorial redesign — archive route, existing Terra provenance."
+    },
+    "kilimanjaro-forest.jpg": {
+      "src": "/assets/kilimanjaro-forest.jpg",
+      "alt": "The montane rainforest belt on the lower slopes of Kilimanjaro",
+      "decorative": false,
+      "width": 1600,
+      "height": 900,
+      "bytes": 311136,
+      "source": "2024/09/machame-1.jpg",
+      "resolvedVia": "explicit",
+      "referencedBy": [
+        "phase-2 addition"
+      ],
+      "note": "Phase 4 editorial redesign — archive route, existing Terra provenance."
+    },
     "kilimanjaro.jpg": {
       "src": "/assets/kilimanjaro.jpg",
       "alt": "The snow-capped peak of Kilimanjaro rising above forested slopes",
@@ -134,6 +208,35 @@
         "section-1(4b6e8d06) · hero-slideshow",
         "dom-css-bg"
       ]
+    },
+    "lake-tanganyika.jpg": {
+      "src": "/assets/lake-tanganyika.jpg",
+      "alt": "Forested escarpment falling to a sand shoreline on Lake Tanganyika, deep blue water and cloud over the ridge",
+      "decorative": false,
+      "width": 2048,
+      "height": 1502,
+      "bytes": 283660,
+      "source": ".planning/2026-08-27-homepage-nav-redesign/assets/lake tanganyika.png",
+      "resolvedVia": "supplied",
+      "intake": "supplied",
+      "referencedBy": [
+        "phase-4 editorial redesign"
+      ],
+      "note": "Supplied by the user, re-supplied 2026-08-28 at 2048px — replaces an earlier satellite composite. Decision K cleared. Squarest of the set at 1.364: wants a tall band, not a thin cinematic strip."
+    },
+    "lion-at-ruaha.jpg": {
+      "src": "/assets/lion-at-ruaha.jpg",
+      "alt": "A lioness crouched at the edge of a waterhole in Ruaha, wet grass and open water behind her",
+      "decorative": false,
+      "width": 1524,
+      "height": 933,
+      "bytes": 353488,
+      "source": "2024/09/lion-at-ruaha.jpg",
+      "resolvedVia": "explicit",
+      "referencedBy": [
+        "phase-2 addition"
+      ],
+      "note": "Phase 4 editorial redesign — archive route, existing Terra provenance."
     },
     "logo-tanapa.png": {
       "src": "/assets/logo-tanapa.png",
@@ -204,6 +307,20 @@
         "section-5(8ffb412) · image-box",
         "dom-img"
       ]
+    },
+    "mafia-8.jpg": {
+      "src": "/assets/mafia-8.jpg",
+      "alt": "A canopied daybed and chairs on a Mafia beach at dusk, hurricane lanterns lit, the Indian Ocean pale blue beyond",
+      "decorative": false,
+      "width": 2133,
+      "height": 1423,
+      "bytes": 575343,
+      "source": "2024/09/mafia-8.jpg",
+      "resolvedVia": "explicit",
+      "referencedBy": [
+        "phase-2 addition"
+      ],
+      "note": "Phase 4 editorial redesign — archive route, existing Terra provenance."
     },
     "magazine.jpg": {
       "src": "/assets/magazine.jpg",
@@ -290,6 +407,21 @@
         "phase-2 addition"
       ],
       "note": "master artwork, 4961x1572. Replaces the 629x170 copy the live site serves. Wordmark is white — see open decision D."
+    },
+    "udzungwa.jpg": {
+      "src": "/assets/udzungwa.jpg",
+      "alt": "The forested escarpment of the Udzungwa Mountains falling away into cloud, a waterfall breaking through the canopy",
+      "decorative": false,
+      "width": 2333,
+      "height": 1360,
+      "bytes": 557887,
+      "source": ".planning/2026-08-27-homepage-nav-redesign/assets/udzungwa.png",
+      "resolvedVia": "supplied",
+      "intake": "supplied",
+      "referencedBy": [
+        "phase-4 editorial redesign"
+      ],
+      "note": "Supplied by the user. Decision K cleared — source and licence confirmed. Largest photograph in the project and the only true full-bleed statement."
     },
     "umbwe-1.jpg": {
       "src": "/assets/umbwe-1.jpg",

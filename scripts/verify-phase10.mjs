@@ -14,7 +14,7 @@
  * are structurally new, and two of them are the same *component* on a different
  * *ground* — which is the shape of half the findings in this build:
  *
- *   - **The nav's nine 12px labels sit on `image-30.jpg`.** The header is
+ *   - **The nav's seven 12px labels sit on `image-30.jpg`.** The header is
  *     transparent at rest and marked `data-over-media`; Phase 5 measured those
  *     labels against the hero's four slides. `PageBanner`'s own docblock claims
  *     its scrim floor is set by this text rather than by its `h1`, and that
@@ -55,6 +55,7 @@
 import { readFileSync } from 'node:fs';
 import { chromium } from 'playwright';
 import { CONTRAST_PROBE, measureOverMedia } from './lib/contrast-probe.mjs';
+import { loadContentModule } from './lib/load-content.mjs';
 import { rawDir } from './lib/paths.mjs';
 import { startStaticServer } from './lib/server.mjs';
 
@@ -65,6 +66,10 @@ const PATH = '/terra-tanganyika/';
 
 const RESEARCH = rawDir('about');
 const ORIGIN = 'https://terratanganyikasafaris.com';
+const { header: sharedHeader } = await loadContentModule('site');
+const aboutNav = sharedHeader.nav.find((item) => item.label === 'ABOUT US');
+const ABOUT_CHILDREN = (aboutNav?.children ?? []).map((item) => item.label);
+const TOP_LEVEL_NAV_LABELS = new Set(sharedHeader.nav.map((item) => item.label));
 
 const results = [];
 const check = (name, pass, detail = '') => {
@@ -83,13 +88,17 @@ const check = (name, pass, detail = '') => {
  */
 const WIDTHS = [390, 540, 541, 768, 769, 1024, 1240, 1241, 1440, 1799, 1800];
 
-/** `html { font-size: 120% }` at and above 1800px carries the whole rem scale. */
+/** `html { font-size: 120% }` at and above 1800px carries the rem display scale.
+    Body, small and label are pinned in px above 1800 and do not ride it. */
 const scale = (w) => (w >= 1800 ? 1.2 : 1);
 
 const expected = (w) => ({
-  /* h1: 36 (<=540) -> 40 (541-768) -> 56 (>=769). h2: 32 (<=768) -> 48 (>=769). */
-  h1: (w <= 540 ? 36 : w <= 768 ? 40 : 56) * scale(w),
-  h2: (w <= 768 ? 32 : 48) * scale(w),
+  /* The editorial scale (homepage refinement Phase 2), not the original's.
+     h1: 52 (<=540) -> 60 (541-768) -> 72 (>=769). h2: 40 (<=768) -> 52 (>=769).
+     The small steps sit below the brief's bands on purpose: 64px h1 clips real
+     words in the 351px container a 390px viewport gives. See globals.css. */
+  h1: (w <= 540 ? 52 : w <= 768 ? 60 : 72) * scale(w),
+  h2: (w <= 768 ? 40 : 52) * scale(w),
   /* `h-[60px] nav:h-[77px]` — arbitrary px, so the 1800px root scale does not
      reach it. */
   header: w >= 1241 ? 77 : 60,
@@ -133,25 +142,6 @@ function currentPageHrefs() {
     const href = tag[0].match(/href="([^"]+)"/)?.[1];
     if (href?.startsWith(ORIGIN)) out.add(href.slice(ORIGIN.length));
   }
-  return out;
-}
-
-/**
- * The labels under ABOUT US, from the extraction rather than from this file.
- *
- * The live menu is flat with a `depth` on each entry, and it appears **twice**
- * in the markup — once for the bar and once for the mobile dropdown, the second
- * copy in sentence case. Taking "every `depth: 1` entry" would therefore return
- * four labels for a menu that has two. The children are the run of depth-1
- * entries immediately after the first href-less parent, which is what the
- * nesting actually means.
- */
-function navChildLabels() {
-  const json = JSON.parse(readFileSync(`${RESEARCH}/content.json`, 'utf8'));
-  const items = json.header.widgets.find((w) => w.type?.startsWith('nav-menu'))?.items ?? [];
-  const parent = items.findIndex((item) => item.depth === 0 && !item.href);
-  const out = [];
-  for (let i = parent + 1; i < items.length && items[i].depth === 1; i += 1) out.push(items[i].text);
   return out;
 }
 
@@ -615,10 +605,15 @@ const main = async () => {
      * over a panel the reader had just dismissed. A check of "Escape closes it"
      * alone passes on that, because for one frame it does.
      */
-    const HEADER_TOGGLE = 'header nav button[aria-expanded]';
+    const HEADER_LABEL = 'ABOUT US';
+    const headerToggle = page
+      .getByRole('navigation', { name: 'Primary' })
+      .getByRole('button', { name: HEADER_LABEL, exact: true });
     const headerDisclosure = async () =>
-      page.evaluate((selector) => {
-        const button = document.querySelector(selector);
+      page.evaluate((label) => {
+        const button = [...document.querySelectorAll('header nav button[aria-expanded]')].find(
+          (candidate) => candidate.textContent.replace(/\s+/g, ' ').trim() === label,
+        );
         if (!button) return { present: false };
         const id = button.getAttribute('aria-controls');
         const panel = id ? document.getElementById(id) : null;
@@ -631,23 +626,24 @@ const main = async () => {
           focusOnToggle: document.activeElement === button,
           focusText: document.activeElement?.textContent?.trim().slice(0, 20) ?? '',
         };
-      }, HEADER_TOGGLE);
+      }, HEADER_LABEL);
 
     const atRest = await headerDisclosure();
-    /* The children are the extraction's, not this gate's: `expectedChildren`
-       comes from the nav recorded on the live page. */
-    const expectedChildren = navChildLabels();
+    /* The children come from the shared navigation model, so this gate follows
+       the intentional FAQ's → FAQs label correction instead of the live menu's
+       stale spelling. */
+    const expectedChildren = ABOUT_CHILDREN;
     check(
       'the header disclosure resolves its aria-controls and starts closed',
       atRest.present && atRest.expanded === 'false' && atRest.resolves && !atRest.visible,
       `expanded=${atRest.expanded} resolves=${atRest.resolves} visible=${atRest.visible}`,
     );
 
-    await page.hover(HEADER_TOGGLE);
+    await headerToggle.hover();
     await page.waitForTimeout(400);
     const hovered = await headerDisclosure();
     check(
-      `hovering the header disclosure opens it with ${expectedChildren.length} children from the extraction`,
+      `hovering the About Us disclosure opens it with ${expectedChildren.length} shared children`,
       hovered.expanded === 'true' &&
         hovered.visible &&
         expectedChildren.length > 0 &&
@@ -661,7 +657,7 @@ const main = async () => {
     await page.mouse.move(10, 700);
     await page.waitForTimeout(400);
     const unhovered = await headerDisclosure();
-    await page.focus(HEADER_TOGGLE);
+    await headerToggle.focus();
     const focused = await headerDisclosure();
     await page.keyboard.press('Enter');
     await page.waitForTimeout(300);
@@ -755,40 +751,51 @@ const main = async () => {
       escaped.slice(0, 3).join(' | '),
     );
 
-    /* Scoped to the drawer. Phase 10 gave the **header** a disclosure too, and
-       at 390px it is `display: none` — which `querySelector` does not care
-       about, so an unscoped `button[aria-expanded]` silently retargets these
-       checks at a control that is not on screen. Third time in this build that a
-       loose selector found a hidden element; the first two cost Phase 5 a 30s
-       timeout and a false finding. */
-    const submenu = await page.evaluate((selector) => {
-      const button = document.querySelector(selector)?.querySelector('button[aria-expanded]');
-      if (!button) return { present: false };
-      const controls = button.getAttribute('aria-controls');
-      return {
-        present: true,
-        expanded: button.getAttribute('aria-expanded'),
-        controls,
-        resolves: controls ? Boolean(document.getElementById(controls)) : false,
-      };
+    /* Scoped to the drawer and checked as a set. Safaris and About Us share the
+       same disclosure mechanism, so a first-match selector no longer identifies
+       the About Us panel this page exercises below. */
+    const submenus = await page.evaluate((selector) => {
+      const root = document.querySelector(selector);
+      return [...(root?.querySelectorAll('button[aria-expanded]') ?? [])].map((button) => {
+        const controls = button.getAttribute('aria-controls');
+        return {
+          label: button.textContent.replace(/\s+/g, ' ').trim(),
+          expanded: button.getAttribute('aria-expanded'),
+          controls,
+          resolves: controls ? Boolean(document.getElementById(controls)) : false,
+        };
+      });
     }, DRAWER);
     check(
-      'the submenu toggle carries aria-expanded and a resolving aria-controls',
-      submenu.present && submenu.expanded === 'false' && submenu.resolves,
-      `expanded=${submenu.expanded} controls=${submenu.controls ?? '(absent)'} resolves=${submenu.resolves}`,
+      /* Two parents became four in Phase 2 — Destinations, Experiences, Travel
+         With Purpose and About Us. Asserted as an ordered set rather than a
+         count, so a parent that loses its children (and silently becomes a leaf)
+         fails here instead of passing a `length >= 2`. */
+      'all four drawer submenu toggles start closed with resolving aria-controls',
+      submenus.map((submenu) => submenu.label).join('|') === 'DESTINATIONS|EXPERIENCES|TRAVEL WITH PURPOSE|ABOUT US' &&
+        submenus.every((submenu) => submenu.expanded === 'false' && submenu.resolves),
+      submenus
+        .map(
+          (submenu) =>
+            `${submenu.label}: expanded=${submenu.expanded} controls=${submenu.controls ?? '(absent)'} resolves=${submenu.resolves}`,
+        )
+        .join(' | '),
     );
 
-    await page.getByRole('button', { name: 'ABOUT US' }).click();
+    await page.getByRole('button', { name: 'ABOUT US', exact: true }).click();
     await page.waitForTimeout(450);
-    const expandedPanel = await page.evaluate((selector) => {
-      const button = document.querySelector(selector)?.querySelector('button[aria-expanded]');
+    const expandedPanel = await page.evaluate(({ selector, label }) => {
+      const root = document.querySelector(selector);
+      const button = [...(root?.querySelectorAll('button[aria-expanded]') ?? [])].find(
+        (candidate) => candidate.textContent.replace(/\s+/g, ' ').trim() === label,
+      );
       const id = button?.getAttribute('aria-controls');
       const panel = id ? document.getElementById(id) : null;
       return {
         expanded: button?.getAttribute('aria-expanded'),
         panelOnScreen: panel ? panel.getBoundingClientRect().left >= 0 : false,
       };
-    }, DRAWER);
+    }, { selector: DRAWER, label: 'ABOUT US' });
     check(
       'opening the submenu flips aria-expanded and slides its panel out',
       expandedPanel.expanded === 'true' && expandedPanel.panelOnScreen,
@@ -947,7 +954,7 @@ const main = async () => {
 
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.waitForTimeout(300);
-    const enquire = page.locator('header').getByRole('button', { name: 'Enquire' });
+    const enquire = page.locator('header').getByRole('button', { name: 'PLAN MY JOURNEY' });
     await enquire.focus();
     await page.keyboard.press('Enter');
     await page.waitForTimeout(400);
@@ -984,7 +991,7 @@ const main = async () => {
     await page.waitForTimeout(400);
     const afterModal = await page.evaluate(() => ({
       closed: !document.querySelector('dialog')?.open,
-      focusOnTrigger: document.activeElement?.textContent?.trim() === 'Enquire',
+      focusOnTrigger: document.activeElement?.textContent?.trim() === 'PLAN MY JOURNEY',
       focused: document.activeElement?.textContent?.trim().slice(0, 24) ?? 'none',
     }));
     check('Escape closes the modal', afterModal.closed);
@@ -1077,7 +1084,7 @@ const main = async () => {
       /**
        * The nav labels, and only at the widths where they exist.
        *
-       * `PageBanner`'s docblock says its scrim floor (0.51) is set by these nine
+       * `PageBanner`'s docblock says its scrim floor (0.51) is set by these seven
        * 12px labels rather than by its own `h1` (0.32), because decision D
        * leaves the header transparent and this is the first section on the page.
        * That is a derivation. This is the measurement, on the assembled page,
@@ -1085,13 +1092,21 @@ const main = async () => {
        * Phase 5 measured the same labels against.
        */
       if (width >= 1241) {
-        const navRuns = overMedia.runs.filter((r) => /^(HOME|ABOUT US|WILDLIFE|ZANZIBAR|CULTURAL|ARTICLES|GALLERY|CONTACTS|MT-TREKKING)$/i.test(r.text));
+        const navRuns = overMedia.runs.filter(
+          (run) => run.inHeader && TOP_LEVEL_NAV_LABELS.has(run.text.toUpperCase()),
+        );
+        const measuredNavLabels = new Set(navRuns.map((run) => run.text.toUpperCase()));
+        const missingNavLabels = [...TOP_LEVEL_NAV_LABELS].filter(
+          (label) => !measuredNavLabels.has(label),
+        );
         const navFailures = navRuns.filter((r) => r.ratio < r.min);
         check(
           `the header nav's 12px labels over the banner photograph — ${navRuns.length} sampled, worst p5 ${navRuns.length ? Math.min(...navRuns.map((r) => r.ratio)) : 'n/a'}:1`,
-          navRuns.length >= 8 && navFailures.length === 0,
+          navRuns.length === sharedHeader.nav.length && navFailures.length === 0,
           navFailures.map((r) => `"${r.text}" ${r.ratio}:1`).join(' | ') ||
-            (navRuns.length < 8 ? 'the nav was measured by neither probe' : ''),
+            (navRuns.length !== sharedHeader.nav.length
+              ? `${navRuns.length}/${sharedHeader.nav.length} shared labels were measured; missing ${missingNavLabels.join(', ') || '(none)'}; sampled ${navRuns.map((run) => run.text).join(', ')}`
+              : ''),
         );
         navFailures.forEach(report);
       }
@@ -1289,35 +1304,17 @@ const main = async () => {
       inert.join(' | '),
     );
 
-    /* The newsletter form has nowhere to post — no backend is in scope — so it
-       must not navigate, and must still run native validation. Scoped to `main`:
-       the other `input[type="email"]` on this page belongs to the closed enquiry
-       modal, and an unscoped `.first()` waits 30 seconds for a control inside
-       `dialog:not([open])` to become visible. */
-    const newsletter = page.locator('main form').filter({
-      has: page.locator('input[type="email"]'),
-    });
-    const emailField = newsletter.locator('input[type="email"]');
-    await emailField.scrollIntoViewIfNeeded().catch(() => {});
-    await emailField.fill('reader@example.com');
-    const urlBefore = page.url();
-    await newsletter.locator('button[type="submit"]').click();
-    await page.waitForTimeout(600);
+    const newsletterResidue = await page.evaluate(() => ({
+      sections: document.querySelectorAll('[data-home-section="newsletter"]').length,
+      forms: document.querySelectorAll('main form').length,
+      copy: /newsletter|subscribe/i.test(document.querySelector('main')?.innerText ?? ''),
+    }));
     check(
-      'the newsletter form does not navigate on submit',
-      page.url() === urlBefore,
-      `${urlBefore} -> ${page.url()}`,
-    );
-
-    const validation = await page.evaluate(() => {
-      const input = document.querySelector('main input[type="email"]');
-      input.value = 'not-an-address';
-      return { valid: input.checkValidity(), required: input.required };
-    });
-    check(
-      'the newsletter field validates as an email address',
-      validation.valid === false && validation.required === true,
-      `checkValidity=${validation.valid} required=${validation.required}`,
+      'the homepage renders no newsletter section, form, or copy',
+      newsletterResidue.sections === 0 &&
+        newsletterResidue.forms === 0 &&
+        newsletterResidue.copy === false,
+      JSON.stringify(newsletterResidue),
     );
 
     /* ================================================== 9b. reduced motion */

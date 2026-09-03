@@ -25,9 +25,9 @@ const PALETTE: { token: string; hex: string; note: string }[] = [
   { token: 'stone', hex: '#DEDEDE', note: 'secondary surface' },
   { token: 'stone-dark', hex: '#B1A7A6', note: 'borders, hairlines' },
   { token: 'gold', hex: '#C78C00', note: 'brand accent' },
-  { token: 'gold-hover', hex: '#D9A21A', note: 'hover; AA-safe gold on brown' },
+  { token: 'gold-hover', hex: '#D9A21A', note: 'the filled button; 7.61:1 on ink' },
   { token: 'ink', hex: '#161A1D', note: 'body text' },
-  { token: 'ink-muted', hex: '#7A7A7A', note: 'fails AA on paper — large text only' },
+  { token: 'ink-muted', hex: '#7A7A7A', note: 'retired: 3.80:1 on paper, no text uses it' },
   { token: 'slate', hex: '#242B30', note: 'headings, dark nav' },
   { token: 'brown', hex: '#523A14', note: 'deep panels' },
   { token: 'brown-deep', hex: '#2B1E0A', note: 'copyright bar (derived)' },
@@ -91,7 +91,7 @@ export default function FoundationCheck() {
               />
               <p className="text-small mt-2 font-semibold">--color-{c.token}</p>
               <p className="text-small font-mono">{c.hex}</p>
-              <p className="text-small text-ink/70">{c.note}</p>
+              <p className="text-small text-ink">{c.note}</p>
             </li>
           ))}
         </ul>
@@ -101,13 +101,13 @@ export default function FoundationCheck() {
       <Section title="Faces — a fallback is visible here, not silent">
         <div className="space-y-4">
           <p data-probe="face-serif" className="font-display text-[2rem]">
-            Bodoni Moda · display serif · Handgloves 0123
+            Petrona · display serif · Handgloves 0123
           </p>
           <p data-probe="face-script" className="font-script text-[2.5rem]">
             Sacramento · script accent · Handgloves
           </p>
           <p data-probe="face-sans" className="font-sans text-[1.5rem]">
-            Open Sans · body sans · Handgloves 0123
+            Montserrat · body sans · Handgloves 0123
           </p>
         </div>
       </Section>
@@ -139,7 +139,7 @@ export default function FoundationCheck() {
       <Section title="The pairings the audit certifies">
         <div className="grid gap-4 tablet:grid-cols-3">
           <div className="rounded-card bg-ink p-6">
-            <p className="text-gold text-lead">Gold on ink — 5.98:1</p>
+            <p className="text-gold text-lead">Gold on ink — 5.98:1 (under nomad&rsquo;s 6.89 accent floor)</p>
             <p className="text-white text-small mt-2">White on ink — 17.51:1</p>
           </div>
           <div className="rounded-card bg-brown p-6">
@@ -147,7 +147,7 @@ export default function FoundationCheck() {
             <p className="text-gold-hover text-small mt-2">Gold-hover on brown — 4.63:1</p>
           </div>
           <div className="rounded-card bg-brown-deep p-6">
-            <p className="text-gold text-lead">Gold on brown-deep — 5.55:1</p>
+            <p className="text-gold text-lead">Gold on brown-deep — 5.55:1; gold-hover is 7.06:1</p>
             <p className="text-white text-small mt-2">White on brown-deep — 16.24:1</p>
           </div>
         </div>

@@ -49,6 +49,30 @@ const EXTRA = [
     alt: 'Terra Tanganyika Safaris',
     note: 'master artwork, 4961x1572. Replaces the 629x170 copy the live site serves. Wordmark is white — see open decision D.',
   },
+  {
+    source: '2024/09/lion-at-ruaha.jpg',
+    name: 'lion-at-ruaha.jpg',
+    alt: 'A lioness crouched at the edge of a waterhole in Ruaha, wet grass and open water behind her',
+    note: 'Phase 4 editorial redesign — archive route, existing Terra provenance.',
+  },
+  {
+    source: '2024/09/mafia-8.jpg',
+    name: 'mafia-8.jpg',
+    alt: 'A canopied daybed and chairs on a Mafia beach at dusk, hurricane lanterns lit, the Indian Ocean pale blue beyond',
+    note: 'Phase 4 editorial redesign — archive route, existing Terra provenance.',
+  },
+  {
+    source: '2024/09/rongai-new-1.jpg',
+    name: 'kilimanjaro-ascent.jpg',
+    alt: 'Porters and trekkers strung out along a path across the high moorland of Kilimanjaro, the Kibo cone ahead under cloud',
+    note: 'Phase 4 editorial redesign — archive route, existing Terra provenance.',
+  },
+  {
+    source: '2024/09/machame-1.jpg',
+    name: 'kilimanjaro-forest.jpg',
+    alt: 'The montane rainforest belt on the lower slopes of Kilimanjaro',
+    note: 'Phase 4 editorial redesign — archive route, existing Terra provenance.',
+  },
 ];
 
 /**
@@ -80,6 +104,13 @@ const ALT = {
   'logo-ttb.png': 'Tanzania Tourist Board',
   'terra-logo.png': 'Terra Tanganyika Safaris',
   'terra-logo-web.png': 'Terra Tanganyika Safaris',
+  'lion-at-ruaha.jpg':
+    'A lioness crouched at the edge of a waterhole in Ruaha, wet grass and open water behind her',
+  'mafia-8.jpg':
+    'A canopied daybed and chairs on a Mafia beach at dusk, hurricane lanterns lit, the Indian Ocean pale blue beyond',
+  'kilimanjaro-ascent.jpg':
+    'Porters and trekkers strung out along a path across the high moorland of Kilimanjaro, the Kibo cone ahead under cloud',
+  'kilimanjaro-forest.jpg': 'The montane rainforest belt on the lower slopes of Kilimanjaro',
 
   // Hero slideshow
   'from-serengeti.jpg':
@@ -130,6 +161,19 @@ const ALT = {
     'The view forward from an open safari vehicle: a bull elephant standing at the edge of a dirt track, the rest of the herd walking away down it',
   'vehicle-with-elephants.jpg':
     'A safari vehicle on a red-earth track in Tsavo, a long line of dust-reddened elephants crossing the golden grass behind it beneath escarpment hills',
+
+  // Phase C — the FAQs page. Its banner is the only image on the page that was
+  // not already in `public/assets/`: the CTA band is `Mkomazi-rhino-2.jpg`
+  // (a homepage hero slide) and the newsletter band is `plane-scaled.jpg`,
+  // which resolves to the `plane.jpg` original already here.
+  //
+  // ⚠ The filename says "Cheetar" and the animal is a cheetah. Not renamed:
+  // the name is already descriptive, and `RENAME` is for opaque filenames, not
+  // for cosmetic churn. It is *not* the same photograph as `from-serengeti.jpg`
+  // (a buffalo herd) or `Cheetar-1.jpg` (a different cheetah frame in the same
+  // uploads folder) — three confusable names, three distinct files.
+  'cheetar-from-serengeti.jpg':
+    'A cheetah walking through long golden grass on the Serengeti, head turned towards the camera, a second cheetah lying out of focus behind it',
 
   // Not used by the About page: decision G drops the team photographs, because
   // the live site repeats this one documentary portrait under four *named*
@@ -222,7 +266,29 @@ const main = async () => {
     });
   }
 
-  const assets = Object.fromEntries([...out.entries()].sort(([a], [b]) => a.localeCompare(b)));
+  /* Every entry this script writes is tagged, because it is no longer the only
+     writer of this manifest. */
+  for (const asset of out.values()) asset.intake = 'archive';
+
+  /**
+   * Entries owned by the other intake route are preserved.
+   *
+   * Phase 4 added `scripts/intake-supplied.mjs` for the five photographs the
+   * user supplied by hand — they need a format conversion and one crop, which a
+   * `copyFile` cannot do, so they come in through their own script. If this one
+   * kept regenerating the manifest wholesale, the two would delete each other's
+   * entries and whichever ran last would win. Silently: a manifest five entries
+   * short reads exactly like a correct one, and the failure would surface much
+   * later as a `verify-phase4` copy check with nothing to do with images.
+   */
+  const previous = existsSync(path.join(RAW, 'public-assets.json'))
+    ? JSON.parse(await readFile(path.join(RAW, 'public-assets.json'), 'utf8')).assets ?? {}
+    : {};
+  const foreign = Object.entries(previous).filter(([, a]) => a.intake && a.intake !== 'archive');
+
+  const assets = Object.fromEntries(
+    [...out.entries(), ...foreign].sort(([a], [b]) => a.localeCompare(b)),
+  );
   const record = {
     generatedAt: new Date().toISOString(),
     generatedBy: 'scripts/copy-assets.mjs',
@@ -230,8 +296,9 @@ const main = async () => {
     totals: {
       manifestReferences: manifest.entries.length,
       extraAdditions: EXTRA.length,
-      filesWritten: out.size,
-      bytes: [...out.values()].reduce((n, a) => n + a.bytes, 0),
+      suppliedAdditions: foreign.length,
+      filesWritten: Object.keys(assets).length,
+      bytes: Object.values(assets).reduce((n, a) => n + a.bytes, 0),
     },
     assets,
   };
@@ -244,9 +311,10 @@ const main = async () => {
 
   const mb = (record.totals.bytes / 1024 / 1024).toFixed(1);
   console.log(
-    `copied ${out.size} files (${mb} MB) to ${OUT_DIR}/ ` +
+    `copied ${out.size} files to ${OUT_DIR}/ ` +
       `— ${manifest.entries.length} from the manifest, ${EXTRA.length} added, ` +
-      `${manifest.entries.length + EXTRA.length - out.size} deduplicated`,
+      `${manifest.entries.length + EXTRA.length - out.size} deduplicated; ` +
+      `${foreign.length} supplied entries preserved (${record.totals.filesWritten} assets, ${mb} MB)`,
   );
   console.log(`wrote ${path.join(RAW, 'public-assets.json')}`);
 

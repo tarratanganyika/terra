@@ -3,7 +3,6 @@ import { CopyrightBar } from '@/components/CopyrightBar';
 import { CounterStrip } from '@/components/CounterStrip';
 import { CtaBand } from '@/components/CtaBand';
 import { MediaTextSection } from '@/components/MediaTextSection';
-import { NewsletterBand } from '@/components/NewsletterBand';
 import { PageBanner } from '@/components/PageBanner';
 import { SiteChrome } from '@/components/SiteChrome';
 import { SiteFooter } from '@/components/SiteFooter';
@@ -28,14 +27,12 @@ import * as content from '@/content/about';
  * ## Section order
  *
  * Live-site DOM order, measured in Phase 6 and recorded in `findings.md`
- * (§ "Section inventory — measured, not assumed"). **Eight body sections**, one
+ * (§ "Section inventory — measured, not assumed"). **Seven body sections**, one
  * of which — the counter strip — deliberately overlaps the band above it.
  *
- * Six of the eleven containers on the original are Phase A components taking
- * different content: the header, the drawer, `CtaBand`, `NewsletterBand`,
- * `SiteFooter` and `EnquiryModal`. Only five needed building, and two more that
- * the section map expected to need work did not — `MediaTextSection` already
- * guards `cards?.length`, and `CtaBand` already renders a background image.
+ * Five containers on the original reuse shared components here: the header,
+ * drawer, `CtaBand`, `SiteFooter` and `EnquiryModal`. The original newsletter
+ * template is intentionally omitted site-wide.
  *
  * ## One place this page departs from the original's structure
  *
@@ -95,9 +92,6 @@ export default function AboutUs() {
         {/* § 7 — decision G: monogram tiles, no photographs. */}
         <TeamGrid content={content.team} id="team" />
 
-        {/* § 8 — inside the footer template on the original, its own band here,
-            exactly as on the homepage. */}
-        <NewsletterBand content={content.newsletter} image={content.newsletterImage} />
       </main>
 
       <SiteFooter content={content.footer} />

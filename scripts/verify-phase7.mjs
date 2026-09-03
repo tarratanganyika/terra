@@ -36,17 +36,14 @@
  *      and in `public/assets/`; it must not be referenced.
  *
  * It also checks the claim `about.ts` makes about its own imports: that the
- * header, newsletter, footer and enquiry popup really are the same copy on both
+ * header, footer and enquiry popup really are the same copy on both
  * pages, measured against the *About* extraction rather than assumed.
  *
  * Usage: node scripts/verify-phase7.mjs
  */
-import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import { tmpdir } from 'node:os';
-import { join } from 'node:path';
-import { pathToFileURL } from 'node:url';
-import ts from 'typescript';
+import { loadContentModule } from './lib/load-content.mjs';
 import { rawDir } from './lib/paths.mjs';
 import { imageSize } from './lib/image-size.mjs';
 
@@ -62,32 +59,11 @@ const check = (name, pass, detail = '') => {
 /* Loading the content module                                                 */
 /* ========================================================================== */
 
-/**
- * `about.ts` is TypeScript with a `@/` path alias, so it cannot be imported
- * directly. It is transpiled instead of parsed with regexes: Phase 4's first
- * attempt at reading `home.ts` as text used `includes`, which passes when the
- * file holds the expected string *plus* an invented trailing clause — and one
- * did. Loading the real module and comparing real values removes the whole
- * class of error.
- *
- * Only two files need transpiling: `about.ts` and the `./home` it re-exports
- * chrome from. Every other import in both is `import type`, which erases.
- */
-async function loadContent() {
-  const dir = await mkdtemp(join(tmpdir(), 'terra-phase7-'));
-  const emit = async (from, to) => {
-    const src = await readFile(from, 'utf8');
-    const { outputText } = ts.transpileModule(src, {
-      compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ESNext },
-    });
-    await writeFile(join(dir, to), outputText.replace(/(['"])\.\/home\1/g, '$1./home.mjs$1'));
-  };
-  await emit('src/content/home.ts', 'home.mjs');
-  await emit('src/content/about.ts', 'about.mjs');
-  const mod = await import(pathToFileURL(join(dir, 'about.mjs')).href);
-  await rm(dir, { recursive: true, force: true });
-  return mod;
-}
+/* `about.ts` is loaded, not parsed: see `scripts/lib/load-content.mjs` for why
+   a substring test over the source text is not enough. Phase 12 moved that
+   loader into `lib/` when the chrome re-export changed from `./home` to
+   `./site` and this gate's hardcoded two-file emit stopped resolving. */
+const loadContent = () => loadContentModule('about');
 
 /* ========================================================================== */
 /* Reading the extraction                                                     */
@@ -235,6 +211,7 @@ const main = async () => {
   const live = copyStrings(content);
 
   const about = await loadContent();
+  const site = await loadContentModule('site');
   const {
     banner,
     welcome,
@@ -245,8 +222,6 @@ const main = async () => {
     team,
     header,
     footer,
-    newsletter,
-    newsletterImage,
     enquiry,
   } = about;
 
@@ -258,12 +233,12 @@ const main = async () => {
     .map(([k]) => k);
   check('module — all 7 body sections export a value', missing.length === 0, missing.join(', '));
 
-  const chrome = { header, footer, newsletter, newsletterImage, enquiry };
+  const chrome = { header, footer, enquiry };
   const chromeMissing = Object.entries(chrome)
     .filter(([, v]) => v == null)
     .map(([k]) => k);
   check(
-    'module — chrome re-exported from home.ts (header, footer, newsletter, enquiry)',
+    'module — chrome re-exported from site.ts (header, footer, enquiry)',
     chromeMissing.length === 0,
     chromeMissing.join(', '),
   );
@@ -454,7 +429,7 @@ const main = async () => {
       else Object.values(n).forEach(collectImages);
     }
   };
-  collectImages({ ...sections, newsletterImage });
+  collectImages(sections);
 
   const bySrc = Object.fromEntries(Object.values(manifest.assets).map((e) => [e.src, e]));
   const drift = [];
@@ -470,7 +445,7 @@ const main = async () => {
   }
   check(
     `images — ${declared.size} declared entries match the Phase 6 manifest exactly`,
-    declared.size >= 5 && drift.length === 0,
+    declared.size >= 4 && drift.length === 0,
     drift.slice(0, 4).join(' | '),
   );
 
@@ -526,23 +501,35 @@ const main = async () => {
   /* ---------------------------------------- 7. the chrome really is the same */
 
   /**
-   * `about.ts` claims the header, newsletter, footer and popup are the same
+   * `about.ts` claims the header, footer and popup are the same
    * global templates, and imports rather than restates them on that basis. It
    * is measured here against the **About** extraction, so the claim is checked
    * on this page rather than inherited from the homepage's gate.
    */
-  const liveNav = content.header.widgets
-    .find((x) => x.type === 'nav-menu.default')
-    .items.slice(0, 11);
-  const navFlat = [];
-  for (const item of header.nav) {
-    navFlat.push(item.label);
-    for (const kid of item.children ?? []) navFlat.push(kid.label);
-  }
   check(
-    'chrome — the 11 nav labels match the About page’s own header',
-    navFlat.join('|') === liveNav.map((i) => i.text).join('|'),
-    navFlat.join('|'),
+    'chrome — About imports the shared site header instead of restating it',
+    JSON.stringify(header) === JSON.stringify(site.header),
+    header.nav.map((item) => item.label).join(' → '),
+  );
+
+  const liveNav = content.header.widgets
+    .find((item) => item.type === 'nav-menu.default')
+    .items.slice(0, 11)
+    .map((item) => item.text);
+  /* Re-pinned in Phase 2, which replaced the superseded plan's circuit menu with
+     the brief's region-and-experience taxonomy. The shape of the assertion is
+     unchanged and is the point of it: a label the approved menu has and the
+     archive does not, plus a label the archive has and the approved menu does
+     not. Either half alone would pass on an accident — the first on a menu that
+     merely added an item, the second on a menu that had been reverted to the
+     archive minus one entry. */
+  check(
+    'chrome — the approved navigation intentionally supersedes the archived WordPress menu',
+    header.nav.some((item) => item.label === 'DESTINATIONS') &&
+      !liveNav.includes('DESTINATIONS') &&
+      liveNav.includes('WILDLIFE') &&
+      !header.nav.some((item) => item.label === 'WILDLIFE'),
+    `${header.nav.map((item) => item.label).join(', ')} vs archived ${liveNav.join(', ')}`,
   );
 
   const liveFooterStrings = copyStrings(content.footer);
@@ -567,18 +554,13 @@ const main = async () => {
     `${footer.socials.length} shipped`,
   );
 
-  const liveNewsletter = content.sections[8].widgets;
   check(
-    'chrome — newsletter heading, label and submit match the About page’s band',
-    joinHeading(newsletter.heading) === liveNewsletter[0].text &&
-      newsletter.fields[0].label === liveNewsletter[1].fields[0].label &&
-      newsletter.submitLabel === liveNewsletter[1].submitText,
-    joinHeading(newsletter.heading).slice(0, 40),
-  );
-  check(
-    'chrome — decision F still applies: the newsletter field is type=email, the live site text',
-    newsletter.fields[0].type === 'email' && liveNewsletter[1].fields[0].type === 'text',
-    newsletter.fields[0].type,
+    'Phase 8 — newsletter content and its image are absent from About and shared site modules',
+    !('newsletter' in about) &&
+      !('newsletterImage' in about) &&
+      !('newsletter' in site) &&
+      !('newsletterImage' in site),
+    '',
   );
 
   const popup = content.popups.find((p) => p.elementorId === '842');

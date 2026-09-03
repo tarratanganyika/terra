@@ -8,14 +8,24 @@ takes its **visual language** from the asiliaafrica.com clone in `asilia/`, its
 Terra Tanganyika's live site.
 
 **Phase A scope: the homepage only** — ✅ complete, Phases 0–5.
-**Phase B, in progress: the About Us page** — Phases 6–10 below. The remaining
-21 pages stay deferred.
+**Phase B: the About Us page** — ✅ complete, Phases 6–10.
+**Phase C, complete: the FAQs page** — Phases 11–15 below. The remaining
+20 pages stay deferred.
 
 Approved spec: `docs/superpowers/specs/2026-08-01-terra-asilia-redesign-design.md`
 
 ## Current Phase
 
-**Phase 7 — types, content and assets. ⬜ Next.** Phase 6 ✅ complete.
+**Phase C is complete.** Phases 11–15 all green (gates PASS: 52 · 35 · 42 · 22 ·
+42 checks). `/faqs/` is built, assembled and measured as operable. Nothing is
+committed; the work sits in the working tree. Reconnaissance is done ahead of the
+phase gate and recorded in `findings.md`; **four of its six sections are
+components that already exist**, one needs a type extension, and one is new.
+All four Phase C decisions (K–N) were answered by the user before planning.
+
+**Phase B complete.** Phases 6, 7, 8, 9 and 10 ✅ complete — `/terra-tanganyika/`
+is built, assembled and measured as operable behind a 69-check gate, with every
+Phase A gate re-run green.
 
 Phase A is done and every gate is green: the homepage is built, assembled and
 measured as *operable* (56 Phase 5 checks across 11 viewport widths, keyboard and
@@ -294,6 +304,22 @@ Supersedes the pre-extraction 11-item list.
 
 | Error | Attempt | Resolution |
 |-------|---------|------------|
+| Phase 10: `cn()` had been **deleting font sizes** on every page since Phase 3 | 1 | `tailwind-merge` does not know this project's `@theme`, and its fallback for an unrecognised `text-*` class is to treat it as a colour — so `twMerge('text-h3 text-white')` saw two colours, resolved the conflict in favour of the later, and returned `text-white`. Four `cn()` call sites lost a size: the drawer's nav items rendered at 16px where their own docblock says 24, the counter numerals at 16px below 769px (`tablet:text-h2` is its own variant group and survived, so desktop was correct throughout), the counter labels at 16px instead of 14.4, and the experience-carousel body lost its 28px measure. **Plain `className` strings are unaffected** — Tailwind emits both rules and CSS has no conflict between `font-size` and `color` — which is why the same pairing is safe in twenty other components. Nothing looked broken: the class was in the source, the build and lint were clean, and the element still had a size. `verify-phase5.mjs` tabs this drawer 22 times and passes at either size. **Found by a contrast check**: Phase 10 marked the current page in the drawer in the original's gold, and gold-on-brown is 3.64:1 — legal above 24px where WCAG asks 3:1, a failure below it where it asks 4.5. The probe reads the *computed* size, so it demanded 4.5 and failed on a page whose colour was right. Fixed in `cn()` with `extendTailwindMerge`, not at the four call sites: the failure mode of a dropped size is *inherited text*, which always looks deliberate, so leaving the trap armed for component six was the worse option. Conflict resolution is unchanged in both groups. |
+| Phase 10: the check written for the above reported "9 items at 24px" and failed | 1 | It composed a descendant selector onto the gate's `DRAWER` constant, which carries a **comma**: `` `${DRAWER} a` `` expands to `[role="dialog"][aria-modal="true"], div[class*="z-[100005]"] a` — the drawer div itself, plus anchors in the level-1 panel *only*. The two level-2 links were never in the set, and they are the ones carrying the current-page colour that started this. It surfaced only because the check carries a floor; with `>= 9` it would have printed "ok" while measuring 9 of 11. The gate's own two uses of `DRAWER` pass it to `querySelector` unmodified, where the comma is a legitimate "or", so nothing else was affected. Rewritten to search from the dialog **element**, and it now asserts that **both levels are represented** rather than only a count. Third variant this build of *a selector that quietly measures a subset* — after Phase 1's `querySelector` on a reused class and Phase 5's nav that fell between two probes. |
+| Phase 10: the header dropdown reopened itself the instant Escape closed it | 1 | The first version opened on focus. Escape closes the panel and returns focus to the toggle — per the convention every dismissible thing in this build follows — that focus event bubbles back to the subtree, and the handler reopens it: `aria-expanded="true"` on a panel the reader had just dismissed. **A check of "Escape closes it" passes on this**, because for one frame it does; only asserting the whole sequence — rest, hover, unhover, focus, Enter, Tab, Escape — shows it. Fixed by making it a plain disclosure: hover or Enter opens, focus alone only *keeps* it open. |
+| Phase 10: adding the header dropdown put the nav "on 3 rows" in **three** gates | 1 | Phase 3's `desktop nav is one row` check, inherited by Phases 5 and 10, counts distinct `top` values of `navList.querySelectorAll('li')` — a **descendant** query. The dropdown's two items are `li` in that same list and sit below the bar by design, so the check turned from "does the bar wrap" into "is anything below anything" and reported 11 items over 3 rows at every inline-nav width. Scoped to `:scope > li` in all three. The check itself is sound and stays: Phase 3 added it because the nine-item bar really did wrap silently at 1440. |
+| Phase 10: the drawer's `aria-expanded` checks retargeted at the **header's** toggle | 1 | `document.querySelector('button[aria-expanded]')`, unscoped, in both `verify-phase5.mjs` and `verify-phase10.mjs`. The header's new disclosure is `display: none` at 390px, which `querySelector` does not care about, so Phase 5 reported `expanded=false` on a drawer panel that had visibly slid out. Predicted and fixed in Phase 10's copy while writing the component; Phase 5's copy proved it by failing. Fourth appearance of *a loose selector finding a hidden element* — after Phase 1's `querySelector` on a reused class, and Phase 5's own `.first()` twice. |
+| Phase 10: the counter-label check compared the numeral against itself | 1 | `li.querySelector('p')` returns the **first** paragraph, and the numeral has a `<p>` of its own — Phase 8 put it there, which is why that component carries the `opsz` escape hatch by hand. So the check read 48px and 32px for a label that is 14.4px, and reported the page broken twice over while the page was right. Fixed to `querySelectorAll('p')[1]`, and the label's text is now reported alongside its size so the next mis-selection is visible in the output rather than only in the verdict. |
+| Phase 9: `/terra-tanganyika/` returned **404** while `/terra-tanganyika` returned 200 | 1 | `output: "export"` with `trailingSlash` off writes `out/terra-tanganyika.html`, served at the slugless path. Every internal href in the build ends in a slash — the live site is WordPress and the extraction was carried verbatim — so the nav child, the homepage hero CTA and every indexed result pointed at the one form that did not answer. These are plain `<a>` elements, so each is a hard navigation. Fixed with `trailingSlash: true`, which is the right fix rather than the convenient one: preserving the slug for SEO continuity is pointless if the slash it was indexed with 404s. **Phase 4 could not have caught this** — all 35 of its hrefs pointed at pages that did not exist, so "the href is correct" and "the link works" were the same claim by default. The gate now fetches every internal destination and pins the not-yet-built set. |
+| Phase 9: the gate demanded "Remarkable Safari Territory" and the page was right to omit it | 1 | Heading `239186d9` sits inside container `6c305a06`, which carries `elementor-hidden-desktop` **and** `-tablet` **and** `-mobile` — the exact signature Phase 1 used to conclude the homepage's two disabled sections were switched off. It never renders on the live site, and Terra's logo raster has the script line baked into the mark. The extraction cannot say so: `renders` is per **top-level** section, and the extractor un-hides containers to read their copy, so a hidden container nested inside a rendering one comes back looking exactly like content. Fixed by deriving the hidden widget set from `dom.html` at run time — reported as its own check with a floor, since a subtree walk that matches nothing would loosen the gate while printing "ok". The two contact strings inside that strip are asserted separately by name, because Phase 3 deliberately revived them; excluding them silently would have dropped real coverage while looking like a tidy-up. **`verify-phase4.mjs` carries the same blind spot and passes by coincidence** — `HeroSlider` renders an identical string. |
+| Phase 9: the section-order check reported the team block absent from a page it is plainly on | 1 | `innerText` applies `text-transform` and `label-ui` uppercases the "Meet Our Team" eyebrow. Third appearance of this, from a third direction: Phase 4 hit it on a verbatim check and switched to `textContent`, Phase 6 hit it in the extractor and added `textSource`. Phase 4's answer is unavailable here — this check reads `innerText` precisely because *visual* order is its subject, and `textContent` is DOM order, which is what the `row-reverse` check exists to distinguish it from. Case-folded the position lookups only; the verbatim check still owns the exact strings, casing included. |
+| Phase 8: the team monogram was measured by **neither** contrast probe | 1 | Its tile was a `bg-gradient-to-br`, and `CONTRAST_PROBE` returns `null` for any element with a `background-image` because a gradient has no single ground to resolve; `measureOverMedia` only looks inside `data-over-media`, which the tile was not. Gold on the gradient was fine on the arithmetic and nothing was checking it — the Phase 5 nav finding in a new place, where an element falls between two probes and no number visibly drops. Fixed by making the tile a flat `brown-deep`, which the DOM probe resolves, and which reuses the brown/brown-deep step Phase 2 calibrated for the copyright bar so the card still reads as two areas. Gold went 3.64:1 → 5.55:1 as a side effect. The gate now asserts a gold run resolves inside **both** `CounterStrip` and `TeamGrid`, so an unmeasurable one fails rather than passes. |
+| Phase 8: display type in a `<p>` rendered Bodoni's thin cut | 1 | globals.css binds `font-variation-settings: "opsz" 11` to `h1..h4, blockquote`, and Phase 2 pinned 11 precisely because the display cuts go too thin at these sizes. Both new components set display type in a `<p>`/`<span>` and both inherited the wrong one; it shows first on the counter's `+`, which nearly vanishes. **A build, a lint, both contrast probes and 39 green checks were all fine while the face was wrong** — the only visible evidence was in a screenshot. `ExperienceCarousel` and `NavDrawer` already carry the same escape hatch by hand, so it is now at five call sites and belongs on the `.font-display` utility next time the foundation is opened. |
+| Phase 8: the check written for the above reported `0 runs` and failed | 1 | It matched `fontFamily.includes('display-serif')` — the CSS custom-property name. The computed family is `displaySerif`, which is what `next/font` generates from `fonts.ts`. It surfaced **only because the check carries a `checked > 0` floor**: without it, a check measuring nothing prints the same "all clear" as a check measuring everything. Phase 7's "a count nothing compares against is not a measurement", arriving from a third direction in one session. |
+| Phase 8: adding a `runs` array to `measureOverMedia` broke it with `run.evaluate is not a function` | 1 | The loop below already binds `runs` to the element handles it iterates, so the new outer `const runs` was shadowed and `runs.push(result)` appended into the array being walked — `for...of` uses a live iterator, so the next value yielded was a plain result object with no `.evaluate`. Renamed to `sampled`. A shadowing bug that only manifests because the mutation target and the iteration source became the same array. |
+| Phase 8: `derive-scrim.mjs` ran for over two minutes on one image, and measured the wrong region | 2 | Two faults at once. It swept 96 alphas over 1.5M pixels per image — fixed with a stride sample of ~50k, deliberately **not** a `sharp` resize, because resizing *averages* and a one-pixel blown-out highlight is gone by the time it is measured, which is the exact thing the scrim exists to cover. And `band` was written as `height/width` where the code wanted `width/height`, so `object-cover`'s crop resolved to the whole file: it measured rows no reader ever sees and put the banner floor at 0.59 instead of 0.51. Caught by the reported "band shows 1011 of 1011 source rows" being an impossible answer for a band three times wider than it is tall. |
+| Phase 7: `verify-phase7.mjs` passed 43/43 while its invented-copy net silently skipped every paragraph on the page | 1 | The walker treats `body` as a content key, finds `string[]` rather than a string, and recurses; the array branch then hands each element back as a bare string, which matches none of `isArray` / `isSplitHeading` / `typeof === 'object'`, so it falls out the bottom. It reported **23** strings where the module holds **26**, and the three lost ones were the welcome, sustainability and plan-CTA paragraphs — the longest copy on the page and the exact shape `fixtures.ts` was rewritten in. No check failed: a walker that returns too few items still returns items, and 23 of 23 matched. Found by reconciling the printed count against a hand count of the module. Fixed with an explicit string-array branch, then the whole gate was **negative-tested with seven mutations** rather than trusted a second time. |
+| Phase 7: the Phase B inventory's section ids do not appear in `content.json` | 1 | Not a defect in either. Every id resolves in `dom.html`; they address **different nesting levels** — the extractor walks top-level `.e-con.e-parent`, the inventory was written from the inner containers. Only `2e86ee12` is top-level in both, which is why the `row-reverse` finding lined up and nothing looked wrong. Matters for Phase 8: the section background sits on the outer container and the flex/padding rules on the inner one, so a `post-26.css` lookup by one id gets half the styling. |
 | Phase 5: the nav drawer had no modal semantics and no focus management | 1 | It dims the page and locks body scroll, so it *is* modal; it had no `role`, no `aria-modal`, no name, and did not move, trap or restore focus. The gate tabbed 22 times from inside and walked onto the itinerary links behind the dimmer. `EnquiryModal` has none of these problems because `<dialog>`+`showModal()` supplies all four; the drawer cannot be a `<dialog>` (the top layer does not preserve the off-canvas parked position it animates from), so it implements them. **The obvious visibility filter for a focus trap, `offsetParent !== null`, is wrong here** — it is `null` for `position: fixed`, which both panels are, so it would have filtered out every stop and produced a trap that did nothing. `getClientRects().length > 0` instead. |
 | Phase 5: the autoplaying hero had no pause control (WCAG 2.2.2 Level A) | 1 | Four photographs cross-fading on a 5000ms cycle under a fixed block of copy, with dots that re-target it but do not stop it. Added a pause/play toggle and made `prefers-reduced-motion` stop the advance outright — the Ken Burns drift was already `motion-safe:` gated, but the 1.5s cross-fade is the larger motion and ran regardless. The original has the same defect and offers nothing, so this is a deliberate improvement on the source rather than a reproduction of it. |
 | Phase 5: the trust strip's `h3` followed the hero's `h1` — a skipped level | 1 | Neither component contains the skip; only the assembled document does, which is why nothing before Phase 5 could see it. Fixed as `<h2 className="text-h3">`: the tag carries the structure, the utility carries the size, and the rendered result is unchanged. |
@@ -365,10 +391,10 @@ are components that already exist**.
 |---|---|---|---|
 | 0 | Header + nav drawer | `SiteHeader`, `NavDrawer` | ✅ reuse as-is |
 | 1 | Page banner — "About Us" on `Image-30.jpg` | `PageBanner` | 🔨 new |
-| 2 | "Welcome to Terra Tanganyika" | `MediaTextSection` | ♻️ reuse, needs an optional-cards variant |
+| 2 | "Welcome to Terra Tanganyika" | `MediaTextSection` | ✅ reuse as-is — Phase 7 found `cards` is already optional and the component already guards `cards?.length` |
 | 3 | Vision + Mission on `Open-vehicle-safari.jpg` | `VisionMission` | 🔨 new |
 | 4 | "Our Commitment to Sustainability" | `StatementSection` | 🔨 new |
-| 5 | "Help me plan My next safari Adventure!" | `CtaBand` | ✅ reuse as-is |
+| 5 | "Help me plan My next safari Adventure!" | `CtaBand` | ✅ reuse as-is — it already renders `content.image`, which is the one way this band differs from the homepage's |
 | 6 | Counters ×4, overlapping § 5 | `CounterStrip` | 🔨 new — reverses homepage decision B's deferral |
 | 7 | Team — eyebrow, heading, 4 members | `TeamGrid` | 🔨 new (decision G) |
 | 8 | Newsletter | `NewsletterBand` | ✅ reuse as-is |
@@ -421,78 +447,206 @@ which the design then uppercases again. The extractor now captures `textSource`
 when the two differ, which is what recovers `Reservation manager` for decision H.
 The homepage's own copy is **not** fixed here — see "Phase B open items".
 
-### Phase 7: Types, content and assets ⏳ next
-- [ ] Extend `src/types/content.ts` — `AboutContent`, `PageBannerContent`,
-      `VisionMissionContent`, `StatementContent`, `CounterItem` (already typed
-      in Phase 2, unused until now), `TeamMember` with **optional** `image`
-- [ ] Copy the 4 new images into `public/assets/`, dimensions re-measured from
-      the copies, alt text written **from having opened every one** (Phase 2's
-      rule — three alt strings written from filenames described images that did
-      not exist)
-- [ ] Write `src/content/about.ts` from `raw/about/content.json`, not from
-      memory and not from the screenshot
-- [ ] ⚠ **Vision and Mission are reversed in the DOM** — `row-reverse` on the
-      parent. Source order is Mission, Vision; rendered order is Vision, Mission.
-      Transcribing from the picture puts the copy in the wrong column;
-      transcribing from the HTML renders it in the wrong order
-- [ ] Apply decision H: fix "afari" → "safari" and "Reservation manager" →
-      "Reservation Manager"; carry "2 Years of Experience"
+### Phase 7: Types, content and assets
+- [x] Extend `src/types/content.ts` — `PageBannerContent`, `VisionMissionContent`
+      (+ `VisionMissionPanel`), `StatementContent`, `TeamContent`/`TeamMember`
+      with **optional** `image`, and `AboutPageContent`. `CounterItem` was
+      already typed in Phase 2 and is finally used; its docstring, which said
+      "Elementor template defaults", was corrected
+- [x] The 4 new images were already copied by Phase 6 (`copy-assets --page=about`,
+      alt written from having opened each one). Phase 7 asserts them instead:
+      declared dimensions match the manifest **and** the file's own header
+- [x] Write `src/content/about.ts` from `raw/about/content.json` — literals
+      **generated** from the extraction, not retyped (Phase 4 shipped three alt
+      strings transcribed from truncated console output)
+- [x] ⚠ **Vision and Mission are reversed in the DOM** — confirmed against the
+      reference screenshot, not just the CSS. `panels` is stored in **visual**
+      order (Vision, Mission) and the component owns the reversal; the gate
+      asserts both that and that the extraction is still Mission-first
+- [x] Apply decision H: "afari" → "safari", "Reservation manager" →
+      "Reservation Manager"; "2 Years of Experience" carried and pinned
+- [x] *(beyond the checklist)* the module is **loaded**, not regex-parsed —
+      `ts.transpileModule` into a temp dir, so the gate compares real values;
+      an invented-copy net covering every exported string against the extraction
+      with an explicit `ADDED` allowlist; authored casing (`textSource`) used
+      throughout, so this page does not repeat the homepage's all-caps defect;
+      the "chrome is shared" claim measured against the **About** extraction
 - **Gate:** `about.ts` matches the extraction character for character except at
-  the two decision-H edits, which are asserted as **changed**; every image
-  decodes at its manifest dimensions; build + lint clean
-- **Status:** ⬜ pending
+  the decision-H edits, which are asserted as **changed** — and the live site's
+  defects asserted as still present, so a later "correction" to the source of
+  truth fails too. Every image decodes at its declared dimensions. Build + lint
+  clean. `verify-phase7.mjs` → **PASS, 43 checks**, and **negative-tested with
+  seven mutations**, each caught by the check written for it and usually by a
+  second. All prior gates re-run green: Phase 1 **PASS**, Phase 2 **PASS** (37),
+  Phase 3 **PASS** (41), Phase 4 **PASS** (20), Phase 5 **PASS** (56), Phase 6
+  **PASS** (39), contrast audit **PASS** (27)
+- **Status:** ✅ complete (2026-08-06)
+
+**The gate passed 43/43 on its first run and was still wrong.** Its invented-copy
+walker reported 23 strings where the module holds 26: `body` is `string[]`, the
+array branch handed each paragraph back as a bare string, and a bare string
+matches none of the walker's cases, so it fell out silently. The three lost
+strings were **the three longest paragraphs on the page** — precisely the shape
+of copy the `fixtures.ts` finding was about. Nothing failed, because a walker
+that returns too few items still returns items. Caught by reconciling the number
+the gate printed against the number the content holds. *A count nothing compares
+against is not a measurement.*
+
+**Two sections the plan expected to need component work do not.** § 2's
+"optional-cards variant" already exists — `cards` is optional and
+`MediaTextSection` guards `cards?.length` — and `CtaBand` already renders a
+background image, which is the only way the About CTA band differs from the
+homepage's. Verified again in Phase 9 against the rendered page; "the prop
+exists" is not "the section looks right".
 
 ### Phase 8: Five new components
-- [ ] `PageBanner` — title over a full-bleed photograph. Needs a scrim derived
-      from the requirement, not guessed: Phase 5 found the hero eyebrow failing
-      on 2 of 4 slides at 45%, and the fix was solved for, not eyeballed
-- [ ] `VisionMission` — two 50% columns (55% at tablet) on photography, with a
-      **radial** overlay (`radial-gradient(at center center, #1316194D 0%, …)`),
-      darkest at the edges. That is the opposite of a centre-weighted scrim and
-      it matters because the copy sits at the edges. `row-reverse` handled in
-      the component, so `about.ts` reads in visual order
-- [ ] `StatementSection` — centred eyebrow-less heading + measure-constrained body
-- [ ] `CounterStrip` — 4-up grid → 2-up at mobile, `-4em` overlap onto the band
-      above (`-1em` mobile), first cell inverted, `5px` radius, soft shadow.
-      **The overlap is the section's whole visual signature** — built as a plain
-      band below the CTA, the design is gone. Numbers animate up on scroll and
-      must respect `prefers-reduced-motion` (Phase 5 defect #5's lesson)
-- [ ] `TeamGrid` + `TeamCard` — monogram tile, name, role (decision G)
-- [ ] Add all five to the `/components` gallery route with real fixture content —
-      and **fixtures must be verbatim this time**. Phase 4 found `fixtures.ts`
-      silently paraphrased, and three Phase 3 gates passed over the difference
-- **Gate:** `verify-phase8.mjs` — contrast measured on the **rendered DOM** plus
-  a pixel probe for every copy block sitting on photography (banner, vision,
-  mission); no gold text on light grounds; build + lint clean
-- **Status:** ⬜ pending
+- [x] `PageBanner` — title over a full-bleed photograph, scrim **solved for**:
+      the floor is set by the 12px nav sitting on it through the transparent
+      header (0.51), not by its own large h1 (0.32). Ships at 0.60, matching
+      `HeroSlider`
+- [x] `VisionMission` — two 50% columns on photography. The original's
+      `row-reverse` is **not reproduced**: `about.ts` is in visual order, so
+      reading order and visual order agree, which is what the original broke.
+      Flat derived scrim + the original's edge-weighted radial on top
+- [x] `StatementSection` — centred heading + a `65ch` measure
+- [x] `CounterStrip` — 4-up → 2-up, `-4em` / `-1em` overlap, first cell inverted,
+      count-up on scroll with `prefers-reduced-motion` honoured. The margin is on
+      the **section**, not the grid: on the grid it collapses out and drags the
+      section's ground up over the photograph with it
+- [x] `TeamGrid` + `TeamCard` — monogram tile, name, role (decision G)
+- [x] All five in `/components` — **rendering `src/content/about.ts`, not
+      fixtures**. Stronger than "write them verbatim this time": a fixture that
+      *is* the content cannot drift from it
+- [x] *(beyond the checklist)* `scripts/derive-scrim.mjs`, which solves each
+      scrim by replicating the pixel probe's own statistic; `measureOverMedia`
+      now returns the runs it sampled, so a caller can assert its copy was
+      measured rather than trusting a failure count of zero
+- **Gate:** `npm run build` + `npm run lint` clean — **passed**.
+  `verify-phase8.mjs` → **PASS, 40 checks**, and **negative-tested with eight
+  mutations** in two batches, each caught by the check written for it and most by
+  a second. All prior gates re-run green after the shared-probe change: Phase 1
+  **PASS**, Phase 2 **PASS** (37), Phase 3 **PASS** (41), Phase 4 **PASS** (20),
+  Phase 5 **PASS** (56), Phase 6 **PASS** (39), Phase 7 **PASS** (43), contrast
+  audit **PASS** (27)
+- **Status:** ✅ complete (2026-08-06)
+
+**Three defects the gate could not see until it was told to look.** The monogram
+sat on a gradient, which `CONTRAST_PROBE` skips and `measureOverMedia` never
+reached — measured by neither probe, exactly like Phase 5's nav. Display type set
+in a `<p>` renders Bodoni's thin cut, because the `opsz 11` calibration is bound
+to `h1..h4`; a build, a lint, both probes and 39 green checks all passed while the
+face was wrong. And the check written to catch *that* reported `0 runs` and
+failed — the family is `displaySerif`, not the custom-property name — which only
+surfaced because the check carries a floor. **A count nothing compares against is
+not a measurement**, three times in one session.
 
 ### Phase 9: Page assembly
-- [ ] Create the route. **Keep the slug `/terra-tanganyika`** so inbound links
+- [x] Create the route. **Kept the slug `/terra-tanganyika`** so inbound links
       and search results survive the replacement; the nav label stays "About Us",
       matching the live site's own label/slug mismatch. Flagged for the user —
       reversible in one line if they would rather have `/about`
-- [ ] Assemble 9 body sections in live-site order; **no strings in the route file**
-- [ ] Wire the nav: "About Us" is a dropdown parent with two children
-      (`/terra-tanganyika/`, `/faqs/`). FAQs does not exist yet — decide whether
-      the parent is a link or a disclosure
+- [x] Assemble the body sections in live-site order; **no strings in the route
+      file**. **Eight, not the nine this checklist said** — the ninth in the
+      section map is the footer, which is chrome. Same off-by-one Phase 4
+      restated, from the same cause: counting a section map, not `main`
+- [x] Wire the nav: already correct from Phase 4 — "ABOUT US" ships `href: null`,
+      which `SiteHeader` and `NavDrawer` both render as a **disclosure**, and its
+      two children are the extraction's. `/faqs/` still does not exist and is now
+      *pinned* as a known-missing destination rather than tolerated
+- [x] ⚠ *(beyond the checklist, and the reason the phase existed)* **every
+      internal link ends in a slash and the export did not answer that form.**
+      `/terra-tanganyika` returned 200 and `/terra-tanganyika/` — the only form
+      the nav, the hero CTA and every indexed result use — returned **404**.
+      Fixed with `trailingSlash: true`
 - **Gate:** `verify-phase9.mjs` deriving expected strings from
   `raw/about/content.json` at run time, so the gate cannot drift from the
   extraction; all images loaded (`naturalWidth > 0` after scrolling the page
-  through — "not broken" is not "loaded"); zero third-party requests
-- **Status:** ⬜ pending
+  through — "not broken" is not "loaded"); zero third-party requests — **passed**.
+  `verify-phase9.mjs` → **PASS, 32 checks**, and **negative-tested with eight
+  mutations**, each caught by the check written for it and most by a second. All
+  prior gates re-run green: Phase 1 **PASS**, Phase 2 **PASS** (37), Phase 3
+  **PASS** (41), Phase 4 **PASS** (20), Phase 5 **PASS** (56), Phase 6 **PASS**
+  (39), Phase 7 **PASS** (43), Phase 8 **PASS** (40), contrast audit **PASS** (27).
+  Build + lint clean
+- **Status:** ✅ complete (2026-08-06)
+
+**Two defects, and the second was the gate's expectation rather than the page.**
+Every link in the build ends in a slash, because the live site is WordPress and
+the extraction was carried verbatim — and `output: "export"` with `trailingSlash`
+off writes flat `.html` files, so the one URL that finally had a destination
+404'd. **Phase 4 could not have caught it and did not fail to**: all 35 of its
+hrefs pointed at pages that did not exist, so "the href is correct" and "the link
+works" were the same claim. This is the first build where they could disagree.
+
+And the gate's first run demanded "Remarkable Safari Territory" on the page. The
+page was right: that heading sits inside `6c305a06`, a container hidden at every
+breakpoint, and the mark's own raster carries the line. The extraction cannot say
+so — `renders` is per top-level section, and the extractor un-hides containers to
+read them — so a hidden container nested in a rendering one looks exactly like
+content. **`verify-phase4.mjs` has the same blind spot and passes by
+coincidence**, because `HeroSlider` happens to render an identical string.
 
 ### Phase 10: QA
-- [ ] Responsive sweep at **breakpoint edges**, `n-1` and `n` — 390 · 540/541 ·
+- [x] Responsive sweep at **breakpoint edges**, `n-1` and `n` — 390 · 540/541 ·
       768/769 · 1024 · 1240/1241 · 1440 · 1799/1800. A breakpoint that fires at
       the wrong width is invisible to a sweep that samples band middles
-- [ ] Keyboard + ARIA; heading hierarchy and landmarks on the assembled document
+- [x] Keyboard + ARIA; heading hierarchy and landmarks on the assembled document
       (Phase 5 found a skipped level that lived in neither component)
-- [ ] Contrast re-audit on the **real page with the real copy** — Phase 5's
+- [x] Contrast re-audit on the **real page with the real copy** — Phase 5's
       mosaic failure happened because the scrim was tuned against shorter
       fixture copy
-- [ ] Counter animation under `prefers-reduced-motion`
-- **Gate:** `verify-phase10.mjs`; **all prior gates re-run green**
-- **Status:** ⬜ pending
+- [x] Counter animation under `prefers-reduced-motion`
+- [x] *(beyond the checklist)* **the current page is marked as such**, in both
+      nav surfaces — the first build where the question could be asked, since
+      until this page shipped there was one page and "which of these is the one
+      you are on" had no answer to get wrong. White underline in the header,
+      gold in the drawer; the difference is the ground, not the taste
+- [x] *(beyond the checklist)* **`cn()` had been deleting font sizes since
+      Phase 3** — `tailwind-merge` read `text-h3` as a colour and dropped it in
+      favour of `text-white`. Four call sites, both pages. Found by a contrast
+      check, because gold's legality depends on the size it never had
+- [x] *(user request, mid-phase)* **the header's ABOUT US dropdown**, which the
+      original has and this build had replaced with a chevron and nothing.
+      Rebuilt state-driven rather than `:hover`, so `aria-expanded` is true when
+      the panel is
+- **Gate:** `npm run build` + `npm run lint` clean — **passed**.
+  `verify-phase10.mjs` → **PASS, 69 checks**, and **negative-tested with six
+  mutations** in two batches, each caught by the check written for it and four
+  by two or more. All prior gates re-run green: Phase 1 **PASS**, Phase 2
+  **PASS** (37), Phase 3 **PASS** (41), Phase 4 **PASS** (20), Phase 5 **PASS**
+  (56), Phase 6 **PASS** (39), Phase 7 **PASS** (43), Phase 8 **PASS** (40),
+  Phase 9 **PASS** (32), contrast audit **PASS** (27)
+- **Status:** ✅ complete (2026-08-06)
+
+**The mutations, and what caught each.** Two of them found gate defects rather
+than confirming gate strength, which is the point of running them at all.
+
+| Mutation | Caught by |
+|---|---|
+| `'h3'` dropped from the scale `cn()` knows | the source coupling **and** all 11 drawer items at 16px |
+| The header dropdown opens on focus again | focus-does-not-open, Tab-lands-on-first-child, **and** Escape-stays-closed |
+| The drawer's current item coloured like its siblings | *nothing, first time* — the distinguishability check took `current[0]` document-wide and the header's marked link now comes first, so a drawer check had quietly become a header check. Rewritten to assert **every** marked link against its own siblings and to require both surfaces; the drawer's gold floor was matching any gold on the page and now names the current label. Then caught by both |
+| The dropdown's children in the wrong order | the extraction-derived children **and** Tab-lands-on-first-child |
+| `text-h2-sm` dropped, `tablet:text-h2` kept | counters at **390 only** — 1440 stayed green, which is the whole reason that check runs at two widths |
+| The dropdown panel never hides | starts-closed, closes-on-pointer-leave **and** Escape-stays-closed |
+
+**Phase 10 found four defects, and three were invisible to every earlier gate.**
+`cn()` had been deleting font sizes since Phase 3 on both pages; neither nav
+surface marked the current page; the header had no dropdown at all where the
+original has one; and the first dropdown reopened itself on Escape. The first was
+found by a **contrast** check, because gold's legality depends on a size the text
+never had — and the size was wrong in a way that always looks deliberate.
+
+**Four subjects here are new rather than a re-run of Phase 5 on a second URL.**
+Phase 5 measured the homepage's components; three of this page's five have never
+been measured in an assembled document, and two grounds are new:
+
+| Subject | Why Phase 5 and Phase 9 could not have covered it |
+|---|---|
+| The nav's nine 12px labels over `image-30.jpg` | The header is transparent and `data-over-media`; Phase 5 measured it over the **hero's four slides**. This is a different photograph, and `PageBanner`'s own docblock says its scrim floor is set by *this* text, not by its `h1` |
+| `CtaBand` over `vehicle-with-elephants.jpg` | The homepage's CTA band has **no image** — `rgba(0,0,0,0)` under the scrim. Its slate/65 was set in Phase 3 for a flat ground, and `derive-scrim.mjs` covers the banner and the Vision/Mission band only |
+| The counter count-up, reduced motion, and the `IntersectionObserver` | `CounterStrip` is the only client component Phase B added. Phase 8 measured it on the gallery route, where the strip is in view on load |
+| Breakpoint **edges** on this page's own reflow | § 2 is `split` (two columns from `tablet:`) where the homepage's § 3 is `stacked`; the team grid is 1→2→4 and the counters 2→4. None of that shape exists on `/` |
 
 ## Phase B open items for the user
 
@@ -500,7 +654,8 @@ The homepage's own copy is **not** fixed here — see "Phase B open items".
 |---|---|
 | "2 Years of Experience" dates the business and will be wrong within months | Carried verbatim per decision H |
 | Four real headshots for the team section | Monogram tiles ship (decision G) |
-| Route slug `/terra-tanganyika` vs `/about` | Slug preserved for SEO continuity |
+| Route slug `/terra-tanganyika` vs `/about` | Slug preserved for SEO continuity — and the trailing slash with it, so the URLs served are the URLs the old site served |
+| **Eight nav destinations 404** — `/wildlife/`, `/mt-trekking/`, `/zanzibar/`, `/cultural/`, `/articles/`, `/gallery/`, `/contacts/`, `/faqs/`. Expected until those pages are built, and now pinned by the Phase 9 gate so a *new* dead link fails rather than joining them quietly. `/contacts/` is the one a visitor is most likely to reach, because the About CTA button points at it | Left dead; each resolves when its page lands |
 | **The homepage's eyebrows ship as all-caps content** ("WELCOME TO YOUR SAFARI PARTNER IN AFRICA"), which the CSS then uppercases again. Screen readers may spell out all-caps runs. Fixing it means re-extracting the homepage and rewriting `home.ts` — a Phase A change with its own gate run | Left as-is; Phase B does not touch homepage copy |
 | "About Us" nav parent — link or disclosure? `/faqs/` does not exist yet | Disclosure; FAQs added when the page exists |
 
@@ -513,3 +668,262 @@ The homepage's own copy is **not** fixed here — see "Phase B open items".
 - `verify-phase3.mjs` still carries the server leak Phase 4 fixed elsewhere.
   It is green and stays untouched — editing a passing gate for a defect it has
   not exhibited is how green gates stop meaning anything
+- **`about.ts` imports its chrome from `home.ts`, and the direction is wrong.**
+  The right shape is a `site.ts` both pages import. It was not done in Phase 7
+  because `verify-phase4.mjs` parses `home.ts` **as text** to compare its image
+  block against the Phase 2 manifest, guarded only by `declared.size > 0` —
+  moving entries out would leave that gate green while shrinking what it covers.
+  Do the refactor and the gate change together, when page three lands
+- **Phase 8 needs both container ids per section.** The extraction indexes
+  top-level `.e-con.e-parent`; `findings.md`'s inventory lists the inner ones.
+  The section background is on the outer container and the flex/padding rules on
+  the inner one, so a `post-26.css` lookup by one id gets half the styling
+- **Phase 9's gate cannot identify the page by the Welcome copy** — that heading
+  and paragraph are byte-identical on both pages. Use the banner `h1`, the
+  counters or the team block. *(Done: identity is the banner `h1` plus the
+  absence of the homepage's five own sections. It earned its keep immediately —
+  when a mutation 404'd the page, it reported `h1 = "404"` before anything else
+  had a chance to misread the error page as content.)*
+- **`trailingSlash: true` is load-bearing, not cosmetic.** Every href in the
+  build ends in a slash. Turning it off returns the site to the state where
+  `/terra-tanganyika/` 404s and `/terra-tanganyika` does not — and the homepage
+  keeps working either way, so the config looks harmless right up until a second
+  page is linked
+- **The extraction's `renders` flag is per top-level section only.** A container
+  hidden at all three breakpoints *inside* a rendering one is indistinguishable
+  from content, because the extractor un-hides containers to read them. Any page
+  three gate should derive the hidden set from `dom.html` the way
+  `verify-phase9.mjs` does, rather than inheriting Phase 4's assumption
+
+---
+
+# Phase C — the FAQs page (`/faqs/`)
+
+**Goal:** redesign the old site's FAQs page onto the Phase A/B system —
+restructured, not transcribed — with the same verification rigour the first two
+pages shipped behind.
+
+Reconnaissance is already recorded in `findings.md` under "Phase C — FAQs". The
+headline: **four of the six sections already exist**, `PageBanner` needs one
+optional field, and the whole phase turns on **one** new component whose content
+shape nothing in this build can currently express.
+
+Three things this page has that neither prior page did:
+
+| New here | Consequence |
+|---|---|
+| **Rich-text bodies** — `p`, `ul`/`li`, `strong`, one `h4` | Every content type so far is `string` or `string[]`. Decision K adds a typed block model rather than an HTML blob, so the verbatim gate keeps working |
+| **A third-party widget contract** — `elementskit-accordion.default` | Not Elementor stock. `extract-content.mjs` has no handler, and every Elementor-accordion selector reports **0 items** on a page with 16 |
+| **A disclosure pattern repeated 16 times** | The build's other two disclosures (nav drawer, header dropdown) are singletons. Phase 15's keyboard/ARIA sweep is the largest it has been |
+
+## Phase C decisions (locked — answered by the user before planning)
+
+| # | Decision | Consequence |
+|---|---|---|
+| K | **Answers are a typed block model**, not sanitised HTML | `Run = string \| {bold}`; `AnswerBlock = {kind:'p',runs} \| {kind:'ul',items} \| {kind:'h4',text}`. No `dangerouslySetInnerHTML` anywhere, and every string stays comparable to the extraction character for character — which is the only reason Phases 4/7/9's verbatim gates work |
+| L | **Strip the "1. "…"16. " prefixes; the component renders the index** | The numbering is authored *into* the copy on the live site, which hard-codes both the order and the column split. A **deliberate departure** from carry-verbatim, like decision H: the gate asserts the strip happened **and** that the extraction still has the digits |
+| M | **Single column, centred measure** | One list of 16 at every width. Reading order is 1→16 throughout, opening a panel never reflows a neighbour, and long answers get a readable line length. Departs from the original's 1–8 / 9–16 two-column split |
+| N | **Multiple panels open, all closed on load** | A visitor comparing the packing and visa answers keeps both open; a closed list shows all 16 questions at once, which is what an FAQ index is for. Departs from the original's single-open-per-column with item 1 pre-expanded |
+
+### Applied by precedent, not asked — but flagged
+
+| Item | Call | Precedent |
+|---|---|---|
+| "Safari Questions that we mostly **reeceive**" | **fixed** → "receive" | Decision F/H: fix mechanical, carry editorial. A straight misspelling is not a wording choice |
+| The **empty `<h4>`** rendering in § 2 | **dropped** | Broken markup, not content. An empty heading is a dead outline entry for a screen reader |
+| The toggler is `<a href="#collapse-…">` with no `role` | **`<button>`** | Same call as Phase 5's drawer and Phase 10's dropdown. A link navigates a hash and pushes history; this control does neither |
+| "FAQ’s" as the nav label vs "FAQs" in the page's own `h1` | **left alone**, listed as an open item | Cross-page: it is derived from the extraction and pinned by the Phase 4, 9 **and** 10 gates. Editing it is a Phase A change with a Phase A gate run behind it |
+
+## Section map — what is reused, what is extended, what is new
+
+| # | eid | Section | Component | Status |
+|---|---|---|---|---|
+| 0 | `2b949343` | Header + nav drawer | `SiteHeader`, `NavDrawer` | ✅ reuse as-is |
+| 1 | `27e60c87` | Banner — "FAQs" / "Safari related Questions" on `Cheetar-from-Serengeti.jpg` | `PageBanner` | ⚠ **+ optional subtitle** |
+| 2 | `51401d0a` | Heading + the 16 questions | `FaqAccordion` + `AnswerBody` | 🔨 new |
+| 3 | `5d1c0cd` | "Help me plan My next safari Adventure!" on **`Mkomazi-rhino-2.jpg`** (Phase 11 correction — `plane-scaled.jpg` is the *newsletter* band's, on child container `73b6ffbc`) | `CtaBand` | ✅ reuse as-is — it already renders `content.image` |
+| 4 | `7df635` | Newsletter | `NewsletterBand` | ✅ reuse as-is |
+| 5 | `a053b` | Footer + copyright | `SiteFooter` etc. | ✅ reuse as-is |
+| — | popup `842` | Enquiry modal | `EnquiryModal` | ✅ reuse as-is |
+
+**The banner's subtitle is decision I working, not a reversal of it.** Phase 7
+gave `PageBannerContent` no eyebrow, CTA or slideshow "because the original has
+none" — for the page it had measured. This page has a subtitle, so the type gains
+an optional one, measured.
+
+## Phases
+
+### Phase 11: FAQs reconnaissance & extraction
+- [x] Register `faqs` in `PAGES` (`scripts/lib/paths.mjs`). The per-page
+      namespacing Phase 6 built means this is the whole of the path work — but
+      **verify it** rather than assume, since Phase 6's finding was that a second
+      page silently overwrote the first's gate input
+- [x] Screenshot `/faqs/` at 1440 / 768 / 390, full + viewport
+- [x] **Teach `extract-content.mjs` the `elementskit-accordion.default` widget.**
+      It has no handler today, so it falls through to raw text — and the Phase 1
+      gate's "zero unhandled widgets" check is what will say so. The class
+      contract is `.elementskit-card` → `.elementskit-card-header` →
+      `a.ekit-accordion--toggler` → `span.ekit-accordion-title`, panel in
+      `.elementskit-card-body`
+- [x] Extract the answer bodies **into decision K's block model** — parse
+      `p`/`ul`/`li`/`strong`/`h4` into `AnswerBlock[]` at extraction time, so the
+      content module and the gate share one shape. Any tag outside that set must
+      **fail loudly**, not be dropped: a parser that silently ignores markup is
+      Phase 7's walker-with-a-hole again
+- [x] Record the numbering **as extracted** (`"1. What is…"`), so decision L's
+      strip can be asserted in both directions in Phase 12
+- [x] Image manifest — **2 references, both Elementor CSS backgrounds**, so a
+      markup scan finds neither. Read `post-28.css`. `Cheetar-from-Serengeti.jpg`
+      is new; `plane-scaled.jpg` needs checking against the `plane.jpg` already
+      in `public/assets/` — the names differ by WordPress's `-scaled` derivative
+      and the byte counts differ, so "we already have it" is a claim to test
+- [x] Alt text written from **having opened each image**, per the Phase 2 rule
+- **Gate:** every section in the `findings.md` inventory present in
+  `raw/faqs/content.json`; **16 questions and 16 answers**, with the block
+  parser's tag coverage asserted against the source markup rather than assumed;
+  zero unhandled widget types; the homepage **and** About gates still PASS after
+  the paths change; `npm run build` + `npm run lint` clean
+- **Status:** ✅ complete (2026-08-07) — gate PASS, 52 checks
+
+### Phase 12: Types, content, assets — and the `site.ts` refactor that is now due
+- [x] Extend `src/types/content.ts` — `Run`, `AnswerBlock`, `FaqItem`,
+      `FaqContent`, `FaqPageContent`; `PageBannerContent.subtitle?`
+- [x] Write `src/content/faqs.ts` **generated from the extraction, not retyped**
+      — the Phase 4 lesson (three alt strings transcribed from truncated console
+      output) and the Phase 7 method (`ts.transpileModule`, then compare real
+      values, never regex the file)
+- [x] Apply decision L: prefixes stripped, asserted **in both directions** — ours
+      without the digits, the extraction still with them
+- [x] ⚠ **Do the `home.ts` → `site.ts` chrome extraction here, with its gate
+      change, in one step.** The Phase B operating note defers it to "when page
+      three lands"; this is page three. `about.ts` already imports its chrome
+      from `home.ts`, and a third page doing the same makes the wrong direction
+      permanent. It is blocked on `verify-phase4.mjs`, which parses `home.ts`
+      **as text** to check its image block against the Phase 2 manifest, guarded
+      only by `declared.size > 0` — so moving entries out would leave that gate
+      green while shrinking what it covers. **Move the entries and re-point the
+      gate in the same commit, and prove it by mutation**, not by a green re-run
+- [x] Assert the 2 images decode at their declared dimensions, on disk and in
+      the manifest
+- **Gate:** `faqs.ts` matches the extraction character for character except at
+  the decision-L strip and the "reeceive" fix, which are asserted as **changed**
+  — and the live site's defects asserted as still present in the extraction, so
+  a later "correction" to the source of truth fails too. An invented-copy net
+  over **every** exported string, including inside `AnswerBlock` runs and list
+  items, with an explicit allowlist. The net's own count reconciled against a
+  hand count of the module — *a count nothing compares against is not a
+  measurement*, and Phase 7's hole was exactly a nested-array branch. Every
+  prior gate re-run green after the `site.ts` move
+- **Status:** ✅ complete (2026-08-21) — gate PASS, 35 checks; negative-tested
+  with eight mutations, two of them against the extraction
+
+### Phase 13: `FaqAccordion`, `AnswerBody`, and the banner subtitle
+- [x] `AnswerBody` — renders `AnswerBlock[]`. No `dangerouslySetInnerHTML`
+      (decision K). `h4` inside an answer becomes the correct level for its
+      position in the assembled document, not a literal `h4`
+- [x] `FaqAccordion` — 16 disclosures, decision M (single column, centred
+      measure) and decision N (multiple open, all closed on load). `<button>` per
+      the precedent table, `aria-expanded` + `aria-controls`, each question a
+      real heading so the 16 are an outline rather than 16 links. Panel height
+      animated, and **`prefers-reduced-motion` honoured** — the same requirement
+      that produced Phase 5's hero pause control and Phase 8's counter guard
+- [x] `PageBanner` gains the optional subtitle. **The existing `PageBanner` gate
+      checks must still pass unchanged** — About passes no subtitle, so the
+      addition has to be inert there
+- [x] ⚠ **Derive this banner's scrim; do not copy About's.** The photograph is
+      different. Its floor is set by the transparent header's nine 12px nav
+      labels sitting on it, not by its own large `h1` — the Phase 8 finding
+      exactly. The original ships `#242B30` (Terra's own slate) at **opacity
+      0.3**, and About's *derived* floor for the same constraint was 0.51, so the
+      original is expected to fail. Run `scripts/derive-scrim.mjs`
+- [x] Render all of it in `/components` **off `src/content/faqs.ts`, not
+      fixtures** — the Phase 8 rule: a fixture that *is* the content cannot drift
+      from it
+- **Gate:** build + lint clean; the accordion's ARIA, keyboard operation and
+  reduced-motion behaviour measured on the gallery route; both contrast probes
+  reporting **the runs they sampled**, so an element measured by neither fails
+  rather than passes — Phase 5's nav and Phase 8's monogram were both found that
+  way; the display-face check (`opsz`) on any display type set outside `h1..h4`.
+  Negative-tested with mutations, not trusted once
+- **Status:** ✅ complete (2026-08-21) — gate PASS, 42 checks; negative-tested
+  with eight mutations. Two unplanned fixes landed here and are recorded in
+  `findings.md`: the shared DOM contrast probe was skipping every `/opacity`
+  colour in the build, and `CtaBand`'s scrim was raised 65% → 72% for margin
+
+### Phase 14: Page assembly
+- [x] `src/app/faqs/page.tsx` — four body sections in live-site order, **no
+      strings in the route file**
+- [x] ⚠ **Un-pin `/faqs/` in `verify-phase9.mjs` and `verify-phase10.mjs`.** Both
+      gates currently assert it as a *known-missing* destination. That pin is the
+      mechanism working: a destination that starts resolving has to be a
+      deliberate edit. Expect the About gates to **fail first** and be corrected,
+      which is the intended sequence, not a regression
+- [x] Verify `/faqs/` answers **with the trailing slash** — Phase 9's 404 came
+      from exactly this and `trailingSlash: true` is load-bearing
+- **Gate:** `verify-phase14.mjs` deriving expected strings from
+  `raw/faqs/content.json` at run time; page identity asserted on something this
+  page alone has (the banner `h1` is "FAQs" — note the CTA band, newsletter and
+  footer copy are shared, and `7df635`/`a053b` are the *same eids* as the
+  homepage's); the hidden-container set derived from `dom.html` at run time per
+  the Phase 9 operating note, not inherited; all images loaded
+  (`naturalWidth > 0` **after** scrolling the page through); every internal link
+  resolved with the remaining not-yet-built set still pinned; zero third-party
+  requests. Negative-tested with mutations
+- **Status:** ✅ complete (2026-08-21) — gate PASS, 22 checks; negative-tested
+  with five mutations. Correction: only `verify-phase9.mjs` pinned `/faqs/`;
+  `verify-phase10.mjs` has no link check. The pin itself was a tautology and
+  was fixed here — see `findings.md`
+
+### Phase 15: QA
+- [x] Responsive sweep at **breakpoint edges**, `n-1` and `n` — 390 · 540/541 ·
+      768/769 · 1024 · 1240/1241 · 1440 · 1799/1800
+- [x] Keyboard + ARIA on the assembled document. **This is the phase's real
+      subject**: 16 disclosures is the largest interactive surface the build has
+      shipped, and the other two disclosures are singletons. Tab order through
+      16 collapsed and 16 expanded, Enter/Space on every one, focus never lost
+      when a panel closes above the scroll position
+- [x] Heading hierarchy on the assembled document — 16 question headings plus
+      whatever level an in-answer `h4` resolves to. Phase 5 found a skipped level
+      that lived in **neither** component
+- [x] Contrast re-audit on the **real page with the real copy**. Phase 5's mosaic
+      failed because its scrim was tuned against shorter fixture copy
+- [x] Panel animation under `prefers-reduced-motion`
+- [x] Long-answer behaviour: expand all 16 and check nothing overflows or
+      collapses the measure at 390
+- **Gate:** `verify-phase15.mjs` in the shape of `verify-phase5.mjs` and
+  `verify-phase10.mjs`. All prior gates re-run green. Negative-tested with
+  mutations. Build + lint clean
+- **Status:** ✅ complete (2026-08-21) — gate PASS, 42 checks; negative-tested
+  with five mutations
+
+## Phase C operating notes — read before starting a phase
+
+- **Run gates one at a time on this machine.** Unchanged from Phase B: chromium
+  is OOM-killed under WSL2 when `sharp` decodes full-page PNGs alongside it. A
+  hang is a state to inspect with `ps`/`ss`/`free`, not a duration to endure
+- **The two accordion widgets are two Elementor widgets, not one.** `3b7f0f7`
+  holds 1–8 and `42040feb` holds 9–16. Decision M merges them into one list, so
+  the extraction must preserve **source order across both** or the questions
+  interleave
+- **Every selector that works on an Elementor accordion reports zero here.** A
+  first probe using `.elementor-tab-title` / `details` / `[role="tab"]` returned
+  **0 items on a page with 16** — and a count of zero prints as cleanly as any
+  other number. Any check touching the accordion needs a floor on it
+- **The extraction's `renders` flag is per top-level section only** — a container
+  hidden at all three breakpoints *inside* a rendering one is indistinguishable
+  from content. Derive the hidden set from `dom.html` at run time, as
+  `verify-phase9.mjs` does
+- **`trailingSlash: true` is load-bearing.** `/faq/` and `/faqs` both 301 to
+  `/faqs/` on the live site, so the canonical form is the one the build emits —
+  but only while that config stays on
+- **`verify-phase3.mjs` still carries the server leak Phase 4 fixed elsewhere.**
+  Green, and it stays untouched
+
+## Phase C open items for the user
+
+| Item | Default if unanswered |
+|---|---|
+| **"FAQ’s" vs "FAQs"** — the nav label carries a grocer's apostrophe the page's own `h1` does not. Fixing it is a Phase A edit: it is derived from the extraction and pinned by the Phase 4, 9 and 10 gates | Carried; the `h1` says "FAQs" and the nav says "FAQ’s", as the live site does |
+| **`FAQPage` JSON-LD structured data.** The block model makes it nearly free, and an FAQ page is the one page type where it demonstrably changes search results. The original has none, and decision I says build for the page measured | Not built |
+| **Six nav destinations still 404** — `/wildlife/`, `/mt-trekking/`, `/zanzibar/`, `/cultural/`, `/articles/`, `/gallery/`, `/contacts/`. `/faqs/` leaves the list this phase. `/contacts/` remains the one a visitor is most likely to reach | Left dead; each resolves when its page lands |
+| Carried over from Phase B: the "2 Years of Experience" figure, four real team headshots, the `/terra-tanganyika` slug, and the homepage's all-caps eyebrows | Unchanged |

@@ -1,15 +1,20 @@
 import type { Metadata } from 'next';
 import * as about from '@/content/about';
+import * as faqs from '@/content/faqs';
 import { CopyrightBar } from '@/components/CopyrightBar';
 import { CounterStrip } from '@/components/CounterStrip';
 import { CtaBand } from '@/components/CtaBand';
+import { ChapterMosaic } from '@/components/ChapterMosaic';
+import { FeaturedExperiences } from '@/components/FeaturedExperiences';
 import { ExperienceCarousel } from '@/components/ExperienceCarousel';
-import { HeroSlider } from '@/components/HeroSlider';
-import { ItineraryCarousel } from '@/components/ItineraryCarousel';
+import { FaqAccordion } from '@/components/FaqAccordion';
+import { Hero } from '@/components/Hero';
+import { JourneyGallery } from '@/components/JourneyGallery';
 import { MediaTextSection } from '@/components/MediaTextSection';
-import { NewsletterBand } from '@/components/NewsletterBand';
+import { ManifestoSection } from '@/components/ManifestoSection';
 import { PageBanner } from '@/components/PageBanner';
-import { ReviewsCarousel } from '@/components/ReviewsCarousel';
+import { PullQuote } from '@/components/PullQuote';
+import { ReasonsSection } from '@/components/ReasonsSection';
 import { SignatureMosaic } from '@/components/SignatureMosaic';
 import { SiteChrome } from '@/components/SiteChrome';
 import { SiteFooter } from '@/components/SiteFooter';
@@ -75,8 +80,39 @@ export default function ComponentGallery() {
           the header's transparent state has to be checked over the hero, not
           over a neutral band. */}
       <main data-gallery>
-        <section data-component="HeroSlider">
-          <HeroSlider content={fixtures.hero} />
+        <section data-component="Hero">
+          <Hero content={fixtures.hero} />
+        </section>
+
+        <Label id="manifesto">ManifestoSection</Label>
+        <section data-component="ManifestoSection">
+          <ManifestoSection content={fixtures.manifesto} />
+        </section>
+
+        <Label id="destinations">ChapterMosaic</Label>
+        <section data-component="ChapterMosaic">
+          <ChapterMosaic content={fixtures.destinations} />
+        </section>
+
+        <Label id="experience-grid">FeaturedExperiences</Label>
+        <section data-component="FeaturedExperiences">
+          <FeaturedExperiences content={fixtures.experienceGrid} />
+        </section>
+
+        <Label id="reasons">ReasonsSection</Label>
+        <section data-component="ReasonsSection">
+          <ReasonsSection content={fixtures.reasons} />
+        </section>
+
+        {/* Phase 5 / decision D. Staged immediately above the recognition strip
+            because that is where it goes on the homepage the day input I3 lands
+            — a traveller's words, then the three bodies that stand behind them.
+            It is **not** wired into `HomepageEditorial`, and
+            `scripts/verify-pullquote.mjs` fails if it ever is while the only
+            quotation on hand is a specimen. */}
+        <Label id="pullquote">PullQuote — decision D, specimen copy, not on the homepage</Label>
+        <section data-component="PullQuote">
+          <PullQuote content={fixtures.pullQuote} />
         </section>
 
         <Label id="trust">TrustLogoStrip</Label>
@@ -104,19 +140,14 @@ export default function ComponentGallery() {
           <ExperienceCarousel content={fixtures.experiences} />
         </section>
 
-        <Label id="itineraries">ItineraryCarousel</Label>
-        <section data-component="ItineraryCarousel">
-          <ItineraryCarousel content={fixtures.itineraries} />
+        <Label id="itineraries">JourneyGallery</Label>
+        <section data-component="JourneyGallery">
+          <JourneyGallery content={fixtures.journeys} />
         </section>
 
         <Label id="signature">SignatureMosaic</Label>
         <section data-component="SignatureMosaic">
           <SignatureMosaic content={fixtures.signature} />
-        </section>
-
-        <Label id="reviews">ReviewsCarousel</Label>
-        <section data-component="ReviewsCarousel">
-          <ReviewsCarousel content={fixtures.reviews} />
         </section>
 
         <Label id="ctaband">CtaBand — decision A, not yet on the homepage</Label>
@@ -162,9 +193,25 @@ export default function ComponentGallery() {
           <TeamGrid content={about.team} />
         </section>
 
-        <Label id="newsletter">NewsletterBand</Label>
-        <section data-component="NewsletterBand">
-          <NewsletterBand content={fixtures.newsletter} image={fixtures.newsletterImage} />
+        {/* Phase C. Rendered off `src/content/faqs.ts`, not fixtures — the
+            Phase 8 rule: a fixture that *is* the content cannot drift from it,
+            and `fixtures.ts` is the file that announced itself as verbatim and
+            was silently paraphrased. All sixteen, with the real answers, because
+            the long ones are what the measure and the panel animation have to
+            survive. */}
+        <Label id="pagebanner-faqs">PageBanner — FAQs, with the optional subtitle</Label>
+        <section data-component="PageBanner-faqs">
+          <PageBanner content={faqs.banner} />
+        </section>
+
+        <Label id="faqs">FaqAccordion — 16 disclosures, decisions L · M · N</Label>
+        <section data-component="FaqAccordion">
+          <FaqAccordion content={faqs.faqs} />
+        </section>
+
+        <Label id="ctaband-faqs">CtaBand — FAQs, the photograph that re-derived the scrim</Label>
+        <section data-component="CtaBand-faqs">
+          <CtaBand content={faqs.planCta} />
         </section>
 
         <Label id="footer">SiteFooter + CopyrightBar</Label>

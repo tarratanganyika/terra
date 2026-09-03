@@ -3,7 +3,7 @@
  * Phase 2 gate: WCAG 2.1 contrast audit on the Terra palette.
  *
  * The spec calls this out as a required gate because Terra's accent is a
- * mid-lightness gold (#C78C00) and the page background is near-white (#F1F1F1)
+ * mid-lightness gold (#C78C00) and the current paper is near-white (#FCF6EC)
  * — a light-on-light pairing that fails silently if nobody measures it.
  *
  * Every pairing the design actually uses is listed below with the minimum ratio
@@ -18,20 +18,47 @@
  */
 
 /* ---------------------------------------------------------------- palette */
-/** Mirrors the @theme block in src/app/globals.css. Keep in sync. */
-const C = {
-  cream: '#F1F1F1',
-  sand: '#DEDEDE',
-  sandDark: '#B1A7A6',
-  white: '#FFFFFF',
-  gold: '#C78C00',
-  goldHover: '#D9A21A',
-  ink: '#161A1D',
-  slate: '#242B30',
-  brown: '#523A14',
-  brownDeep: '#2B1E0A',
-  mutedInk: '#7A7A7A',
-};
+/**
+ * Read from `src/app/globals.css` rather than mirrored by hand.
+ *
+ * It *was* a hand copy, and it had already drifted: it named `cream` and `sand`
+ * long after the stylesheet renamed those tokens to `--color-paper` and
+ * `--color-stone`. The values still happened to match, so the audit was correct
+ * by luck — a gate reading colours the stylesheet no longer defines is a gate
+ * measuring something that does not ship, and it reports that state as PASS.
+ * The contrast uplift moves tokens, which is exactly when luck runs out.
+ *
+ * `--color-gold-hover` arrives as `goldHover`, so the pairings below read the
+ * same as they did.
+ */
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
+
+const REPO_ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const GLOBALS = path.join(REPO_ROOT, 'src/app/globals.css');
+
+function readPalette() {
+  const css = readFileSync(GLOBALS, 'utf8');
+  const theme = css.match(/@theme static\s*\{([\s\S]*?)\n\}/);
+  if (!theme) throw new Error(`no "@theme static" block found in ${GLOBALS}`);
+  const out = { white: '#FFFFFF' }; // not a token: the literal the design uses
+  for (const m of theme[1].matchAll(/--color-([a-z-]+):\s*(#[0-9a-fA-F]{3,8})\s*;/g)) {
+    const name = m[1].replace(/-([a-z])/g, (_, c) => c.toUpperCase());
+    out[name] = m[2];
+  }
+  const required = ['paper', 'stone', 'stoneDark', 'gold', 'goldHover', 'ink',
+    'inkMuted', 'slate', 'brown', 'brownDeep'];
+  const missing = required.filter((k) => !out[k]);
+  if (missing.length) {
+    throw new Error(
+      `globals.css is missing colour token(s) this audit measures: ${missing.join(', ')}.\n` +
+      `A renamed token must be renamed here too — that is the drift this loader exists to catch.`,
+    );
+  }
+  return out;
+}
+
+const C = readPalette();
 
 /* ------------------------------------------------------------ WCAG maths */
 function srgbToLinear(c) {
@@ -64,16 +91,16 @@ function contrast(fg, bg) {
  */
 const PAIRINGS = [
   /* --- body and heading text on the light surfaces --------------------- */
-  { role: 'body text on page background', fg: C.ink, bg: C.cream, min: 4.5 },
-  { role: 'body text on sand', fg: C.ink, bg: C.sand, min: 4.5 },
-  { role: 'heading (slate) on page background', fg: C.slate, bg: C.cream, min: 4.5 },
+  { role: 'body text on page background', fg: C.ink, bg: C.paper, min: 4.5 },
+  { role: 'body text on stone', fg: C.ink, bg: C.stone, min: 4.5 },
+  { role: 'heading (slate) on page background', fg: C.slate, bg: C.paper, min: 4.5 },
   { role: 'heading (slate) on white card', fg: C.slate, bg: C.white, min: 4.5 },
 
   /* --- the gold accent -------------------------------------------------- */
   {
     role: "Terra's own body grey on page background",
-    fg: C.mutedInk,
-    bg: C.cream,
+    fg: C.inkMuted,
+    bg: C.paper,
     min: 4.5,
     expect: 'fail',
     note: "the live site's paragraph colour. Not adopted as a text default; --color-ink is.",
@@ -81,7 +108,7 @@ const PAIRINGS = [
   {
     role: 'gold text on page background',
     fg: C.gold,
-    bg: C.cream,
+    bg: C.paper,
     min: 4.5,
     expect: 'fail',
     note: 'gold is never a body-text colour on light. Eyebrows on light use ink or slate.',
@@ -89,10 +116,10 @@ const PAIRINGS = [
   {
     role: 'gold as a non-text mark on page background (rules, icons, borders)',
     fg: C.gold,
-    bg: C.cream,
+    bg: C.paper,
     min: 3.0,
     expect: 'fail',
-    note: 'gold rules/icons on cream are decorative only — never the sole carrier of meaning.',
+    note: 'gold rules/icons on paper are decorative only — never the sole carrier of meaning.',
   },
   { role: 'gold text on ink', fg: C.gold, bg: C.ink, min: 4.5 },
   { role: 'gold text on slate', fg: C.gold, bg: C.slate, min: 4.5 },
@@ -128,16 +155,100 @@ const PAIRINGS = [
   { role: 'gold-filled button hover — ink label', fg: C.ink, bg: C.goldHover, min: 4.5 },
   { role: 'ink-filled button — white label', fg: C.white, bg: C.ink, min: 4.5 },
   { role: 'brown-filled button — white label', fg: C.white, bg: C.brown, min: 4.5 },
-  { role: 'outline button on cream — ink label', fg: C.ink, bg: C.cream, min: 4.5 },
-  { role: 'outline button border (sand-dark) on cream', fg: C.sandDark, bg: C.cream, min: 3.0, expect: 'fail', note: 'a decorative hairline; the label carries the affordance. Focus ring uses gold on dark / ink on light.' },
+  { role: 'outline button on paper — ink label', fg: C.ink, bg: C.paper, min: 4.5 },
+  { role: 'outline button border (stone-dark) on paper', fg: C.stoneDark, bg: C.paper, min: 3.0, expect: 'fail', note: 'a decorative hairline; the label carries the affordance. Focus ring uses gold on dark / ink on light.' },
 
   /* --- the dark surfaces ------------------------------------------------ */
   { role: 'white text on ink', fg: C.white, bg: C.ink, min: 4.5 },
   { role: 'white text on slate', fg: C.white, bg: C.slate, min: 4.5 },
   { role: 'white text on brown', fg: C.white, bg: C.brown, min: 4.5 },
   { role: 'white text on brown-deep (copyright bar)', fg: C.white, bg: C.brownDeep, min: 4.5 },
-  { role: 'sand text on brown', fg: C.sand, bg: C.brown, min: 4.5 },
-  { role: 'sand-dark text on brown', fg: C.sandDark, bg: C.brown, min: 4.5 },
+  { role: 'stone text on brown', fg: C.stone, bg: C.brown, min: 4.5 },
+  { role: 'stone-dark text on brown', fg: C.stoneDark, bg: C.brown, min: 4.5 },
+
+  /* --- nomad's measured floor ------------------------------------------
+     The contrast uplift adopts nomad-tanzania.com's *measured* ratios as the
+     target. These rows use Terra's current executable palette; the floors come
+     from `scripts/measure-nomad.mjs`:
+
+       primary text on a light ground     12.57:1   (#20373b on #fff)
+       link / accent text on light         6.89:1   (#b2191a on #fff)
+       reversed copy on a washed ground    9.22:1   (white on rgba(32,55,59,.9))
+
+     These rows pin the *palette pairings the uplift relies on*. They cannot
+     catch a component reaching for the wrong token — that is what
+     `scripts/verify-contrast.mjs` measures on the rendered page, and this file
+     has been wrong about exactly that before. What they do catch is a token
+     moving out from under the uplift afterwards. */
+  { role: 'NOMAD primary — ink on paper', fg: C.ink, bg: C.paper, min: 12.57 },
+  { role: 'NOMAD primary — ink on white', fg: C.ink, bg: C.white, min: 12.57 },
+  { role: 'NOMAD primary — ink on stone', fg: C.ink, bg: C.stone, min: 12.57 },
+  { role: 'NOMAD primary — slate heading on paper', fg: C.slate, bg: C.paper, min: 12.57 },
+  { role: 'NOMAD primary — slate heading on white', fg: C.slate, bg: C.white, min: 12.57 },
+  {
+    role: 'NOMAD primary — brown-deep numerals/labels on paper',
+    fg: C.brownDeep,
+    bg: C.paper,
+    min: 12.57,
+    note: 'replaces gold on current paper (2.72:1) for counter numerals, team initials and FAQ numerals.',
+  },
+  {
+    role: 'NOMAD primary — slate heading on stone',
+    fg: C.slate,
+    bg: C.stone,
+    min: 12.57,
+    expect: 'fail',
+    note:
+      'current stone #ebe2d9 measures 11.22:1. Retired stone #dedede measured 10.67:1, ' +
+      'and Trust used to consume that pairing on the homepage. Trust now uses paper; ' +
+      'this row remains a documented dead end for structural stone bands: do not put ' +
+      'a slate heading on stone.',
+  },
+  {
+    role: 'NOMAD accent — ink label on gold-hover (the filled button)',
+    fg: C.ink,
+    bg: C.goldHover,
+    min: 6.89,
+    note: 'why the filled button ground moves from gold (5.98:1) to gold-hover (7.61:1).',
+  },
+  {
+    role: 'NOMAD accent — ink label on gold (the ground being replaced)',
+    fg: C.ink,
+    bg: C.gold,
+    min: 6.89,
+    expect: 'fail',
+    note: '5.98:1 — clears AA but sits under nomad\'s accent tier. This is the row that moved the button.',
+  },
+  {
+    role: 'NOMAD accent — gold-hover text on ink',
+    fg: C.goldHover,
+    bg: C.ink,
+    min: 6.89,
+    note: 'the accent-on-dark pairing that clears the floor; plain gold on ink is 5.98:1.',
+  },
+  { role: 'NOMAD reversed — white on brown', fg: C.white, bg: C.brown, min: 9.22 },
+  { role: 'NOMAD reversed — white on brown-deep', fg: C.white, bg: C.brownDeep, min: 9.22 },
+  { role: 'NOMAD reversed — white on slate', fg: C.white, bg: C.slate, min: 9.22 },
+  {
+    role: 'NOMAD reversed — stone text on brown',
+    fg: C.stone,
+    bg: C.brown,
+    min: 9.22,
+    expect: 'fail',
+    note:
+      'current stone measures 8.31:1; retired stone #dedede measured 7.91:1. A deliberate ' +
+      'hold: nomad has no muted tier at all, so the honest fix is to stop de-emphasising ' +
+      'with colour on dark grounds too. Out of the approved scope for this pass; recorded ' +
+      'as the next thing to take.',
+  },
+  {
+    role: 'NOMAD reversed — stone-dark text on brown',
+    fg: C.stoneDark,
+    bg: C.brown,
+    min: 9.22,
+    expect: 'fail',
+    note: 'measures 4.53:1 — the dark-ground twin of --color-ink-muted. Same hold, same reason.',
+  },
 
   /* --- the two surfaces that must read as different --------------------- */
   {

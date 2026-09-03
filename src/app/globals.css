@@ -9,9 +9,10 @@
 
    The *architecture* is asilia's, ported verbatim: the rem type scale, the four
    measured breakpoints, the radii, the motion durations, the `<em>`-switches-to-
-   script heading rule. Only the colour values are Terra's, lifted from the
-   Elementor kit in old/wp-content/uploads/elementor/css/ and independently
-   confirmed against the rendered live page in Phase 1.
+   script heading rule. The colour system is Terra's: most values were lifted
+   from the Elementor kit in old/wp-content/uploads/elementor/css/ and confirmed
+   against the rendered live page in Phase 1. Paper is warmed from that extracted
+   neutral and stone is derived from paper; their provenance is recorded below.
 
    Every pairing below is measured by scripts/contrast-audit.mjs, which is a
    Phase 2 gate. Change a colour here and run it.
@@ -29,8 +30,23 @@
      forest / teal-deep / navy) described colours Terra does not have, and
      carrying it into a gold-and-brown site would misname every token. */
 
-  --color-paper: #f1f1f1; /* page background — Elementor 7fbea4f */
-  --color-stone: #dedede; /* secondary surface — 4a0cfef */
+  --color-paper: #fcf6ec; /* page background — **warmed**. The extraction took
+                             #f1f1f1 from Elementor 7fbea4f, which is a neutral
+                             grey: L* 95.1, b* -0.01. This is W2 "linen",
+                             L* 97.1, a* 0.31, b* 5.50 — warm, and *lighter*,
+                             which is the counter-intuitive half. `slate on
+                             paper` clears the 12.57 primary floor by 0.14 at
+                             #f1f1f1, about one 8-bit step, so every unit of
+                             luminance spent on creaminess comes out of that
+                             margin. Two plausible parchments died there
+                             (#f4efe6 at -0.04, #f2ece1 at -0.36). Warmth is
+                             nearly free because b* rides the blue channel and
+                             blue weighs 0.0722; darkness is what costs. Linen
+                             measures 13.35 against slate, +0.78. */
+  --color-stone: #ebe2d9; /* secondary surface — derived from the new paper, not
+                             picked: same hue family, held at the -6.6 L* step
+                             #dedede sat below #f1f1f1, so the two surfaces
+                             still separate at 1.19:1 exactly as they did. */
   --color-stone-dark: #b1a7a6; /* borders, hairlines — cfd8e81 */
 
   --color-gold: #c78c00; /* brand accent — 5 separate kit slots */
@@ -38,9 +54,16 @@
 
   --color-ink: #161a1d; /* default body text — `secondary` */
   --color-ink-muted: #7a7a7a; /* the live site's paragraph grey — `primary`.
-                                 3.80:1 on paper: fails AA, so it is NOT the
-                                 body default. Available for large/decorative
-                                 text only. See the audit. */
+                                 3.99:1 on current paper: fails AA, so it was
+                                 never the body default. **Retired as a text colour
+                                 entirely** by the contrast uplift: nomad, the
+                                 source of truth for that work, has no muted tier
+                                 at all — it de-emphasises with size and weight
+                                 and keeps the colour at full strength. Kept as a
+                                 token because the foundation gallery documents
+                                 it and because deleting a token to make a rule
+                                 unenforceable is not the same as enforcing it.
+                                 Nothing in src/ paints text with it. */
   --color-slate: #242b30; /* headings, dark nav surfaces — 044b931 */
 
   --color-brown: #523a14; /* deep panels — 638d055 */
@@ -58,30 +81,105 @@
      already claims that name. */
 
   /* --- type -------------------------------------------------------------
-     Display faces are asilia's (locked decision #4); the body sans is Terra's
-     own Open Sans, replacing asilia's system Helvetica stack. See fonts.ts. */
+     Petrona (display) and Montserrat (body), both self-hosted, both carrying a
+     measured `size-adjust` — 106.2% and 102%. They replaced Bodoni Moda and
+     Open Sans in Phase 3 of the homepage redesign; Sacramento stays as a rare
+     accent. See fonts.ts for what each adjustment matches and what it costs. */
   --font-display: var(--font-display-serif), Georgia, "Times New Roman", serif;
   --font-script: var(--font-display-script), "Segoe Script", cursive;
   --font-sans: var(--font-body-sans), "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 
   /* Sizes are rem so the >=1800px root scale (x1.2) carries them. Display
      line-height is a tight 1.1 throughout. h1 and h2 step down below 769px —
-     measured on the original, see the @media blocks below. */
-  --text-hero: 3.5rem; /* 56px  h1, >=769px */
-  --text-hero--line-height: 1.1; /* 61.6px */
-  --text-hero-md: 2.5rem; /* 40px  h1, 541-768px */
-  --text-hero-sm: 2.25rem; /* 36px  h1, <=540px */
-  --text-script: 4.9rem; /* 78.4px  <em> inside h1 (1.4em) */
-  --text-script--line-height: 1.1; /* 86.24px */
-  --text-h2: 3rem; /* 48px, >=769px */
-  --text-h2--line-height: 1.1; /* 52.8px */
-  --text-h2-sm: 2rem; /* 32px, <=768px */
+     measured on the original, see the @media blocks below.
+
+     The steps below survive the Petrona swap because its `size-adjust` was
+     derived to match x-height, which moves display line length by −0.9%.
+     Re-checked on the real pages rather than assumed:
+     `node scripts/measure-type-scale.mjs --compare <before> <after>`.
+
+     ### The editorial scale (homepage refinement, Phase 2)
+
+     The brief asks for fewer, larger words. Each role gets a **band** rather
+     than one number, and the band is spanned by the >=1800px root scale — the
+     desktop token sits at the band's floor and the wide step carries it up:
+
+       hero       `--text-hero`       72 -> 86.4   band 72-96
+       heading    `--text-h2`         52 -> 62.4   band 48-64
+       statement  `--text-statement`  44 -> 52.8   band 40-56   (new tier)
+       body       `--text-body`       18 -> 19     band 17-19   (pinned, below)
+       eyebrow    `--text-label`      12 -> 13     band 11-13   (pinned, below)
+
+     **The `-sm` and `-md` steps are deliberately below their band, and that is
+     measured rather than conceded.** At 390px a heading gets a 351px container,
+     and the display face sets its longest word in the current copy —
+     `Conservation` — at 293px at 48px, 342px at 56px and 393px at 64px. A word
+     wider than its container overflows; no line break can save it. So 64px h1
+     at 390px clips `Experiences` (/cultural), `Remarkable` (/foundation) and
+     `Conservation`, and 72px clips `Tanganyika` too. The bands describe the
+     desktop tokens the brief was written against; the small steps are held at
+     the largest size the 390px container actually takes, with headroom.
+     Measurement: progress.md, Phase 2. Raise `--text-hero-sm` only against a
+     re-run of that probe.
+
+     **`--text-statement` is a new tier**, for the manifesto's closing statement
+     and other large non-heading copy. The scale ran h2 48 -> h3 24 -> lead 20
+     with nothing between, so a 40-56px statement had nowhere to live and would
+     have been written as an h2 it is not.
+
+     **`--text-display` is a second new tier, added in the Final Premium Polish
+     pass, and it reverses a Phase 2 decision.** Phase 2 wrote here that no
+     display tier was needed because "the cinematic band is 64-96px and
+     `--text-hero` already renders 72 -> 86.4 inside it, so a fourth token would
+     have been a second name for the same size". That was true of the sizes and
+     false of the *steps*, and the measurement is what showed it
+     (findings.md §6.1): the manifesto's `h2` takes the `text-hero` **utility**,
+     which resolves one token at every width, while the `h1` it borrows from
+     steps 52 -> 60 -> 72 through the base rules below. So the manifesto held
+     72px all the way down to 390px while the hero dropped to 52, and the second
+     thing on the page rendered 38% larger than the first. At 1440 and 1800 they
+     tied. The hero was never the largest heading on the page at any width.
+
+     The tier is therefore the step the scale was missing rather than a fourth
+     name for the hero: it sits one rung under the hero at every width and one
+     rung over `h2`, and its desktop size is the **top of the plan's own 48-64px
+     band for major editorial headings** — which is what the manifesto is.
+
+       width      hero   display   h2    statement
+       <=540       52       48     40       44
+       541-768     60       52     40       44
+       >=769       72       64     52       44
+       >=1800    86.4     76.8   62.4     52.8
+
+     48px at 390 rather than 44 because `--text-statement` is 44 at every width:
+     at 44 the manifesto's heading and its own closing statement would have
+     collided on one size inside one moment. The 390px container is 351px and
+     `Tanzania` sets ~195px at 48px against the probe recorded above, so the tier
+     clears the clipping constraint that pins `--text-hero-sm`. */
+  --text-hero: 4.5rem; /* 72px  h1, >=769px  (86.4 at >=1800) */
+  --text-hero--line-height: 1.1; /* 79.2px */
+  --text-hero-md: 3.75rem; /* 60px  h1, 541-768px */
+  --text-hero-sm: 3.25rem; /* 52px  h1, <=540px */
+  --text-script: 6.3rem; /* 100.8px  <em> inside h1 (1.4em) */
+  --text-script--line-height: 1.1; /* 110.88px */
+  --text-display: 4rem; /* 64px, >=769px  (76.8 at >=1800) */
+  --text-display--line-height: 1.1; /* 70.4px */
+  --text-display-md: 3.25rem; /* 52px, 541-768px */
+  --text-display-sm: 3rem; /* 48px, <=540px */
+  --text-h2: 3.25rem; /* 52px, >=769px  (62.4 at >=1800) */
+  --text-h2--line-height: 1.1; /* 57.2px */
+  --text-h2-sm: 2.5rem; /* 40px, <=768px */
+  --text-statement: 2.75rem; /* 44px, >=769px  (52.8 at >=1800) */
+  --text-statement--line-height: 1.15; /* 50.6px */
+  --text-statement-sm: 2.25rem; /* 36px, <=768px */
   --text-h3: 1.5rem; /* 24px */
   --text-h3--line-height: 1.1667; /* 28px */
-  --text-lead: 1.25rem; /* 20px */
-  --text-lead--line-height: 1.2; /* 24px */
-  --text-body: 1rem; /* 16px */
-  --text-body--line-height: 1.75; /* 28px */
+  --text-lead: 1.375rem; /* 22px — held at 1.22x body. At the old 20px it would
+                            sit 11% above an 18px body, which reads as body. */
+  --text-lead--line-height: 1.2; /* 26.4px */
+  --text-body: 1.125rem; /* 18px */
+  --text-body--line-height: 1.6667; /* 30px — 1.75 would have given 31.5px, and
+                                       the page is already being cut to 10vh. */
   --text-small: 0.9rem; /* 14.4px */
   --text-small--line-height: 1.3889; /* 20px */
   --text-label: 0.75rem; /* 12px — the dominant UI text on the original */
@@ -162,6 +260,31 @@
   --radius: 6px;
 }
 
+/* --- the reading tiers do not take the wide-screen zoom --------------------
+   `html { font-size: 120% }` at >=1800px is a *display* decision: it carries
+   the headline ladder up so a masthead keeps its presence on a wide screen.
+   Applied to the reading tiers it produces a 21.6px paragraph and a 14.4px
+   eyebrow, both outside the bands the editorial brief sets (body 17-19,
+   eyebrow 11-13), and neither is an improvement — reading size follows the
+   reader, not the viewport.
+
+   Pinned in **px on purpose**: px does not follow the root, which is the whole
+   point. rem values that landed on the same numbers would be 0.98958rem and
+   0.677rem, which no one can read as intent.
+
+   Unlayered, so it wins over the `@layer theme` block `@theme` emits. The
+   utilities and the base rules both resolve `var(--text-*)` at use time, so
+   overriding the custom property is enough — nothing needs restating.
+   `scripts/verify-phase10.mjs`'s `typeScale()` reads only `rem` declarations,
+   so these px pins do not disturb the token map it builds. */
+@media (width >= 1800px) {
+  :root {
+    --text-body: 19px;
+    --text-small: 15px;
+    --text-label: 13px;
+  }
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
@@ -197,10 +320,14 @@
     font-family: var(--font-display);
     font-weight: 400;
     color: var(--color-slate);
-    /* Bodoni Moda is variable on optical size and opsz drives stroke contrast.
-       The display cuts (opsz 40+) go too thin at these sizes; 11 holds the
-       hairlines. Calibrated in the asilia build. */
-    font-variation-settings: "opsz" 11;
+    /* No `font-variation-settings` here any more. Bodoni Moda carried an `opsz`
+       axis (6-96, default 11) and browsers drive it from the font-size by
+       default, so the display cuts went thin at heading sizes and `opsz 11` held
+       the hairlines. **Petrona's fvar carries `wght` alone.** The declaration
+       named an axis the face does not have, and two gates were asserting the
+       declared string rather than a rendered property. Removed; the invariant
+       moved to `scripts/verify-typography.mjs`, which checks every declared axis
+       against the axes the rendering face actually has. Findings §56. */
   }
 
   /* h1 and h2 step down below 769px; line-height stays 1.1 at every step, so

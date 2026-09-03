@@ -50,8 +50,13 @@ const check = (name, pass, detail = '') => {
    than silently passing. */
 const GOLD = 'rgb(199, 140, 0)';
 const GOLD_HOVER = 'rgb(217, 162, 26)';
-const BROWN = 'rgb(82, 58, 20)';
-const SLATE = 'rgb(36, 43, 48)';
+/* `BROWN` and `SLATE` used to live here. The contrast uplift moved the counter
+   strip off both — brown at 9.42:1 on paper and slate at 4.91:1 under gold both
+   sat below nomad's floors — and an unreferenced colour constant in a gate is
+   the same hazard as an unreferenced token in a stylesheet: it reads as a rule
+   that is being enforced. */
+const INK = 'rgb(22, 26, 29)';
+const BROWN_DEEP = 'rgb(43, 30, 10)';
 const WHITE = 'rgb(255, 255, 255)';
 
 /**
@@ -202,16 +207,21 @@ const main = async () => {
 
     check(
       'the first cell is inverted and the other three are not',
-      counterCells[0]?.bg === SLATE && counterCells.slice(1).every((c) => c.bg === WHITE),
+      counterCells[0]?.bg === INK && counterCells.slice(1).every((c) => c.bg === WHITE),
       counterCells.map((c) => c.bg).join(' | '),
     );
 
-    // The original sets all four numerals gold. Gold on white is 2.93:1, under
-    // even the 3:1 large-text floor, so gold survives only on the dark cell.
+    /* The original sets all four numerals gold. Gold on white is 2.93:1, under
+       even the 3:1 large-text floor, so gold survives only on the dark cell.
+       The contrast uplift then moved both halves, because nomad's accent floor
+       is 6.89:1 rather than AA's 4.5: gold on slate is 4.91:1 and gold-hover on
+       slate only 6.24:1, so the inverted cell's ground is now ink, where
+       gold-hover reaches 7.61:1. On the light cells brown was 9.42:1 against a
+       12.57:1 primary floor; brown-deep is 14.38:1. */
     check(
-      'gold numeral on the inverted cell, brown on the light ones',
-      counterCells[0]?.figureColour === GOLD &&
-        counterCells.slice(1).every((c) => c.figureColour === BROWN),
+      'gold-hover numeral on the inverted ink cell, brown-deep on the light ones',
+      counterCells[0]?.figureColour === GOLD_HOVER &&
+        counterCells.slice(1).every((c) => c.figureColour === BROWN_DEEP),
       counterCells.map((c) => c.figureColour).join(' | '),
     );
 
@@ -330,11 +340,14 @@ const main = async () => {
       `"${judithCard?.role}"`,
     );
 
-    // 12px on brown needs 4.5:1. Gold is 3.64:1 there; gold-hover is 4.63:1 and
-    // was created in Phase 2 for exactly this and never used until now.
+    /* 12px on brown needs 4.5:1 for AA, and gold-hover's 4.63:1 cleared it.
+       nomad's floor is not AA: it has no accent tier at label size at all —
+       every eyebrow, location line and role on its page is painted the primary
+       colour, and its accent is reserved for link text. White on brown is
+       10.64:1 and clears the 9.22:1 reversed floor. */
     check(
-      'team roles use gold-hover, the AA-safe gold at label size on brown',
-      teamCards.every((c) => c.roleColour === GOLD_HOVER),
+      'team roles are white on brown — nomad paints eyebrows primary, not accent',
+      teamCards.every((c) => c.roleColour === WHITE),
       teamCards.map((c) => c.roleColour).join(' | '),
     );
 
@@ -433,15 +446,22 @@ const main = async () => {
       check(`no horizontal overflow at ${width}px`, overflow <= 1, `${overflow}px past the viewport`);
     }
 
-    /* -------------------------------- 8b. the display face's optical size */
-    /* globals.css binds `font-variation-settings: "opsz" 11` to
-       `h1..h4, blockquote`, so display type set in any other tag gets Bodoni's
-       high-opsz cut instead — visibly thinner hairlines at exactly the sizes
-       Phase 2 pinned 11 to hold. Both new components set display type in a `<p>`
-       or a `<span>` and both got it wrong first time; nothing in the build, the
-       lint or the contrast probes can see a font rendering at the wrong weight.
-       Checked here rather than left to the eye. */
-    const opsz = await page.evaluate(() => {
+    /* --------------------------------- 8b. the display face outside headings */
+    /* This checked `font-variation-settings: "opsz" 11` until Phase 3 replaced
+       Bodoni Moda with Petrona, **which has no `opsz` axis**. The old assertion
+       would not have gone red — `getComputedStyle` returns the declared string,
+       not a resolved axis — so it would have kept passing about a property that
+       no longer exists. The axis-existence invariant moved to
+       `scripts/verify-typography.mjs`, generalised to any declared axis against
+       the face's real `fvar`. Findings §56.
+
+       What stays here is the *subject* the check was written for: display type
+       set in a `<p>` or a `<span>` does not get the `h1..h4, blockquote` rule,
+       and both new components got that wrong first time. With Petrona the
+       property that rule uniquely supplies is `font-weight: 400` — the display
+       voice — and nothing in the build, the lint or the contrast probes can see
+       a face rendering at the wrong weight. 136 runs across 7 tag types. */
+    const displayWeight = await page.evaluate(() => {
       const wrong = [];
       let checked = 0;
       for (const el of document.querySelectorAll('[data-component] *')) {
@@ -452,18 +472,20 @@ const main = async () => {
         if (!el.textContent.trim()) continue;
         if (el.getClientRects().length === 0) continue;
         checked += 1;
-        if (!cs.fontVariationSettings.includes('11')) {
+        if (cs.fontWeight !== '400') {
           wrong.push(
-            `${el.closest('[data-component]').dataset.component} <${el.tagName.toLowerCase()}> "${el.textContent.trim().slice(0, 20)}" → ${cs.fontVariationSettings}`,
+            `${el.closest('[data-component]').dataset.component} <${el.tagName.toLowerCase()}> "${el.textContent.trim().slice(0, 20)}" → ${cs.fontWeight}`,
           );
         }
       }
       return { checked, wrong };
     });
     check(
-      `every display-serif run renders at opsz 11 — ${opsz.checked} runs`,
-      opsz.checked > 0 && opsz.wrong.length === 0,
-      opsz.wrong.length ? opsz.wrong.slice(0, 6).join(' | ') : 'the calibrated cut throughout',
+      `every display-serif run renders at weight 400 — ${displayWeight.checked} runs`,
+      displayWeight.checked > 0 && displayWeight.wrong.length === 0,
+      displayWeight.wrong.length
+        ? displayWeight.wrong.slice(0, 6).join(' | ')
+        : 'the display voice throughout, headings and non-headings alike',
     );
 
     /* ------------------------------------------------ 9. contrast, two probes */
@@ -489,7 +511,12 @@ const main = async () => {
        this text" is two chances to be wrong, and Phase 5 already paid for one
        of them. Gold is legal on a dark ground and nowhere else — the palette
        audit records the rule and three Phase 3 components broke it anyway. */
-    const goldRuns = pairings.filter((p) => p.colour === GOLD);
+    /* The gold *family*: the uplift moved both deliberate uses from `gold` to
+       `gold-hover` (7.61:1 on ink against nomad's 6.89 accent floor, where plain
+       gold is 5.98:1). Filtering on `gold` alone would have found nothing and
+       reported it as "no gold on a light ground" — the exact shape of failure
+       the `reached` guard below exists to catch. */
+    const goldRuns = pairings.filter((p) => p.colour === GOLD || p.colour === GOLD_HOVER);
     const goldOnLight = goldRuns.filter((p) => p.ratio < p.min);
     // The floor matters as much as the failure count: "0 gold runs failed" is
     // also what a page with no gold on it reports, and the inverted counter cell

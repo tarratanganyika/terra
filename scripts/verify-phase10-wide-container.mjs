@@ -181,9 +181,25 @@ for (const viewport of VIEWPORTS) {
     near(measured.preserve.footer?.width, viewport.width),
     `${viewport.width}: Footer remains full width`,
   );
+  /* **At least one viewport, not exactly one — decision D-2, 2026-09-03.**
+     `CinematicScreen` is `min-h-screen` with its copy in normal flow, and that
+     is deliberate: the section is meant to GROW when the copy outgrows the
+     screen, because the alternative is `overflow-hidden` clipping the copy the
+     way the hero's shape does. Equality held only while the moment carried 25
+     words and happened to fit.
+
+     It carries 56 now, and at 390 the section measures 1052px against an 844px
+     viewport — the growth this component was built to do, arriving for the first
+     time. Asserting equality would have made correct behaviour a gate failure
+     and the fix would have been to cut the copy, which is exactly backwards.
+
+     ⚠ **The floor is still asserted.** A section SHORTER than the viewport is a
+     real defect — it means `min-h-screen` stopped applying and the moment has
+     lost the screen it is supposed to command. */
   check(
-    near(measured.preserve.purpose?.height, viewport.height),
-    `${viewport.width}: Travel With Purpose keeps its height`,
+    (measured.preserve.purpose?.height ?? 0) >= viewport.height - 1.1,
+    `${viewport.width}: Travel With Purpose fills at least one viewport`,
+    `${measured.preserve.purpose?.height}px of ${viewport.height}px`,
   );
   check(
     /100%|bottom/.test(measured.preserve.natronObjectPosition || ''),

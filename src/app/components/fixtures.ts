@@ -1,16 +1,20 @@
 import manifest from '@/../docs/research/terratanganyikasafaris.com/raw/home/public-assets.json';
 import type {
+  DestinationsContent,
   EnquiryContent,
+  ExperienceGridContent,
+  JourneysContent,
   ExperiencesContent,
   FooterContent,
   HeaderContent,
   HeroContent,
   ImageAsset,
   ItinerariesContent,
+  ManifestoContent,
   MediaTextContent,
-  NewsletterContent,
-  ReviewsContent,
+  ReasonsContent,
   SignatureContent,
+  Testimonial,
   TrustStripContent,
 } from '@/types/content';
 
@@ -86,23 +90,235 @@ export const header: HeaderContent = {
   cta: { label: 'Enquire', href: '#', variant: 'primary', opensEnquiry: true },
 };
 
+/**
+ * Deliberately **not** `home.ts`'s hero copy. A fixture's job here is to be the
+ * hard case: the eyebrow is the longest one the original ever carried, so the
+ * gallery shows what the block does when the top line runs past the headline's
+ * measure. The headline itself is the shipping line, because the whole point of
+ * the hero is what 72–86px does to those four words.
+ */
 export const hero: HeroContent = {
   eyebrow: 'WELCOME TO YOUR SAFARI PARTNER IN AFRICA',
-  heading: { serif: 'Terra Tanganyika', script: 'Safaris' },
-  tagline: 'Remarkable Safari Territory',
-  cta: { label: 'Read more of us', href: '/terra-tanganyika/', variant: 'primary' },
-  slides: [
-    asset('from-serengeti.jpg'),
-    asset('kilimanjaro.jpg'),
-    asset('mkomazi-rhino-2.jpg'),
-    asset('wildbeest-serengeti.jpg'),
+  heading: { serif: 'Tanzania. The Whole Book.' },
+  subline: 'Serengeti and Zanzibar are just the beginning.',
+  ctas: [
+    { label: 'Explore Tanzania', href: '#', variant: 'primary' },
+    { label: 'Plan my journey', href: '#', variant: 'text-arrow', opensEnquiry: true },
   ],
-  timing: { slideDuration: 3500, transitionDuration: 1500, kenBurns: true, loop: true },
+  image: asset('katavi.jpg'),
+};
+
+/**
+ * **Deliberately longer than the shipping copy**, which is this file's job: the
+ * staged route is where a section is stress-tested against copy it might one day
+ * be handed, and `home.ts` is where the copy that actually ships is measured.
+ * `verify-homepage-journey.mjs` applies the word budgets to `/` only for exactly
+ * this reason, and applies every structural and geometric check to both.
+ *
+ * What it stresses here: the examples are set as **one continuous run**, so the
+ * longest realistic place names and details are what decide whether that run
+ * wraps to three lines instead of two, and whether the `/` separators land badly
+ * at a line break. `The Mahale Mountains` and `The Selous / Nyerere` are the two
+ * longest region names Terra uses anywhere.
+ *
+ * ⚠ **Eight since 2026-09-02, and the count has to track the shipping run.**
+ * `home.ts` gained Kitulo and Pangani, and a stress fixture one example shorter
+ * than the page stresses a shape the page no longer has — the very failure this
+ * route exists to catch first. `The Kitulo Plateau` is the longer real form of
+ * the name; the Pangani detail is the longest of the eight on purpose.
+ */
+export const manifesto: ManifestoContent = {
+  eyebrow: 'BEYOND SERENGETI AND ZANZIBAR',
+  lead: 'Tanzania is beyond.',
+  examples: [
+    { id: 'kilimanjaro', place: 'Kilimanjaro', detail: 'in snow above the cloud line' },
+    { id: 'natron', place: 'Lake Natron', detail: 'pink with nesting flamingos' },
+    { id: 'mahale', place: 'The Mahale Mountains', detail: 'chimpanzees at the lake shore' },
+    { id: 'ruaha', place: 'Ruaha', detail: 'wild, enormous and almost empty' },
+    { id: 'kitulo', place: 'The Kitulo Plateau', detail: 'orchids from December' },
+    { id: 'nyerere', place: 'The Selous / Nyerere', detail: 'rivers instead of roads' },
+    { id: 'pangani', place: 'Pangani', detail: 'dhows where the river meets the sea' },
+    { id: 'mafia', place: 'Mafia', detail: 'the reef the mainland forgot' },
+  ],
+  statement: '947,300 km² of stories.',
+  kicker: 'Come for the safari. Stay for everything else.',
+  image: asset('flamingos-at-lake-natron.jpg'),
+};
+
+/**
+ * The chapter gallery's long-copy fixture.
+ *
+ * `Northern Tanzania` rather than `The North`: this route exists to hand each
+ * section copy longer than it ships with, and the overlay's failure mode is a
+ * name that wraps or clips inside the narrowest tile. The shipping names are two
+ * short words; these are the longest plausible alternatives, so what wraps here
+ * wraps nowhere.
+ *
+ * `hipo-at-mahale.jpg` stands in for `lake-tanganyika.jpg` on the west tile, as
+ * it did under `DestinationGrid`. It is the lightest photograph of the four and
+ * therefore the one that sets the scrim — `derive-scrim.mjs` measures it
+ * alongside the shipping three for exactly that reason.
+ */
+export const destinations: DestinationsContent = {
+  eyebrow: 'DESTINATIONS',
+  heading: { serif: 'Four Tanzanias, and they are not alike' },
+  chapters: [
+    {
+      id: 'north',
+      number: '01',
+      name: 'Northern Tanzania',
+      image: asset('from-serengeti.jpg'),
+      href: '#',
+    },
+    {
+      id: 'south',
+      number: '02',
+      name: 'Southern Tanzania',
+      image: asset('zebra-at-mikumi.jpg'),
+      href: '#',
+    },
+    {
+      id: 'west',
+      number: '03',
+      name: 'Western Tanzania',
+      image: asset('hipo-at-mahale.jpg'),
+      href: '#',
+    },
+    /* Restored with the shipping chapter under decision X. `Coast and Islands`
+       is the longest of the four names and it lands in the *widest* tile of row
+       two, which is the easy case — the name that has to survive is
+       `Southern Tanzania` in the 4-column tile above it. */
+    {
+      id: 'coast',
+      number: '04',
+      name: 'Coast and Islands',
+      image: asset('zanzibar-3.jpg'),
+      href: '#',
+    },
+  ],
+};
+
+/**
+ * The experience sequence's long-copy fixture.
+ *
+ * Phase 6 narrowed the contract from six carded items to three stories with a
+ * `location` and no `cta`, so this is a rewrite rather than a trim. The copy is
+ * deliberately at and over the 20-word budget the shipping content sits under:
+ * this route exists to catch what wraps and clips, and
+ * `verify-homepage-journey` skips the word budgets here for exactly that reason.
+ *
+ * `Ngorongoro Conservation Area` is the longest plausible location string and it
+ * sits in the **third** beat, whose copy column is the widest and whose
+ * photograph is the smallest — the narrow case is the first beat's 5 columns.
+ */
+export const experienceGrid: ExperienceGridContent = {
+  eyebrow: 'EXPERIENCES',
+  heading: { serif: 'Three that ask rather more of the traveller than the north does' },
+  intro:
+    'The Serengeti is the easy answer, and it is a good one. These three take longer to reach, cost more in days than in money, and are the reason a great many people come back a second time.',
+  items: [
+    {
+      id: 'mahale',
+      location: 'Mahale Mountains',
+      title: 'Chimpanzees, on foot, at the shore of Lake Tanganyika',
+      body: 'A forested shore reached only by boat, where the trek begins where the beach ends and the afternoon is spent climbing through cane and vine after a habituated group.',
+      image: asset('chimpanzee-at-mahale.jpg'),
+      href: '#',
+    },
+    {
+      id: 'ruaha',
+      location: 'Ruaha',
+      title: 'Wild, and almost entirely empty',
+      body: 'The largest national park in the country takes a small fraction of the northern circuit’s visitors, and the southern parks permit what the north largely does not: leaving the vehicle.',
+      image: asset('lion-at-ruaha.jpg'),
+      href: '#',
+    },
+    {
+      id: 'coast',
+      location: 'Ngorongoro Conservation Area',
+      title: 'The reef the mainland forgot about',
+      body: 'Whale sharks from October, a marine park that has been protected since 1995, and none of the crowd that arrives on the ferry to Stone Town every morning.',
+      image: asset('mafia-8.jpg'),
+      href: '#',
+    },
+  ],
+  cta: { label: 'Discover all experiences', href: '#', variant: 'text-arrow' },
+};
+
+export const reasons: ReasonsContent = {
+  eyebrow: 'WHY TERRA TANGANYIKA',
+  heading: { serif: 'Three reasons, and none of them is the price' },
+  reasons: [
+    {
+      id: 'based-here',
+      title: 'We are based here',
+      body: 'The people planning the route are the people who drive it.',
+    },
+    {
+      id: 'past-the-circuit',
+      title: 'We go past the circuit',
+      body: 'The northern parks are the beginning, not the end of the country.',
+    },
+    {
+      id: 'built',
+      title: 'Every journey is built',
+      body: 'The itinerary starts from where and how you want to travel.',
+    },
+  ],
+};
+
+export const beyondTheIconic: MediaTextContent = {
+  eyebrow: 'BEYOND THE ICONIC',
+  heading: { serif: 'Two places, and then the rest of it' },
+  body: [
+    'Most visitors to Tanzania see two places. The Serengeti in the north, Zanzibar on the coast — and both of them earn it.',
+    'But they are the beginning of the country, not the whole of it. Beyond the migration routes are quieter landscapes that most itineraries never reach.',
+  ],
+  image: asset('magazine.jpg'),
+  imageSide: 'left',
+  /* Same shape as the page, longer copy than the page — the narrow `1fr` column
+     beside a 60vw photograph is the measure most at risk of clipping, so the
+     fixture keeps both paragraphs where `home.ts` now ships one turn. */
+  layout: 'editorial',
+  cta: { label: 'Explore Tanzania', href: '#explore-tanzania', variant: 'text-arrow' },
+};
+
+/* Longer than the page ships, on purpose, and the margin had to be rebuilt.
+   The fixture used to be two paragraphs against `home.ts`'s two short sentences;
+   decision D-2 landed the user's full copy, at which point the shipped block was
+   the longer of the two and this route stopped testing anything.
+
+   So it is now the shipped copy **plus a third paragraph**. The cinematic screen
+   is `min-h-screen` with the copy in normal flow, so a fixture that outgrows the
+   viewport must grow the section rather than be clipped — that is the shape this
+   route exists to test, and it only tests it while the fixture is the longer of
+   the two. Keep the margin if the page copy grows again. */
+export const travelWithPurpose: MediaTextContent = {
+  eyebrow: 'TRAVEL WITH PURPOSE',
+  heading: { serif: 'Save the Mountains.', script: 'Preserve the Stories.', lineBreak: true },
+  body: [
+    'Kilimanjaro is a water tower under pressure. Its forests feed the rivers, the rivers feed the farms — and its glaciers are retreating.',
+    'A portion of every booking supports Save the Mountains and Their Cultural Heritages, our project with CAI Bergamo and TANAPA/KINAPA to protect the watershed, sustain coffee-farming communities, and keep the mountain’s cultures thriving.',
+    'The overflow paragraph, and it is only here. It exists so this route renders a block taller than the shipped one at every width, which is the condition under which the section is known to grow instead of clipping its own copy.',
+  ],
+  image: asset('kilimanjaro-ascent.jpg'),
+  cta: { label: 'Discover Save the Mountains', href: '#', variant: 'text-arrow' },
+};
+
+export const planJourney: MediaTextContent = {
+  heading: { serif: 'Tell us where you want to wake up' },
+  body: ['Tell us roughly when, roughly how long and what you would rather not miss.'],
+  cta: { label: 'Plan my journey', href: '#', variant: 'primary', opensEnquiry: true },
 };
 
 export const trustStrip: TrustStripContent = {
   heading: { serif: 'Working under known regulatories' },
   logos: [asset('logo-tanapa.png'), asset('logo-tato.png'), asset('logo-ttb.png')],
+};
+
+export const trustedAndRecognised: TrustStripContent = {
+  ...trustStrip,
+  heading: { serif: 'Trusted & Recognised' },
 };
 
 export const welcome: MediaTextContent = {
@@ -223,6 +439,50 @@ export const itineraries: ItinerariesContent = {
   ],
 };
 
+/**
+ * The journey gallery's long-copy fixture.
+ *
+ * Not `itineraries.slice(0, 3)` any more — `JourneyCard` is a different shape,
+ * carrying a duration and a region list and no `cta`. Three regions on the
+ * middle card is the longest region line the layout has to hold, and
+ * `Kilimanjaro by its oldest and most established route` is a title that wraps
+ * to three lines in a 30vw column, which is what this route is for.
+ */
+export const journeys: JourneysContent = {
+  eyebrow: 'ITINERARIES',
+  heading: { serif: 'Three ways to start, and a great many ways to continue' },
+  cards: [
+    {
+      id: 'great-migration',
+      duration: '10 Days',
+      regions: ['Serengeti', 'Mara River'],
+      title: 'The Great Migration river crossings',
+      body: 'Timed to the crossings between June and September rather than to the calendar, and moved with the herds when they are early or late.',
+      image: asset('image-65.jpg'),
+      href: '#',
+    },
+    {
+      id: 'kilimanjaro-lemosho',
+      duration: '9 Days',
+      regions: ['Kilimanjaro', 'Lemosho Route', 'Moshi'],
+      title: 'Kilimanjaro by its oldest and most established route',
+      body: 'The western approach, and the two extra days on it are what get most people to the summit rather than to the last camp below it.',
+      image: asset('kilimanjaro-forest.jpg'),
+      href: '#',
+    },
+    {
+      id: 'northern-camping',
+      duration: '7 Days',
+      regions: ['Tarangire', 'Lake Eyasi'],
+      title: 'Under canvas',
+      body: 'Camped in the northern parks rather than driven out of them each evening, with the Hadzabe at Lake Eyasi on the last morning.',
+      image: asset('elephants-at-tarangire.jpg'),
+      href: '#',
+    },
+  ],
+  cta: { label: 'All itineraries', href: '#', variant: 'text-arrow' },
+};
+
 export const signature: SignatureContent = {
   heading: { serif: 'Our Signature Safari', script: 'Experience' },
   tiles: [
@@ -252,41 +512,6 @@ export const signature: SignatureContent = {
     },
   ],
 };
-
-export const reviews: ReviewsContent = {
-  /* Both typos are the original's — "WHAT THE SAY ABVOUT US" — and so is the
-     unfinished heading. Decision C: carried verbatim, flagged for rewriting. */
-  eyebrow: 'WHAT THE SAY ABVOUT US',
-  heading: { serif: 'Trip Advisor Reviews here' },
-  slides: [
-    {
-      id: 'benson',
-      quote:
-        'Turpis id pellentesque ac eleifend penatibus cursus mus class sollicitudin, tincidunt gravida sem himenaeos nisi habitant metus tempor.',
-      author: 'Benson',
-      role: 'TRAVELER',
-    },
-  ],
-  images: [asset('maasai-2-at-ngorongoro.jpg'), asset('hipo-at-mahale.jpg')],
-};
-
-export const newsletter: NewsletterContent = {
-  heading: { serif: 'Subscribe to Our Newsletter for the Latest Safaris Updates and Offers' },
-  fields: [
-    {
-      name: 'name',
-      /* `type: 'text'` on a field labelled "Enter Your Email Address" is the
-         original's defect, carried in the data. Decision F. */
-      type: 'text',
-      label: 'Enter Your Email Address',
-      placeholder: 'Enter Your Email Address',
-      required: true,
-    },
-  ],
-  submitLabel: 'Subscribe',
-};
-
-export const newsletterImage: ImageAsset = asset('plane.jpg');
 
 export const planCta: MediaTextContent = {
   heading: { serif: 'Help me plan My next safari', script: 'Adventure!' },
@@ -327,4 +552,38 @@ export const footer: FooterContent = {
     { network: 'tripadvisor', href: null },
   ],
   copyright: 'Copyright © 2024 Terra Tanganyika, All rights reserved.',
+};
+
+/**
+ * The `PullQuote` specimen — Phase 5, decision D.
+ *
+ * ⚠ **This is not a review, and it is written so that it cannot be read as
+ * one.** Decision AH bars any traveller quotation without an approved source,
+ * and input I3 — real quotes, with names, countries and provenance — is
+ * outstanding. The section that used to stand at moment 8 was deleted precisely
+ * because its placeholder read like a testimonial, so the stand-in here says
+ * what it is in its own text, its author and country are labels rather than a
+ * person, and `provenance.kind` is `specimen`, which makes `PullQuote` print
+ * the note on screen and mark the section in the DOM.
+ *
+ * It is a fixture in the sense the docstring at the top of this file describes:
+ * its job is to be the **hard case**. The quotation is 31 words — the length a
+ * real review runs to, not the length that flatters the layout — so the measure,
+ * the line count at 390px and `HOMEPAGE_COPY_BUDGET.pullQuote` are all tested
+ * against something like what will one day replace it.
+ *
+ * The apostrophe is deliberate too: it is the character that decides whether
+ * the gate's source-reading regex has to accept both quote styles, and a
+ * fixture with no apostrophe would have hidden that.
+ */
+export const pullQuote: Testimonial = {
+  id: 'specimen',
+  quote:
+    "Specimen copy standing in for a traveller's own words. It runs to the length a real review runs to, so the layout is measured against what it will one day carry.",
+  author: 'Traveller name',
+  country: 'Country',
+  provenance: {
+    kind: 'specimen',
+    note: 'Specimen — not a review. Nothing renders on the homepage until a sourced quotation is approved.',
+  },
 };

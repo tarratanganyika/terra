@@ -5,7 +5,7 @@ import type {
   StatementContent,
 } from '@/types/content';
 
-export { enquiry, footer, header, newsletter, newsletterImage } from './site';
+export { enquiry, footer, header } from './site';
 
 /**
  * The WordPress archive retains Terra's original photography but no cultural
@@ -41,6 +41,7 @@ const images = {
 
 export const banner: PageBannerContent = {
   heading: { serif: 'Cultural', script: 'Experiences' },
+  subtitle: 'Time with Maasai and Hadzabe hosts, woven into a tailor-made safari.',
   image: images.banner,
 };
 
@@ -54,7 +55,10 @@ export const introduction: StatementContent = {
 
 export const ngorongoro: MediaTextContent = {
   eyebrow: 'NGORONGORO HIGHLANDS',
-  heading: { serif: 'See the highlands through', script: 'local knowledge' },
+  /* Reflowed from "See the highlands through / local knowledge", which set in
+     three lines in a 491px column with the script run orphaned on the last one.
+     The serif run drops from 25 characters to 17 and the meaning is unchanged. */
+  heading: { serif: 'See the highlands', script: 'through local eyes' },
   body: [
     'Around Ngorongoro, the landscape is also a place of home, work, and tradition. Time with a Maasai guide adds human context to the country you have come to explore.',
     'The experience can be woven into a wider safari at a pace that leaves room for conversation, questions, and the view itself.',
@@ -75,6 +79,13 @@ export const lakeEyasi: MediaTextContent = {
 };
 
 export const principles: MediaTextContent = {
+  /* `stacked`, not the default `split`. This section carries no image, so under
+     `split` the section grid collapses to one column while the card list keeps
+     `phone:grid-cols-2` — three cards in a two-column grid, with an orphan hole
+     bottom right. `stacked` is the path `MediaTextSection` documents: it gives
+     the cards the full container and `tablet:grid-cols-3`, so three principles
+     read as one row of three. */
+  layout: 'stacked',
   eyebrow: 'HOW WE TRAVEL',
   heading: { serif: 'Travel with curiosity', script: 'and respect' },
   body: [

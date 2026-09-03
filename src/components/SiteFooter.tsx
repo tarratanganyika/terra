@@ -42,6 +42,29 @@ export function SiteFooter({ content }: SiteFooterProps) {
             />
           </a>
           <p className="text-body text-white/85">{content.blurb}</p>
+
+          {/* Secondary links — `GALLERY` after the navigation redesign moved it
+              out of the main menu. Under the brand blurb rather than as a fourth
+              grid column: the band is `tablet:grid-cols-3` and measured that way,
+              and one link does not fill a column. A `<nav>` with its own name so
+              the two link groups in this band are distinguishable to a screen
+              reader; `FooterContact` is not a nav, it is a contact list. */}
+          {content.links?.length ? (
+            <nav aria-label="More" className="mt-6">
+              <ul className="flex flex-wrap gap-x-6 gap-y-2">
+                {content.links.map((link) => (
+                  <li key={`${link.label}-${link.href}`}>
+                    <a
+                      href={link.href ?? '#'}
+                      className="text-body text-white/85 no-underline transition-all hover:text-gold"
+                    >
+                      {link.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ) : null}
         </div>
 
         <FooterContact heading={content.contactHeading} contacts={content.contacts} />

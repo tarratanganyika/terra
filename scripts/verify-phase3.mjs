@@ -44,16 +44,21 @@ const check = (name, pass, detail = '') => {
 
 /** Every component the gallery mounts, with a string only it renders. */
 const COMPONENTS = [
-  ['HeroSlider', 'Remarkable Safari Territory'],
+  ['Hero', 'Tanzania. The Whole Book.'],
   ['TrustLogoStrip', 'Working under known regulatories'],
   ['MediaTextSection', 'Commitment to Conservation'],
   ['MediaTextSection-right', 'Tailored Experiences'],
   ['ExperienceCarousel', 'Hot Air Balloon Safari'],
-  ['ItineraryCarousel', 'Great Migration Safari'],
+  ['JourneyGallery', 'The Great Migration'],
   ['SignatureMosaic', 'Kilimanjaro Climb & Safari'],
-  ['ReviewsCarousel', 'Trip Advisor Reviews here'],
+  /* ⚠ `['ReviewsCarousel', 'Trip Advisor Reviews here']` was here. The component
+     was deleted in Phase 8 along with the section it rendered and the fixture it
+     rendered against — decision AH. Deleted outright rather than kept for a
+     verified review arriving later, because 8A's structure for one is a single
+     pull quote with attribution: "no review carousel unless multiple verified
+     testimonials later justify it". Resurrecting a carousel would be building
+     the wrong thing from a file that happened to survive. */
   ['CtaBand', 'Help me plan My next safari'],
-  ['NewsletterBand', 'Subscribe to Our Newsletter'],
   ['SiteFooter', 'Get In Touch'],
 ];
 
@@ -96,6 +101,52 @@ const main = async () => {
         found.present ? `${found.height}px, copy ${found.hasText ? 'present' : 'MISSING'}` : 'absent',
       );
     }
+
+    const newsletterResidue = await page.evaluate(() => ({
+      components: document.querySelectorAll('[data-component="NewsletterBand"]').length,
+      forms: document.querySelectorAll('main form').length,
+      copy: /newsletter|subscribe/i.test(document.querySelector('main')?.innerText ?? ''),
+    }));
+    check(
+      'NewsletterBand is absent from the component gallery',
+      newsletterResidue.components === 0 &&
+        newsletterResidue.forms === 0 &&
+        newsletterResidue.copy === false,
+      JSON.stringify(newsletterResidue),
+    );
+
+    /* ------------------------------------- 1b. the hero is static, not a slider */
+    /**
+     * This gate used to assert `HeroSlider renders`, so the editorial
+     * refinement's Phase 3 — which deleted the slider — reported a success as a
+     * failure. A gate that pins a component has to be rewritten every time the
+     * composition changes; one that pins a property does not. So the replacement
+     * asserts what the phase actually gates on: one photograph, two CTAs, and
+     * none of the furniture a slideshow needs.
+     */
+    const heroShape = await page.evaluate(() => {
+      const el = document.querySelector('[data-component="Hero"]');
+      if (!el) return null;
+      const labelled = (re) =>
+        [...el.querySelectorAll('[aria-label]')].filter((n) =>
+          re.test(n.getAttribute('aria-label') ?? ''),
+        ).length;
+      return {
+        images: el.querySelectorAll('img').length,
+        ctas: el.querySelectorAll('a[href], button').length,
+        slideControls: labelled(/go to slide|pause|play|resume/i),
+      };
+    });
+    check(
+      'Hero is one photograph, two CTAs and no slideshow furniture',
+      heroShape !== null &&
+        heroShape.images === 1 &&
+        heroShape.ctas === 2 &&
+        heroShape.slideControls === 0,
+      heroShape
+        ? `${heroShape.images} img, ${heroShape.ctas} CTAs, ${heroShape.slideControls} slide controls`
+        : 'section absent',
+    );
 
     /* ------------------------------------------------- 2. decision D — header */
     await page.evaluate(() => window.scrollTo(0, 0));
@@ -198,17 +249,30 @@ const main = async () => {
       'the deliberate divergence from the ported original',
     );
 
-    await page.getByRole('button', { name: 'ABOUT US' }).click();
+    const aboutToggle = page
+      .getByRole('dialog', { name: 'Site menu' })
+      .getByRole('button', { name: 'ABOUT US', exact: true });
+    await aboutToggle.click();
     await page.waitForTimeout(450);
-    const submenu = await page.evaluate(() =>
-      [...document.querySelectorAll('div')].some(
-        (d) =>
-          d.className.includes('z-[100004]') &&
-          d.getBoundingClientRect().left >= 0 &&
-          d.textContent.includes('Terra Tanganyika'),
-      ),
+    const controls = await aboutToggle.getAttribute('aria-controls');
+    const submenu = controls
+      ? await page.locator(`#${controls}`).evaluate((panel) => {
+          const bounds = panel.getBoundingClientRect();
+          return {
+            intersectsViewport: bounds.left < window.innerWidth && bounds.right > 0,
+            hasChild: panel.textContent.includes('Terra Tanganyika'),
+            focusInside: panel.contains(document.activeElement),
+          };
+        })
+      : null;
+    check(
+      'drawer submenu slides into the viewport and receives focus',
+      (await aboutToggle.getAttribute('aria-expanded')) === 'true' &&
+        submenu?.intersectsViewport === true &&
+        submenu.hasChild &&
+        submenu.focusInside,
+      JSON.stringify(submenu),
     );
-    check('drawer submenu slides out', submenu);
 
     await page.keyboard.press('Escape');
     await page.waitForTimeout(450);
@@ -218,6 +282,13 @@ const main = async () => {
     /* --------------------------------------------------- 4. the enquiry modal */
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.waitForTimeout(200);
+    /* `Enquire`, not the site header's `PLAN MY JOURNEY`. This gate drives
+       `/components`, whose header comes from `src/app/components/fixtures.ts` —
+       deliberately independent scaffolding that still carries the archived
+       11-item menu, because its subject is component behaviour under realistic
+       strings rather than the shipping content. Phase 2 relabelled the CTA in
+       `site.ts` and this needle was briefly changed with it; the gate then timed
+       out looking for a button that only exists on the real pages. */
     await page.locator('header').getByRole('button', { name: 'Enquire' }).click();
     await page.waitForTimeout(300);
     const modal = await page.evaluate(() => {
@@ -262,41 +333,36 @@ const main = async () => {
         };
       }, component);
 
-    // 6 itineraries, 3 per view at 1440 -> 2 pages, so controls must be present.
-    let itin = await carouselState('ItineraryCarousel');
-    check(
-      'ItineraryCarousel shows controls when it overflows',
-      itin.hasControls && itin.slides === 6,
-      `${itin.slides} slides, track ${itin.scrollWidth}px in ${itin.clientWidth}px`,
-    );
-    check('ItineraryCarousel prev is disabled at the start', itin.prevDisabled === true);
+    /* ⚠ **Five carousel-behaviour checks used to live here**, driving
+       `ItineraryCarousel` through Next, its disabled end state and ArrowLeft
+       paging. Phase 6 of the editorial refinement deleted that component:
+       moment 6's mode in the approved rhythm is **Gallery**, and a carousel is
+       not one, because a carousel shows one or two of three.
 
-    await page
-      .locator('[data-component="ItineraryCarousel"]')
-      .getByRole('button', { name: /^Next/ })
-      .click();
-    await page.waitForTimeout(700);
-    const advanced = await carouselState('ItineraryCarousel');
+       They are replaced rather than removed, and by the opposite assertion — the
+       journeys render as a plain row with **no paging furniture at all**. The
+       `Carousel` primitive itself is still exercised below by
+       `ExperienceCarousel`, which is the other consumer it was built for, so
+       what is lost here is coverage of a component rather than of a behaviour. */
+    const journeys = await page.evaluate(() => {
+      const root = document.querySelector('[data-component="JourneyGallery"]');
+      if (!root) return null;
+      return {
+        cards: root.querySelectorAll('[data-journey]').length,
+        carousel: Boolean(root.querySelector('[aria-roledescription="carousel"]')),
+        buttons: root.querySelectorAll('button').length,
+        /* A row that scrolls is a carousel wearing a different name. */
+        scrolls: [...root.querySelectorAll('ul')].some((ul) => ul.scrollWidth - ul.clientWidth > 1),
+      };
+    });
     check(
-      'ItineraryCarousel advances a full page on Next',
-      advanced.scrollLeft > itin.scrollLeft,
-      `${itin.scrollLeft}px -> ${advanced.scrollLeft}px (page = ${itin.clientWidth}px)`,
-    );
-    check(
-      'ItineraryCarousel next disables at the end',
-      advanced.nextDisabled === true,
-      `at ${advanced.scrollLeft} of ${advanced.scrollWidth - advanced.clientWidth}`,
-    );
-
-    // Keyboard: the track is focusable and Arrow keys page it.
-    await page.locator('[data-component="ItineraryCarousel"] ul[aria-roledescription="carousel"]').focus();
-    await page.keyboard.press('ArrowLeft');
-    await page.waitForTimeout(700);
-    const byKeyboard = await carouselState('ItineraryCarousel');
-    check(
-      'ItineraryCarousel pages on ArrowLeft',
-      byKeyboard.scrollLeft < advanced.scrollLeft,
-      `${advanced.scrollLeft}px -> ${byKeyboard.scrollLeft}px`,
+      'JourneyGallery renders three cards with no paging furniture',
+      journeys !== null &&
+        journeys.cards === 3 &&
+        !journeys.carousel &&
+        journeys.buttons === 0 &&
+        !journeys.scrolls,
+      JSON.stringify(journeys),
     );
 
     // 3 experiences, 3 per view at 1440 -> 1 page, so controls must be absent.
@@ -371,8 +437,13 @@ const main = async () => {
     }
 
     const collapses = await page.evaluate(() => {
+      /* `gold-hover` #D9A21A, not `gold` #C78C00. The contrast uplift moved the
+         filled button's ground: ink on gold measures 5.98:1, which clears AA but
+         sits under nomad's accent floor of 6.89:1 (its own filled button is
+         white on #b2191a). Ink on gold-hover is 7.61:1. The check below is
+         unchanged in intent — the label must still be ink, never white. */
       const btn = [...document.querySelectorAll('a, button')].find((el) =>
-        getComputedStyle(el).backgroundColor === 'rgb(199, 140, 0)',
+        getComputedStyle(el).backgroundColor === 'rgb(217, 162, 26)',
       );
       const bar = [...document.querySelectorAll('div')].find(
         (d) => getComputedStyle(d).backgroundColor === 'rgb(43, 30, 10)',
@@ -387,7 +458,7 @@ const main = async () => {
     check(
       'gold buttons take an ink label, never white (terracotta -> gold collapse)',
       collapses.goldButtonLabel === 'rgb(22, 26, 29)',
-      `${collapses.goldButtonLabel} — white on gold is 2.92:1`,
+      `${collapses.goldButtonLabel} — white on gold-hover is 2.76:1; ink is 7.61:1`,
     );
     check(
       'copyright bar steps darker than the footer (forest/teal -> brown collapse)',

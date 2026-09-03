@@ -47,7 +47,7 @@ const EXPECTED_COPY = [
 ];
 ```
 
-The gate must assert all of these behaviors and exit non-zero when any fails:
+The gate must first fail fast when `src/app/cultural/page.tsx` does not exist, then assert all of these browser behaviors once the route source exists and exit non-zero when any fails:
 
 ```text
 GET /cultural/ returns 200
@@ -75,7 +75,7 @@ Run:
 node scripts/verify-cultural.mjs
 ```
 
-Expected: exit 1. The primary failure must report that `/cultural/` returns 404 or has `h1 = "404"`; it must not fail because of a syntax error, missing import, stale export, or unavailable browser.
+Expected: exit 1. The primary failure must report that `src/app/cultural/page.tsx` is absent; it must not fail because of a syntax error, stale export, unavailable browser, or an unrelated concurrently edited source file. Once the route source is created, this fail-fast guard falls through to the full `/cultural/` browser contract.
 
 - [ ] **Step 3: Commit the verified failing gate**
 

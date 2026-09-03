@@ -1,4 +1,6 @@
 import { SplitHeadingRuns } from '@/components/SplitHeadingRuns';
+import { GROUND_CLASS, SECTION_PADDING, type SectionGround } from '@/lib/section';
+import { cn } from '@/lib/utils';
 import type { StatementContent } from '@/types/content';
 
 /**
@@ -22,14 +24,16 @@ import type { StatementContent } from '@/types/content';
 export interface StatementSectionProps {
   content: StatementContent;
   id?: string;
+  /** See `SectionGround`. `paper` unless the page's sequence asks otherwise. */
+  ground?: SectionGround;
 }
 
-export function StatementSection({ content, id }: StatementSectionProps) {
+export function StatementSection({ content, id, ground = 'paper' }: StatementSectionProps) {
   const { eyebrow, heading, body } = content;
 
   return (
-    <section id={id} className="w-full bg-paper">
-      <div className="mx-auto max-w-[1280px] px-[5%] py-16 text-center tablet:py-24">
+    <section id={id} className={cn('w-full', GROUND_CLASS[ground])}>
+      <div className={cn('mx-auto max-w-[1280px] px-[5%] text-center', SECTION_PADDING)}>
         {eyebrow ? <p className="label-ui pb-3 text-slate">{eyebrow}</p> : null}
 
         <h2 className="pb-6">
@@ -38,7 +42,7 @@ export function StatementSection({ content, id }: StatementSectionProps) {
 
         <div className="mx-auto max-w-[65ch]">
           {body.map((paragraph) => (
-            <p key={paragraph.slice(0, 48)} className="pb-4 text-body text-ink/80 last:pb-0">
+            <p key={paragraph.slice(0, 48)} className="pb-4 text-body text-ink last:pb-0">
               {paragraph}
             </p>
           ))}

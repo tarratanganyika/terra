@@ -2,41 +2,35 @@ import { cn } from '@/lib/utils';
 import type { FormField as FormFieldData } from '@/types/content';
 
 /**
- * The one text control on the site, shared by `NewsletterBand` and
- * `EnquiryModal`. asilia had no forms to port — its newsletter CTA opens a
- * Gravity Forms panel that was on the do-not-clone list — so this is new, built
- * to the same pill/rhythm vocabulary as `Button`.
+ * The site's shared text control, currently used by `EnquiryModal`. It follows
+ * the same pill/rhythm vocabulary as `Button`.
  *
- * Two tones, because the two call sites sit on opposite grounds: `light` over the
- * newsletter's background photograph, `dark` on the modal's paper.
- *
- * **Nothing posts anywhere.** The spec's non-goals rule out a backend, so both
- * forms validate in the browser and stop there. `required` and the input `type`
+ * **Nothing posts anywhere.** The spec's non-goals rule out a backend, so the
+ * form validates in the browser and stops there. `required` and the input `type`
  * still come from the content data and still drive native validation, which is
  * the honest half of the behaviour.
  *
- * The original's newsletter field is `name="form_fields[name]"` `type="text"`
- * while both its label and placeholder read "Enter Your Email Address" — a name
- * field collecting emails with no validation. That defect is decision F and is
- * carried in the *data*, not here: whatever `field.type` says is what renders.
+ * Whatever `field.type` says is what renders, so native validation stays a
+ * property of content data rather than of this control.
  */
 
-const TONES = {
-  light: 'border-white/40 bg-white/10 text-white placeholder:text-white/70 focus:border-gold',
-  dark: 'border-stone-dark bg-white text-ink placeholder:text-ink-muted focus:border-gold',
-} as const;
+/* Placeholder in slate (14.35:1 on white), not `ink-muted` (3.80:1). The
+   uplift retired `--color-ink-muted` as a text colour outright: nomad has no
+   muted tier, and a placeholder is the one role with no size or weight lever
+   to de-emphasise with instead. */
+const TEXT_FIELD_CLASS =
+  'border-stone-dark bg-white text-ink placeholder:text-slate focus:border-gold';
 
 export interface TextFieldProps {
   field: FormFieldData;
-  tone?: keyof typeof TONES;
   className?: string;
 }
 
-export function TextField({ field, tone = 'dark', className }: TextFieldProps) {
+export function TextField({ field, className }: TextFieldProps) {
   const id = `field-${field.name}`;
   const shared = cn(
     'w-full border px-5 py-3 text-body outline-none transition-all focus:ring-2 focus:ring-gold/40',
-    TONES[tone],
+    TEXT_FIELD_CLASS,
     className,
   );
 

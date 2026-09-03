@@ -82,6 +82,113 @@ function extractContent() {
     return raw && raw !== rendered ? raw : null;
   };
 
+  /* ---------------------------------------------------------------------
+   * Rich text → decision K's block model.
+   *
+   * Every content type before the FAQs page was `string` or `string[]`. The 16
+   * answers are `p` / `ul` / `li` / `strong` / `h4`, and the obvious shortcut —
+   * store `innerHTML`, render it with `dangerouslySetInnerHTML` — is the wrong
+   * one here: the verbatim gates compare rendered strings to this file
+   * character for character, and an HTML blob is not comparable that way.
+   *
+   * Anything outside the measured tag set is pushed to `unsupported`, which
+   * makes the run exit non-zero. It is never silently dropped. A parser that
+   * ignores markup is Phase 7's walker-with-a-hole: it returns fewer items than
+   * the source holds and reads exactly like success.
+   * ------------------------------------------------------------------- */
+
+  /** Inline tags that become a bold run. Everything else inline is a defect. */
+  const BOLD_TAGS = new Set(['STRONG', 'B']);
+
+  /**
+   * An element's inline content → `Run[]`, where `Run = string | {bold}`.
+   *
+   * Whitespace is collapsed but **not** trimmed per run, because the space
+   * between runs is load-bearing for a verbatim comparison: trimming each run
+   * turns `<strong>Foo</strong> bar` into "Foo" + "bar", which joins as
+   * "Foobar". Only the block's two outer edges are trimmed.
+   */
+  const runsOf = (el, unsupported, where) => {
+    const runs = [];
+
+    const push = (text, bold) => {
+      if (!text) return;
+      const prev = runs[runs.length - 1];
+      const prevBold = prev !== undefined && typeof prev !== 'string';
+      if (prev !== undefined && prevBold === bold) {
+        if (bold) prev.bold += text;
+        else runs[runs.length - 1] = prev + text;
+        return;
+      }
+      runs.push(bold ? { bold: text } : text);
+    };
+
+    const walk = (node, bold) => {
+      for (const child of node.childNodes) {
+        if (child.nodeType === 3) {
+          // `\s` covers the NBSP the empty `h4` is made of, so it normalises
+          // to a plain space here and is trimmed away at the edges below.
+          push(child.textContent.replace(/\s+/g, ' '), bold);
+        } else if (child.nodeType === 1) {
+          if (BOLD_TAGS.has(child.tagName)) {
+            walk(child, true);
+          } else {
+            unsupported.push(`${where}: inline <${child.tagName.toLowerCase()}>`);
+            walk(child, bold); // keep the text — report the tag, lose nothing
+          }
+        }
+      }
+    };
+    walk(el, false);
+
+    const edge = (i, fn) => {
+      const r = runs[i];
+      if (r === undefined) return;
+      if (typeof r === 'string') runs[i] = fn(r);
+      else r.bold = fn(r.bold);
+    };
+    edge(0, (s) => s.replace(/^ +/, ''));
+    edge(runs.length - 1, (s) => s.replace(/ +$/, ''));
+
+    return runs.filter((r) => (typeof r === 'string' ? r !== '' : r.bold !== ''));
+  };
+
+  /** A rich-text container → `AnswerBlock[]`. */
+  const blocksOf = (root, unsupported, where) => {
+    const blocks = [];
+    if (!root) return blocks;
+
+    for (const child of root.children) {
+      const tag = child.tagName;
+      if (tag === 'P') {
+        blocks.push({ kind: 'p', runs: runsOf(child, unsupported, `${where} p`) });
+      } else if (tag === 'UL') {
+        const items = [];
+        for (const li of child.children) {
+          if (li.tagName !== 'LI') {
+            unsupported.push(`${where}: ul > <${li.tagName.toLowerCase()}>`);
+            continue;
+          }
+          items.push(runsOf(li, unsupported, `${where} li`));
+        }
+        blocks.push({ kind: 'ul', items });
+      } else if (tag === 'H4') {
+        blocks.push({ kind: 'h4', text: clean(child.textContent) });
+      } else {
+        unsupported.push(`${where}: block <${tag.toLowerCase()}>`);
+      }
+    }
+
+    // `children` skips text nodes, so a bare string directly inside the body
+    // would vanish without either branch above ever seeing it.
+    for (const n of root.childNodes) {
+      if (n.nodeType === 3 && n.textContent.trim()) {
+        unsupported.push(`${where}: bare text "${clean(n.textContent).slice(0, 40)}"`);
+      }
+    }
+    return blocks;
+  };
+
   /** One Elementor widget → structured content, keyed on its declared type. */
   const readWidget = (w) => {
     const type = w.getAttribute('data-widget_type');
@@ -259,6 +366,68 @@ function extractContent() {
       case 'divider.default': {
         return { ...base, text: clean(w.querySelector('.elementor-divider__text')?.innerText) || null };
       }
+      /**
+       * ElementsKit's accordion — **not** Elementor stock. Every selector that
+       * works on Elementor's own accordion (`.elementor-tab-title`, `details`,
+       * `[role="tab"]`) reports **0 items** on a page with 16, and a count of
+       * zero prints as cleanly as any other number.
+       *
+       * The class contract is `.elementskit-card` → `.elementskit-card-header`
+       * → `a.ekit-accordion--toggler` → `span.ekit-accordion-title`, with the
+       * panel in `.elementskit-card-body`.
+       */
+      case 'elementskit-accordion.default': {
+        const unsupported = [];
+        const cards = [...w.querySelectorAll('.elementskit-card')];
+        const items = cards.map((card, i) => {
+          const toggler = card.querySelector('a.ekit-accordion--toggler, .ekit-accordion--toggler');
+          const titleEl = card.querySelector('.ekit-accordion-title');
+          const bodyEl = card.querySelector('.elementskit-card-body');
+          const question = clean(titleEl?.innerText || titleEl?.textContent);
+          return {
+            index: i,
+            question,
+            questionSource: sourceOf(titleEl, question),
+            // The numbering is authored *into* the copy ("1. What is…"), not a
+            // CSS counter — `::before`/`::after` on the header are `none`. So
+            // it hard-codes both the order and the two-column split, which is
+            // what decision L strips. Recorded as extracted so the strip can be
+            // asserted in both directions.
+            answer: blocksOf(bodyEl, unsupported, `card ${i + 1}`),
+            // Kept beside the parsed form so a gate can check the parser's tag
+            // coverage against the source markup rather than against the
+            // parser's own opinion of what it saw.
+            answerHtml: (bodyEl?.innerHTML || '').trim(),
+            // `textContent`, deliberately, **not** `innerText`. 14 of the 16
+            // panels are collapsed, and `innerText` on a non-rendered element
+            // falls back to `textContent` — so an `innerText` field here would
+            // carry block separators for the two panels that happen to be open
+            // on load and none for the other fourteen. One field, two
+            // behaviours, keyed on presentation state: not something a verbatim
+            // comparison can be built on.
+            answerText: clean(bodyEl?.textContent),
+            // Measured mechanics, to improve on rather than reproduce: a link
+            // is not a button (Enter navigates a hash and pushes history), and
+            // the togglers carry no heading semantics, so a screen reader gets
+            // 16 links and no outline.
+            toggler: toggler && {
+              tag: toggler.tagName.toLowerCase(),
+              role: toggler.getAttribute('role'),
+              href: toggler.getAttribute('href'),
+              expanded: toggler.getAttribute('aria-expanded') === 'true',
+              controls: toggler.getAttribute('aria-controls'),
+            },
+          };
+        });
+        return {
+          ...base,
+          accordionId: w.querySelector('.elementskit-accordion')?.id ?? null,
+          // `data-parent` on each panel is what makes a group single-open.
+          singleOpen: cards.some((c) => c.querySelector('[data-parent]')),
+          items,
+          unsupported,
+        };
+      }
       default: {
         // Unknown widget: keep the raw text so nothing is silently lost.
         return { ...base, unhandled: true, text: clean(w.innerText).slice(0, 800) };
@@ -411,6 +580,28 @@ const main = async () => {
 
   console.log(`sections: ${content.sections.length}  popups: ${popups.length}`);
   console.log(`un-hidden for extraction: ${content.unhiddenForExtraction.join(', ') || 'none'}`);
+
+  // --- fail loudly on anything the extraction could not model ---------------
+  // The artefact is written first, so a failing run still leaves the evidence
+  // on disk to diagnose from. But it must not exit 0: a rich-text parser that
+  // quietly drops a tag returns fewer blocks than the source holds, and fewer
+  // blocks read exactly like success.
+  const widgets = [content.header, ...content.sections, content.footer]
+    .filter(Boolean)
+    .flatMap((s) => s.widgets ?? []);
+
+  const unhandled = widgets.filter((w) => w.unhandled);
+  const unsupported = widgets.flatMap((w) => (w.unsupported ?? []).map((u) => `${w.type} ${u}`));
+
+  if (unhandled.length) {
+    console.error(`\n${unhandled.length} unhandled widget type(s):`);
+    for (const w of unhandled) console.error(`  - ${w.type} (${w.eid})`);
+  }
+  if (unsupported.length) {
+    console.error(`\n${unsupported.length} unsupported rich-text node(s):`);
+    for (const u of unsupported) console.error(`  - ${u}`);
+  }
+  if (unhandled.length || unsupported.length) process.exit(1);
 };
 
 main().catch((e) => {

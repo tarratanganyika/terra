@@ -1,12 +1,13 @@
 'use client';
 
+import { ArrowRightIcon } from '@/components/icons';
 import { cn } from '@/lib/utils';
 import { openEnquiry } from '@/lib/enquiry';
 import type { ButtonVariant, CtaLink } from '@/types/content';
 
 /**
- * The site's only button. Three variants, all pill-shaped, all uppercase.
- * Ported from asilia's `Button`, retokenised to the Terra palette.
+ * The site's only button. Four variants, three of them pill-shaped, all
+ * uppercase. Ported from asilia's `Button`, retokenised to the Terra palette.
  *
  * **The palette collapse lands here.** asilia filled `primary` with terracotta
  * and `outline-dark` with navy — two different hues doing two different jobs.
@@ -37,14 +38,62 @@ import type { ButtonVariant, CtaLink } from '@/types/content';
 /**
  * The `.btn-container` margin ladder asilia measured: 8px around a button inside
  * a CTA wrapper below the tablet breakpoint, 0 at and above it. Applied by
- * `HeroSlider` and `MediaTextSection`; nothing else carries it.
+ * `MediaTextSection` and `CtaBand`; nothing else carries it. The hero used to
+ * be the third: `Hero` lays its two actions out with a flex gap instead, because
+ * the ladder assumes one button in a wrapper and there are now two of different
+ * shapes.
  */
 export const BTN_CONTAINER_MARGIN = 'my-2 mr-2 tablet:m-0';
 
+/**
+ * The fourth variant, added by the homepage editorial refinement.
+ *
+ * **It carries no colour of its own.** Every other variant names both sides of
+ * its pairing, because a fill has to. This one is a label and an arrow on
+ * whatever is behind them, and the two grounds it serves want opposite ink:
+ * white over the hero photograph, slate on the warm ground. `currentColor`
+ * inherits from the section that placed it, which is one variant instead of two
+ * and — more usefully — makes it impossible to ship the white one on paper.
+ *
+ * Gold is not available to it on either ground. `#c78c00` on paper measures
+ * 2.59:1 against the 6.89 accent floor (findings §14), so the arrow is not a
+ * place to reintroduce the accent.
+ *
+ * The pill classes are actively unset rather than absent: `cn()` merges these
+ * over `BASE`, so `min-w-0`, `rounded-none` and `inline-flex` are how the shape
+ * comes off. Dropping them from `BASE` instead would have moved three utilities
+ * onto three other variants for one new one.
+ */
+const TEXT_ARROW =
+  'group inline-flex min-w-0 items-center gap-2 rounded-none px-0 py-2.5 text-left font-semibold ' +
+  'underline-offset-[6px] hover:underline ' +
+  /* **The focus ring is part of the variant, not left to the UA.** Every pill
+     has a border or a fill to change; this one has neither, so on a photograph
+     the browser's 1px default is the only thing separating "focused" from "not
+     focused" and it sits on whatever pixel happens to be behind it. 2px at a
+     4px offset is what `ChapterMosaic` and `JourneyGallery` already draw, so the
+     page has one focus treatment rather than three.
+
+     `outline-current`, like the label and the arrow: this variant carries no
+     colour of its own precisely so it can serve the white-over-photograph and
+     the slate-on-paper grounds from one definition, and a fixed outline colour
+     would be the one property that broke that. */
+  'focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current';
+
 const VARIANTS: Record<ButtonVariant, string> = {
-  primary: 'bg-gold text-ink px-4 py-2.5 font-semibold hover:bg-gold-hover',
+  /* Ground is `gold-hover`, not `gold`. Ink on gold is 5.98:1 — clears AA, sits
+     under nomad's 6.89:1 accent floor, which is what its own filled button
+     measures (white on #b2191a). Ink on gold-hover is 7.61:1.
+
+     Hover inverts to an ink fill with gold-hover text, also 7.61:1, so the ratio
+     is identical in both states — nomad does the same, inverting to transparent
+     with red text. Terra cannot copy that literally: its accent is a light gold,
+     and gold-hover on a light ground is 2.04:1. The inversion has to go to a
+     dark fill for the gesture to survive the palette. */
+  primary: 'bg-gold-hover text-ink px-4 py-2.5 font-semibold hover:bg-ink hover:text-gold-hover',
   'outline-white': 'border border-white text-white px-[19px] py-[9px] hover:bg-white hover:text-ink',
   'outline-dark': 'border border-slate text-slate px-4 py-2.5 hover:bg-slate hover:text-white',
+  'text-arrow': TEXT_ARROW,
 };
 
 const BASE =
@@ -77,6 +126,20 @@ export function Button({
 }: ButtonProps) {
   const classes = cn(BASE, VARIANTS[variant], className);
 
+  /* `aria-hidden` on the glyph and no label change: the arrow is the affordance
+     drawn, not a word said. The 1px nudge on hover is the variant's whole
+     feedback — it has no fill or border to invert — and rides `motion-safe:`
+     because it is motion, small as it is. */
+  const body =
+    variant === 'text-arrow' ? (
+      <>
+        {label}
+        <ArrowRightIcon className="motion-safe:transition-transform motion-safe:group-hover:translate-x-1" />
+      </>
+    ) : (
+      label
+    );
+
   /* An enquiry CTA is a <button>, never an <a href="#">: it does not navigate,
      so it should not read as a link to a screen reader or offer "open in new
      tab" to a mouse. This is true even when the content data carries an href —
@@ -91,7 +154,7 @@ export function Button({
           onClick?.();
         }}
       >
-        {label}
+        {body}
       </button>
     );
   }
@@ -99,14 +162,14 @@ export function Button({
   if (href) {
     return (
       <a href={href} className={classes} onClick={onClick}>
-        {label}
+        {body}
       </a>
     );
   }
 
   return (
     <button type={type} className={classes} onClick={onClick}>
-      {label}
+      {body}
     </button>
   );
 }

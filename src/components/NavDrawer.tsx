@@ -18,13 +18,10 @@ import type { ContactItem, CtaLink, ImageAsset, NavItem } from '@/types/content'
  * The off-canvas nav. Ported from asilia's `NavDrawer`, which keeps its two most
  * interesting structural decisions and drops one reproduced defect.
  *
- * **Kept: the second level is not an accordion.** `.sidenav ul ul` is its own
- * fixed panel, full height, parked flush against the right edge of level 1. Shut,
- * it sits *behind* the opaque level-1 list, so opening one looks like it slides
- * out from under it. Terra has exactly one parent item (ABOUT US → Terra
- * Tanganyika, FAQ's), so this could have collapsed to an accordion — but the
- * remaining 22 pages in Phase B will bring more, and the mechanism is already
- * measured.
+ * **Kept: the second level is not an accordion.** Each parent item's children
+ * render in their own fixed full-height panel, parked behind the opaque
+ * level-one list until that parent is activated. Safaris and About Us therefore
+ * share one measured mechanism instead of carrying special-case markup.
  *
  * **Changed: the panels are dark.** asilia's are sand and cream with a navy
  * wordmark. The drawer carries its own copy of the logo, and Terra's wordmark is
@@ -60,8 +57,13 @@ import type { ContactItem, CtaLink, ImageAsset, NavItem } from '@/types/content'
  * preserve.
  */
 
-/** `.sidenav li > a` — 24px/28px display serif, right gutter for the chevron. */
-const ITEM = "block font-display text-h3 [font-variation-settings:'opsz'_11]";
+/**
+ * `.sidenav li > a` — 24px/28px display serif, right gutter for the chevron.
+ *
+ * Carried an `opsz 11` pin until Phase 3. Petrona has no optical-size axis, so
+ * the declaration named nothing — findings §56.
+ */
+const ITEM = 'block font-display text-h3';
 
 /**
  * The current page's link, in the original's own active colour.
@@ -108,6 +110,8 @@ export function NavDrawer({
   const [active, setActive] = useState<number | null>(null);
   const pathname = usePathname();
   const dialog = useRef<HTMLDivElement>(null);
+  const submenuPanels = useRef<Array<HTMLDivElement | null>>([]);
+  const parentButtons = useRef<Array<HTMLButtonElement | null>>([]);
   /** Whatever held focus when the drawer opened, so it can be handed back. */
   const restoreTo = useRef<HTMLElement | null>(null);
 
@@ -140,6 +144,19 @@ export function NavDrawer({
       document.body.style.overflow = previous;
     };
   }, [open]);
+
+  /* Opening a second level moves focus into the panel that visually took over.
+     On mobile the first stop is Back; at wider drawer widths it remains the
+     same explicit return control. Parked panels are inert, so the focus trap
+     cannot wander into a different parent's children. */
+  useEffect(() => {
+    if (!open || active === null) return;
+    const panel = submenuPanels.current[active];
+    const firstVisible = [...(panel?.querySelectorAll<HTMLElement>(FOCUSABLE) ?? [])].find(
+      (element) => element.getClientRects().length > 0,
+    );
+    firstVisible?.focus();
+  }, [active, open]);
 
   /* Focus moves to the dialog itself rather than to its first link: focusing the
      container is what makes a screen reader announce the role and the name
@@ -221,18 +238,44 @@ export function NavDrawer({
         {items.map((item, index) =>
           item.children?.length ? (
             <div
+              ref={(element) => {
+                submenuPanels.current[index] = element;
+              }}
               key={`sub-${item.label}`}
               id={submenuId(index)}
               inert={active !== index}
               className={cn(
-                'fixed top-0 left-0 z-[100004] h-full w-[390px] bg-brown px-6 pt-[125px] transition-all nav:w-[400px]',
+                'fixed top-0 left-0 h-full w-[390px] bg-brown px-6 pt-[104px] transition-all nav:w-[400px]',
                 !open
-                  ? '-translate-x-full nav:translate-x-0 nav:left-[-400px]'
+                  ? 'z-[100004] -translate-x-full nav:translate-x-0 nav:left-[-400px]'
                   : active === index
-                    ? 'translate-x-full nav:translate-x-0 nav:left-[400px]'
-                    : '-translate-x-full nav:translate-x-0 nav:left-0',
+                    ? 'z-[100006] translate-x-0 nav:translate-x-0 nav:left-[400px]'
+                    : 'z-[100004] -translate-x-full nav:translate-x-0 nav:left-0',
               )}
             >
+              <div className="absolute inset-x-0 top-0 flex h-20 items-center justify-between border-b border-white/15 px-6">
+                <button
+                  type="button"
+                  aria-label="Back to main menu"
+                  onClick={() => {
+                    setActive(null);
+                    requestAnimationFrame(() => parentButtons.current[index]?.focus());
+                  }}
+                  className="label-ui flex cursor-pointer items-center gap-3 text-white transition-all hover:text-gold"
+                >
+                  <ChevronIcon className="size-3 rotate-180" />
+                  Main menu
+                </button>
+                <button
+                  type="button"
+                  onClick={onClose}
+                  aria-label="Close menu"
+                  className="flex size-[50px] cursor-pointer items-center justify-center text-white transition-all hover:text-gold"
+                >
+                  <CloseIcon className="size-[26px]" />
+                </button>
+              </div>
+              <p className={cn(ITEM, 'pb-4 text-gold')}>{item.label}</p>
               <ul>
                 {item.children.map((child) => {
                   const current = isCurrentPath(child.href, pathname);
@@ -260,6 +303,7 @@ export function NavDrawer({
 
         {/* Level 1 */}
         <div
+          inert={active !== null}
           className={cn(
             'fixed top-0 left-0 z-[100005] flex h-full w-[390px] flex-col bg-slate transition-all nav:w-[400px]',
             panelSlide,
@@ -290,7 +334,7 @@ export function NavDrawer({
             <CloseIcon className="size-[26px]" />
           </button>
 
-          {/* `flex-1` + `overflow-y-auto` is the deviation described above: 11
+          {/* `flex-1` + `overflow-y-auto` is the deviation described above: seven
               items at a 55px pitch overflow a 390x844 phone, and the CTA below
               must survive that. */}
           <ul className="flex-1 overflow-y-auto">
@@ -306,6 +350,9 @@ export function NavDrawer({
                 <li key={`${item.label}-${item.href}`} className="relative h-[55px] px-4">
                   {hasChildren ? (
                     <button
+                      ref={(element) => {
+                        parentButtons.current[index] = element;
+                      }}
                       type="button"
                       aria-expanded={active === index}
                       aria-controls={submenuId(index)}
@@ -337,7 +384,7 @@ export function NavDrawer({
           </ul>
 
           {/* The contact lines the header cannot carry. `SiteHeader` shows the
-              phone only, and only at 1800px and up — nine nav items and a contact
+              phone only, and only at 1800px and up — seven nav items and a contact
               strip do not both fit, and the measurement is in that component's
               note. Here there is room, and the drawer is reachable at every width,
               so this is where the full list lives outside the footer. */}

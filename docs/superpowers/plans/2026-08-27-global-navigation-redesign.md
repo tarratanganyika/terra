@@ -1,5 +1,14 @@
 # Global Navigation Redesign Implementation Plan
 
+> ## ⛔ SUPERSEDED — 2026-08-28
+>
+> The menu this document specifies was replaced before it was verified. See
+> `.planning/2026-08-27-global-navigation-redesign/task_plan.md` for the full
+> reason, and `.planning/2026-08-27-homepage-nav-redesign/` Phase 2 for the
+> taxonomy that shipped instead. The behavioural design here — the state-driven
+> disclosure, ARIA, focus handling and the drawer's second level — was kept
+> verbatim; only labels, children and routes changed.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Reorder Terra Tanganyika's shared navigation, add an accessible Safaris dropdown for the three circuits, retain the About Us dropdown, and verify both desktop and mobile interactions.
@@ -60,7 +69,7 @@ of scope.
 - Reuse: `scripts/lib/load-content.mjs`
 - Reuse: `scripts/lib/server.mjs`
 
-- [ ] **Step 1: Reconfirm the workspace boundary and framework guide**
+- [x] **Step 1: Reconfirm the workspace boundary and framework guide**
 
 Run:
 
@@ -73,7 +82,7 @@ Expected: the existing dirty files remain present, and the guide confirms that
 `next/link` is Next.js's client-navigation primitive. Do not edit or stage any
 unrelated path.
 
-- [ ] **Step 2: Write the complete focused gate**
+- [x] **Step 2: Write the complete focused gate**
 
 Create `scripts/verify-navigation.mjs` with:
 
@@ -380,7 +389,7 @@ main().catch((error) => {
 });
 ```
 
-- [ ] **Step 3: Run the content contract and prove it is red**
+- [x] **Step 3: Run the content contract and prove it is red**
 
 Run:
 
@@ -392,7 +401,7 @@ Expected: `NAVIGATION GATE: FAIL`; the current top-level order contains the
 standalone circuit links and misspelled `NOTHERN CIRCUIT` / `ITINERAIES`, so the
 approved exact structure check fails. Do not weaken the expected structure.
 
-- [ ] **Step 4: Record the red checkpoint**
+- [x] **Step 4: Record the red checkpoint**
 
 Append the command and its failure summary to
 `.planning/2026-08-27-global-navigation-redesign/progress.md`. Do not stage or
@@ -405,7 +414,7 @@ commit the new script in this dirty workspace.
 - Modify: `src/components/SiteHeader.tsx:73-89,313-350`
 - Modify: `src/components/NavDrawer.tsx:17-43,293-295`
 
-- [ ] **Step 1: Replace the menu documentation and data in `site.ts`**
+- [x] **Step 1: Replace the menu documentation and data in `site.ts`**
 
 Replace the Header docblock with:
 
@@ -451,7 +460,7 @@ Replace only the existing `nav: [...]` property with:
 Leave `logo`, `homeHref`, `tagline`, `contacts`, and `cta` byte-for-byte
 unchanged.
 
-- [ ] **Step 2: Make the content contract green**
+- [x] **Step 2: Make the content contract green**
 
 Run:
 
@@ -461,7 +470,7 @@ node scripts/verify-navigation.mjs --content-only
 
 Expected: `NAVIGATION GATE: PASS — 3 checks`.
 
-- [ ] **Step 3: Correct renderer documentation without changing behavior**
+- [x] **Step 3: Correct renderer documentation without changing behavior**
 
 In `SiteHeader.tsx`, replace the single-parent claim with:
 
@@ -488,7 +497,7 @@ In `NavDrawer.tsx`, replace the one-parent paragraph with:
 Change the stale “11 items” comment at the level-one list to “seven items”. Do
 not change drawer state, animation, focus, or markup.
 
-- [ ] **Step 4: Run static checks for the content/component edit**
+- [x] **Step 4: Run static checks for the content/component edit**
 
 Run:
 
@@ -498,7 +507,7 @@ npm run lint
 
 Expected: exit 0 with no ESLint errors.
 
-- [ ] **Step 5: Record the green content checkpoint**
+- [x] **Step 5: Record the green content checkpoint**
 
 Append the passing content gate and lint result to the active `progress.md`.
 Do not stage `site.ts` or the component files.
@@ -511,7 +520,7 @@ Do not stage `site.ts` or the component files.
 - Modify: `src/content/faqs.ts:52-55`
 - Modify: `src/app/faqs/page.tsx:47-50`
 
-- [ ] **Step 1: Make Phase 7 test shared chrome rather than obsolete labels**
+- [x] **Step 1: Make Phase 7 test shared chrome rather than obsolete labels**
 
 Immediately after Phase 7 loads the About content module, also load the shared
 site module:
@@ -545,7 +554,7 @@ Replace the `liveNav`, `navFlat`, and 11-label check with:
 This keeps the historical extraction truthful while proving the departure is
 intentional and centralized.
 
-- [ ] **Step 2: Pin the corrected FAQ child label in Phase 12**
+- [x] **Step 2: Pin the corrected FAQ child label in Phase 12**
 
 Replace the cross-page check with:
 
@@ -564,7 +573,7 @@ Update the earlier banner check name from `carried against the nav’s "FAQ’s"
 to `matching the corrected nav label "FAQs"`; its boolean remains the existing
 `joinHeading(banner.heading) === 'FAQs' && bannerH1?.text === 'FAQs'`.
 
-- [ ] **Step 3: Remove resolved FAQ copy warnings**
+- [x] **Step 3: Remove resolved FAQ copy warnings**
 
 In `src/content/faqs.ts`, replace the old warning with:
 
@@ -581,7 +590,7 @@ In `src/app/faqs/page.tsx`, replace the corresponding paragraph with:
  * navigation redesign, matching this route's `h1`.
 ```
 
-- [ ] **Step 4: Run the source-layer gates**
+- [x] **Step 4: Run the source-layer gates**
 
 Run:
 
@@ -594,7 +603,7 @@ Expected: both gates report `PASS`. If Phase 7 fails outside the replaced nav
 checks, preserve and diagnose the pre-existing Phase 12 loader changes rather
 than reverting them.
 
-- [ ] **Step 5: Record the source-layer checkpoint**
+- [x] **Step 5: Record the source-layer checkpoint**
 
 Append both gate results to the active `progress.md`. Do not stage the affected
 files because they contain pre-existing uncommitted work.
@@ -606,7 +615,7 @@ files because they contain pre-existing uncommitted work.
 - Modify: `scripts/verify-phase10.mjs:44-48,139-156,600-695,758-796,1077-1097`
 - Modify: `scripts/verify-phase14.mjs:152-165`
 
-- [ ] **Step 1: Make the Phase 5 drawer probe parent-specific**
+- [x] **Step 1: Make the Phase 5 drawer probe parent-specific**
 
 Replace Phase 5's first-disclosure probe with:
 
@@ -648,7 +657,7 @@ Replace Phase 5's first-disclosure probe with:
 Retain the current expanded-panel, Escape, scroll-unlock, and focus-restoration
 checks after this block.
 
-- [ ] **Step 2: Load the current shared nav in Phase 10**
+- [x] **Step 2: Load the current shared nav in Phase 10**
 
 Add:
 
@@ -665,7 +674,7 @@ const ABOUT_CHILDREN = (aboutNav?.children ?? []).map((item) => item.label);
 const TOP_LEVEL_NAV_LABELS = new Set(sharedHeader.nav.map((item) => item.label));
 ```
 
-- [ ] **Step 3: Target the About desktop disclosure by accessible name**
+- [x] **Step 3: Target the About desktop disclosure by accessible name**
 
 Replace the selector-based `headerDisclosure` declaration with:
 
@@ -699,13 +708,13 @@ Use `ABOUT_CHILDREN` instead of `navChildLabels()`. Replace
 `page.focus(HEADER_TOGGLE)` with `headerToggle.focus()`. Keep the complete
 hover/leave/Enter/Tab/Escape sequence and update check names to say “About Us”.
 
-- [ ] **Step 4: Make the Phase 10 drawer probe parent-specific**
+- [x] **Step 4: Make the Phase 10 drawer probe parent-specific**
 
 Apply the same two-parent resting probe and About-specific lookup from Task 4,
 Step 1 to Phase 10's drawer section. Keep its current-page marking check with
 the About submenu open.
 
-- [ ] **Step 5: Derive contrast coverage from current labels**
+- [x] **Step 5: Derive contrast coverage from current labels**
 
 Replace the hard-coded old-label regex with:
 
@@ -720,7 +729,7 @@ Change the minimum coverage condition from `navRuns.length >= 8` to
 `navRuns.length === sharedHeader.nav.length`, and replace the stale “nine labels”
 comment with “seven labels”.
 
-- [ ] **Step 6: Keep the FAQ identity gate scoped and update its explanation**
+- [x] **Step 6: Keep the FAQ identity gate scoped and update its explanation**
 
 In `verify-phase14.mjs`, retain:
 
@@ -732,7 +741,7 @@ Update only the comment to say that the header and drawer each have Safaris and
 About Us disclosures; remove the stale literal total of 18. The pass condition
 remains `accordionCount === 16`.
 
-- [ ] **Step 7: Run the affected interaction gates after rebuilding**
+- [x] **Step 7: Run the affected interaction gates after rebuilding**
 
 Run:
 
@@ -748,7 +757,7 @@ Expected: the new navigation gate and all four affected historical gates report
 `PASS`. The build must complete before browser gates because the static server
 rejects an export older than `src/`.
 
-- [ ] **Step 8: Record the interaction checkpoint**
+- [x] **Step 8: Record the interaction checkpoint**
 
 Append exact check totals and any repaired failure to `progress.md`. Do not
 weaken a failing accessibility sequence or substitute a broad first-element

@@ -3,6 +3,7 @@ import { Carousel, CarouselItem } from '@/components/Carousel';
 import { SplitHeadingRuns } from '@/components/SplitHeadingRuns';
 import { cn } from '@/lib/utils';
 import type { CtaLink, ExperienceCard, ExperiencesContent } from '@/types/content';
+import { SECTION_PADDING } from '@/lib/section';
 
 /**
  * § 4 — "Exclusive Experiences". Three cards, the middle one reversed out on
@@ -44,19 +45,23 @@ function Card({ card, inverted, cta }: { card: ExperienceCard; inverted: boolean
     >
       {/* Gold on the dark card only. `contrast-audit.mjs` measures gold on white
           at **2.93:1**, which misses even the 3:1 large-text floor, and its rule
-          is explicit: gold is never a text colour on a light ground. On ink it is
-          5.98:1. The light cards take slate at 14.35:1 instead. */}
+          is explicit: gold is never a text colour on a light ground. The light
+          cards take slate at 14.35:1 instead.
+
+          `gold-hover` rather than plain gold on the ink card: nomad's accent tier
+          is 6.89:1 and plain gold on ink is 5.98:1, where gold-hover reaches
+          7.61:1. Same swap, same reason, as the inverted counter cell. */}
       <p
         className={cn(
-          'pb-4 font-display text-[3rem] leading-none [font-variation-settings:"opsz"_11]',
-          inverted ? 'text-gold' : 'text-slate',
+          'pb-4 font-display text-[3rem] leading-none',
+          inverted ? 'text-gold-hover' : 'text-slate',
         )}
       >
         {card.index}
       </p>
 
       <h3 className={cn('pb-3', inverted && 'text-white')}>{card.title}</h3>
-      <p className={cn('text-body', inverted ? 'text-white/80' : 'text-ink/80')}>{card.body}</p>
+      <p className={cn('text-body', inverted ? 'text-white' : 'text-ink')}>{card.body}</p>
 
       {cta ? (
         <div className="mt-auto pt-8 leading-none">
@@ -74,7 +79,7 @@ export function ExperienceCarousel({ content }: ExperienceCarouselProps) {
 
   return (
     <section className="w-full bg-white">
-      <div className="mx-auto max-w-[1280px] px-[5%] py-16 tablet:py-24">
+      <div className={`mx-auto max-w-[1280px] px-[5%] ${SECTION_PADDING}`}>
         <div className="mx-auto max-w-[720px] pb-12 text-center">
           <h2>
             <SplitHeadingRuns heading={content.heading} />

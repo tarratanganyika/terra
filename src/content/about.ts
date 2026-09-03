@@ -45,29 +45,25 @@ import type {
  *
  * ## Chrome is imported, not restated
  *
- * The header, newsletter band, footer and enquiry popup are global Elementor
- * templates; the About extraction's copy for all four matches the homepage's
+ * The header, footer and enquiry popup are global Elementor templates; the
+ * About extraction's copy for all three matches the homepage's
  * character for character, including the same popup 842. They are re-exported
- * from `./home` so a copy fix cannot land on one page and miss the other.
+ * from `./site` so a copy fix cannot land on one page and miss the others.
  *
- * The import direction is admittedly odd — the About page importing "the
- * homepage" — and it is the cheap option, not the right one. The right one is a
- * `site.ts` holding chrome that both pages import, and it was not done here
- * because `verify-phase4.mjs` parses `home.ts` **as text** to compare its image
- * block against the Phase 2 manifest: moving entries out of that file would
- * quietly shrink what a green gate covers. Worth doing when a third page lands,
- * with that gate updated in the same change.
+ * This file originally re-exported them from `./home` — the About page
+ * importing "the homepage" to get a footer — because the move was blocked on
+ * `verify-phase4.mjs` parsing `home.ts` as text. Phase 12 did the move and
+ * re-pointed that gate in the same change, when the third page landed.
  */
 
-export { enquiry, footer, header, newsletter, newsletterImage } from './home';
+export { enquiry, footer, header } from './site';
 
 /* -------------------------------------------------------------------------- */
 /* Images                                                                     */
 /* -------------------------------------------------------------------------- */
 
 /**
- * Four of the page's six images; the other two are the newsletter band's
- * (`plane.jpg`, exported by `home.ts`) and the logo.
+ * Four of the page's images; the shared logo lives in `site.ts`.
  *
  * Dimensions and alt text are measured from the copies in `public/assets/`,
  * with every file opened before its alt was written — the Phase 2 rule, after

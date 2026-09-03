@@ -1,0 +1,85 @@
+{
+  "generatedAt": "2026-08-07T12:55:55.279Z",
+  "generatedBy": "scripts/copy-assets.mjs",
+  "outDir": "public/assets",
+  "totals": {
+    "manifestReferences": 4,
+    "extraAdditions": 1,
+    "filesWritten": 5,
+    "bytes": 1388961
+  },
+  "assets": {
+    "cheetar-from-serengeti.jpg": {
+      "src": "/assets/cheetar-from-serengeti.jpg",
+      "alt": "A cheetah walking through long golden grass on the Serengeti, head turned towards the camera, a second cheetah lying out of focus behind it",
+      "decorative": false,
+      "width": 1279,
+      "height": 853,
+      "bytes": 313415,
+      "source": "2024/09/Cheetar-from-Serengeti.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-1(27e60c87) · section-bg",
+        "dom-css-bg"
+      ]
+    },
+    "mkomazi-rhino-2.jpg": {
+      "src": "/assets/mkomazi-rhino-2.jpg",
+      "alt": "A rhino grazing in long grass beneath an acacia in Mkomazi National Park",
+      "decorative": false,
+      "width": 1280,
+      "height": 853,
+      "bytes": 303466,
+      "source": "2024/09/Mkomazi-rhino-2.jpg",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "section-3(5d1c0cd) · section-bg",
+        "dom-css-bg"
+      ]
+    },
+    "plane.jpg": {
+      "src": "/assets/plane.jpg",
+      "alt": "A light safari aircraft parked on a red-earth bush airstrip at sunset",
+      "decorative": false,
+      "width": 3424,
+      "height": 2280,
+      "bytes": 140982,
+      "source": "2024/09/plane.jpg",
+      "resolvedVia": "original",
+      "referencedBy": [
+        "dom-css-bg"
+      ]
+    },
+    "terra-logo-web.png": {
+      "src": "/assets/terra-logo-web.png",
+      "alt": "Terra Tanganyika Safaris",
+      "decorative": false,
+      "width": 629,
+      "height": 170,
+      "bytes": 64653,
+      "source": "2024/09/Terra-tanganyika-Logo-web-1.png",
+      "resolvedVia": "exact",
+      "referencedBy": [
+        "header · image",
+        "section-0(2b949343) · image",
+        "section-5(a053b) · image",
+        "footer · image",
+        "dom-img"
+      ]
+    },
+    "terra-logo.png": {
+      "src": "/assets/terra-logo.png",
+      "alt": "Terra Tanganyika Safaris",
+      "decorative": false,
+      "width": 4961,
+      "height": 1572,
+      "bytes": 566445,
+      "source": "2024/09/Terra-tanganyika-Logo.png",
+      "resolvedVia": "explicit",
+      "referencedBy": [
+        "phase-2 addition"
+      ],
+      "note": "master artwork, 4961x1572. Replaces the 629x170 copy the live site serves. Wordmark is white — see open decision D."
+    }
+  }
+}

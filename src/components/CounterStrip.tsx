@@ -29,14 +29,26 @@ import type { CounterItem } from '@/types/content';
  * cells. Gold on white is **2.93:1** — under even the 3:1 large-text floor, so
  * it fails at any size. The rule `contrast-audit.mjs` already records is that
  * gold keeps its accent role wherever the ground is dark and gives way on light
- * grounds, and that is what happens here: the inverted first cell keeps gold at
- * 4.90:1, and the three light cells take **`brown`** at 10.6:1.
+ * grounds.
  *
- * `brown` rather than the slate the audit names for eyebrows, because a numeral
- * is not an eyebrow: slate is this site's *heading* colour, and four figures set
- * in it would read as four small headings. Brown is warm, so the accent survives
- * as a family across the strip rather than as one gold cell beside three grey
- * ones.
+ * Both halves then moved again for the contrast uplift, which targets nomad's
+ * measured floor rather than WCAG's. nomad's accent tier is **6.89:1** — its own
+ * filled button and its link text both land there — and its primary tier is
+ * **12.57:1**, which it uses for every other piece of text on the page including
+ * a 14px copyright line.
+ *
+ *   - The inverted cell's ground is **ink**, not slate. Gold on slate is 4.91:1
+ *     and even `gold-hover` on slate only reaches 6.24:1, short of the accent
+ *     floor. On ink, `gold-hover` is **7.61:1**. Ink and slate separate at
+ *     1.22:1, so this is a measurable change and very nearly an invisible one.
+ *   - The three light cells take **`brown-deep`** at 14.38:1, where `brown` was
+ *     9.42:1 — comfortably AA, comfortably short of nomad's primary tier.
+ *
+ * Still not the slate the audit names for eyebrows, for the original reason: a
+ * numeral is not an eyebrow. Slate is this site's *heading* colour and four
+ * figures set in it would read as four small headings. Brown-deep is warm, so
+ * the accent survives as a family across the strip rather than as one gold cell
+ * beside three grey ones.
  *
  * ## The count-up, and what it must not do to a screen reader
  *
@@ -138,19 +150,17 @@ export function CounterStrip({ items }: CounterStripProps) {
                 key={item.label}
                 className={cn(
                   'px-4 py-8 text-center tablet:px-6',
-                  inverted ? 'bg-slate' : 'bg-white',
+                  inverted ? 'bg-ink' : 'bg-white',
                 )}
               >
-                {/* `opsz 11` because globals.css binds the optical-size
-                    calibration to `h1..h4, blockquote`. A figure at 48px in a
-                    `<p>` otherwise renders Bodoni's high-opsz cut, whose
-                    hairlines go too thin at exactly this size — which is the
-                    reason Phase 2 pinned 11 in the first place. The `+` suffix
-                    is where it shows first. */}
+                {/* The `opsz 11` pin that used to sit on this figure is gone
+                    with Bodoni Moda: Petrona's `fvar` carries `wght` alone, so a
+                    48px figure in a `<p>` has no high-opsz cut to fall into.
+                    Findings §56. */}
                 <p
                   className={cn(
-                    "font-display text-h2-sm leading-none tablet:text-h2 [font-variation-settings:'opsz'_11]",
-                    inverted ? 'text-gold' : 'text-brown',
+                    'font-display text-h2-sm leading-none tablet:text-h2',
+                    inverted ? 'text-gold-hover' : 'text-brown-deep',
                   )}
                 >
                   <span aria-hidden>{figure}</span>
@@ -159,7 +169,7 @@ export function CounterStrip({ items }: CounterStripProps) {
                 <p
                   className={cn(
                     'pt-3 text-small',
-                    inverted ? 'text-white/85' : 'text-ink/80',
+                    inverted ? 'text-white' : 'text-ink',
                   )}
                 >
                   {item.label}

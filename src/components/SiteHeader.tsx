@@ -71,9 +71,8 @@ function ContactLine({ contact }: { contact: ContactItem }) {
 }
 
 /**
- * A top-level nav entry. `href` is `null` on the original for items that only
- * open a submenu — ABOUT US is the one — so those render as a non-navigating
- * **button** that opens the dropdown below it.
+ * A top-level nav entry. Items with children render as non-navigating buttons
+ * that open their associated dropdown; ordinary leaf items render as links.
  *
  * ## The dropdown is state-driven, not `:hover`
  *
@@ -224,8 +223,11 @@ function NavLink({
     <li
       className={cn(
         // Centre-out underline, asilia's: width 0 @left 50% -> 100%-16px @left 8px.
-        // `whitespace-nowrap` because "MT-TREKKING" is one word to a reader and
-        // breaking it at the hyphen is worse than dropping an item to the drawer.
+        // `whitespace-nowrap` because a top-level label is one word to a reader:
+        // it kept "MT-TREKKING" off its hyphen on the archived menu, and it now
+        // keeps "TRAVEL WITH PURPOSE" — three words, the longest label this
+        // header has carried — off its spaces. Wrapping an item is worse than
+        // dropping one to the drawer.
         'relative mx-[3.6px] inline-block py-2 text-center whitespace-nowrap',
         "after:absolute after:bottom-0 after:h-[2px] after:transition-all after:content-['']",
         'hover:after:left-2 hover:after:w-[calc(100%-16px)]',
@@ -313,7 +315,7 @@ export function SiteHeader({ content, onOpenDrawer }: SiteHeaderProps) {
           {/* Desktop nav — the <ul> is inline-block and centred in its 1fr column.
 
               `data-over-media` because at rest the header is transparent and
-              these nine white labels sit on the hero photograph, not on any CSS
+              these seven white labels sit on the hero photograph, not on any CSS
               colour. The DOM-walking contrast probe cannot see that: it walks up
               from the link, finds no background until <body>, and reports white
               on `paper` at 1.13:1 — a real-sounding number for a pairing that
@@ -338,12 +340,27 @@ export function SiteHeader({ content, onOpenDrawer }: SiteHeaderProps) {
             {/* The contact strip occupies asilia's search column — the phone
                 only, and only at `wide:`.
 
-                Measured, after the first cut wrapped the nav to two rows: at
-                1800px the header's inner width is 1492px, the nine nav items
-                need 743px of it, and the logo and CTA take another 331. Both
-                contacts wanted 440px into the 378px that leaves. One phone
-                number is 190px and fits with room to spare. Below 1800 the nav
-                needs the whole 1fr column and neither contact appears.
+                Measured, after the first cut wrapped the nav to two rows. **The
+                numbers below were re-measured in Phase 2**, which replaced seven
+                short labels with six longer ones and `Enquire` with
+                `PLAN MY JOURNEY` — `scripts/measure-nav-fit.mjs` prints them, and
+                prints the *margin*, which the two boolean gates cannot:
+
+                  1241px   nav column 801  ·  nav ink 662  ·  slack +139  ·  CTA 159
+                  1440px   nav column 988  ·  nav ink 662  ·  slack +326  ·  CTA 159
+                  1800px   nav column 895  ·  nav ink 743  ·  slack +152  ·  CTA 189
+
+                Six items cost the same ink as the old seven (743px at 1800px,
+                to the pixel) — the labels grew, and dropping `HOME` and
+                `GALLERY` paid for it. `1241px` is the binding width, not
+                `1800px`: it is where the nav appears at all, and its +139px is
+                the smallest margin in the table. `1800px` reads wider than 1600
+                only because `--breakpoint-wide` scales the type ×1.2 there,
+                which is also why the CTA grows to 189px.
+
+                At 1800px the CTA column holds the button and one 166px contact
+                line inside 384px. Both contacts do not fit and never did. Below
+                1800 the nav needs the whole `1fr` column and neither appears.
 
                 Nothing is lost: the full contact list is in the drawer at every
                 width and in the footer. `verify-phase3.mjs` asserts the nav sits

@@ -54,11 +54,31 @@ export function useCarousel<T extends HTMLElement>() {
     if (!track) return;
     const { scrollLeft, scrollWidth, clientWidth } = track;
     const maxScroll = scrollWidth - clientWidth;
+    const pages = clientWidth > 0 ? Math.ceil(scrollWidth / clientWidth) : 1;
+    const atEnd = scrollLeft >= maxScroll - EPSILON;
     setState({
-      page: clientWidth > 0 ? Math.round(scrollLeft / clientWidth) : 0,
-      pages: clientWidth > 0 ? Math.ceil(scrollWidth / clientWidth) : 1,
+      /**
+       * The last page is asserted, not divided for.
+       *
+       * `Math.round(scrollLeft / clientWidth)` is right for every page whose
+       * width is a full page, and wrong for a **partial last one**: when the
+       * final page holds fewer items than fit, `maxScroll` is less than
+       * `clientWidth`, so scrolling all the way to the end still divides to
+       * under 0.5 and rounds back to the page before it. The track is at the
+       * end and `aria-current` says it is not — which is a lie told only to
+       * screen-reader users, since the dots are the one place the page index is
+       * announced.
+       *
+       * It could not happen until Phase 4. Six itinerary cards divide evenly at
+       * every breakpoint (6/1, 6/2, 6/3), so every page was a full page and the
+       * rounding was always safe. The brief trims the set to three, and at 1024
+       * that is two per view and a final page holding one — the first odd
+       * remainder this component has ever been given.
+       */
+      page: clientWidth > 0 ? (atEnd && maxScroll > EPSILON ? pages - 1 : Math.round(scrollLeft / clientWidth)) : 0,
+      pages,
       atStart: scrollLeft <= EPSILON,
-      atEnd: scrollLeft >= maxScroll - EPSILON,
+      atEnd,
     });
   }, []);
 

@@ -22,11 +22,11 @@ export interface ManifestoSectionProps {
  * The replacement is the same argument at a twentieth of the height: the claim,
  * the six things that evidence it, the number, and the hand-off.
  *
- * ## Why the six examples are one paragraph and not six anything
+ * ## Why the examples are one paragraph and not eight anything
  *
- * A list, a grid or a row of cards would rebuild the problem in miniature — six
+ * A list, a grid or a row of cards would rebuild the problem in miniature —
  * repeated units reading as a template, which is what the brief objects to in
- * the first place. Set as one continuous run separated by a thin rule glyph,
+ * the first place, and eight of them would read worse than six. Set as one continuous run separated by a thin rule glyph,
  * they read as a single breath of copy. Below `nav` they wrap inside a readable
  * measure; from 1241px up they use the complete shared frame and settle onto two
  * lines at the normal body size.
@@ -127,8 +127,13 @@ export function ManifestoSection({ content }: ManifestoSectionProps) {
             1280px it sets ~110 characters, well past the 85 the composition gate
             holds Beyond the Iconic to. From 1241px the cap goes so the run can
             use the complete shared frame, while retaining the same `text-body`
-            size and natural wrapping as other page copy. The six unchanged
-            phrases settle onto two lines rather than being compressed into one. */}
+            size and natural wrapping as other page copy. The phrases settle
+            onto two lines rather than being compressed into one.
+            ⚠ Two lines is a *contract*, not an observation — `verify-manifesto-
+            width` fails the page on a third, and 1241px is the width that
+            binds. The run went from six examples to eight on 2026-09-02 and
+            now clears that ceiling by about six characters there. Adding a
+            ninth is a rewrite of the list, not an append. */}
         <ul className="max-w-[68ch] list-none pt-8 text-body text-ink nav:max-w-none">
           {examples.map((example, index) => (
             <li

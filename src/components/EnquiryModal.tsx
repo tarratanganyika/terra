@@ -77,7 +77,7 @@ export function EnquiryModal({ content, open, onClose }: EnquiryModalProps) {
 
         <InertForm className="flex flex-col gap-4 leading-none">
           {content.fields.map((field) => (
-            <TextField key={field.name} field={field} tone="dark" />
+            <TextField key={field.name} field={field} />
           ))}
           <div className="pt-2">
             <Button label={content.submitLabel} variant="primary" type="submit" />

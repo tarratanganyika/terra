@@ -30,7 +30,7 @@
  *    7. the carousels — focusable track, arrow-key paging, named controls,
  *       edge disabling, `aria-current` on the dots
  *    8. contrast re-audit on the real page, at 1440 and 390
- *    9. behaviour — header on scroll, hero autoplay and its pause control,
+ *    9. behaviour — header on scroll, the hero holding still,
  *       hover feedback, every link's destination, forms that do not navigate
  *   10. reduced motion is honoured
  *
@@ -43,12 +43,23 @@
 import { readFileSync } from 'node:fs';
 import { chromium } from 'playwright';
 import { CONTRAST_PROBE, measureOverMedia } from './lib/contrast-probe.mjs';
+import { loadContentModule } from './lib/load-content.mjs';
 import { withServer } from './lib/server.mjs';
 import { rawDir } from './lib/paths.mjs';
 
 const PORT = 3115;
 const RESEARCH = rawDir();
 const ORIGIN = 'https://terratanganyikasafaris.com';
+const { header: sharedHeader } = await loadContentModule('site');
+const SHARED_NAV_PATHS = new Set(
+  sharedHeader.nav.flatMap((item) =>
+    item.children?.length
+      ? item.children.map((child) => child.href).filter(Boolean)
+      : item.href
+        ? [item.href]
+        : [],
+  ),
+);
 
 const results = [];
 const check = (name, pass, detail = '') => {
@@ -67,27 +78,52 @@ const check = (name, pass, detail = '') => {
  */
 const WIDTHS = [390, 540, 541, 768, 769, 1024, 1240, 1241, 1440, 1799, 1800];
 
-/** `html { font-size: 120% }` at and above 1800px carries the whole rem scale. */
+/** `html { font-size: 120% }` at and above 1800px carries the rem display scale.
+    Body, small and label are pinned in px above 1800 and do not ride it. */
 const scale = (w) => (w >= 1800 ? 1.2 : 1);
 
-/** h1: 36 (<=540) -> 40 (541-768) -> 56 (>=769). h2: 32 (<=768) -> 48 (>=769). */
+/** h1: 52 (<=540) -> 60 (541-768) -> 72 (>=769). h2: 40 (<=768) -> 52 (>=769). */
 const expected = (w) => ({
-  h1: (w <= 540 ? 36 : w <= 768 ? 40 : 56) * scale(w),
-  h2: (w <= 768 ? 32 : 48) * scale(w),
+  /* The editorial scale (homepage refinement Phase 2), not the original's.
+     The small steps sit below the brief's bands on purpose: 64px h1 clips real
+     words in the 351px container a 390px viewport gives. See globals.css. */
+  h1: (w <= 540 ? 52 : w <= 768 ? 60 : 72) * scale(w),
+  h2: (w <= 768 ? 40 : 52) * scale(w),
   /* `h-[60px] nav:h-[77px]` — arbitrary px, so the 1800px root scale does not
      reach it. */
   header: w >= 1241 ? 77 : 60,
   navInline: w >= 1241,
-  /* `basis-full tablet:basis-1/2 nav:basis-1/3` on `CarouselItem`. */
-  perView: w >= 1241 ? 3 : w >= 769 ? 2 : 1,
-  /* § 3 is `layout: 'stacked'` — copy, then image, then cards, each spanning
-     the container. It never puts the image beside the copy, at any width.
-     `MediaTextSection`'s other shape still splits at `tablet:`; § 3 is just no
-     longer the section that proves it. */
-  twoColumn: false,
-  /* What replaces it as § 3's responsive subject: the card row is
-     `grid-cols-1 phone:grid-cols-2 tablet:grid-cols-3`. */
-  welcomeCards: w <= 540 ? 1 : w <= 768 ? 2 : 3,
+  /* Was `perView` off `CarouselItem`'s `basis-full tablet:basis-1/2
+     nav:basis-1/3`. Phase 6 of the editorial refinement replaced the itinerary
+     carousel with `JourneyGallery`, so the same ladder is now read off a plain
+     grid: `grid-cols-1 phone:grid-cols-2 nav:grid-cols-3`. The property is
+     unchanged — how many journeys a reader sees at once — and it is now a fact
+     about the layout rather than about a scroll position. */
+  journeyColumns: w >= 1241 ? 3 : w >= 541 ? 2 : 1,
+  /**
+   * **The subject moved in Phase 4, and moved to a stronger one.**
+   *
+   * This measured `#welcome`, the live site's § 3, which is `layout: 'stacked'`
+   * — copy, then image, then cards, each spanning the container. It never split
+   * at any width, so the expectation was the constant `false`: a two-column
+   * assertion that could not distinguish a working breakpoint from a missing
+   * one. The welcome block is gone, replaced by the manifesto, and the probe
+   * now measures `#beyond-the-iconic` — the same component in its **other**
+   * shape, `layout: 'split'`, which does put the image beside the copy at
+   * `tablet:`. So the value is no longer constant and the check finally proves
+   * the breakpoint fires where it claims to.
+   */
+  twoColumn: w >= 769,
+  /* And the card row is now `ChapterMosaic`'s first row, which has **one**
+     breakpoint rather than the destination grid's two — `grid-cols-2` becomes
+     `nav:grid-cols-12` at 1241, which `WIDTHS` straddles at 1240/1241.
+
+     The values changed direction as well as position. Under `grid-cols-1
+     phone:grid-cols-2 nav:grid-cols-4` the first row went 1 -> 2 -> 4 with the
+     viewport. A mosaic's first row is not "how many fit": below `nav` it is The
+     North alone across both columns, and above it The North beside The South.
+     So the ladder is 1 -> 2, and the *wide* end is the small number. */
+  chapterRowOne: w <= 1240 ? 1 : 2,
   /* The header's phone number is `hidden wide:flex`. */
   headerContacts: w >= 1800,
 });
@@ -139,13 +175,18 @@ const linkTargets = () => {
  * two separate findings rather than one cascade.
  */
 const DRAWER = '[role="dialog"][aria-modal="true"], div[class*="z-[100005]"]';
+/* The slideshow's dots. Kept, and now asserted **absent**: the editorial
+   refinement's Phase 3 replaced the four-slide hero with one photograph, and a
+   selector that used to prove the controls worked is the cheapest way to prove
+   they are gone. */
 const HERO_DOT = 'button[aria-label^="Go to slide"]';
-const track = (label) =>
-  `ul[aria-roledescription="carousel"][aria-label="${label}"]`;
-const CAROUSELS = [
-  ['safari itineraries', 'itineraries'],
-  ['exclusive experiences', 'experiences'],
-];
+/* ⚠ **`track()` and the `CAROUSELS` list were here.** Both described the
+   homepage's one remaining carousel, `safari itineraries`. Phase 6 of the
+   editorial refinement replaced it with `JourneyGallery` — the moment's mode in
+   the approved rhythm is Gallery, and a carousel shows one or two of three — so
+   the homepage now has no carousel at all and the selector had nothing to
+   resolve against. What used to be driven through its paging is asserted as
+   absent instead, further down. */
 
 /**
  * Accessible name, near enough for a gate: the four sources that actually appear
@@ -267,7 +308,7 @@ const main = async () => {
       await page.waitForTimeout(260);
 
       const want = expected(width);
-      const got = await page.evaluate((trackSelector) => {
+      const got = await page.evaluate(() => {
         const px = (el) => (el ? parseFloat(getComputedStyle(el).fontSize) : null);
         const header = document.querySelector('header');
         const navList = document.querySelector('header nav ul');
@@ -276,16 +317,17 @@ const main = async () => {
           (b) => b.getAttribute('aria-label') === 'Open menu',
         );
 
-        const carouselTrack = document.querySelector(trackSelector);
-        const slide = carouselTrack?.querySelector('li');
-        const perView =
-          carouselTrack && slide
-            ? Math.round(carouselTrack.clientWidth / slide.getBoundingClientRect().width)
-            : null;
+        /* Distinct left edges among the journey cards is the column count, and
+           it does not depend on a track width the way `perView` did. */
+        const journeyColumns = new Set(
+          [...document.querySelectorAll('[data-home-section="itineraries"] [data-journey]')].map(
+            (el) => Math.round(el.getBoundingClientRect().left),
+          ),
+        ).size;
 
         /* Two columns or one, measured as boxes rather than read off a class:
            the question is whether the image and the copy sit side by side. */
-        const welcome = document.querySelector('#welcome');
+        const welcome = document.querySelector('#beyond-the-iconic');
         const image = welcome?.querySelector('img');
         const copy = welcome?.querySelector('p');
         let sideBySide = null;
@@ -295,13 +337,15 @@ const main = async () => {
           sideBySide = a.right <= b.left + 1 || b.right <= a.left + 1;
         }
 
-        /* Cards per row, counted the same way — by box, not by class. The items
-           sharing the first item's top edge are the first row. */
-        const cardItems = [...(welcome?.querySelectorAll('ul > li') ?? [])];
+        /* Tiles in the mosaic's first row, counted the same way — by box, not by
+           class. The items sharing the first item's top edge are the first row. */
+        const cardItems = [
+          ...document.querySelectorAll('[data-home-section="destinations"] [data-chapter]'),
+        ];
         const firstTop = cardItems.length
           ? Math.round(cardItems[0].getBoundingClientRect().top)
           : null;
-        const welcomeCards = cardItems.length
+        const chapterRowOne = cardItems.length
           ? cardItems.filter((li) => Math.round(li.getBoundingClientRect().top) === firstTop).length
           : null;
 
@@ -323,7 +367,7 @@ const main = async () => {
              measured 24px and reported the whole ladder broken at eleven widths.
              The subject is the h2 ladder, so the probe has to name an h2 that
              actually rides it. */
-          h2: px(document.querySelector('#welcome h2')),
+          h2: px(document.querySelector('#beyond-the-iconic h2')),
           header: header ? Math.round(header.getBoundingClientRect().height) : null,
           navVisible,
           burgerVisible: burger ? burger.getBoundingClientRect().width > 0 : false,
@@ -339,15 +383,15 @@ const main = async () => {
                 ),
               ).size
             : 0,
-          perView,
+          journeyColumns,
           sideBySide,
-          welcomeCards,
+          chapterRowOne,
           headerContacts: contacts,
           overflow:
             document.documentElement.scrollWidth - document.documentElement.clientWidth,
           clientWidth: document.documentElement.clientWidth,
         };
-      }, track('safari itineraries'));
+      });
 
       const near = (a, b) => a !== null && Math.abs(a - b) < 0.6;
       const problems = [];
@@ -359,12 +403,12 @@ const main = async () => {
       if (got.burgerVisible === want.navInline)
         problems.push(`burger ${got.burgerVisible} at inline-nav ${want.navInline}`);
       if (want.navInline && got.navRows !== 1) problems.push(`nav on ${got.navRows} rows`);
-      if (got.perView !== want.perView)
-        problems.push(`${got.perView} cards per view, want ${want.perView}`);
+      if (got.journeyColumns !== want.journeyColumns)
+        problems.push(`${got.journeyColumns} journey columns, want ${want.journeyColumns}`);
       if (got.sideBySide !== want.twoColumn)
         problems.push(`sideBySide ${got.sideBySide} want ${want.twoColumn}`);
-      if (got.welcomeCards !== want.welcomeCards)
-        problems.push(`${got.welcomeCards} cards per row, want ${want.welcomeCards}`);
+      if (got.chapterRowOne !== want.chapterRowOne)
+        problems.push(`${got.chapterRowOne} chapters in row 1, want ${want.chapterRowOne}`);
       if (got.headerContacts !== want.headerContacts)
         problems.push(`header contacts ${got.headerContacts} want ${want.headerContacts}`);
       if (got.overflow > 1) problems.push(`${got.overflow}px horizontal overflow`);
@@ -373,8 +417,8 @@ const main = async () => {
       sweep.push({ width, problems });
       check(
         `${width}px — h1 ${got.h1} · h2 ${got.h2} · header ${got.header} · ` +
-          `${want.navInline ? 'inline nav' : 'drawer'} · ${got.perView}-up · ` +
-          `${got.sideBySide ? 'two-col' : 'stacked'} · ${got.welcomeCards} cards/row`,
+          `${want.navInline ? 'inline nav' : 'drawer'} · ${got.journeyColumns}-up · ` +
+          `${got.sideBySide ? 'two-col' : 'stacked'} · ${got.chapterRowOne} chapters/row 1`,
         problems.length === 0,
         problems.join('; '),
       );
@@ -520,39 +564,51 @@ const main = async () => {
       escaped.slice(0, 3).join(' | '),
     );
 
-    /* Scoped to the drawer. Phase 10 gave the header a disclosure of its own,
-       and at 390px it is `display: none` — which `querySelector` does not care
-       about, so the unscoped selector this used to carry silently retargeted
-       both of these checks at a control that is not on screen. It reported
-       `expanded=false` on a drawer panel that had visibly slid out. */
-    const submenu = await page.evaluate((selector) => {
-      const button = document.querySelector(selector)?.querySelector('button[aria-expanded]');
-      if (!button) return { present: false };
-      const controls = button.getAttribute('aria-controls');
-      return {
-        present: true,
-        expanded: button.getAttribute('aria-expanded'),
-        controls,
-        resolves: controls ? Boolean(document.getElementById(controls)) : false,
-      };
+    /* Scoped to the drawer and checked as a set. The shared navigation now has
+       two disclosure parents, so a first-match selector would exercise Safaris
+       while the click below opens About Us. */
+    const submenus = await page.evaluate((selector) => {
+      const root = document.querySelector(selector);
+      return [...(root?.querySelectorAll('button[aria-expanded]') ?? [])].map((button) => {
+        const controls = button.getAttribute('aria-controls');
+        return {
+          label: button.textContent.replace(/\s+/g, ' ').trim(),
+          expanded: button.getAttribute('aria-expanded'),
+          controls,
+          resolves: controls ? Boolean(document.getElementById(controls)) : false,
+        };
+      });
     }, DRAWER);
     check(
-      'the submenu toggle carries aria-expanded and a resolving aria-controls',
-      submenu.present && submenu.expanded === 'false' && submenu.resolves,
-      `expanded=${submenu.expanded} controls=${submenu.controls ?? '(absent)'} resolves=${submenu.resolves}`,
+      /* Two parents became four in Phase 2 — Destinations, Experiences, Travel
+         With Purpose and About Us. Asserted as an ordered set rather than a
+         count, so a parent that loses its children (and silently becomes a leaf)
+         fails here instead of passing a `length >= 2`. */
+      'all four drawer submenu toggles start closed with resolving aria-controls',
+      submenus.map((submenu) => submenu.label).join('|') === 'DESTINATIONS|EXPERIENCES|TRAVEL WITH PURPOSE|ABOUT US' &&
+        submenus.every((submenu) => submenu.expanded === 'false' && submenu.resolves),
+      submenus
+        .map(
+          (submenu) =>
+            `${submenu.label}: expanded=${submenu.expanded} controls=${submenu.controls ?? '(absent)'} resolves=${submenu.resolves}`,
+        )
+        .join(' | '),
     );
 
-    await page.getByRole('button', { name: 'ABOUT US' }).click();
+    await page.getByRole('button', { name: 'ABOUT US', exact: true }).click();
     await page.waitForTimeout(450);
-    const expanded = await page.evaluate((selector) => {
-      const button = document.querySelector(selector)?.querySelector('button[aria-expanded]');
+    const expanded = await page.evaluate(({ selector, label }) => {
+      const root = document.querySelector(selector);
+      const button = [...(root?.querySelectorAll('button[aria-expanded]') ?? [])].find(
+        (candidate) => candidate.textContent.replace(/\s+/g, ' ').trim() === label,
+      );
       const id = button?.getAttribute('aria-controls');
       const panel = id ? document.getElementById(id) : null;
       return {
         expanded: button?.getAttribute('aria-expanded'),
         panelOnScreen: panel ? panel.getBoundingClientRect().left >= 0 : false,
       };
-    }, DRAWER);
+    }, { selector: DRAWER, label: 'ABOUT US' });
     check(
       'opening the submenu flips aria-expanded and slides its panel out',
       expanded.expanded === 'true' && expanded.panelOnScreen,
@@ -577,7 +633,7 @@ const main = async () => {
 
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.waitForTimeout(300);
-    const enquire = page.locator('header').getByRole('button', { name: 'Enquire' });
+    const enquire = page.locator('header').getByRole('button', { name: 'PLAN MY JOURNEY' });
     await enquire.focus();
     await page.keyboard.press('Enter');
     await page.waitForTimeout(400);
@@ -614,7 +670,7 @@ const main = async () => {
     await page.waitForTimeout(400);
     const afterModal = await page.evaluate(() => ({
       closed: !document.querySelector('dialog')?.open,
-      focusOnTrigger: document.activeElement?.textContent?.trim() === 'Enquire',
+      focusOnTrigger: document.activeElement?.textContent?.trim() === 'PLAN MY JOURNEY',
       focused: document.activeElement?.textContent?.trim().slice(0, 24) ?? 'none',
     }));
     check('Escape closes the modal', afterModal.closed);
@@ -636,76 +692,74 @@ const main = async () => {
     await page.evaluate(() => document.fonts.ready);
     await page.waitForTimeout(300);
 
-    const carousel = async (label) =>
-      page.evaluate((selector) => {
-        const track = document.querySelector(selector);
-        /* `Carousel` wraps the track and its controls in one div, so the track's
-           parent is the whole widget. */
-        const root = track?.parentElement;
-        if (!root) return null;
-        const buttons = [...root.querySelectorAll('button')];
-        const prev = buttons.find((b) => b.getAttribute('aria-label')?.startsWith('Previous'));
-        const next = buttons.find((b) => b.getAttribute('aria-label')?.startsWith('Next'));
-        const dots = buttons.filter((b) => b.getAttribute('aria-label')?.startsWith('Go to page'));
-        return {
-          label: track?.getAttribute('aria-label') ?? '',
-          focusable: track?.tabIndex === 0,
-          slides: track?.querySelectorAll('li').length ?? 0,
-          slidesLabelled: [...(track?.querySelectorAll('li') ?? [])].every(
-            (li) => li.getAttribute('aria-roledescription') === 'slide' && li.getAttribute('aria-label'),
-          ),
-          scrollLeft: Math.round(track?.scrollLeft ?? 0),
-          prevName: prev?.getAttribute('aria-label') ?? null,
-          nextName: next?.getAttribute('aria-label') ?? null,
-          prevDisabled: prev?.disabled ?? null,
-          nextDisabled: next?.disabled ?? null,
-          dots: dots.length,
-          current: dots.findIndex((d) => d.getAttribute('aria-current') === 'true'),
-        };
-      }, track(label));
+    /* ⚠ **Nine carousel checks used to run here, and they crashed rather than
+       failed when their subject went away.**
 
-    for (const [label, name] of CAROUSELS) {
-      const state = await carousel(label);
-      check(
-        `${name} carousel — labelled, focusable track, ${state?.slides} slides each labelled`,
-        Boolean(state) && state.focusable && Boolean(state.label) && state.slidesLabelled,
-        state ? `label="${state.label}" tabbable=${state.focusable}` : 'carousel not found',
-      );
-    }
+       `CAROUSELS` held one entry, `safari itineraries`, and the block below it
+       drove that carousel through its labels, its dots, `ArrowRight`,
+       `ArrowLeft` and its disabled end states at two widths. Phase 6 of the
+       editorial refinement replaced `ItineraryCarousel` with `JourneyGallery`,
+       so `carousel('safari itineraries')` returned `null` and the first property
+       read off it threw — taking every later check in this gate with it, which
+       is the *second* time this exact gate has failed that way (findings §29,
+       and now §39).
 
-    const itinBefore = await carousel('safari itineraries');
+       What replaces them is the assertion that the carousel is **gone**: three
+       journeys, laid out, with nothing to page and nothing that scrolls. The
+       `Carousel` primitive is still covered by `verify-phase3`, which drives
+       `ExperienceCarousel` — the consumer that still exists. */
+    const journeys = await page.evaluate(() => {
+      const section = document.querySelector('[data-home-section="itineraries"]');
+      if (!section) return null;
+      return {
+        cards: section.querySelectorAll('[data-journey]').length,
+        carousels: section.querySelectorAll(
+          '[role="region"][aria-roledescription="carousel"], [data-carousel]',
+        ).length,
+        scrollers: [...section.querySelectorAll('*')].filter((el) => {
+          const overflow = getComputedStyle(el).overflowX;
+          return overflow === 'auto' || overflow === 'scroll';
+        }).length,
+        /* No dots, no prev/next — and no buttons at all, because the card is the
+           link and the section's one action is a text-arrow anchor. */
+        buttons: section.querySelectorAll('button').length,
+      };
+    });
     check(
-      'itineraries — controls named, prev disabled at the start, one dot per page',
-      itinBefore.prevName === 'Previous safari itineraries' &&
-        itinBefore.nextName === 'Next safari itineraries' &&
-        itinBefore.prevDisabled === true &&
-        itinBefore.dots >= 2 &&
-        itinBefore.current === 0,
-      `prev="${itinBefore.prevName}" disabled=${itinBefore.prevDisabled} dots=${itinBefore.dots} current=${itinBefore.current}`,
+      'journeys — three laid-out cards, with nothing to page and nothing that scrolls',
+      journeys?.cards === 3 &&
+        journeys.carousels === 0 &&
+        journeys.scrollers === 0 &&
+        journeys.buttons === 0,
+      journeys
+        ? `${journeys.cards} cards, ${journeys.carousels} carousels, ${journeys.scrollers} scrollers, ${journeys.buttons} buttons`
+        : 'section not found',
     );
 
-    await page.locator(track('safari itineraries')).focus();
-    await page.keyboard.press('ArrowRight');
-    await page.waitForTimeout(800);
-    const itinAfter = await carousel('safari itineraries');
+    /* What replaced the experiences carousel, asserted as itself. The brief's
+       objection was that photography behind arrows is decoration; the answer was
+       six stories in a static editorial rhythm, and Phase 6 of the editorial
+       refinement made it **three** — the six-item grid was itself a card wall,
+       one objection down from the carousel. A sequence that quietly became a
+       carousel again would pass a check that only counted items. */
+    const expGrid = await page.evaluate(() => {
+      const section = document.querySelector('[data-home-section="experiences"]');
+      if (!section) return null;
+      const items = section.querySelectorAll('[data-experience]');
+      return {
+        items: items.length,
+        carousels: section.querySelectorAll('[role="region"][aria-roledescription="carousel"], [data-carousel]').length,
+        scrollers: [...section.querySelectorAll('*')].filter(
+          (el) => getComputedStyle(el).overflowX === 'auto' || getComputedStyle(el).overflowX === 'scroll',
+        ).length,
+      };
+    });
     check(
-      'itineraries — ArrowRight pages the track and moves aria-current',
-      itinAfter.scrollLeft > itinBefore.scrollLeft && itinAfter.current === 1,
-      `${itinBefore.scrollLeft}px -> ${itinAfter.scrollLeft}px, dot ${itinBefore.current} -> ${itinAfter.current}`,
-    );
-    check(
-      'itineraries — next disables at the end',
-      itinAfter.nextDisabled === true,
-      `nextDisabled=${itinAfter.nextDisabled}`,
-    );
-
-    await page.keyboard.press('ArrowLeft');
-    await page.waitForTimeout(800);
-    const itinBack = await carousel('safari itineraries');
-    check(
-      'itineraries — ArrowLeft pages back',
-      itinBack.scrollLeft < itinAfter.scrollLeft && itinBack.prevDisabled === true,
-      `${itinAfter.scrollLeft}px -> ${itinBack.scrollLeft}px`,
+      'experiences — three static editorial stories, not a carousel',
+      expGrid?.items === 3 && expGrid.carousels === 0 && expGrid.scrollers === 0,
+      expGrid
+        ? `${expGrid.items} items, ${expGrid.carousels} carousels, ${expGrid.scrollers} scrollers`
+        : 'section not found',
     );
 
     /* =============================================== 8. contrast, on `/` */
@@ -747,33 +801,22 @@ const main = async () => {
     overMedia.failures.forEach(report);
 
     /**
-     * The hero measured against **every** slide, not against whichever one the
-     * autoplay had reached. The four photographs are a night sky, a dawn plain,
-     * a hazy Kilimanjaro and a river crossing; sampling one of them and calling
-     * it the hero's contrast is the same class of error as Phase 1's
-     * `querySelector` on a reused class — a single observation standing in for a
-     * set. The copy has to clear the threshold on all four, because the reader
-     * sees all four.
+     * The hero used to be measured against **every** slide. Four photographs — a
+     * night sky, a dawn plain, a hazy Kilimanjaro and a river crossing — and
+     * sampling whichever one the autoplay had reached would have been a single
+     * observation standing in for a set. Phase 3 of the editorial refinement
+     * made the set one photograph, so the loop is gone and the measurement is
+     * direct. What did not change is that it is measured pixel-by-pixel against
+     * the real photograph under the real scrim, not asserted from the token the
+     * scrim was solved with.
      */
-    const heroFailures = [];
-    let heroMeasured = 0;
-    const heroDots = await page.locator(HERO_DOT).count();
-    for (let slide = 0; slide < heroDots; slide += 1) {
-      await page.locator(HERO_DOT).nth(slide).click();
-      await page.waitForTimeout(1800); // the declared 1500ms cross-fade, plus slack
-      const pass = await measureOverMedia(page, '[data-over-media="hero"]');
-      heroMeasured += pass.measured;
-      for (const f of pass.failures) heroFailures.push({ ...f, slide });
-    }
+    const heroContrast = await measureOverMedia(page, '[data-over-media="hero"]');
     check(
-      `hero contrast — ${heroMeasured} runs measured against all ${heroDots} background slides`,
-      heroDots > 0 && heroFailures.length === 0,
-      `${heroFailures.length} below threshold`,
+      `hero contrast — ${heroContrast.measured} runs against the one background photograph, 5th percentile`,
+      heroContrast.measured > 0 && heroContrast.failures.length === 0,
+      `${heroContrast.failures.length} below threshold`,
     );
-    for (const f of heroFailures) {
-      console.log(`         slide ${f.slide}:`);
-      report(f);
-    }
+    heroContrast.failures.forEach(report);
 
     /* ================================================== 9. behaviour sweep */
 
@@ -796,63 +839,37 @@ const main = async () => {
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.waitForTimeout(400);
 
-    /* The hero advances itself on a 5000ms cycle (3500 dwell + 1500 fade), taken
-       from the original's own `data-settings`. Watched over one full cycle plus
-       slack rather than asserted from the constant. */
-    /* The selector is passed in: `page.evaluate` serialises the function and runs
-       it in the page, where a module-scope constant from this file does not
-       exist. */
-    const slideOf = (target) =>
-      target.evaluate((selector) =>
-        [...document.querySelectorAll(selector)].findIndex(
-          (b) => b.getAttribute('aria-current') === 'true',
-        ),
-      HERO_DOT);
-    const heroSlide = () => slideOf(page);
-    const slideA = await heroSlide();
-    await page.waitForTimeout(6200);
-    const slideB = await heroSlide();
-    check(
-      'hero — the slideshow advances on its own',
-      slideA >= 0 && slideB >= 0 && slideA !== slideB,
-      `slide ${slideA} -> ${slideB}`,
-    );
-
-    await page.locator(HERO_DOT).nth(2).click();
-    await page.waitForTimeout(400);
-    check('hero — a dot jumps to its slide', (await heroSlide()) === 2, `now ${await heroSlide()}`);
-
     /**
-     * WCAG 2.2.2. Content that moves, starts by itself and runs longer than five
-     * seconds alongside other content needs a mechanism to pause, stop or hide
-     * it. The dots re-target the slideshow; they do not stop it, so a reader
-     * still has the copy cross-fading underneath them while they read.
+     * The hero used to advance itself on a 5000ms cycle (3500 dwell + 1500 fade)
+     * taken from the original's own `data-settings`, and three checks rode on
+     * it: it advances, a dot jumps to its slide, and — WCAG 2.2.2 — it can be
+     * paused. Phase 3 replaced the cross-fade with one still photograph, which
+     * weakens none of them. 2.2.2 governs content that moves, starts by itself
+     * and runs longer than five seconds; its two compliant answers are a pause
+     * control or no motion, and this asserts the second. It asserts it by
+     * watching the same full cycle plus slack, rather than by inferring quiet
+     * from a deleted component — the whole reason the old checks were watched
+     * rather than read off the constant.
      */
-    const pause = await page.evaluate(() => {
-      const button = [...document.querySelectorAll('button')].find((b) =>
-        /pause|stop|play/i.test(b.getAttribute('aria-label') ?? ''),
-      );
-      return button
-        ? { present: true, name: button.getAttribute('aria-label'), pressed: button.getAttribute('aria-pressed') }
-        : { present: false };
-    });
+    const heroDotCount = await page.locator(HERO_DOT).count();
+    const heroImage = () =>
+      page.evaluate(() => {
+        const img = document.querySelector('[data-home-section="hero"] img');
+        return img ? img.currentSrc || img.src : 'none';
+      });
+    const heroBefore = await heroImage();
+    await page.waitForTimeout(6200);
+    const heroAfter = await heroImage();
     check(
-      'hero — the autoplaying slideshow can be paused (WCAG 2.2.2)',
-      pause.present,
-      pause.present ? `"${pause.name}"` : 'no pause control found',
+      'hero — one photograph, with no slideshow controls to carry a slide',
+      heroDotCount === 0 && heroBefore !== 'none',
+      `${heroDotCount} slide controls, photograph ${heroBefore === 'none' ? 'MISSING' : 'present'}`,
     );
-
-    if (pause.present) {
-      await page.getByRole('button', { name: /pause/i }).click();
-      const paused = await heroSlide();
-      await page.waitForTimeout(6200);
-      check(
-        'hero — pausing actually stops it advancing',
-        (await heroSlide()) === paused,
-        `slide ${paused} -> ${await heroSlide()}`,
-      );
-      await page.getByRole('button', { name: /play|resume/i }).click();
-    }
+    check(
+      'hero — nothing advances on its own over a full former cycle (WCAG 2.2.2)',
+      heroBefore !== 'none' && heroBefore === heroAfter,
+      heroBefore === heroAfter ? 'src unchanged over 6200ms' : `${heroBefore} -> ${heroAfter}`,
+    );
 
     /* Hover has to *do* something. Sampled across the three button variants, a
        nav link and a card, since each has its own hover rule. */
@@ -868,7 +885,12 @@ const main = async () => {
     const HOVERS = [
       ['header nav a:visible', 'nav link'],
       ['header button:visible', 'header CTA'],
-      [`${track('safari itineraries')} a:visible`, 'itinerary card link'],
+      /* Was `${track('safari itineraries')} a:visible`, which resolved through
+         the carousel Phase 6 removed. The journey card is the link now, so the
+         sample is the card itself — and it is still the right sample for this
+         check, because a whole-card target is exactly the kind that can lose its
+         hover feedback without anyone noticing. */
+      ['[data-journey] a:visible', 'journey card link'],
       ['footer a[href^="mailto"]:visible', 'footer contact link'],
     ];
     const inert = [];
@@ -900,32 +922,46 @@ const main = async () => {
       inert.join(' | '),
     );
 
-    /* Every destination on the page, checked against the extraction. A link to a
-       page the site does not have is a defect this build can introduce silently
-       — nothing else here reads hrefs. */
+    /* Every destination on the page, checked against either the historical
+       extraction or the approved shared navigation. Several nav routes are
+       intentionally declared before their pages exist; everything else remains
+       pinned to the extracted site's known destinations. */
     const { paths, tels, mails } = linkTargets();
-    const hrefs = await page.evaluate(() =>
-      [...document.querySelectorAll('a[href]')].map((a) => ({
+    /* The ids come back with the links because a fragment is only a destination
+       if something on the page answers to it. Phase 3 of the editorial
+       refinement gave the hero its `#explore-tanzania` primary — the first
+       in-page link the homepage has ever carried — and this check had no rule
+       for one, so it read a working anchor as off-site. Resolving the target is
+       the stronger rule anyway: it fails a bare `#`, as before, and now also a
+       `#chapters` that survives the section it pointed at. */
+    const { hrefs, anchorIds } = await page.evaluate(() => ({
+      hrefs: [...document.querySelectorAll('a[href]')].map((a) => ({
         href: a.getAttribute('href'),
         text: (a.textContent ?? '').trim().slice(0, 30),
       })),
-    );
+      anchorIds: [...document.querySelectorAll('[id]')].map((el) => el.id),
+    }));
+    const ids = new Set(anchorIds);
     const badLinks = [];
     for (const { href, text } of hrefs) {
       if (!href || href === '#') {
         badLinks.push(`"${text}" -> ${href || '(empty)'}`);
+      } else if (href.startsWith('#')) {
+        if (!ids.has(href.slice(1))) badLinks.push(`"${text}" -> ${href} (no such id)`);
       } else if (href.startsWith('tel:')) {
         if (!tels.has(href.replace(/%20|\s/g, ''))) badLinks.push(`"${text}" -> ${href}`);
       } else if (href.startsWith('mailto:')) {
         if (!mails.has(href)) badLinks.push(`"${text}" -> ${href}`);
       } else if (href.startsWith('/')) {
-        if (!paths.has(href)) badLinks.push(`"${text}" -> ${href}`);
+        if (!paths.has(href) && !SHARED_NAV_PATHS.has(href)) {
+          badLinks.push(`"${text}" -> ${href}`);
+        }
       } else {
         badLinks.push(`"${text}" -> ${href} (off-site)`);
       }
     }
     check(
-      `links — ${hrefs.length} destinations, all in the extraction and none a "#"`,
+      `links — ${hrefs.length} destinations, all approved or extracted and none a "#"`,
       badLinks.length === 0,
       badLinks.slice(0, 5).join(' | '),
     );
@@ -933,7 +969,7 @@ const main = async () => {
     /* An enquiry CTA does not navigate, so it must not read as a link. */
     const enquiryTriggers = await page.evaluate(() =>
       [...document.querySelectorAll('a, button')]
-        .filter((el) => (el.textContent ?? '').trim() === 'Enquire')
+        .filter((el) => (el.textContent ?? '').trim() === 'PLAN MY JOURNEY')
         .map((el) => el.tagName.toLowerCase()),
     );
     check(
@@ -942,36 +978,17 @@ const main = async () => {
       enquiryTriggers.join(', '),
     );
 
-    /* The newsletter form has nowhere to post: no backend is in scope. It must
-       therefore not navigate, and must still run native validation. */
-    /* Scoped to `main`. There are two email fields on this page and the other one
-       belongs to the enquiry modal, which `SiteChrome` renders near the top of
-       `<body>` — so an unscoped `.first()` resolves to a control inside a closed
-       dialog and waits 30 seconds for it to become visible. */
-    const newsletter = page.locator('main form').filter({
-      has: page.locator('input[type="email"]'),
-    });
-    const emailField = newsletter.locator('input[type="email"]');
-    await emailField.scrollIntoViewIfNeeded().catch(() => {});
-    await emailField.fill('reader@example.com');
-    const urlBefore = page.url();
-    await newsletter.locator('button[type="submit"]').click();
-    await page.waitForTimeout(600);
+    const newsletterResidue = await page.evaluate(() => ({
+      sections: document.querySelectorAll('[data-home-section="newsletter"]').length,
+      forms: document.querySelectorAll('main form').length,
+      copy: /newsletter|subscribe/i.test(document.querySelector('main')?.innerText ?? ''),
+    }));
     check(
-      'the newsletter form does not navigate on submit',
-      page.url() === urlBefore,
-      `${urlBefore} -> ${page.url()}`,
-    );
-
-    const validation = await page.evaluate(() => {
-      const input = document.querySelector('main input[type="email"]');
-      input.value = 'not-an-address';
-      return { valid: input.checkValidity(), required: input.required };
-    });
-    check(
-      'the newsletter field validates as an email address',
-      validation.valid === false && validation.required === true,
-      `checkValidity=${validation.valid} required=${validation.required}`,
+      'the homepage renders no newsletter section, form, or copy',
+      newsletterResidue.sections === 0 &&
+        newsletterResidue.forms === 0 &&
+        newsletterResidue.copy === false,
+      JSON.stringify(newsletterResidue),
     );
 
     /* ================================================== 10. reduced motion */
@@ -983,25 +1000,36 @@ const main = async () => {
     const reducedPage = await reduced.newPage();
     await reducedPage.goto(BASE, { waitUntil: 'networkidle' });
     await reducedPage.waitForTimeout(400);
-    const motion = await reducedPage.evaluate((selector) => ({
-      kenBurns: [...document.querySelectorAll('section div')].some((d) =>
-        getComputedStyle(d).animationName.includes('ken-burns'),
-      ),
-      dots: document.querySelectorAll(selector).length,
-    }), HERO_DOT);
+    const motion = await reducedPage.evaluate(() => {
+      const hero = document.querySelector('[data-home-section="hero"]');
+      return {
+        kenBurns: [...document.querySelectorAll('section div')].some((d) =>
+          getComputedStyle(d).animationName.includes('ken-burns'),
+        ),
+        heroAnimations: hero
+          ? [...hero.querySelectorAll('*')]
+              .map((el) => getComputedStyle(el).animationName)
+              .filter((name) => name && name !== 'none')
+          : null,
+      };
+    });
     check(
       'reduced motion — the Ken Burns drift does not run',
       motion.kenBurns === false,
       `ken-burns animating: ${motion.kenBurns}`,
     );
 
-    const before = await slideOf(reducedPage);
-    await reducedPage.waitForTimeout(6200);
-    const after = await slideOf(reducedPage);
+    /* This replaces "the hero does not auto-advance", which read the slideshow's
+       own dots and so could only ever be as honest as the slideshow. With one
+       still photograph there is no advance left to suppress, and the property
+       worth asserting under `prefers-reduced-motion` is the stronger one:
+       nothing inside the hero is running an animation at all. */
     check(
-      'reduced motion — the hero does not auto-advance',
-      before === after,
-      `slide ${before} -> ${after}`,
+      'reduced motion — nothing in the hero animates',
+      Array.isArray(motion.heroAnimations) && motion.heroAnimations.length === 0,
+      motion.heroAnimations === null
+        ? 'hero section absent'
+        : motion.heroAnimations.join(', ') || 'no running animations',
     );
     await reduced.close();
 

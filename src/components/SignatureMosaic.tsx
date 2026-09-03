@@ -3,6 +3,7 @@ import { CtaButton } from '@/components/Button';
 import { SplitHeadingRuns } from '@/components/SplitHeadingRuns';
 import { cn } from '@/lib/utils';
 import type { SignatureContent, SignatureTile } from '@/types/content';
+import { SECTION_PADDING } from '@/lib/section';
 
 /**
  * § 6 — "Our Signature Safari Experience". Four full-bleed photo tiles in a
@@ -54,21 +55,33 @@ function Tile({ tile, offset }: { tile: SignatureTile; offset: boolean }) {
         className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
       />
 
-      {/* Strengthened in Phase 5 from `from-slate/85 via-slate/25 to-transparent`.
+      {/* Now a brown-deep ramp, and a much steeper one: `via` at /88 and the top
+          stop at /45, where it was `via-slate/70 to-slate/20`.
+
+          This is the component nomad would not build at all — its camp cards put
+          the title and description on a white ground *below* the photograph, and
+          overlay nothing. Keeping the overlay was a deliberate choice, so the
+          overlay has to do the work the layout does on nomad: the tile bodies run
+          to three lines and the upper lines were sitting at 6.39-8.27:1 against
+          the 9.22:1 floor nomad's washed bands hold. Raising the mid stop is what
+          reaches those lines; the bottom stop was never the problem.
+
+          The earlier history, still the reason this gradient is measured at all:
+          strengthened in Phase 5 from `from-slate/85 via-slate/25 to-transparent`.
           That ramp was set against Phase 3's fixture copy, which was paraphrased
           and shorter; the real bodies run to three lines and push the text up
           into the part of the gradient that was still nearly clear, where the
           pixel probe measured 2.59–4.18:1 against a 4.5 requirement. The scrim
-          is load-bearing for legibility here, not atmosphere — see `HeroSlider`,
+          is load-bearing for legibility here, not atmosphere — see `Hero`,
           which learned the same thing about its own. */}
       <div
         aria-hidden
-        className="absolute inset-0 bg-gradient-to-t from-slate/95 via-slate/70 to-slate/20"
+        className="absolute inset-0 bg-[linear-gradient(to_top,--theme(--color-brown-deep)_0%,color-mix(in_srgb,--theme(--color-brown-deep)_88%,transparent)_52%,color-mix(in_srgb,--theme(--color-brown-deep)_25%,transparent)_78%,transparent_100%)]"
       />
 
       {/* `data-over-media` — the gate samples the pixels behind this copy rather
           than walking CSS backgrounds, because the ground is a gradient over a
-          photograph. See `HeroSlider` and scripts/verify-phase3.mjs. */}
+          photograph. See `Hero` and scripts/verify-phase3.mjs. */}
       <div data-over-media className="absolute inset-x-0 bottom-0 p-6 text-white tablet:p-8">
         <h3 className="pb-2 text-white">{tile.title}</h3>
         <p className="text-body text-white/85">{tile.body}</p>
@@ -85,7 +98,7 @@ function Tile({ tile, offset }: { tile: SignatureTile; offset: boolean }) {
 export function SignatureMosaic({ content }: SignatureMosaicProps) {
   return (
     <section className="w-full bg-paper">
-      <div className="mx-auto max-w-[1280px] px-[5%] py-16 tablet:py-24">
+      <div className={`mx-auto max-w-[1280px] px-[5%] ${SECTION_PADDING}`}>
         <div className="max-w-[560px] pb-12">
           <h2>
             <SplitHeadingRuns heading={content.heading} />

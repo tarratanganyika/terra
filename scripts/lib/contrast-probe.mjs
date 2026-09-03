@@ -38,11 +38,58 @@ export const CONTRAST_PROBE = () => {
     });
     return 0.2126 * r + 0.7152 * g + 0.0722 * b;
   };
+  /**
+   * A computed colour string → `{rgb, a}` in sRGB.
+   *
+   * ⚠ **This used to be an `rgba?()` regex, and that was a hole in every gate
+   * that uses this probe.** Tailwind v4 compiles an opacity modifier on a
+   * themed colour — `text-ink/80`, `text-white/85` — to
+   * `color-mix(in oklab, …)`, which Chromium computes to `oklab(L a b / A)`,
+   * not `rgb()`. The regex returned `null`, and `null` meant **skip the run**:
+   * silently, with no failure and no count. Eighteen call sites across the
+   * build paint body copy that way — `MediaTextSection`, both carousels,
+   * `StatementSection`, the footer, the drawer — so all of it had been
+   * unmeasured since Phase 3 while four gates reported clean contrast.
+   *
+   * Found in Phase 13, and only because `FaqAccordion` declared a floor on how
+   * many of its own runs the probe had to resolve: 18 came back where 118
+   * elements held text. A check that had only asked "did anything fail" would
+   * have passed. This is the Phase 5 nav finding and the Phase 8 monogram
+   * finding for the third time — an element measured by nobody reads exactly
+   * like an element that passed.
+   *
+   * Resolved through a canvas rather than by parsing more colour syntaxes:
+   * the 2D context accepts every CSS colour the browser does and hands back
+   * 8-bit sRGB with alpha, so this cannot fall behind the next colour space
+   * the toolchain emits. The fast path keeps plain `rgb()` off the canvas,
+   * because that is most runs on the page.
+   */
+  const canvas = document.createElement('canvas');
+  canvas.width = 1;
+  canvas.height = 1;
+  const ctx = canvas.getContext('2d', { willReadFrequently: true });
+
   const parse = (s) => {
-    const m = s.match(/rgba?\(([^)]+)\)/);
-    if (!m) return null;
-    const parts = m[1].split(/[\s,/]+/).filter(Boolean).map(Number);
-    return { rgb: parts.slice(0, 3), a: parts.length > 3 ? parts[3] : 1 };
+    if (!s) return null;
+    const m = s.match(/^rgba?\(([^)]+)\)$/);
+    if (m) {
+      const parts = m[1].split(/[\s,/]+/).filter(Boolean).map(Number);
+      return { rgb: parts.slice(0, 3), a: parts.length > 3 ? parts[3] : 1 };
+    }
+    if (s === 'transparent' || s === 'none') return { rgb: [0, 0, 0], a: 0 };
+    /* `fillStyle` silently keeps its previous value on an unparseable string,
+       which would return the *last* colour rather than nothing. Reset to a
+       sentinel first and treat "unchanged" as a failure to parse. */
+    ctx.fillStyle = '#000000';
+    ctx.fillStyle = s;
+    ctx.clearRect(0, 0, 1, 1);
+    ctx.fillRect(0, 0, 1, 1);
+    const d = ctx.getImageData(0, 0, 1, 1).data;
+    const a = d[3] / 255;
+    if (a === 0) return { rgb: [0, 0, 0], a: 0 };
+    /* getImageData returns premultiplied-then-unpremultiplied bytes; undo the
+       alpha so the caller composites it the same way it does an `rgba()`. */
+    return { rgb: [d[0], d[1], d[2]].map((c) => Math.min(255, Math.round(c / a))), a };
   };
   const over = (fg, bg) => fg.rgb.map((c, i) => c * fg.a + bg[i] * (1 - fg.a));
 
@@ -108,6 +155,13 @@ export const CONTRAST_PROBE = () => {
       colour: cs.color,
       size,
       component: el.closest('[data-component]')?.getAttribute('data-component') ?? '?',
+      /* The resolved ground, added for the contrast uplift. A ratio alone cannot
+         say which floor a run is answerable to: nomad holds text on a light
+         ground to 12.57:1 but accent text on its filled button to 6.89:1, and
+         those are the same number to a caller that only sees the ratio. Additive
+         — every existing field is unchanged. */
+      ground: `rgb(${ground.map((c) => Math.round(c)).join(', ')})`,
+      inHeader: !!el.closest('header'),
     });
   }
   return out;
@@ -163,15 +217,16 @@ export async function measureOverMedia(page, selector = '[data-over-media]') {
   let measured = 0;
 
   for (const section of sections) {
-    /* `a` is in the list for the header nav, whose links sit on the hero
-       photograph through a transparent fixed header. Without it those nine
-       labels are measured by neither probe: the DOM walker resolves their ground
-       to `paper` — the body colour four levels up, which is not what is behind
-       them — and reported white-on-paper at 1.13:1, a number describing a
-       situation that does not occur. `li` alone does not reach them, because a
-       nav item's text belongs to the `a` inside it and the `ownText` guard below
-       correctly rejects the wrapper. */
-    const runs = await section.$$('p, h1, h2, h3, blockquote, li, a');
+    /* `a, button` are in the list for the header nav, whose links and
+       disclosures sit on the hero photograph through a transparent fixed
+       header. Without them those seven labels are measured by neither probe:
+       the DOM walker resolves their ground to `paper` — the body colour four
+       levels up, which is not what is behind them — and reported white-on-paper
+       at 1.13:1, a number describing a situation that does not occur. `li`
+       alone does not reach them, because a nav item's text belongs to the
+       interactive child and the `ownText` guard below correctly rejects the
+       wrapper. Opaque CTA buttons are still excluded by the fill guard below. */
+    const runs = await section.$$('p, h1, h2, h3, blockquote, li, a, button');
     for (const run of runs) {
       const info = await run.evaluate((el) => {
         const cs = getComputedStyle(el);
@@ -227,6 +282,14 @@ export async function measureOverMedia(page, selector = '[data-over-media]') {
           size,
           min: size >= 24 || (size >= 18.66 && bold) ? 3 : 4.5,
           component: el.closest('[data-component]')?.getAttribute('data-component') ?? '?',
+          /* Added for the contrast uplift, both additive. A ratio over a
+             photograph means different things in different places: the header
+             nav rides the hero the way nomad's own header does, and a banner's
+             subtitle belongs to its display block rather than to body copy.
+             `marker` carries the `data-over-media` value so a caller can name
+             the subtree it declared instead of guessing from font size. */
+          inHeader: !!el.closest('header'),
+          marker: el.closest('[data-over-media]')?.getAttribute('data-over-media') || '',
         };
       });
       if (!info.text) continue;

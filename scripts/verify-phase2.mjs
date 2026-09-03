@@ -38,8 +38,10 @@ const check = (name, pass, detail = '') => {
 
 /** Expected token values. Mirrors globals.css and scripts/contrast-audit.mjs. */
 const TOKENS = {
-  paper: 'rgb(241, 241, 241)',
-  stone: 'rgb(222, 222, 222)',
+  /* W2 "linen", up from the neutral grey #f1f1f1 the extraction took from
+     Elementor. Derived in globals.css against the 12.57 slate-on-paper floor. */
+  paper: 'rgb(252, 246, 236)',
+  stone: 'rgb(235, 226, 217)',
   'stone-dark': 'rgb(177, 167, 166)',
   gold: 'rgb(199, 140, 0)',
   'gold-hover': 'rgb(217, 162, 26)',
@@ -51,14 +53,25 @@ const TOKENS = {
 };
 
 /**
- * The measured type ladder. h1 steps at 541 and 769; h2 steps at 769; the root
- * scale multiplies everything by 1.2 at 1800.
+ * The type ladder, pinned. h1 steps at 541 and 769; h2 steps at 769; the root
+ * scale multiplies the *display* tiers by 1.2 at 1800.
+ *
+ * **Body does not ride the 1800 scale, and that is the assertion.** The
+ * editorial brief bands body at 17-19px; x1.2 would put it at 21.6. globals.css
+ * pins body, small and label in px above 1800 precisely so reading size follows
+ * the reader rather than the viewport, and 19 here is what proves the pin fired
+ * — a regression that deleted it would report 21.6 and fail this row.
+ *
+ * Values are the homepage refinement's Phase 2 scale, not the original site's
+ * 36/40/56 - 32/48 - 16. The small steps sit below the brief's own bands
+ * because the 351px container a 390px viewport gives clips real words above
+ * ~56px in the display face; the derivation is in globals.css.
  */
 const LADDER = [
-  { width: 390, h1: 36, h2: 32, h3: 24, body: 16 },
-  { width: 768, h1: 40, h2: 32, h3: 24, body: 16 },
-  { width: 1440, h1: 56, h2: 48, h3: 24, body: 16 },
-  { width: 1800, h1: 67.2, h2: 57.6, h3: 28.8, body: 19.2 },
+  { width: 390, h1: 52, h2: 40, h3: 24, body: 18 },
+  { width: 768, h1: 60, h2: 40, h3: 24, body: 18 },
+  { width: 1440, h1: 72, h2: 52, h3: 24, body: 18 },
+  { width: 1800, h1: 86.4, h2: 62.4, h3: 28.8, body: 19 },
 ];
 
 const main = async () => {
@@ -218,6 +231,26 @@ const main = async () => {
     );
 
     /* ------------------------------------------------------- 5. the assets */
+    /* Scroll the gallery into view first. `next/image` is lazy by default, so
+       this check reads "did the browser get around to fetching it", and the
+       answer depends on how tall the page is — which is a function of how many
+       assets exist. It went red the day the archive intake added four files and
+       pushed the last row past the loading horizon: umbwe, wildbeest, zanzibar
+       and zebra, the tail of an alphabetical list, all four intact on disk. The
+       subject is whether every file decodes, not whether it happens to sit
+       above the fold. */
+    const galleryHeight = await page.evaluate(() => document.documentElement.scrollHeight);
+    for (let y = 0; y < galleryHeight; y += 800) {
+      await page.evaluate((to) => window.scrollTo({ top: to, behavior: 'instant' }), y);
+      await page.waitForTimeout(80);
+    }
+    await page.waitForFunction(
+      () => [...document.querySelectorAll('[data-asset] img')].every((img) => img.complete),
+      null,
+      { timeout: 15_000 },
+    );
+    await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+
     const expectedAssets = Object.entries(assetRecord.assets);
     const decoded = await page.evaluate(() =>
       [...document.querySelectorAll('[data-asset] img')].map((img) => ({

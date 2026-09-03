@@ -1,0 +1,280 @@
+import type { ChapterTile } from '@/types/content';
+
+export interface RegionMapProps {
+  /** `destinations.chapters` — the same array `ChapterMosaic` renders as tiles. */
+  chapters: readonly ChapterTile[];
+  /** Ties the `<svg>` to its caption for assistive technology. */
+  id?: string;
+}
+
+/**
+ * The four chapters as a locator map — moment 4's second rendering of one dataset.
+ *
+ * ## Why a map, and why this one is hand-drawn
+ *
+ * The brief's complaint is that "Four Tanzanias" asserts a geography the page
+ * never shows: four photographs prove the places are *different*, not that they
+ * are in different parts of one country. A reader who has only heard of the
+ * northern circuit cannot place The West at all, which is the same credibility
+ * gap the itinerary swap and the manifesto address in prose.
+ *
+ * Decision E settles the implementation: **inline SVG, hand-authored, no geo
+ * library and no tile service.** The homepage gate asserts zero failed requests
+ * and zero third-party scripts or iframes, and decision E (2026-08-04) already
+ * refused an external embed on exactly that basis — a map from someone else's
+ * host would make a green gate depend on their uptime. A tile service would also
+ * carry attribution chrome and a colour scheme this page does not choose.
+ *
+ * ## The shapes are schematic and the figure says so
+ *
+ * `SHAPES` is not survey data. It is a 20-point outline of Tanzania — projected
+ * from real coordinates, with both great lakes and the three islands — cut into
+ * four wedges from one interior point. It is drawn to be *recognised*, not
+ * to be measured off, and the `<figcaption>` says that in the one place a reader
+ * could be misled by it. A schematic that quietly presents itself as accurate is
+ * the cartographic version of the lorem testimonial this build deleted.
+ *
+ * ## One dataset, two renderings
+ *
+ * `chapters` is the same array `ChapterMosaic` maps over, in the same order, and
+ * the id keys `SHAPES`. Nothing here restates a chapter's name, number or order,
+ * so the map cannot drift from the tiles the way `Four Tanzanias` once drifted
+ * from three of them — that heading and its item count are still one fact typed
+ * twice (`home.ts:750`), and this component deliberately does not become a third
+ * copy. A chapter with no shape still renders its label and reports itself in the
+ * DOM, so a fifth chapter is visible as an unplaced region rather than silently
+ * absent.
+ *
+ * ## Not interactive, deliberately
+ *
+ * No `<a>` anywhere inside. The tiles beside it already carry the four links,
+ * each one a photograph-sized target; a second set of hit areas over 40px wedges
+ * would be a smaller, harder target to the same four destinations, and on a
+ * phone the wedges are under the touch-target floor. The map orients, the tiles
+ * navigate.
+ *
+ * There is no animation either, so `prefers-reduced-motion` has nothing to turn
+ * off. That is stated rather than answered with an empty media query.
+ *
+ * ## Colour
+ *
+ * Four warm tints stepping from paper towards stone, so the wedges read as one
+ * family rather than four categories — they are chapters of a country, not a
+ * political map. The darkest is `#d5cfc4`, which carries the `ink` labels at
+ * 11.5:1, so every label clears AA on its own region without the labels needing
+ * a scrim. The 2.5-unit paper strokes are the mosaic's tile gaps at map scale.
+ */
+
+/**
+ * ## The outline is projected, not sketched
+ *
+ * Every point below is a real lon/lat put through one linear map —
+ * `x = 40 + (lon - 29.3) x 30.6`, `y = 30 + (lat - 1) x 30.7` — which is an
+ * equirectangular projection at Tanzania's latitude, where a degree of longitude
+ * and a degree of latitude are within a few percent of the same distance. That
+ * is why the proportions come out right without any survey data: the country is
+ * 29.3-40.4E by 1.0-11.75S, so it is very slightly wider than it is tall, and
+ * the drawing is too.
+ *
+ * ⚠ **The first attempt was sketched by hand and read as a heart**, because it
+ * treated Lake Victoria as a bite out of the northern border. The border is a
+ * straight line along 1S; the lake sits *inside* it. Drawing the top edge
+ * straight and the lake as interior water is the single change that made the
+ * silhouette recognisable — it was invisible to all twenty of the gate's map
+ * checks and obvious in the first screenshot.
+ */
+const P = {
+  nwTanganyika: [43, 70],
+  kagera: [116, 30],
+  mara: [184, 30],
+  kilimanjaro: [294, 91],
+  tanga: [343, 144],
+  dar: [346, 208],
+  rufiji: [352, 245],
+  kilwa: [361, 291],
+  mtwara: [379, 315],
+  ruvuma: [337, 346],
+  songea: [276, 355],
+  nyasaSouth: [230, 355],
+  nyasaEast: [202, 352],
+  nyasaNorth: [184, 291],
+  mbeya: [153, 291],
+  zambia: [135, 276],
+  rukwa: [92, 273],
+  tanganyikaSouth: [83, 263],
+  mahale: [49, 199],
+  kigoma: [43, 147],
+} as const;
+
+/** Where the four wedges meet — the country's rough centre, near Dodoma. */
+const HUB = [196, 196] as const;
+
+const line = (...points: readonly (readonly [number, number])[]) =>
+  points.map(([x, y]) => `${x},${y}`).join(' L');
+
+const OUTLINE = `M${line(
+  P.nwTanganyika, P.kagera, P.mara, P.kilimanjaro, P.tanga, P.dar, P.rufiji,
+  P.kilwa, P.mtwara, P.ruvuma, P.songea, P.nyasaSouth, P.nyasaEast, P.nyasaNorth,
+  P.mbeya, P.zambia, P.rukwa, P.tanganyikaSouth, P.mahale, P.kigoma,
+)} Z`;
+
+/**
+ * One wedge per chapter, keyed by `ChapterTile.id`. The four arcs partition the
+ * outline exactly — Kigoma-Tanga, Tanga-Ruvuma, Ruvuma-Zambia, Zambia-Kigoma —
+ * so there is no seam and no overlap by construction rather than by eye.
+ *
+ * The cuts are chosen where the chapters actually divide: Kilimanjaro and the
+ * Serengeti stay in The North because the north/coast cut is at Tanga rather
+ * than at the Kenya corner, and the seaboard from Tanga to the Ruvuma is one
+ * strip because that is what `coast-and-islands` means.
+ *
+ * `label` was checked against its own wedge at its own line — see the note on
+ * label size below. `tint` steps warm-to-deep across the four so they read as
+ * chapters of one country rather than as four categories; the deepest, `#cfc4ae`,
+ * carries the ink labels at 10.4:1.
+ */
+const SHAPES: Record<string, { d: string; label: { x: number; y: number }; tint: string }> = {
+  north: {
+    d: `M${line(HUB, P.kigoma, P.nwTanganyika, P.kagera, P.mara, P.kilimanjaro, P.tanga)} Z`,
+    label: { x: 180, y: 104 },
+    tint: '#f7edd8',
+  },
+  south: {
+    d: `M${line(HUB, P.ruvuma, P.songea, P.nyasaSouth, P.nyasaEast, P.nyasaNorth, P.mbeya, P.zambia)} Z`,
+    label: { x: 240, y: 290 },
+    tint: '#e9d7b4',
+  },
+  west: {
+    d: `M${line(HUB, P.zambia, P.rukwa, P.tanganyikaSouth, P.mahale, P.kigoma)} Z`,
+    label: { x: 124, y: 215 },
+    tint: '#dcc9a3',
+  },
+  coast: {
+    d: `M${line(HUB, P.tanga, P.dar, P.rufiji, P.kilwa, P.mtwara, P.ruvuma)} Z`,
+    label: { x: 300, y: 228 },
+    tint: '#cfc4ae',
+  },
+};
+
+/**
+ * The two lakes that make the silhouette legible, and one of them is the
+ * company's name.
+ *
+ * Victoria is what the northern border is *not* — an interior lake, not a notch.
+ * Tanganyika is the western border itself, which is why The West is shaped the
+ * way it is, and it is the lake `terratanganyikasafaris` is named after. Neither
+ * is labelled: the four chapter names are the figure's text and a fifth and
+ * sixth would compete with them at this size. Phase 7 names Lake Tanganyika in
+ * the copy, which is where a claim about it belongs.
+ *
+ * `#bbb9b4` is `--color-slate` at 30% over `--color-paper` — the one value here
+ * that steps out of the warm ramp, because water that reads as land defeats the
+ * point of drawing it.
+ */
+const WATER = '#bbb9b4';
+const LAKE_VICTORIA = { cx: 152, cy: 54, rx: 36, ry: 23 };
+/* A 12-unit strip inset ~2 units from the western border, not the 3-unit
+   hairline it started as — at 3 units it rendered as a second, greyer copy
+   of the outline stroke beside it rather than as water. */
+const LAKE_TANGANYIKA = 'M45,148 L50,200 L84,260 L92,255 L62,198 L57,150 Z';
+
+/**
+ * Pemba, Unguja and Mafia, drawn with The Coast because they are the chapter's
+ * whole point — `coast-and-islands` is the route behind the tile. They sit
+ * outside `OUTLINE`, which is the mainland only.
+ */
+const ISLANDS = [
+  { cx: 361, cy: 159, rx: 5, ry: 12 },
+  { cx: 358, cy: 187, rx: 7, ry: 14 },
+  { cx: 368, cy: 242, rx: 4, ry: 8 },
+] as const;
+
+export function RegionMap({ chapters, id = 'region-map' }: RegionMapProps) {
+  const captionId = `${id}-caption`;
+
+  return (
+    <figure data-region-map className="m-0 w-full">
+      <svg
+        viewBox="32 20 361 348"
+        role="img"
+        aria-labelledby={captionId}
+        className="block h-auto w-full"
+      >
+        {/* Read by assistive technology; the visible `figcaption` carries the
+            schematic warning for everyone else. Both exist because they answer
+            different questions — what this is, and how far to trust it. */}
+        <title id={captionId}>
+          A schematic map of Tanzania divided into the four chapters this section lists.
+        </title>
+
+        {chapters.map((chapter) => {
+          const shape = SHAPES[chapter.id];
+          return (
+            <g data-map-region={chapter.id} key={chapter.id}>
+              {shape ? (
+                <path d={shape.d} fill={shape.tint} stroke="var(--color-paper)" strokeWidth={2.5} />
+              ) : null}
+
+              {chapter.id === 'coast'
+                ? ISLANDS.map((island) => (
+                    <ellipse
+                      key={`${island.cx}-${island.cy}`}
+                      cx={island.cx}
+                      cy={island.cy}
+                      rx={island.rx}
+                      ry={island.ry}
+                      fill={SHAPES.coast.tint}
+                      stroke="var(--color-paper)"
+                      strokeWidth={2}
+                    />
+                  ))
+                : null}
+
+              {/* The label is the region's accessible text as well as its
+                  caption — the gate reads `textContent` off this group, so a
+                  wedge that lost its label would be an unnamed shape to a
+                  reader and a failing check in the same move. */}
+              <text
+                x={shape?.label.x ?? HUB[0]}
+                y={shape?.label.y ?? HUB[1]}
+                textAnchor="middle"
+                fill="var(--color-ink)"
+              >
+                <tspan fontSize={12} letterSpacing={1.6} fillOpacity={0.72}>
+                  {chapter.number}
+                </tspan>
+                <tspan x={shape?.label.x ?? HUB[0]} dy={20} fontSize={18}>
+                  {chapter.name}
+                </tspan>
+              </text>
+            </g>
+          );
+        })}
+
+        {/* Water over the wedges — both lakes cross a chapter seam, so they have
+            to be drawn after the regions rather than inside one of them. */}
+        <ellipse {...LAKE_VICTORIA} fill={WATER} />
+        <path d={LAKE_TANGANYIKA} fill={WATER} />
+
+        {/* Last, so the border is unbroken by the wedge strokes that meet it. */}
+        <path
+          d={OUTLINE}
+          fill="none"
+          stroke="var(--color-stone-dark)"
+          strokeWidth={1.5}
+          strokeLinejoin="round"
+        />
+      </svg>
+
+      {/* One line, deliberately. The longer phrasing this started as wrapped to
+          two in the desktop column, and in a moment this tight the second line
+          is 18px that has to come off the drawing instead — see `ChapterMosaic`.
+          `pt-2` rather than `pt-3` for the same reason: the row's own bottom
+          padding is what separates this from the gallery, and the caption should
+          read as belonging to the map above it, not to the tiles below. */}
+      <figcaption className="pt-2 text-center text-[13px] leading-snug text-slate">
+        Schematic — not to scale.
+      </figcaption>
+    </figure>
+  );
+}

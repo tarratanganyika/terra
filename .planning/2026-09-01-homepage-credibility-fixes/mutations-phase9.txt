@@ -1,0 +1,16 @@
+### M1-satisfiable
+HOMEPAGE CREDIBILITY GATE: FAIL — 5 of 62
+### M2-italian-number
+HOMEPAGE CREDIBILITY GATE: FAIL — 6 of 62
+### M3-footer-dropped
+HOMEPAGE CREDIBILITY GATE: FAIL — 10 of 62
+### M4-api-host
+HOMEPAGE CREDIBILITY GATE: FAIL — 6 of 62
+### N1-descriptor-removed
+HOMEPAGE CREDIBILITY GATE: FAIL — 20 of 62
+### N2-descriptor-relocated
+HOMEPAGE CREDIBILITY GATE: FAIL — 20 of 62
+### N3-false-superlative
+HOMEPAGE CREDIBILITY GATE: FAIL — 24 of 62
+### N4-name-removed
+HOMEPAGE CREDIBILITY GATE: FAIL — 24 of 62

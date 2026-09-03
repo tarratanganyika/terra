@@ -1,5 +1,6 @@
 import { SplitHeadingRuns } from '@/components/SplitHeadingRuns';
 import type { TeamContent, TeamMember } from '@/types/content';
+import { SECTION_PADDING } from '@/lib/section';
 
 /**
  * "Meet our expert team behind your safari" — four cards under an eyebrow and a
@@ -28,15 +29,18 @@ import type { TeamContent, TeamMember } from '@/types/content';
  *   - **Eyebrow in slate, not the original's gold.** Gold on paper is 2.59:1.
  *     `contrast-audit.mjs` states the rule; three Phase 3 components broke it
  *     anyway, which is why it is repeated at every call site.
- *   - **Role in `gold-hover`, not `gold`.** The role is 12px on a brown ground,
- *     so it needs 4.5:1. Gold on brown is 3.64:1 — legal for large text only.
- *     `--color-gold-hover` is 4.63:1 on brown and was created in Phase 2 for
- *     exactly this case; nothing had used it until now.
- *   - **The monogram keeps plain gold** on the brown-deep tile, at 5.55:1. On
- *     the `brown` the tile started as it would have been 3.64:1 — legal, since
- *     it is display-sized, but only just, and only as large text. See the note
- *     on the tile for why the fill changed, which was a measurement problem
- *     rather than a contrast one.
+ *   - **Role in white, not gold.** It was `gold-hover` at 4.63:1 on brown,
+ *     which clears AA at 12px and was created in Phase 2 for exactly that. The
+ *     contrast uplift retired it here: nomad has **no accent tier at label
+ *     size at all** — every eyebrow, location line and role on its page is
+ *     painted the primary colour, and its accent is reserved for link text.
+ *     White on brown is 10.64:1, above nomad's 9.22:1 reversed floor.
+ *   - **The monogram takes `gold-hover`**, not plain gold, on the brown-deep
+ *     tile: 7.06:1 against nomad's 6.89:1 accent floor, where plain gold was
+ *     5.55:1. This is the one place gold survives as text in the component, and
+ *     it survives because the ground is dark enough to carry it. See the note on
+ *     the tile for why the fill changed, which was a measurement problem rather
+ *     than a contrast one.
  */
 
 export interface TeamGridProps {
@@ -75,14 +79,16 @@ function TeamCard({ member }: { member: TeamMember }) {
             className="absolute inset-0 h-full w-full object-cover"
           />
         ) : (
-          /* `opsz 11` because globals.css binds the optical-size calibration to
-             `h1..h4, blockquote`, and display type set in any other tag silently
-             gets Bodoni's high-opsz cut — hairlines too thin at these sizes, which
-             Phase 2 calibrated 11 specifically to hold. `ExperienceCarousel` and
-             `NavDrawer` already carry the same escape hatch. */
+          /* The `opsz 11` escape hatch that used to be here is gone with Bodoni
+             Moda. It existed because globals.css bound the optical-size
+             calibration to `h1..h4, blockquote`, so display type in any other tag
+             got Bodoni's high-opsz cut. **Petrona has no `opsz` axis at all**, so
+             there is no cut to escape and nothing to calibrate.
+             `scripts/verify-typography.mjs` now fails any declared axis the
+             rendering face does not have. Findings §56. */
           <span
             aria-hidden
-            className="font-display text-[3.5rem] leading-none text-gold [font-variation-settings:'opsz'_11]"
+            className="font-display text-[3.5rem] leading-none text-gold-hover"
           >
             {member.monogram}
           </span>
@@ -90,10 +96,10 @@ function TeamCard({ member }: { member: TeamMember }) {
       </div>
 
       <div className="bg-brown px-4 py-5 text-center">
-        <p className="font-display text-h3 leading-none text-white [font-variation-settings:'opsz'_11]">
+        <p className="font-display text-h3 leading-none text-white">
           {member.name}
         </p>
-        <p className="label-ui-light pt-1 text-gold-hover">{member.role}</p>
+        <p className="label-ui-light pt-1 text-white">{member.role}</p>
       </div>
     </li>
   );
@@ -104,7 +110,7 @@ export function TeamGrid({ content, id }: TeamGridProps) {
 
   return (
     <section id={id} className="w-full bg-paper">
-      <div className="mx-auto max-w-[1280px] px-[5%] py-16 tablet:py-24">
+      <div className={`mx-auto max-w-[1280px] px-[5%] ${SECTION_PADDING}`}>
         <div className="mx-auto max-w-[720px] pb-12 text-center">
           {eyebrow ? <p className="label-ui pb-3 text-slate">{eyebrow}</p> : null}
           <h2>
