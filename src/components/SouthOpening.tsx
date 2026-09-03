@@ -65,14 +65,27 @@ export function SouthOpening({ content, id }: SouthOpeningProps) {
           </div>
         </div>
 
-        {/* The thesis. Offset to start under the second column rather than
-            centred: centring it would make it read as a pull quote — a thing
-            lifted out of the copy for emphasis — and this is not lifted from
-            anywhere. It is the page's premise, arriving once. */}
+        {/* The thesis, in three sizes.
+
+            ⚠ It was one block at `--text-statement`, and the whole argument ran
+            **ten lines at 44px** — which is not a statement, it is body copy
+            set too large, and it is the failure mode the editorial brief warns
+            about from the other direction. Each part now sits at the size it
+            is: the claim is display, the river mechanics are reading copy, and
+            the instruction closes on its own line.
+
+            Offset to start under the second column rather than centred:
+            centring would make it read as a pull quote, something lifted out of
+            the copy for emphasis. This is not lifted from anywhere — it is the
+            page's premise, arriving once. */}
         <div className="mt-16 border-t border-gold pt-8 nav:mt-24 nav:ml-[calc((100%/12)*3)] nav:pt-10">
-          <p className="max-w-[46ch] font-display text-statement-sm leading-[1.15] text-slate tablet:text-statement">
+          <p className="max-w-[20ch] font-display text-statement-sm leading-[1.15] text-slate tablet:text-statement">
             {content.thesis}
           </p>
+
+          <p className="mt-7 max-w-[62ch]">{content.mechanism}</p>
+
+          <p className="mt-7 max-w-[38ch] font-display text-lead text-slate">{content.kicker}</p>
         </div>
       </div>
     </section>

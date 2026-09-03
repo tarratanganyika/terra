@@ -55,7 +55,7 @@ export function ConvergenceFigure({ content }: ConvergenceFigureProps) {
        slate heading on stone". `verify-contrast` then caught eleven runs of it
        here. The alternation survives: Ruaha above is paper, Udzungwa below is a
        photograph. */
-    <section className="w-full bg-white">
+    <section id="ruaha-convergence" className="w-full bg-white">
       <div className="mx-auto w-[90%] max-w-[1440px] py-16 tablet:py-20">
         <div>
           <p className="label-ui text-slate">{content.eyebrow}</p>

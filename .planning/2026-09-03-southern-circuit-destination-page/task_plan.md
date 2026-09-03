@@ -15,8 +15,13 @@ link to `/destinations/southern-tanzania/`. The page lands there.
 
 ## Next Step
 
-Phase 4 — derive real river geometry for the editorial map, then write the page
-architecture and the new content types.
+All phases complete. Two pre-existing gate failures are reported to the user and are
+**not** this work's to close: `verify-navigation` (4 checks) and `verify-phase9` (1 check)
+both assert the pre-redesign nav taxonomy (`DESTINATIONS`, `EXPERIENCES`, `Southern
+Tanzania`) against the menu `src/content/site.ts` actually ships (`SAFARIS`,
+`ITINERARIES`, `Southern Circuit`). Confirmed identical at commit `04f7133`, before any of
+this work. `verify-homepage-journey` fails 2 checks on the homepage CTA's focus ring, also
+confirmed identical with this branch's `globals.css` reverted.
 
 ## Constraints (from the brief, and non-negotiable)
 
@@ -72,28 +77,28 @@ Falls, baobab scale). Write an explicit image brief for every gap.
 **Output:** `findings.md` §4 image ledger; placeholders clearly labelled where needed.
 
 ### Phase 4 — Page architecture
-**Status:** in_progress
+**Status:** complete
 Component inventory: which shared primitives are reused, which destination-specific
 editorial components are new, what each one's composition is at 390 / 768 / 1440 / 1800.
 Content types appended to `src/types/content.ts`.
 **Output:** `findings.md` §5 architecture.
 
 ### Phase 5 — Implement
-**Status:** pending
+**Status:** complete
 Build the route, the content module, and the new editorial components. Semantic HTML,
 alt text, keyboard access, explicit image dimensions, SEO metadata.
 
 ### Phase 6 — Responsive recomposition
-**Status:** pending
+**Status:** complete
 Mobile is recomposed, not stacked. Check 390 / 430 / 768 / 1024 / 1440 / 1800.
 
 ### Phase 7 — Motion
-**Status:** pending
+**Status:** complete
 Chapter transitions and image reveals in the existing vocabulary. Reduced-motion branch
 for everything new. No scroll hijacking. Scroll performance held.
 
 ### Phase 8 — Verify and polish
-**Status:** pending
+**Status:** complete
 Contrast audit, `verify-navigation`, `verify-phase9` pin lift, a new
 `verify-southern-circuit.mjs`. Screenshot every breakpoint, look for bad wraps, dead
 space, repeated compositions, weak hierarchy, CLS. Then the logo-removal test.
@@ -113,7 +118,8 @@ space, repeated compositions, weak hierarchy, CLS. Then the logo-removal test.
 | # | Item | Blocks |
 |---|------|--------|
 | I1 | Licence/source for `ruaha.png` — **confirmed still blocked 2026-09-03**, stays out of the build | Nothing now. Recorded so the frame can be adopted the day provenance is settled. |
-| I2 | **Five photographs need commissioning** — Nyerere/Rufiji river, a boat on the water, a Ruaha scale frame with baobabs, an Iringa/Isimila frame, and a hero scale frame | Nothing — the page ships complete with labelled placeholders. Briefs in `findings.md` §4 and in the content module. |
+| I2 | **Five photographs need commissioning** — the Rufiji, a boat on it, a Ruaha scale frame with baobabs, walkers with a ranger in Ruaha, and an Iringa/Isimila frame | Nothing — the page ships complete, and each gap renders its own commissioning brief with place and minimum width. Briefs live in `src/content/southern-tanzania.ts`. |
+| I3 | **Three gates fail on assertions older than this work** — `verify-navigation` (4), `verify-phase9` (1), `verify-homepage-journey` (2) | Nothing here. Each was verified failing identically before this branch. The first two need a decision about which nav taxonomy is correct; the third is a focus-ring expectation `Button` has never met. |
 
 ## Errors Encountered
 | Error | Attempt | Resolution |

@@ -224,10 +224,18 @@ export function SouthChapter({ content, layout }: SouthChapterProps) {
         {/* No container, no gutter, no rounding. After eleven screens of type
             and hairlines this arrives edge to edge, which is the entire point
             of spending the page's one large photograph here. */}
+        {/* `focalY` 0.62, not the default centre. The frame is 1.72:1 and the
+            band is about 2.2:1, so the crop is vertical and the middle of this
+            photograph is all mountain. The flat farmland along its bottom edge
+            is the *evidence for the headline* — "the plain hits a wall of
+            forest" is a claim about a boundary, and a crop that keeps only the
+            forest half illustrates the wrong noun. Dropping the crop shows the
+            Kilombero valley floor the copy then goes on to name. */}
         <ImageFrame
           slot={content.media}
           className="h-[60svh] max-h-[42rem] min-h-[20rem] tablet:h-[76svh]"
           sizes="100vw"
+          focalY={0.62}
         />
 
         {/* Cold dark under a bright green picture. `slate` rather than the

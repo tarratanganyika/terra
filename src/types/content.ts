@@ -1637,8 +1637,19 @@ export interface SouthernPageContent {
     eyebrow: string;
     heading: SplitHeading;
     body: string[];
-    /** The spine, set apart from the body as the page's thesis. */
+    /**
+     * The spine, in three registers rather than one block.
+     *
+     * ⚠ It was one `thesis` string set at `--text-statement`, and at 44px the
+     * whole argument ran **ten lines** — which stops being a statement and
+     * becomes body copy rendered too large, the exact opposite of the brief's
+     * "fewer words, much bigger". Splitting it puts each part at the size it
+     * actually is: `thesis` is the claim, `mechanism` is the evidence and reads
+     * at body size, and `kicker` is the instruction the reader leaves with.
+     */
     thesis: string;
+    mechanism: string;
+    kicker: string;
   };
   chapters: SouthChapterContent[];
   convergence: ConvergenceContent;

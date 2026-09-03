@@ -340,8 +340,10 @@ export const opening: SouthernPageContent['opening'] = {
     'Most safaris in Tanzania happen in the north, where the famous parks sit within a few hours of one another on well-made roads. It is a good circuit. It is not the only one.',
     'South and west of Dar es Salaam the map opens out. The two largest national parks in the country are here, along with a rainforest holding primates that live nowhere else on earth, and a floodplain you can reach from the city between breakfast and lunch. Getting between them takes flights and half-days of driving.',
   ],
-  thesis:
-    'Almost everything here drains into one river. The Great Ruaha crosses Ruaha National Park and runs east. The Kilombero collects what falls off the Udzungwa escarpment and runs south to meet the Luwegu; from that confluence the river is the Rufiji, and the Great Ruaha joins it a little downstream. The Rufiji then crosses Nyerere and reaches the Indian Ocean opposite Mafia Island. Follow the water and you have the route.',
+  thesis: 'Almost everything here drains into one river.',
+  mechanism:
+    'The Great Ruaha crosses Ruaha National Park and runs east. The Kilombero collects what falls off the Udzungwa escarpment and runs south to meet the Luwegu; from that confluence the river is the Rufiji, and the Great Ruaha joins it a little downstream. The Rufiji then crosses Nyerere and reaches the Indian Ocean opposite Mafia Island.',
+  kicker: 'Follow the water and you have the route.',
 };
 
 export const chapters: SouthChapterContent[] = [

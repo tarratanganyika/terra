@@ -72,6 +72,11 @@ export const metadata: Metadata = {
   title: 'Southern Tanzania — Ruaha, Nyerere, Udzungwa & Mikumi | Terra Tanganyika',
   description:
     'Boat safaris on the Rufiji in Nyerere, baobabs and predators in Ruaha, rainforest and Sanje Falls at Udzungwa, floodplain game at Mikumi — tailor-made southern Tanzania safaris.',
+  /* Self-referencing, and **relative** — the site sets no `metadataBase`, so
+     Next emits the path as written. That is valid: a relative canonical
+     resolves against the page's own URL. The day a `metadataBase` is added in
+     the root layout this becomes absolute on its own, which is the reason to
+     write the path rather than hard-code a host here. */
   alternates: { canonical: '/destinations/southern-tanzania/' },
   openGraph: {
     title: 'Southern Tanzania — Ruaha, Nyerere, Udzungwa & Mikumi',
@@ -183,7 +188,8 @@ export default function SouthernTanzania() {
 
       <script
         type="application/ld+json"
-        // eslint-disable-next-line react/no-danger -- JSON-LD has no other insertion point, and the payload is built from this repo's own content module, never from user input.
+        /* The payload is built from this repo's own content module and never
+           from user input, and JSON-LD has no other insertion point in React. */
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData()) }}
       />
     </>
