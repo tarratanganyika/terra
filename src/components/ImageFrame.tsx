@@ -79,7 +79,16 @@ export function ImageFrame({ slot, className, preload, sizes = '100vw', focalY }
            the briefs, which is exactly the arrangement that composition exists
            to avoid. Routed through `cn`, both are `aspect-*` utilities in one
            conflict group and the caller's wins, on both branches. */
-        className={cn('relative w-full overflow-hidden bg-stone aspect-[var(--frame-ratio)]', className)}
+        /* `@container`, because the same brief has to sit in a 1,121px band and
+           in a 300px travel-mode frame, and one type size cannot do both: at
+           `text-lead` the longest brief overran its own crop marks in the narrow
+           slot. Container queries size the caption to the box it is in rather
+           than to the viewport, which is the only measurement that matters here
+           — a frame's width is set by its grid column, not by the screen. */
+        className={cn(
+          '@container relative w-full overflow-hidden bg-stone aspect-[var(--frame-ratio)]',
+          className,
+        )}
         style={{ '--frame-ratio': String(slot.ratio) } as CSSProperties}
       >
         {/* Crop marks. `aria-hidden` because they are a printer's convention,
@@ -101,15 +110,23 @@ export function ImageFrame({ slot, className, preload, sizes = '100vw', focalY }
             opposite ends of it leaves 450px of blank stone between them that
             looks like a failure rather than a reservation. Centred, the panel
             reads the way a plate caption in a book proof does. */}
-        <figcaption className="absolute inset-0 flex flex-col items-start justify-center gap-4 p-8 tablet:p-10">
-          <p className="label-ui text-slate">Photograph to commission</p>
+        <figcaption className="absolute inset-0 flex flex-col items-start justify-center gap-2 p-6 @sm:gap-4 @sm:p-8 @lg:p-10">
+          {/* ⚠ `text-ink`, not `text-slate`. The panel's ground is `stone`,
+              and `contrast-audit.mjs` records slate-on-stone at **11.22:1**
+              against a 12.57 primary floor with the note "do not put a slate
+              heading on stone". Ink on the same ground measures 13.33:1. The
+              rule already existed; this panel is simply the first thing on this
+              page to sit on that surface. */}
+          <p className="label-ui text-ink">Photograph to commission</p>
 
           <div className="max-w-[46ch]">
             {/* `text-lead` rather than a heading: this is a note about the page,
                 not a section of it, and an `h*` here would put the production
                 process into the document outline. */}
-            <p className="font-display text-lead text-slate">{slot.brief}</p>
-            <p className="label-ui-light mt-3 text-slate">
+            <p className="font-display text-small leading-snug text-ink @sm:text-body @lg:text-lead">
+              {slot.brief}
+            </p>
+            <p className="label-ui-light mt-2 text-ink @sm:mt-3">
               {slot.place} · minimum {slot.minWidth.toLocaleString('en-GB')} px wide
             </p>
           </div>

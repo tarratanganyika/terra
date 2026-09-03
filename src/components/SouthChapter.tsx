@@ -77,17 +77,34 @@ function ChapterHead({
   const dark = tone === 'dark';
   return (
     <div className={className}>
-      <p className={cn('label-ui', dark ? 'text-gold-hover' : 'text-slate')}>{content.park}</p>
+      {/* ⚠ **Full `paper`, and no gold.** Both were translucent or accented for
+          one build and `verify-contrast` caught both: `text-gold-hover` on
+          `brown` measures **4.63:1** against this project's 6.89 accent floor,
+          and `text-paper/70` measures **6.17:1** against its 9.22 reversed
+          floor. Twelve-pixel type is the worst place on the page to spend
+          either.
+
+          The fix is the site's existing rule rather than a new colour: nomad —
+          the source of truth for the contrast uplift — has no muted tier at all
+          and de-emphasises with **size and weight**, keeping the colour at full
+          strength. So the park name is semibold and the river beneath it is
+          400, both at full `paper`, and the hierarchy survives the fix. */}
+      <p className={cn('label-ui', dark ? 'text-paper' : 'text-slate')}>{content.park}</p>
       <p
         className={cn(
           'label-ui-light mt-2 flex items-center gap-3',
-          dark ? 'text-paper/70' : 'text-slate',
+          dark ? 'text-paper' : 'text-slate',
         )}
       >
-        <span aria-hidden className={cn('h-px w-8', dark ? 'bg-paper/40' : 'bg-stone-dark')} />
+        <span aria-hidden className={cn('h-px w-8', dark ? 'bg-paper/60' : 'bg-stone-dark')} />
         {content.river}
       </p>
-      <h2 className={cn('mt-6', dark && 'text-paper')}>
+      {/* ⚠ The measure is on the `h2`, not on the wrapper. `ch` resolves
+          against the element's own font, so a cap written on the wrapper was
+          being computed in 18px Montserrat and came out around 200px — which
+          set "Two Africas meet in one valley." five lines tall in 52px display
+          type beside 700px of empty paper. Same defect the hero's `h1` had. */}
+      <h2 className={cn('mt-6 max-w-[21ch]', dark && 'text-paper')}>
         <SplitHeadingRuns heading={content.heading} />
       </h2>
     </div>
@@ -111,7 +128,7 @@ function Body({
            different widths in every layout and the reading measure should not
            be. `ch` rather than px so it survives the 1800px type step, which is
            the argument `StatementSection` already makes. */
-        <p key={para.slice(0, 24)} className={cn('mt-5 max-w-[62ch] first:mt-0', dark && 'text-paper/85')}>
+        <p key={para.slice(0, 24)} className={cn('mt-5 max-w-[62ch] first:mt-0', dark && 'text-paper')}>
           {para}
         </p>
       ))}
@@ -120,11 +137,11 @@ function Body({
         <ul
           className={cn(
             'mt-8 flex flex-wrap gap-x-6 gap-y-2 border-t pt-5',
-            dark ? 'border-paper/20' : 'border-stone-dark',
+            dark ? 'border-paper/35' : 'border-stone-dark',
           )}
         >
           {content.facts.map((fact) => (
-            <li key={fact} className={cn('label-ui-light', dark ? 'text-paper/70' : 'text-slate')}>
+            <li key={fact} className={cn('label-ui-light', dark ? 'text-paper' : 'text-slate')}>
               {fact}
             </li>
           ))}
@@ -164,7 +181,7 @@ export function SouthChapter({ content, layout }: SouthChapterProps) {
         {/* The heading alone, with more room above and below it than anything
             else on the page gets. This is the moment the page slows down. */}
         <div className="mx-auto w-[90%] max-w-[1440px] pt-24 pb-16 nav:pt-36 nav:pb-24">
-          <ChapterHead content={content} tone="light" className="max-w-[20ch]" />
+          <ChapterHead content={content} tone="light" />
         </div>
 
         {/* The widest frame on the page, and the only one that reaches the full
@@ -228,7 +245,7 @@ export function SouthChapter({ content, layout }: SouthChapterProps) {
 
   /* --- Mikumi ------------------------------------------------------------ */
   return (
-    <section id={content.id} className={cn(ANCHOR_OFFSET, 'w-full bg-white')}>
+    <section id={content.id} className={cn(ANCHOR_OFFSET, 'w-full bg-paper')}>
       <div className="mx-auto grid w-[90%] max-w-[1440px] gap-y-10 py-16 tablet:py-20 nav:grid-cols-12 nav:gap-x-16">
         <div className="nav:col-span-7">
           <ChapterHead content={content} tone="light" />

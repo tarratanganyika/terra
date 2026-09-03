@@ -64,11 +64,13 @@ export interface SouthWaysProps {
 
 export function SouthWays({ content, id }: SouthWaysProps) {
   return (
-    <section id={id} className={cn(ANCHOR_OFFSET, 'w-full bg-stone')}>
+    /* `paper`, not `stone` — same reason as `ConvergenceFigure`. */
+    <section id={id} className={cn(ANCHOR_OFFSET, 'w-full bg-paper')}>
       <div className="mx-auto w-[90%] max-w-[1440px] py-20 nav:py-28">
-        <div className="max-w-[30ch]">
+        <div>
           <p className="label-ui text-slate">{content.eyebrow}</p>
-          <h2 className="mt-4 text-h2-sm tablet:text-h2">
+          {/* Measure on the heading — see `SouthChapter`'s note. */}
+          <h2 className="mt-4 max-w-[21ch] text-h2-sm tablet:text-h2">
             <SplitHeadingRuns heading={content.heading} />
           </h2>
         </div>

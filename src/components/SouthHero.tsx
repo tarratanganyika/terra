@@ -61,20 +61,32 @@ export interface SouthHeroProps {
 export function SouthHero({ content, index }: SouthHeroProps) {
   return (
     <section className="relative isolate overflow-hidden bg-brown-deep text-paper">
-      {/* The drawing fills the band's height and anchors east — see
-          `RiverSystem`'s note on why it fits rather than bleeds. The result is
-          the Rufiji and the coast sitting clear to the right of the copy, with
-          the Great Ruaha's headwaters running back underneath it. */}
-      <div aria-hidden className="absolute inset-x-0 bottom-[6.5rem] top-[4rem] tablet:bottom-[8.5rem]">
+      {/* ⚠ **The drawing behind the type is a tablet-and-up composition.**
+          It fills the band's height and anchors east — see `RiverSystem`'s note
+          on why it fits rather than bleeds — so the Rufiji and the coast sit
+          clear to the right of the copy with the Great Ruaha's headwaters
+          running back underneath it.
+
+          On a phone that arrangement fails completely, and stacking it would
+          not have fixed it: at 390px the band is far taller than it is wide, so
+          a system 1.3 times wider than it is tall fits to almost nothing and
+          anchoring it east puts most of what is left off the left edge. What
+          rendered was three unreadable diagonals crossing the word "optional."
+          The map moves instead — see the in-flow copy below. */}
+      <div
+        aria-hidden
+        className="absolute inset-x-0 bottom-[6.5rem] top-[4rem] hidden tablet:bottom-[8.5rem] tablet:block"
+      >
         <RiverSystem rivers={content.rivers} variant="hero" tone="on-dark" />
       </div>
 
       {/* See the note above: this exists for the 12px eyebrow, not the display
           type. It clears well before the eastern half so the Rufiji, the
-          confluence and the coast are never sitting under a wash. */}
+          confluence and the coast are never sitting under a wash. Absent on
+          phones, where there is nothing behind the copy to wash out. */}
       <div
         aria-hidden
-        className="absolute inset-0 bg-gradient-to-r from-brown-deep from-30% to-transparent to-62% tablet:from-38% tablet:to-58%"
+        className="absolute inset-0 hidden bg-gradient-to-r from-brown-deep from-30% to-transparent to-62% tablet:block tablet:from-38% tablet:to-58%"
       />
 
       <div className="relative mx-auto flex min-h-[38rem] w-[90%] max-w-[1440px] flex-col justify-end pt-[calc(60px+5rem)] pb-0 tablet:min-h-[44rem] nav:min-h-[46rem] nav:pt-[calc(77px+7rem)]">
@@ -96,24 +108,46 @@ export function SouthHero({ content, index }: SouthHeroProps) {
 
           <hr className="mt-8 w-16 border-0 border-t border-gold-hover" />
 
-          <p className="mt-6 max-w-[38ch] text-lead text-paper/85">{content.standfirst}</p>
+          {/* Full strength, like every other reversed run on this page — the
+              site de-emphasises with size and weight, not with alpha. */}
+          <p className="mt-6 max-w-[38ch] text-lead text-paper">{content.standfirst}</p>
+        </div>
+
+        {/* The phone's map: a band of its own, at the drawing's own proportion,
+            where the whole system is legible.
+
+            This is a **recomposition, not a stack**. The desktop arrangement
+            puts the drawing behind the type, and at 390px that fails outright:
+            the band is far taller than it is wide, a system 1.3 times wider than
+            it is tall fits to almost nothing inside it, and anchoring east
+            pushes most of what survives off the left edge. What rendered was
+            three unreadable diagonals crossing the word "optional." A shape
+            nobody can make out is not a smaller version of the argument; it is
+            the absence of one. */}
+        <div aria-hidden className="mb-14 aspect-[13/10] w-full tablet:hidden">
+          <RiverSystem rivers={content.rivers} variant="hero" tone="on-dark" />
         </div>
 
         {/* The index. `nav` rather than a plain list: on a page this long these
             are the primary way back to a chapter, and a screen-reader user
             should be able to find them as navigation. */}
-        <nav aria-label="Chapters" className="border-t border-paper/20">
+        <nav aria-label="Chapters" className="border-t border-paper/35">
           <ul className="grid grid-cols-2 tablet:grid-cols-4">
             {index.map((item, i) => (
               <li
                 key={item.id}
-                className="border-paper/15 not-last:border-r [&:nth-child(-n+2)]:border-b tablet:[&:nth-child(-n+2)]:border-b-0"
+                className="border-paper/25 not-last:border-r [&:nth-child(-n+2)]:border-b tablet:[&:nth-child(-n+2)]:border-b-0"
               >
                 <a
                   href={`#${item.id}`}
                   className="group block py-5 pr-4 transition-colors hover:text-gold-hover focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-gold-hover tablet:py-7"
                 >
-                  <span className="label-ui-light text-paper/55 group-hover:text-gold-hover">
+                  {/* Full `paper` throughout, for the reason `SouthChapter`
+                      records: `paper/55` measured 5.79:1 here against a 9.22
+                      floor. The three tiers are carried by size and weight —
+                      12px/400, 24px display, 12px/400 — which is how the rest
+                      of this site separates a label from what it labels. */}
+                  <span className="label-ui-light text-paper group-hover:text-gold-hover">
                     {String(i + 2).padStart(2, '0')}
                   </span>
                   <span className="mt-1 block font-display text-h3 text-paper group-hover:text-gold-hover">
@@ -122,7 +156,7 @@ export function SouthHero({ content, index }: SouthHeroProps) {
                         is noise at 24px. */}
                     {item.park.replace(/\s+(NATIONAL PARK|MOUNTAINS NATIONAL PARK)$/, '')}
                   </span>
-                  <span className="label-ui-light mt-1 block text-paper/55">
+                  <span className="label-ui-light mt-1 block text-paper">
                     {/* Mikumi's river carries the clause that closes the page's
                         idea; at index size only the name of the water fits. */}
                     {item.river.split('—')[0].trim()}

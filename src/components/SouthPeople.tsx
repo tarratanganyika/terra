@@ -51,7 +51,7 @@ export interface SouthPeopleProps {
 
 export function SouthPeople({ content, media, id }: SouthPeopleProps) {
   return (
-    <section id={id} className={cn(ANCHOR_OFFSET, 'w-full bg-paper')}>
+    <section id={id} className={cn(ANCHOR_OFFSET, 'w-full bg-white')}>
       <div className="mx-auto grid w-[90%] max-w-[1440px] gap-y-12 py-20 nav:grid-cols-12 nav:gap-x-16 nav:py-28">
         <div className="nav:col-span-4">
           <ImageFrame slot={media} className="aspect-[4/5]" sizes="(min-width: 1241px) 30vw, 100vw" />

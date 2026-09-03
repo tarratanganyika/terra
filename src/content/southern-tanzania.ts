@@ -126,13 +126,17 @@ const img = {
  * are what stops that arriving again.
  */
 const brief = {
-  hero: {
+  /* ⚠ This was `hero` for one build, carrying a landscape brief, and it was
+     rendering in the travel-modes row under the label ON FOOT — a frame asking
+     for "horizon, baobabs, wildlife small in the frame" standing in for
+     walking. The hero needs no photograph at all (it is typographic by design),
+     so the slot is rewritten for the one place it is actually used. */
+  walking: {
     kind: 'brief',
-    brief:
-      'Open Ruaha or Nyerere country reading as scale, not as an animal portrait — horizon, baobabs or a river bend, with any wildlife small in the frame.',
-    place: 'Ruaha or Nyerere National Park',
-    ratio: 16 / 9,
-    minWidth: 2400,
+    brief: 'Walkers with a ranger-guide in Ruaha, low sun, tracks in the dust.',
+    place: 'Ruaha National Park',
+    ratio: 1,
+    minWidth: 1600,
   },
   rufiji: {
     kind: 'brief',
@@ -196,6 +200,9 @@ const rivers: RiverGeometry[] = [
     id: 'rufiji',
     name: 'Rufiji',
     trunk: true,
+    /* Above the straight eastern run, where the trunk has the most clear water
+       around it and is heading for the coast. */
+    label: { at: 6, anchor: 'middle', dy: -18 },
     /* From the Shuguli confluence, east through Stiegler's Gorge to the delta.
        ~600 km, Tanzania's largest river; it reaches the Indian Ocean opposite
        Mafia Island. */
@@ -215,6 +222,9 @@ const rivers: RiverGeometry[] = [
   {
     id: 'great-ruaha',
     name: 'Great Ruaha',
+    /* On the long north-eastward climb out of Usangu, west of Ruaha's own
+       marker so the two do not stack. */
+    label: { at: 4, anchor: 'end', dx: -8, dy: 14 },
     /* Rises in the Kipengere Range, crosses the Usangu plains and Ruaha National
        Park, then runs east and south-east into the Rufiji. ~475 km. */
     points: [
@@ -237,6 +247,9 @@ const rivers: RiverGeometry[] = [
   {
     id: 'kilombero',
     name: 'Kilombero',
+    /* Below the valley reach, in the empty ground the Udzungwa escarpment
+       would occupy on a relief map. */
+    label: { at: 3, anchor: 'end', dx: -8, dy: 12 },
     /* North-east up the Kilombero valley below the Udzungwa escarpment, past
        Ifakara, then sharply south-east to meet the Luwegu at Shuguli. */
     points: [
@@ -254,6 +267,9 @@ const rivers: RiverGeometry[] = [
   {
     id: 'luwegu',
     name: 'Luwegu',
+    /* Low and left, which is also what fills the empty southern corner the
+       Luwegu's own extent creates. */
+    label: { at: 2, anchor: 'end', dx: -8, dy: 10 },
     /* North out of the southern Selous landscape to the same confluence. */
     points: [
       [36.55, -10.3],
@@ -470,7 +486,7 @@ export const ways: SouthernPageContent['ways'] = {
       where: 'All four parks',
       line: 'The bush at the scale of a footprint.',
       fact: 'TANAPA runs short and long walking safaris with a ranger-guide in Ruaha, and walking in designated areas of Mikumi. Its own description: tracking animals by their footprints, without the noise of a vehicle.',
-      media: brief.hero,
+      media: brief.walking,
     },
     {
       id: 'drive',
@@ -506,14 +522,23 @@ export const atlas: SouthAtlasContent = {
      them has a coordinate we could verify, so they are named in the type and
      left off the drawing rather than placed approximately. */
   places: [
-    { id: 'ruaha', label: 'Ruaha NP', at: [35.0, -7.5], kind: 'park', anchor: 'middle', dy: -14 },
-    { id: 'udzungwa', label: 'Udzungwa NP', at: [36.683, -7.8], kind: 'park', anchor: 'end', dy: 4 },
-    { id: 'mikumi', label: 'Mikumi NP', at: [37.133, -7.2], kind: 'park', anchor: 'start', dy: -6 },
-    { id: 'nyerere', label: 'Nyerere NP', at: [37.4, -9.0], kind: 'park', anchor: 'middle', dy: 18 },
-    { id: 'dar', label: 'Dar es Salaam', at: [39.208, -6.792], kind: 'town', anchor: 'end', dy: -6 },
-    { id: 'morogoro', label: 'Morogoro', at: [37.661, -6.821], kind: 'town', anchor: 'middle', dy: -12 },
-    { id: 'iringa', label: 'Iringa', at: [35.699, -7.77], kind: 'town', anchor: 'start', dy: 14 },
-    { id: 'msembe', label: 'Msembe', at: [34.922, -7.685], kind: 'airstrip', anchor: 'end', dy: 12 },
+    { id: 'ruaha', label: 'Ruaha NP', at: [35.0, -7.5], kind: 'park', anchor: 'middle', dy: -15 },
+    /* Udzungwa labels to the right and Iringa to the left, because at this
+       scale they are 143 px apart and both defaulted into the same 130 px of
+       type. Neither position is arbitrary once the other one moves. */
+    { id: 'udzungwa', label: 'Udzungwa NP', at: [36.683, -7.8], kind: 'park', anchor: 'start', dy: 5 },
+    { id: 'mikumi', label: 'Mikumi NP', at: [37.133, -7.2], kind: 'park', anchor: 'start', dy: -8 },
+    { id: 'nyerere', label: 'Nyerere NP', at: [37.4, -9.0], kind: 'park', anchor: 'middle', dy: 20 },
+    { id: 'dar', label: 'Dar es Salaam', at: [39.208, -6.792], kind: 'town', anchor: 'end', dy: -8 },
+    { id: 'morogoro', label: 'Morogoro', at: [37.661, -6.821], kind: 'town', anchor: 'middle', dy: -14 },
+    { id: 'iringa', label: 'Iringa', at: [35.699, -7.77], kind: 'town', anchor: 'end', dy: 16 },
+    /* ⚠ Msembe is deliberately **not** on the map, though its coordinate is
+       published and the airstrip glyph was built for it. It sits inside Ruaha
+       National Park, 8 projected units from the park's own centroid, so the two
+       labels overlapped and the second dot said nothing the first had not. It is
+       named in the air route below, where it is actually useful. The `airstrip`
+       kind stays in the type: the next airstrip with a verifiable coordinate
+       will not be inside another marker. */
     { id: 'mafia', label: 'Mafia', at: [39.75, -7.85], kind: 'sea', anchor: 'start', dy: 4 },
   ],
   routes: [

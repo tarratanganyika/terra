@@ -48,11 +48,19 @@ export interface ConvergenceFigureProps {
 
 export function ConvergenceFigure({ content }: ConvergenceFigureProps) {
   return (
-    <section className="w-full bg-stone">
+    /* ⚠ `white`, not `stone`. Stone was the obvious ground — a third surface
+       between the two paper chapters either side — and `contrast-audit.mjs`
+       has recorded for two phases that slate on stone measures **11.22:1**
+       against this project's 12.57 primary floor, with the note "do not put a
+       slate heading on stone". `verify-contrast` then caught eleven runs of it
+       here. The alternation survives: Ruaha above is paper, Udzungwa below is a
+       photograph. */
+    <section className="w-full bg-white">
       <div className="mx-auto w-[90%] max-w-[1440px] py-16 tablet:py-20">
-        <div className="max-w-[34ch]">
+        <div>
           <p className="label-ui text-slate">{content.eyebrow}</p>
-          <h2 className="mt-4 text-h2-sm tablet:text-h2">
+          {/* Measure on the heading — see `SouthChapter`'s note. */}
+          <h2 className="mt-4 max-w-[21ch] text-h2-sm tablet:text-h2">
             <SplitHeadingRuns heading={content.heading} />
           </h2>
         </div>

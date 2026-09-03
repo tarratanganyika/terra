@@ -77,16 +77,36 @@ import type { MapPlace, RiverGeometry } from '@/types/content';
  * follows.
  */
 
-/** Padding around the data bounds, in projected units, so labels are not clipped. */
-const PAD = { hero: 6, atlas: 26 } as const;
+/**
+ * Padding around the data bounds, in projected units.
+ *
+ * **Per side, because the labels are not symmetrical.** A uniform pad clipped
+ * *Mafia* to "MAF" — it is the easternmost place on the map and its label runs
+ * outward from the last coordinate in the data, so the room it needs is room the
+ * bounds cannot know about. West is padded less, and top and bottom least,
+ * because nothing there sets type outside the drawing.
+ */
+const PAD = {
+  hero: { top: 6, right: 6, bottom: 6, left: 6 },
+  atlas: { top: 22, right: 130, bottom: 34, left: 64 },
+} as const;
 
 interface Projected {
-  paths: { id: string; d: string; trunk: boolean; coast: boolean; name: string }[];
+  paths: {
+    id: string;
+    d: string;
+    trunk: boolean;
+    coast: boolean;
+    name: string;
+    label?: { x: number; y: number; anchor: 'start' | 'middle' | 'end' };
+  }[];
   dots: (MapPlace & { x: number; y: number })[];
   viewBox: string;
 }
 
-function project(rivers: RiverGeometry[], places: MapPlace[], pad: number): Projected {
+type Pad = { top: number; right: number; bottom: number; left: number };
+
+function project(rivers: RiverGeometry[], places: MapPlace[], pad: Pad): Projected {
   const all = rivers.flatMap((r) => r.points);
   const meanLat = all.reduce((sum, [, lat]) => sum + lat, 0) / all.length;
   /* Degrees of longitude are shorter than degrees of latitude everywhere but the
@@ -103,21 +123,32 @@ function project(rivers: RiverGeometry[], places: MapPlace[], pad: number): Proj
 
   const xs = all.map(([lon]) => x(lon));
   const ys = all.map(([, lat]) => y(lat));
-  const minX = Math.min(...xs) - pad;
-  const minY = Math.min(...ys) - pad;
-  const w = Math.max(...xs) - Math.min(...xs) + pad * 2;
-  const h = Math.max(...ys) - Math.min(...ys) + pad * 2;
+  const minX = Math.min(...xs) - pad.left;
+  const minY = Math.min(...ys) - pad.top;
+  const w = Math.max(...xs) - Math.min(...xs) + pad.left + pad.right;
+  const h = Math.max(...ys) - Math.min(...ys) + pad.top + pad.bottom;
 
   return {
-    paths: rivers.map((r) => ({
-      id: r.id,
-      name: r.name,
-      trunk: Boolean(r.trunk),
-      coast: r.kind === 'coast',
-      d: r.points
-        .map(([lon, lat], i) => `${i === 0 ? 'M' : 'L'}${x(lon).toFixed(1)} ${y(lat).toFixed(1)}`)
-        .join(' '),
-    })),
+    paths: rivers.map((r) => {
+      const anchorPoint = r.label ? r.points[r.label.at] : undefined;
+      return {
+        id: r.id,
+        name: r.name,
+        trunk: Boolean(r.trunk),
+        coast: r.kind === 'coast',
+        d: r.points
+          .map(([lon, lat], i) => `${i === 0 ? 'M' : 'L'}${x(lon).toFixed(1)} ${y(lat).toFixed(1)}`)
+          .join(' '),
+        label:
+          r.label && anchorPoint
+            ? {
+                x: x(anchorPoint[0]) + (r.label.dx ?? 0),
+                y: y(anchorPoint[1]) + (r.label.dy ?? 0),
+                anchor: r.label.anchor ?? 'middle',
+              }
+            : undefined,
+      };
+    }),
     dots: places.map((p) => ({ ...p, x: x(p.at[0]), y: y(p.at[1]) })),
     viewBox: `${minX.toFixed(1)} ${minY.toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}`,
   };
@@ -199,7 +230,7 @@ export function RiverSystem({
             /* Heavier in the hero: there the drawing is the composition and has
                to hold its own against 72px display type, where in the atlas it
                sits under labels and a hairline is what keeps those readable. */
-            strokeWidth={p.coast ? 1.4 : p.trunk ? (atlas ? 3 : 4) : atlas ? 1.8 : 2.4}
+            strokeWidth={p.coast ? 1.6 : p.trunk ? (atlas ? 3.4 : 4) : atlas ? 2 : 2.4}
             /* The coast is a boundary, not a river; dashing it keeps the eye on
                the water and stops it reading as a fifth tributary. */
             {...(p.coast ? { strokeDasharray: '3 4' } : {})}
@@ -210,6 +241,41 @@ export function RiverSystem({
 
       {atlas ? (
         <g className="map-marks">
+          {/* River names, in the river's own colour, so the tie between a
+              chapter's eyebrow and a line on the map is made by the drawing
+              rather than by the reader. Set below the place labels in weight and
+              tracked wider — a river is a long thing and its name should read
+              as running along rather than sitting at a point. */}
+          {paths.map((p) =>
+            p.label ? (
+              <text
+                key={`${p.id}-label`}
+                x={p.label.x}
+                y={p.label.y}
+                textAnchor={p.label.anchor}
+                dominantBaseline="middle"
+                /* ⚠ **Never gold.** The trunk's label was `fill-gold` for one
+                   build, to match its line, and gold on a light ground measures
+                   2.59:1 against this project's 6.89 accent floor — the exact
+                   rule `Button`'s `text-arrow` variant is written around and
+                   `contrast-audit.mjs` states outright. Nine-pixel type is the
+                   worst possible place to break it.
+
+                   The trunk keeps its identity where identity is free: the line
+                   is gold and 3.4 units where a tributary is 2. The label
+                   separates by weight instead. */
+                className={cn(
+                  'font-sans uppercase',
+                  dark ? 'fill-paper/75' : 'fill-slate/75',
+                  p.trunk && 'font-semibold',
+                )}
+                fontSize={p.trunk ? 10 : 9}
+                letterSpacing={1.6}
+              >
+                {p.name}
+              </text>
+            ) : null,
+          )}
           {dots.map((d) => (
             <g key={d.id}>
               {d.kind === 'park' ? (

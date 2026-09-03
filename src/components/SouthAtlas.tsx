@@ -58,7 +58,7 @@ export function SouthAtlas({ content, id }: SouthAtlasProps) {
         <div className="grid gap-y-6 nav:grid-cols-12 nav:gap-x-16">
           <div className="nav:col-span-5">
             <p className="label-ui text-slate">{content.eyebrow}</p>
-            <h2 className="mt-4 text-h2-sm tablet:text-h2">
+            <h2 className="mt-4 max-w-[21ch] text-h2-sm tablet:text-h2">
               <SplitHeadingRuns heading={content.heading} />
             </h2>
           </div>
@@ -93,9 +93,27 @@ export function SouthAtlas({ content, id }: SouthAtlasProps) {
                 </h3>
                 <ol className="mt-4">
                   {route.legs.map((leg, i) => (
-                    <li key={leg.place} className="flex gap-4 py-2">
-                      <span aria-hidden className="label-ui-light w-6 shrink-0 text-gold">
-                        {i === 0 ? '' : '↓'}
+                    <li key={leg.place} className="flex gap-5 py-2">
+                      {/* ⚠ A drawn rule, not a `↓` glyph. The arrow was gold and
+                          measured **2.92:1** on white against a 6.89 accent
+                          floor — gold on a light ground is the one pairing this
+                          palette cannot make, and `Button`'s `text-arrow`
+                          variant is written around the same finding. Recolouring
+                          it would have worked; drawing it is better. A
+                          continuous line with a node at each stop *is* the
+                          route, it is non-text so it answers to the 3:1
+                          non-text floor rather than the accent one, and it
+                          stops the list reading as four separate rows. */}
+                      <span aria-hidden className="relative flex w-3 shrink-0 justify-center">
+                        <span
+                          className={cn(
+                            'absolute w-px bg-stone-dark',
+                            i === 0 ? 'top-1/2 bottom-0' : '',
+                            i === route.legs.length - 1 ? 'top-0 bottom-1/2' : '',
+                            i > 0 && i < route.legs.length - 1 ? 'inset-y-0' : '',
+                          )}
+                        />
+                        <span className="relative mt-[0.7em] size-[7px] shrink-0 rounded-full border border-slate bg-white" />
                       </span>
                       <span>
                         <span className="block font-display text-h3 text-slate">{leg.place}</span>

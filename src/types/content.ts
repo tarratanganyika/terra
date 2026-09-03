@@ -1460,6 +1460,19 @@ export interface RiverGeometry {
   /** `[lon, lat]` pairs, upstream first. */
   points: [number, number][];
   /**
+   * Where to set the river's name on the atlas, as an index into `points`.
+   *
+   * A map of a river system whose rivers are not named is a pattern. The
+   * chapters name them — `THE RUFIJI`, `THE GREAT RUAHA` — and the map has to
+   * say the same words or the reader has to hold the connection themselves.
+   *
+   * An index rather than a coordinate, so the label follows the river if the
+   * course is ever refined: it is *this bend*, not a point in space that
+   * happens to be near one today. Omit and the river goes unlabelled, which is
+   * what the coastline does.
+   */
+  label?: { at: number; anchor?: 'start' | 'middle' | 'end'; dx?: number; dy?: number };
+  /**
    * The trunk carries the label and the heavier stroke; tributaries are drawn
    * lighter. The Rufiji is the trunk — the whole page is about it.
    */

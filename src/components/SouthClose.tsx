@@ -57,7 +57,8 @@ export function SouthClose({ content, id }: SouthCloseProps) {
             <SplitHeadingRuns heading={content.heading} />
           </h2>
 
-          <p className="mt-8 max-w-[58ch] text-lead text-paper/85">{content.body}</p>
+          {/* Full strength — see `SouthChapter`'s note on the reversed floor. */}
+          <p className="mt-8 max-w-[58ch] text-lead text-paper">{content.body}</p>
 
           <div className="mt-12 flex flex-wrap items-center gap-x-10 gap-y-5">
             {content.ctas.map((cta) => (
