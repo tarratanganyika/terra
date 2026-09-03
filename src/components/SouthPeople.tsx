@@ -51,20 +51,30 @@ export interface SouthPeopleProps {
 
 export function SouthPeople({ content, media, id }: SouthPeopleProps) {
   return (
-    <section id={id} className={cn(ANCHOR_OFFSET, 'w-full bg-white')}>
+    /* ⚠ **Dark, and that is a page-level decision.** Read end to end, the last
+       third of this page ran paper → white → paper → white → paper before the
+       close: five light bands in a row, alternating correctly and still reading
+       as one long field, which is the same defect `lib/section.ts` records from
+       the cultural page. A dark band here breaks the run and leaves the
+       alternation intact — Mikumi above is paper, the travel modes below are.
+
+       It also suits the subject better than white did. This is the page's one
+       reflective moment, about people rather than country, and `brown` is the
+       warm dark the hero opened on. */
+    <section id={id} className={cn(ANCHOR_OFFSET, 'w-full bg-brown text-paper')}>
       <div className="mx-auto grid w-[90%] max-w-[1440px] gap-y-12 py-20 nav:grid-cols-12 nav:gap-x-16 nav:py-28">
         <div className="nav:col-span-4">
           <ImageFrame slot={media} className="aspect-[4/5]" sizes="(min-width: 1241px) 30vw, 100vw" />
         </div>
 
         <div className="nav:col-span-7 nav:col-start-6">
-          <p className="label-ui text-slate">{content.eyebrow}</p>
+          <p className="label-ui text-paper">{content.eyebrow}</p>
 
           {/* Two sentences in one heading, and the full stop between them is
               doing the work: the claim is the first half and the translation is
               the second, and running them together with a dash would make it a
               single breathless line. */}
-          <h2 className="mt-5 max-w-[18ch]">
+          <h2 className="mt-5 max-w-[18ch] text-paper">
             <SplitHeadingRuns heading={content.heading} />
           </h2>
 
@@ -74,9 +84,9 @@ export function SouthPeople({ content, media, id }: SouthPeopleProps) {
             </p>
           ))}
 
-          <ul className="mt-10 border-t border-stone-dark pt-5">
+          <ul className="mt-10 border-t border-paper/35 pt-5">
             {content.facts.map((fact) => (
-              <li key={fact} className="label-ui-light border-b border-stone-dark/50 py-3 text-slate">
+              <li key={fact} className="label-ui-light border-b border-paper/20 py-3 text-paper">
                 {fact}
               </li>
             ))}
