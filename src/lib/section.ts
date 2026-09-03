@@ -65,3 +65,17 @@ export const GROUND_CLASS: Record<SectionGround, string> = {
  * backgrounds may sit outside it, but their editorial content uses it.
  */
 export const HOME_WIDE_CONTAINER = 'mx-auto w-[90%] max-w-[1440px]';
+
+/**
+ * What an anchored section has to clear.
+ *
+ * The header is `fixed` and 60px tall, 77px from the `nav` breakpoint, so a
+ * link to `#ruaha` lands with the chapter's own eyebrow underneath it. The
+ * homepage solved this inline on its one anchor; the Southern Circuit page has
+ * eight, four of them reachable from an index strip in its own hero, so the
+ * number is named here rather than typed eight times.
+ *
+ * Deliberately the same two values `HomepageEditorial` already carries. If the
+ * header's height changes, both should fail together and be fixed together.
+ */
+export const ANCHOR_OFFSET = 'scroll-mt-[60px] nav:scroll-mt-[77px]';

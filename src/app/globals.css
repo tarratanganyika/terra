@@ -708,6 +708,73 @@
     transition-delay: 300ms;
   }
 
+  /* --- the river draws itself ---------------------------------------------
+     `RiverSystem` is the Southern Circuit page's thesis as a drawing, and this
+     is the only motion it has: each river strokes on once, from source to
+     mouth, when its section arrives.
+
+     **No JavaScript measures anything.** Every path carries `pathLength="100"`,
+     which renormalises its length to 100 user units whatever its real geometry,
+     so a single dash length works for a 600 km trunk and a coastline alike. The
+     alternative — `getTotalLength()` in an effect — would need a client
+     component, a layout pass, and a frame where the dash is wrong.
+
+     Hung off `[data-reveal]` because `Reveal` already sets it. The map inherits
+     the page's entrance rather than introducing a second trigger, and the served
+     HTML carries no attribute at all, so the settled drawing is what a crawler
+     and a no-JS reader get.
+
+     1400ms, well over the 600ms entrance tier, and deliberately: this is a line
+     being *traced* rather than a section arriving, and the eye has to be able to
+     follow it from the highlands to the sea for the drawing to say what it
+     means. `--ease-out` still, so it lands rather than stops. The tributaries
+     carry a 220ms delay from the component, so the trunk leads and the two
+     parents catch up — the order the geography actually runs in.
+
+     `stroke-dasharray` is declared unconditionally so the settled state and the
+     animated state have the same dash geometry and only the offset moves. */
+  .river-draw {
+    stroke-dasharray: 100;
+    stroke-dashoffset: 0;
+  }
+
+  .reveal[data-reveal='hidden'] .river-draw {
+    stroke-dashoffset: 100;
+  }
+
+  .reveal[data-reveal='shown'] .river-draw {
+    transition: stroke-dashoffset 1400ms var(--ease-out);
+  }
+
+  /* The labels and dots are not drawn, they are placed, so they crossfade in
+     behind the line rather than trying to travel with it. */
+  .reveal[data-reveal='hidden'] .map-marks {
+    opacity: 0;
+  }
+
+  .reveal[data-reveal='shown'] .map-marks {
+    transition: opacity 600ms var(--ease-out) 700ms;
+  }
+
+  /* A line drawing itself is motion, and the whole of it goes. What is left is
+     the finished map, which is the thing that carried the information anyway —
+     the same keep-the-content, drop-the-movement split the rest of this file
+     makes. The marks keep their crossfade, minus the wait for a line that is
+     no longer being traced. */
+  @media (prefers-reduced-motion: reduce) {
+    .reveal[data-reveal='hidden'] .river-draw {
+      stroke-dashoffset: 0;
+    }
+
+    .reveal[data-reveal='shown'] .river-draw {
+      transition: none;
+    }
+
+    .reveal[data-reveal='shown'] .map-marks {
+      transition: opacity 300ms var(--ease-out);
+    }
+  }
+
   /* Reduced motion keeps the entrance and drops the movement — the same split
      `.dialog-motion` and `.btn-motion` make. A section still arrives rather than
      appearing mid-scroll, which is the purpose the reveal was allowed for; what

@@ -465,3 +465,302 @@ That is Chapter 05's whole argument, and it is geographic fact rather than sales
 - **"10% of the world's lions"** — see §2.11.
 - **"Largest national park in Africa"** for Nyerere — see §2.12.
 - **Any TANAPA microsite distance for Ruaha** — the Kilimanjaro error, §2.1.
+
+---
+
+## §3 — Narrative outline
+
+### The thesis, and why it is this one
+
+The brief offers *"the further south you go, the quieter Tanzania becomes"* and asks for
+something stronger from the research. The research gives it:
+
+> **The south is a drainage, not a plain.**
+
+The north's organising fact is grass — *Serengeti*, the endless plains, and a migration
+across them. The south's organising fact is **water finding its way to one sea**. The Great
+Ruaha crosses Ruaha National Park and flows east into the Rufiji. The Kilombero, the valley
+Udzungwa's summits look down on, is the Rufiji's other parent. The Rufiji crosses Nyerere
+and reaches the Indian Ocean opposite Mafia Island. **The water a visitor watches from a
+bank in Ruaha is the water their boat sits on in Nyerere.**
+
+This is better than "quieter" for four reasons:
+1. It is a **fact**, checkable, not a mood.
+2. It **connects the chapters** instead of listing them, which is exactly what turns four
+   park descriptions into one journey.
+3. It **never mentions the north**, so the page cannot be read as diminishing it. The
+   comparison is structural, not competitive: the north is a plain, the south is a basin.
+4. It **pays off across the page** rather than being announced once — the river appears in
+   chapter 02 as the thing you travel on, in 03 as the same water 600 km upstream, in 04
+   seen from above, and in 05 as a deliberate inversion.
+
+**The second thesis, carried underneath:** in the south the safari does not have to stay in
+the vehicle. TANAPA lists walking safaris for all four parks and boat safaris for Nyerere.
+That is the experiential difference, and it is sourced rather than asserted.
+
+### Chapter order — the brief's, kept
+
+Nyerere → Ruaha → Udzungwa → Mikumi. Two warm open chapters, then the green interruption,
+then the doorway. The river spine works *with* this order: introducing the Rufiji at full
+size in 02 lets chapter 03 land the connection as a **discovery** ("this is that river, 600
+km upstream") rather than as an announcement.
+
+### The sequence
+
+| # | Moment | Role | Ground |
+|---|---|---|---|
+| — | **Hero** | Establish another Tanzania in two lines and one photograph | photograph |
+| 01 | **The south begins** | Proposition + geography + the editorial map | paper |
+| 02 | **Nyerere — the Rufiji** | Water changes the safari | dark / photographic |
+| 03 | **Ruaha — the Great Ruaha** | The emotional centre. Space. The convergence | paper, widest, quietest |
+| 04 | **Udzungwa — the Kilombero, from above** | The interruption. Green. On foot | dark green / full bleed |
+| 05 | **Mikumi — the Mkata** | The doorway, and the water that runs the other way | white |
+| — | **Iringa and the Hehe** | The human landscape. Not a "meet the people" band | stone |
+| — | **Ways to travel** | Drive / boat / walk / climb, editorially | paper |
+| — | **Understand the south** | Orientation, after desire | white |
+| — | **Close** | Resolve, then one action | brown / photographic |
+
+### Chapter copy — direction and the facts each rests on
+
+**HERO**
+- Eyebrow `SOUTHERN TANZANIA`
+- `The parks get larger.` / `The vehicle becomes optional.`
+- Rests on: Nyerere 30,893 km² and Ruaha 20,226 km² are Tanzania's two largest parks (S14,
+  S1); TANAPA lists walking safaris in all four and boat safaris in Nyerere (S1–S7).
+- No paragraph, no centred button stack. Copy sits low and left; a hairline; one quiet line.
+
+**01 — THE SOUTH BEGINS**
+- `Tanzania's other half` / the map.
+- Body carries: most safaris happen on a northern circuit of famous names close together;
+  south and west of Dar the map opens out — fewer roads, the country's two largest parks,
+  and a set of rivers that all end on the same stretch of coast.
+- Then the spine, plainly: the Great Ruaha and the Kilombero become the Rufiji; the Rufiji
+  reaches the sea opposite Mafia. (S11, S12)
+- **The editorial map lives here** — geographic integrity, no invented road geometry.
+
+**02 — NYERERE / THE RUFIJI**
+- `Tanzania's largest park, and its largest river.` (S14, S11)
+- The turn: the road is not the only way through. Boat safaris are the defining activity
+  (S3). Hippo, crocodile, elephant on the bank, fish eagle / skimmer / bee-eater /
+  kingfisher (S3). 440+ birds.
+- Wild dogs: TANAPA — "one of the best places in Africa to look for African wild dogs" (S3);
+  the Selous–Nyerere landscape holds one of Africa's largest remaining populations, part of
+  the transboundary Selous–Niassa population (S9, S10). IUCN Endangered, ~7% of former range.
+- 30,893 km², gazetted 2019 from the northern Selous (S14).
+- ⚠ Told as **one story**, not six icon cards. Boat → what the boat passes → why the dogs
+  matter → and that you can also walk and drive.
+
+**03 — RUAHA / THE GREAT RUAHA — the emotional centre**
+- `Two Africas meet in one valley.`
+- Rests on TANAPA's own words (S2): "Ruaha lies on the **convergence zone of northern and
+  southern** [flora] and animals"; "the **southernmost limit for Lesser Kudu**"; "the
+  **southernmost limit of Grant's Gazelle**"; and greater + lesser kudu alongside sable and
+  roan is "a feature that is not found in other National Park in the country" (S1).
+  ⚠ Do **not** write that Ruaha is the *northern* limit of sable or roan — TANAPA does not
+  say that, and it would be invented.
+- Space: 20,226 km², second largest (S1); "over 20,000 km² … the second largest in East
+  Africa" (S9). Baobabs on rocky hillsides, Combretum and Acacia in the valley, Brachystegia
+  on the escarpment (S2). Altitude 750 m at the river to 1,868 m at Isunkaviola (S2).
+- Dry season draws animals to the river (S2). Lions: "one of the largest remaining lion
+  populations in the world" (S9). Cheetah and wild dog "globally important" (S9).
+- **The reveal:** this is the Rufiji, 600 km upstream. (S11, S12)
+- Layout: physically wider and quieter than anything else on the page. Longest image field,
+  fewest elements.
+
+**04 — UDZUNGWA / THE KILOMBERO, FROM ABOVE**
+- `Then the plain hits a wall of forest.`
+- Rests on TTB: "a chain of a dozen large forest-swathed mountains that rise … from the flat
+  coastal scrub of eastern Tanzania" (S8).
+- On foot, not in a vehicle. Sanje falls **170 m**, "the highest waterfall in the national
+  parks system in Tanzania" (S4). **11 primate species, two found nowhere else** — Sanje
+  crested mangabey and the Udzungwa red colobus (S4). ~2,500 plant species; 400 birds, two
+  endemic (S4). TANAPA calls it a "centre of endemism" and "the Galapagos of Africa" (S4).
+- The summits (Luhomero, Mwanihana) look down on the Kilombero — **the river again, seen
+  from above** (S4).
+- Visual: hard cut from warm dust to green. This transition is the page's most memorable
+  moment and the layout should stage it — full bleed, no paper margin.
+
+**05 — MIKUMI / THE MKATA**
+- `Where the water still runs the other way.`
+- The inversion that closes the spine: the **Mkata drains north-east into the Wami**, not the
+  Rufiji (S13 + Wami basin sources). Mikumi is outside the basin — and it **borders Selous
+  Game Reserve on the south**, "the two areas forming a unique ecosystem" (S13), with the
+  Udzungwa and Uluguru mountains alongside. **A highway crosses it and divides it in two**
+  (S13). It is the threshold, geographically and literally.
+- Accessibility without overselling: "Tanzania's fourth-largest national park and the most
+  accessible from Dar es Salaam" (S8); ~3–5 hours by road (S7). Established 1964 (S13).
+- Mkata floodplain; savanna "dotted with acacia, baobab, tamarinds and some palm trees" (S6);
+  dry-season herds at the Mkata river, hippo pools and Mwanambogo pool (S6).
+- ⚠ Not sold against Ruaha or Nyerere. Its role is **immediacy**.
+
+**IRINGA AND THE HEHE — the human moment**
+- Not a "meet the local people" band. A single grounded observation: **the people who named
+  these places are still here.**
+- Ruaha is the Hehe word for river (widely attested; TANAPA's brochure gives the park's Hehe
+  context). Udzungwa comes from *Wadsungwa*, "one of the native sub-tribes of the Hehe
+  people who once lived on the lower slopes" (S4).
+- Kalenga was **Chief Mkwawa's** capital, walled about **4 m high and 5 km round**; he led
+  Hehe resistance to German conquest **1891–1898** (S15). TANAPA names Kalenga, Lugalo and
+  Isimila among the historical sites near Ruaha (S2).
+- **Isimila**, ~20 km from Iringa: Acheulean hand axes, and sandstone pillars standing in the
+  bed of a lake that dried long ago (S16).
+- Udzungwa "contains more documented cultural and historical sites than any other Tanzanian
+  Park" — salt caves used as hideouts in the colonial wars, and forest still used for worship
+  in times of famine and drought (S4).
+- **40,000 people** live on the village land beside Ruaha (S9).
+- ⚠ No performative imagery. If no respectful, place-accurate photograph is available, this
+  moment runs on **typography and a rule alone** — which suits it better than a stock portrait.
+
+**WAYS TO TRAVEL**
+Four modes, each one photograph, one line, one factual note. Not four equal cards.
+- **Boat** — Nyerere. The Rufiji and its lakes and channels. (S3)
+- **On foot** — all four parks. TANAPA: walking safaris "short and long, with a ranger-guide"
+  (S2); Mikumi in designated areas (S7).
+- **Drive** — dawn and dusk (S3); night drives in Ruaha by arrangement, ranger from park HQ
+  (S2).
+- **Climb** — Udzungwa. Sanje's half-day hike; Luhomero and Mwanihana for longer. (S4)
+
+**UNDERSTAND THE SOUTH**
+Two honest approaches, not one fixed itinerary:
+- **By road and rail** — Dar → **Mikumi** (~3–5 h, S7) → **Udzungwa** (380 km from Dar; the
+  TAZARA line to Mang'ula stops near the gate, S4) → **Iringa** → **Ruaha** (108 km from
+  Iringa, 625 km from Dar, S2).
+- **By air** — Dar → **Nyerere** (Mtemere, Siwandu, Beho Beho, S3); Ruaha's airstrips are
+  **Msembe** and **Jongomero**, served from Dar and Arusha (S2).
+- Seasons, per park, from TANAPA only: Ruaha's single rains **end Nov–May**, coolest
+  **June–July** (S2); Udzungwa short rains **Oct–Nov**, heavy **mid-Mar–May**, dry
+  **June–Sept** (S4); Mikumi dry **June–Oct** (S7).
+
+**CLOSE**
+- Resolve on space and time rather than on a call to adventure. The river reaches the sea
+  opposite Mafia; the distances here are real and that is the point.
+- Direction: *the south asks for time, and gives it back.* Final wording written against the
+  finished page, not now.
+- Action: **`PLAN MY JOURNEY`**, the site's existing verb (header CTA and the homepage's
+  closing band both use it) — one verb for one action site-wide. A `text-arrow` secondary.
+
+### Register — enforced
+Banned outright: hidden gem, bucket-list, breathtaking, unforgettable, pristine, paradise,
+once-in-a-lifetime, something for everyone, where adventure meets, immerse yourself,
+untouched, nature's masterpiece, discover the magic, experience like never before, and
+"Ready for your next adventure?". ⚠ TANAPA's own brochures use "unforgettable experience"
+and "absolutely pristine" — **do not echo the source's marketing register while quoting its
+facts.** A gate will grep for the list.
+
+---
+
+## §4 — Image ledger
+
+Every asset measured with `scripts/lib/image-size.mjs`. **Decision K stands**: nothing enters
+`public/assets/` while its provenance is open.
+
+### What the repo already owns that is genuinely Southern Circuit
+
+| File | Size | Subject | Verdict |
+|---|---|---|---|
+| `udzungwa.jpg` | 2333×1360, 545 KB | ⭐ The Udzungwa escarpment rising straight off flat farmland, a waterfall in the middle distance, cloud caught on the forest | **Outstanding, and it is exactly the chapter's argument** — TTB's "mountains that rise from the flat coastal scrub", the wall of forest, the falls and the Kilombero valley farms in one frame. Large enough for full bleed. Carries Chapter 04 on its own. |
+| `lion-at-ruaha.jpg` | 1524×933, 345 KB | A lioness at a water's edge, dry grass behind | Place-accurate and useful as Ruaha's **detail** frame — she is at the water, which is the dry-season fact. **But it is a portrait: it carries no scale**, and Chapter 03 is the scale chapter. |
+| `zebra-at-mikumi.jpg` | 1243×822, 128 KB | A zebra in tall dry grass | Place-accurate; a portrait again, and the smallest of the three. Fine as Mikumi's detail frame, **not** as a band. |
+
+Generic but honest (no place claimed): `open-vehicle-safari.jpg` (1522×976),
+`vehicle-with-elephants.jpg` (1806×1015), `chair.jpg`, `plane.jpg`.
+
+### The gaps
+
+| Slot | Need | Have |
+|---|---|---|
+| **Hero** | A Southern Circuit frame carrying **scale**, not an animal portrait | ✗ |
+| **Ch 02 — Nyerere / Rufiji** | The river: channels, sandbanks, a boat low on the water, hippos | ✗ **nothing at all** |
+| **Ch 03 — Ruaha** | Baobabs and open country — the scale frame | ✗ (see below) |
+| **Ways to travel — boat** | A boat on the Rufiji | ✗ |
+| **Iringa / the Hehe** | Something specific and non-performative — Isimila's pillars, Kalenga, the Iringa highlands | ✗ |
+
+### `ruaha.png` — the one that would solve most of this
+`.planning/2026-09-01-homepage-credibility-fixes/asset/ruaha.png`, **1420×947**, user-supplied
+2026-09-01. Baobabs, two lionesses, impala scattered through dry grass, hills behind. It is
+precisely the "lion pride beneath baobabs" frame the brief describes and precisely the scale
+Chapter 03 and the hero need. Accepted on content by the previous plan; **blocked on
+licence** — open item **I1b** there, open item **I1** here. Cannot be resolved by research.
+
+`nyerere.png` (678×452) was rejected on resolution by the previous plan and is still too small.
+
+### Rule being applied
+Per the brief §15 and repo decision K: **no Serengeti, Ngorongoro, Mara, Kruger or generic
+African wildlife standing in for the south, and no AI-generated wildlife as filler.**
+Where a slot cannot be filled honestly it gets a **clearly-labelled placeholder** carrying the
+exact commissioning brief, and the layout is designed so a missing photograph reads as a
+deliberate typographic panel rather than as a hole.
+
+---
+
+## §5 — Page architecture
+
+### Route
+`src/app/destinations/southern-tanzania/page.tsx` → `/destinations/southern-tanzania/`
+(`trailingSlash: true` emits `destinations/southern-tanzania/index.html`).
+⚠ Lift the pin in `scripts/verify-phase9.mjs` `NOT_BUILT_YET` in the same change, or that
+gate fails by design.
+
+### The map's geometry — published anchor points, generalised courses
+
+Coordinates are stored as `[lon, lat]` arrays in the content module and **projected at render
+time**, so the geography is auditable by reading the data rather than by trusting a path
+string. Equirectangular with a `cos(meanLat)` correction on x.
+
+Published anchors (verified):
+| Place | Coordinates | Source |
+|---|---|---|
+| Ruaha National Park | 7.500°S 35.000°E | Wikipedia |
+| Msembe airstrip | 7.685°S 34.922°E | Wikipedia |
+| Udzungwa Mountains NP | 7.800°S 36.683°E | Wikipedia |
+| Mikumi National Park | 7.200°S 37.133°E | Wikipedia |
+| Nyerere National Park | 9.000°S 37.400°E | Wikipedia |
+| Kilombero / Shuguli confluence | ~8.52°S 37.341°E | Kilombero River, Wikipedia |
+| Stiegler's Gorge | ~7.79°S 37.85°E | Julius Nyerere Hydropower Station |
+| Dar es Salaam | 6.792°S 39.208°E | — |
+| Iringa | 7.770°S 35.699°E | — |
+| Morogoro | 6.821°S 37.661°E | — |
+| Mafia Island | ~7.85°S 39.75°E | — |
+
+⚠ **Honesty of the drawing.** The anchor points above are published coordinates. The vertices
+between them are a **generalisation of each river's course**, not a survey trace — enough to
+give the Rufiji, Great Ruaha, Kilombero and Luwegu their real shapes and their real relative
+positions. It is a diagram and is drawn to read as one: no roads, no borders, no basemap.
+"Do not invent road geometry" is honoured by drawing **no roads at all** — the routes in
+"Understand the South" are a typographic list, not lines on the map.
+
+Also usable, and verified: the **Kilombero valley floor sits at 210–250 m** and is "the largest
+seasonally freshwater lowland floodplain in East Africa" (Kilombero River, Wikipedia) — which
+is what makes the Udzungwa escarpment's rise off it so abrupt.
+
+### Component inventory
+
+**Reused unchanged:** `SiteChrome`, `SiteFooter`, `CopyrightBar`, `Reveal`, `Button`/`CtaButton`,
+`SplitHeadingRuns`, `cn`, `SECTION_PADDING`, `HOME_WIDE_CONTAINER`, `GROUND_CLASS`.
+
+**New, and why each earns its existence:**
+
+| Component | Why it is not an existing one |
+|---|---|
+| `RiverSystem` | The page's thesis as a drawing. Two registers off one geometry: `hero` (sparse, unlabelled, the form alone) and `atlas` (labelled with parks, towns and airstrips). Nothing like it exists. |
+| `SouthHero` | `PageBanner` is a title centred over a darkened photograph — the exact composition the brief rules out, and we have no scale photograph anyway. This one is typographic over the warm ground with the river behind it. |
+| `SouthChapter` | The shared chapter *voice* — park name, its river, a hairline, heading, body — with the **media treatment passed in as children**, so the four chapters share a furniture and differ in composition. This is what stops the page reading as one component repeated four times. |
+| `ConvergenceFigure` | Ruaha's "two Africas" as a typographic diagram rather than a claim in a paragraph. Species at their southern limit against the combination TANAPA says exists in no other park. |
+| `ImageBrief` | The labelled placeholder. Must read as a deliberate editorial panel, not a hole — a ruled frame carrying the commissioning brief in the site's own label type. |
+| `SouthWays` | Four modes, asymmetric, one line and one fact each. Not four cards. |
+| `SouthAtlas` | Orientation: the labelled map, the two honest approaches, and per-park seasons. |
+| `SouthClose` | `CtaBand` needs a photograph and we have none to spare. Brown ground, statement, one action. |
+
+### Composition per chapter — deliberately unlike each other
+
+| Chapter | Ground | Composition |
+|---|---|---|
+| 02 Nyerere | `brown-deep` | Full-width dark band. Copy left, a wide cinematic image field right that runs off the page edge. The river label set vertically. |
+| 03 Ruaha | `paper` | The widest, quietest moment. Heading alone on one screen, then the `ConvergenceFigure`, then the lioness as a **narrow cinematic crop** — the only place a portrait is cropped hard. Most whitespace on the page. |
+| 04 Udzungwa | full bleed | `udzungwa.jpg` edge to edge, no container, copy inset over the lower third. The page's only big photograph and its only hard visual cut. |
+| 05 Mikumi | `white` | Compact, two columns, small. Deliberately the least room — it is the doorway, not the destination. |
+
+### Content and types
+All copy in `src/content/southern-tanzania.ts`. New types appended to `src/types/content.ts`:
+`RiverGeometry`, `MapPlace`, `SouthChapterContent`, `ConvergenceContent`, `ImageBriefContent`,
+`TravelMode`, `AtlasRoute`, `SouthernPageContent`. Chrome re-exported from `./site`.

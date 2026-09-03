@@ -15,8 +15,8 @@ link to `/destinations/southern-tanzania/`. The page lands there.
 
 ## Next Step
 
-Phase 1 — research the Southern Circuit against TANAPA / TTB / UNESCO / conservation
-sources and record every fact with its URL in `findings.md`.
+Phase 4 — derive real river geometry for the editorial map, then write the page
+architecture and the new content types.
 
 ## Constraints (from the brief, and non-negotiable)
 
@@ -48,7 +48,7 @@ Inspect framework, tokens, components, content architecture, existing imagery, g
 Findings in `findings.md` §1.
 
 ### Phase 1 — Research the Southern Circuit
-**Status:** pending
+**Status:** complete
 Source-first research on Nyerere, Ruaha, Udzungwa, Mikumi, the Rufiji and Great Ruaha
 rivers, the Mkata floodplain, Sanje Falls, wildlife, walking/boat safaris, vegetation,
 seasonality, access from Dar es Salaam, Iringa and the human landscape, and how the
@@ -57,14 +57,14 @@ UNESCO → recognised conservation orgs → specialist safari press (secondary o
 **Output:** `findings.md` §2 (facts + URLs) and `docs/research/southern-circuit/SOURCES.md`.
 
 ### Phase 2 — Narrative and copy
-**Status:** pending
+**Status:** complete
 Editorial thesis, chapter sequence, and the actual written page. Every headline and body
 line drafted against the research and the banned register. Human/cultural moment decided
 on evidence, not bolted on.
 **Output:** `findings.md` §3 narrative outline; copy drafted into `src/content/southern-tanzania.ts`.
 
 ### Phase 3 — Photography audit and image plan
-**Status:** pending
+**Status:** complete
 Match every planned image slot to a real, place-accurate, licence-clear file. Record what
 exists (`lion-at-ruaha.jpg`, `udzungwa.jpg`, `zebra-at-mikumi.jpg`), what is blocked
 (`ruaha.png` — licence open), and what is missing (Nyerere/Rufiji, boat safari, Sanje
@@ -72,7 +72,7 @@ Falls, baobab scale). Write an explicit image brief for every gap.
 **Output:** `findings.md` §4 image ledger; placeholders clearly labelled where needed.
 
 ### Phase 4 — Page architecture
-**Status:** pending
+**Status:** in_progress
 Component inventory: which shared primitives are reused, which destination-specific
 editorial components are new, what each one's composition is at 390 / 768 / 1440 / 1800.
 Content types appended to `src/types/content.ts`.
@@ -102,11 +102,18 @@ space, repeated compositions, weak hierarchy, CLS. Then the logo-removal test.
 | # | Decision | Why |
 |---|---|---|
 | A | Route is `/destinations/southern-tanzania/` | Already linked from the nav (`site.ts`) and the homepage chapter tile (`home.ts`). A new slug would orphan both. |
+| B | The thesis is **the south is a drainage, not a plain** | Sourced, not a mood: the Great Ruaha and the Kilombero become the Rufiji, which reaches the sea opposite Mafia. It connects the chapters instead of listing them, and it never mentions the north, so the page cannot read as diminishing it. Findings §3. |
+| C | Chapter order stays the brief's — Nyerere, Ruaha, Udzungwa, Mikumi | Two warm open chapters, then the green interruption, then the doorway. The river spine works better *with* it: meeting the Rufiji at full size first lets Ruaha land the connection as a discovery rather than an announcement. |
+| D | **Gaps get labelled placeholders and commissioning briefs. No CC-licensed sourcing, no substitutes, no AI wildlife.** | User decision, 2026-09-03. Share-alike attribution on a commercial operator's site is real legal weight and not worth taking on unasked. |
+| E | **`ruaha.png` stays out** — provenance open | User decision, 2026-09-03, upholding decision K. The strongest available frame does not ship. Open item I1 stays open. |
+| F | **The hero is typographic, not photographic** — a drawn river system over the warm ground | Forced by D+E and *better* for it. No scale photograph exists, and another darkened-photo-plus-centred-button hero is the exact composition the brief rules out. Drawing the Rufiji basin puts the page's thesis on screen in the first viewport, and a map cannot be mistaken for a template. |
+| G | **`udzungwa.jpg` is the page's only full-bleed photograph** | It is the one large, place-perfect frame we own — escarpment, waterfall, cloud, and the Kilombero valley's farms in one image. Spending it as the *sole* big picture is what makes the brief's "deliberate interruption" actually land: after a typographic page, arriving at it is a shock. The constraint produces the effect rather than limiting it. |
 
 ## Open Items
 | # | Item | Blocks |
 |---|------|--------|
-| I1 | Licence/source for `ruaha.png` (user-supplied 2026-09-01, 1420×947, baobabs + two lionesses) — the single strongest candidate hero frame | Its use anywhere on the page. Repo decision K forbids entry to `public/assets/` with provenance open. Cannot be resolved by research; needs the user. |
+| I1 | Licence/source for `ruaha.png` — **confirmed still blocked 2026-09-03**, stays out of the build | Nothing now. Recorded so the frame can be adopted the day provenance is settled. |
+| I2 | **Five photographs need commissioning** — Nyerere/Rufiji river, a boat on the water, a Ruaha scale frame with baobabs, an Iringa/Isimila frame, and a hero scale frame | Nothing — the page ships complete with labelled placeholders. Briefs in `findings.md` §4 and in the content module. |
 
 ## Errors Encountered
 | Error | Attempt | Resolution |

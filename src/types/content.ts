@@ -1395,3 +1395,256 @@ export const HOMEPAGE_COPY_BUDGET = {
    */
   pullQuote: 45,
 } as const;
+
+/* ========================================================================== */
+/* Southern Circuit — /destinations/southern-tanzania/                        */
+/* ========================================================================== */
+
+/**
+ * The first destination page, and the first page whose subject is a **journey**
+ * rather than a company, a programme or a list of answers.
+ *
+ * Two things about it shape every type below.
+ *
+ * **It is organised by a river, not by a park list.** The Great Ruaha crosses
+ * Ruaha National Park and flows east into the Rufiji; the Kilombero, which
+ * Udzungwa's summits look down on, is the Rufiji's other parent; the Rufiji
+ * crosses Nyerere and reaches the sea opposite Mafia. So a chapter carries the
+ * name of its water alongside the name of its park, and the geometry of that
+ * river system is content — coordinates in `southern-tanzania.ts`, projected at
+ * render time — rather than a path string baked into a component where nobody
+ * could check it. See `RiverGeometry`.
+ *
+ * **It is a photographic page with almost no photographs.** Three files in
+ * `public/assets/` are genuinely Southern Circuit: `udzungwa.jpg`,
+ * `lion-at-ruaha.jpg`, `zebra-at-mikumi.jpg`. There is nothing for the Rufiji,
+ * nothing carrying Ruaha's scale, and nothing for Iringa. Decision K forbids
+ * anything entering `public/assets/` with its provenance open, which keeps the
+ * one frame that would solve it (`ruaha.png`) out of the build, and the brief
+ * forbids substituting northern or generic wildlife for the south.
+ *
+ * So a missing photograph is **typed**, the way `DeferredSection` types a
+ * missing section: `ImageBriefContent` carries the commissioning brief and
+ * renders as a deliberate ruled panel. A slot is either a real `ImageAsset` or a
+ * brief, never an empty box and never a stand-in — which is also why the page's
+ * art direction is typographic. `ImageSlot` is the union that makes a component
+ * handle both without asking which it got.
+ */
+
+/**
+ * One river, as the coordinates it actually runs through.
+ *
+ * `[lon, lat]` in degrees, east and north positive — so Tanzanian latitudes are
+ * negative. Stored rather than pre-projected because a reader can check a
+ * coordinate against an atlas and cannot check a path string against anything.
+ *
+ * ⚠ **What is and is not claimed.** The named anchor points are published
+ * coordinates (recorded in `docs/research/southern-circuit/SOURCES.md`); the
+ * vertices between them are a **generalisation of the course**, enough to give
+ * each river its real shape and its real position relative to the others. It is
+ * a diagram, not a survey, and it is drawn to read as one — no basemap, no
+ * borders, and deliberately **no roads at all**, which is how the brief's "do
+ * not invent road geometry" is honoured rather than approximated.
+ */
+export interface RiverGeometry {
+  id: string;
+  /** The river's name, as it is labelled on the atlas. */
+  name: string;
+  /**
+   * `coast` is the same shape doing a different job: one generalised line of
+   * Tanzanian coastline, so the drawing reads as a place rather than as four
+   * lines floating on a ground, and so the Rufiji visibly *arrives* somewhere.
+   * It is drawn without a label and never carries the trunk stroke.
+   */
+  kind?: 'river' | 'coast';
+  /** `[lon, lat]` pairs, upstream first. */
+  points: [number, number][];
+  /**
+   * The trunk carries the label and the heavier stroke; tributaries are drawn
+   * lighter. The Rufiji is the trunk — the whole page is about it.
+   */
+  trunk?: boolean;
+}
+
+/** A park, town or airstrip on the atlas. `[lon, lat]`, as `RiverGeometry`. */
+export interface MapPlace {
+  id: string;
+  label: string;
+  at: [number, number];
+  kind: 'park' | 'town' | 'airstrip' | 'sea';
+  /**
+   * Which side of its dot the label sits on. A property of the drawing rather
+   * than of the place: at this scale Iringa and Ruaha would collide on the
+   * default side, and a component cannot infer which one should move.
+   */
+  anchor?: 'start' | 'middle' | 'end';
+  /** Nudge, in projected units, when two labels would still touch. */
+  dy?: number;
+}
+
+/**
+ * A photograph this page needs and does not have.
+ *
+ * Rendered, not hidden. A page that quietly drops its missing images looks
+ * finished and is not, and the next person to open it has to rediscover what
+ * was wanted; a page that draws the gap with the brief inside it can be
+ * photographed against. `ratio` is what reserves the space, so filling the slot
+ * later changes no layout.
+ */
+export interface ImageBriefContent {
+  /** Marks the union. */
+  kind: 'brief';
+  /** What to photograph. One line, specific enough to hand to a photographer. */
+  brief: string;
+  /** Where. Named so a frame cannot be filled from the wrong park. */
+  place: string;
+  /** Aspect ratio as `width / height`, holding the space the photograph will take. */
+  ratio: number;
+  /** Minimum long edge in pixels, so a thumbnail is not accepted for a band. */
+  minWidth: number;
+}
+
+/** Either a photograph we have, or the brief for the one we do not. */
+export type ImageSlot = (ImageAsset & { kind?: 'image' }) | ImageBriefContent;
+
+/**
+ * One park chapter.
+ *
+ * `river` is the second half of the chapter's furniture and the reason the page
+ * reads as one journey: naming the water in every chapter is what turns four
+ * park descriptions into one drainage. Mikumi's names the **Mkata**, which runs
+ * the other way — the exception that closes the idea.
+ *
+ * `body` is an array of paragraphs rather than one string. The chapters run to
+ * two or three short paragraphs and a component should not be splitting prose
+ * on a delimiter to find them.
+ */
+export interface SouthChapterContent {
+  id: string;
+  /** `NYERERE NATIONAL PARK` — the label above the heading. */
+  park: string;
+  /** `THE RUFIJI` — the water, set against the park name across a hairline. */
+  river: string;
+  heading: SplitHeading;
+  body: string[];
+  /**
+   * The short factual run under the body — species, sizes, activities. Set in
+   * label type, not as a paragraph, because it is a list of facts and reads as
+   * one. Kept to the sourced claims in `SOURCES.md`.
+   */
+  facts?: string[];
+  media: ImageSlot;
+  /** A second, smaller frame where the composition takes one. */
+  detail?: ImageSlot;
+}
+
+/**
+ * Ruaha's convergence, as a figure rather than a sentence.
+ *
+ * TANAPA's strongest claim about the park is that it "lies on the convergence
+ * zone of northern and southern" flora and animals — it is the **southernmost
+ * limit** for lesser kudu and for Grant's gazelle, and it holds greater and
+ * lesser kudu together with sable and roan in a combination its own material
+ * says is "not found in other National Park in the country".
+ *
+ * ⚠ The two columns are **not** symmetrical claims, and the type keeps them
+ * apart on purpose. `limit` is a range statement TANAPA makes explicitly.
+ * `alongside` is a co-occurrence statement, which is all TANAPA makes — it does
+ * **not** say sable and roan are at their northern limit here, and writing the
+ * figure as "northern limit / southern limit" would invent the half that is not
+ * sourced. Two differently-named fields are harder to symmetrise by accident
+ * than two entries in one array would be.
+ */
+export interface ConvergenceContent {
+  eyebrow: string;
+  heading: SplitHeading;
+  /** Species TANAPA states reach their southernmost point here. */
+  limitLabel: string;
+  limit: string[];
+  /** Species TANAPA states share the park with them. */
+  alongsideLabel: string;
+  alongside: string[];
+  /** The sourced claim, in one sentence, under the figure. */
+  note: string;
+}
+
+/** One way of travelling the south. Four of them, and not as four equal cards. */
+export interface TravelMode {
+  id: string;
+  /** `BOAT`, `ON FOOT` — label type. */
+  label: string;
+  /** Where this mode is the point. */
+  where: string;
+  /** One line. The idea, not a description. */
+  line: string;
+  /** One sourced fact. */
+  fact: string;
+  media: ImageSlot;
+}
+
+/** One honest way into the south. Not the only one — that is the section's point. */
+export interface AtlasRoute {
+  id: string;
+  label: string;
+  /** Ordered stops, each with the sourced distance or duration that follows it. */
+  legs: { place: string; note?: string }[];
+}
+
+/** Per-park seasons, from TANAPA only. */
+export interface AtlasSeason {
+  park: string;
+  detail: string;
+}
+
+export interface SouthAtlasContent {
+  eyebrow: string;
+  heading: SplitHeading;
+  intro: string;
+  rivers: RiverGeometry[];
+  places: MapPlace[];
+  routes: AtlasRoute[];
+  routesNote: string;
+  seasonsLabel: string;
+  seasons: AtlasSeason[];
+}
+
+/** `/destinations/southern-tanzania/`, in render order. */
+export interface SouthernPageContent {
+  header: HeaderContent;
+  hero: {
+    eyebrow: string;
+    heading: SplitHeading;
+    /** One line under the rule. Not a paragraph — the drawing carries the rest. */
+    standfirst: string;
+    /** The river drawing behind the type. Same geometry the atlas labels. */
+    rivers: RiverGeometry[];
+  };
+  /** Chapter 01 — the proposition, and the river stated plainly. */
+  opening: {
+    eyebrow: string;
+    heading: SplitHeading;
+    body: string[];
+    /** The spine, set apart from the body as the page's thesis. */
+    thesis: string;
+  };
+  chapters: SouthChapterContent[];
+  convergence: ConvergenceContent;
+  /** Iringa and the Hehe. Typographic — see the note on its component. */
+  people: {
+    eyebrow: string;
+    heading: SplitHeading;
+    body: string[];
+    facts: string[];
+    /**
+     * A brief today. The commissioning note rules out the posed portrait that a
+     * section like this usually gets, which is why it is written down rather
+     * than left to whoever fills the slot.
+     */
+    media: ImageSlot;
+  };
+  ways: { eyebrow: string; heading: SplitHeading; modes: TravelMode[] };
+  atlas: SouthAtlasContent;
+  close: { heading: SplitHeading; body: string; ctas: CtaLink[] };
+  footer: FooterContent;
+  enquiry: EnquiryContent;
+}

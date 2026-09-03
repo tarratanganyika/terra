@@ -345,7 +345,11 @@ const NOT_BUILT_YET = new Set([
      and resolves, which is exactly the case the tautology note at check 11
      describes. */
   '/destinations/northern-tanzania/',
-  '/destinations/southern-tanzania/',
+  /* `/destinations/southern-tanzania/` was here and is gone: the Southern
+     Circuit page ships, so the pin has to lift in the same change that builds
+     it. That is this list working rather than an exception to it — it fetches
+     every path it holds and fails when one starts resolving, precisely so a
+     page cannot land while the build still calls its route deferred. */
   '/destinations/western-tanzania/',
   '/destinations/coast-and-islands/',
   '/experiences/great-migration/',
