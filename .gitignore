@@ -65,6 +65,17 @@ docs/research/terratanganyikasafaris.com/raw/*
 docs/research/terratanganyikasafaris.com/raw/*/*
 !docs/research/terratanganyikasafaris.com/raw/*/public-assets.json
 
+# The second exception. `docs/` is reference material *about* other sites — an
+# extraction of what was there before — and none of it needs to survive a clone.
+# `southern-circuit/SOURCES.md` is the opposite kind of document: it is the
+# provenance for every factual claim printed on a public page, park areas and
+# river courses and species lists, each one traced to TANAPA or a named
+# conservation body, together with the list of claims that were checked and
+# deliberately left off the page. Untracked, the page keeps its facts and loses
+# its evidence, and the next person to edit a sentence has no way to tell a
+# sourced number from a remembered one.
+!docs/research/southern-circuit/
+
 # Agent instructions, kept local.
 AGENTS.md
 CLAUDE.md
