@@ -1,0 +1,431 @@
+{
+  "base": "http://127.0.0.1:4321",
+  "results": [
+    {
+      "width": 390,
+      "route": "/",
+      "title": "Remarkable Safaris | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [
+        {
+          "tag": "A",
+          "class": "card journey"
+        },
+        {
+          "tag": "SPAN",
+          "class": "journey-media"
+        },
+        {
+          "tag": "IMG",
+          "class": "cover"
+        },
+        {
+          "tag": "SPAN",
+          "class": "journey-scrim"
+        },
+        {
+          "tag": "SPAN",
+          "class": "card-body"
+        }
+      ],
+      "images": [],
+      "horizontalWidth": 390
+    },
+    {
+      "width": 390,
+      "route": "/destinations/northern-tanzania/",
+      "title": "The North | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 390
+    },
+    {
+      "width": 390,
+      "route": "/destinations/southern-tanzania/",
+      "title": "The South | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 390
+    },
+    {
+      "width": 390,
+      "route": "/destinations/western-tanzania/",
+      "title": "The West | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 390
+    },
+    {
+      "width": 390,
+      "route": "/destinations/coast-and-islands/",
+      "title": "The Coast | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 390
+    },
+    {
+      "width": 390,
+      "route": "/itineraries/",
+      "title": "Journeys shaped around you | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 390
+    },
+    {
+      "width": 390,
+      "route": "/mt-trekking/",
+      "title": "Trekking | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 390
+    },
+    {
+      "width": 390,
+      "route": "/cultural/",
+      "title": "People & living cultures | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 390
+    },
+    {
+      "width": 390,
+      "route": "/terra-tanganyika/",
+      "title": "Our story | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 390
+    },
+    {
+      "width": 390,
+      "route": "/faqs/",
+      "title": "Questions & answers | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 390
+    },
+    {
+      "width": 390,
+      "route": "/contacts/",
+      "title": "Plan your journey | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 390
+    },
+    {
+      "width": 390,
+      "route": "/travel-with-purpose/save-the-mountains/",
+      "title": "Save the Mountains | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 390
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "title": "Remarkable Safaris | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [
+        {
+          "tag": "A",
+          "class": "card journey"
+        },
+        {
+          "tag": "SPAN",
+          "class": "journey-media"
+        },
+        {
+          "tag": "IMG",
+          "class": "cover"
+        },
+        {
+          "tag": "SPAN",
+          "class": "journey-scrim"
+        },
+        {
+          "tag": "SPAN",
+          "class": "card-body"
+        }
+      ],
+      "images": [],
+      "horizontalWidth": 768
+    },
+    {
+      "width": 768,
+      "route": "/destinations/northern-tanzania/",
+      "title": "The North | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 768
+    },
+    {
+      "width": 768,
+      "route": "/destinations/southern-tanzania/",
+      "title": "The South | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 768
+    },
+    {
+      "width": 768,
+      "route": "/destinations/western-tanzania/",
+      "title": "The West | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 768
+    },
+    {
+      "width": 768,
+      "route": "/destinations/coast-and-islands/",
+      "title": "The Coast | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 768
+    },
+    {
+      "width": 768,
+      "route": "/itineraries/",
+      "title": "Journeys shaped around you | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 768
+    },
+    {
+      "width": 768,
+      "route": "/mt-trekking/",
+      "title": "Trekking | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 768
+    },
+    {
+      "width": 768,
+      "route": "/cultural/",
+      "title": "People & living cultures | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 768
+    },
+    {
+      "width": 768,
+      "route": "/terra-tanganyika/",
+      "title": "Our story | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 768
+    },
+    {
+      "width": 768,
+      "route": "/faqs/",
+      "title": "Questions & answers | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 768
+    },
+    {
+      "width": 768,
+      "route": "/contacts/",
+      "title": "Plan your journey | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 768
+    },
+    {
+      "width": 768,
+      "route": "/travel-with-purpose/save-the-mountains/",
+      "title": "Save the Mountains | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 768
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "title": "Remarkable Safaris | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [
+        {
+          "tag": "A",
+          "class": "card journey"
+        },
+        {
+          "tag": "SPAN",
+          "class": "journey-media"
+        },
+        {
+          "tag": "IMG",
+          "class": "cover"
+        },
+        {
+          "tag": "SPAN",
+          "class": "journey-scrim"
+        },
+        {
+          "tag": "SPAN",
+          "class": "card-body"
+        }
+      ],
+      "images": [],
+      "horizontalWidth": 1440
+    },
+    {
+      "width": 1440,
+      "route": "/destinations/northern-tanzania/",
+      "title": "The North | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 1440
+    },
+    {
+      "width": 1440,
+      "route": "/destinations/southern-tanzania/",
+      "title": "The South | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 1440
+    },
+    {
+      "width": 1440,
+      "route": "/destinations/western-tanzania/",
+      "title": "The West | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 1440
+    },
+    {
+      "width": 1440,
+      "route": "/destinations/coast-and-islands/",
+      "title": "The Coast | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 1440
+    },
+    {
+      "width": 1440,
+      "route": "/itineraries/",
+      "title": "Journeys shaped around you | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 1440
+    },
+    {
+      "width": 1440,
+      "route": "/mt-trekking/",
+      "title": "Trekking | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 1440
+    },
+    {
+      "width": 1440,
+      "route": "/cultural/",
+      "title": "People & living cultures | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 1440
+    },
+    {
+      "width": 1440,
+      "route": "/terra-tanganyika/",
+      "title": "Our story | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 1440
+    },
+    {
+      "width": 1440,
+      "route": "/faqs/",
+      "title": "Questions & answers | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 1440
+    },
+    {
+      "width": 1440,
+      "route": "/contacts/",
+      "title": "Plan your journey | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 1440
+    },
+    {
+      "width": 1440,
+      "route": "/travel-with-purpose/save-the-mountains/",
+      "title": "Save the Mountains | Terra Tanganyika Safaris",
+      "headings": 1,
+      "overflow": false,
+      "overflowElements": [],
+      "images": [],
+      "horizontalWidth": 1440
+    }
+  ],
+  "linksChecked": 35,
+  "staticAssetsChecked": 5,
+  "failures": []
+}

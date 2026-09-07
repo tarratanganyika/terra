@@ -1,0 +1,49 @@
+# Progress
+
+## 2026-09-04
+
+- Loaded the requested `make-interfaces-feel-better` review method and the required skill workflow.
+- Inspected worktree status and package metadata.
+- Confirmed the review will be isolated from the user's substantial existing changes.
+- Created this audit's durable planning files.
+- Read all five category references for the requested polish skill.
+- Inventoried active routes, components, assets, and bundled Next.js 16 documentation.
+- Read the bundled Next.js 16 CSS, image, font, and accessibility guides relevant to this audit.
+- Ran first-pass static searches across typography, surfaces, motion/performance, interactions, and icons.
+- Inspected the global type system, root font wiring, dialog/button/card motion recipes, and every image call site.
+- Inspected shared button, header, drawer, modal, FAQ, reveal, counter, and footer interaction code.
+- Reviewed route metadata/topology, site chrome wiring, footer structure, and the complete icon system.
+- Located reusable Playwright capture patterns and prior destination-route captures.
+- Localhost probe was sandbox-blocked; recorded the error and prepared an escalated read-only retry.
+- Started Next.js 16.2.12 on localhost:3000.
+- Added a route-wide Playwright audit harness with 10% animation playback, responsive screenshots, interaction state walks, target-size measurements, computed text wrapping, image outlines, transition specificity, and reduced-motion inspection.
+- Initial Chromium launch was blocked by the managed sandbox; recorded for escalated retry.
+- Runtime audit RED 1: 0.1× drawer transition left the CTA unstable; fixed by completing the inspected slow transition before proceeding.
+- Runtime audit RED 2: unscoped CTA locator selected an identically named closing-page action outside the viewport; narrowed the locator to the drawer dialog.
+- Runtime audit GREEN: corrected command completed with exit code 0 across every route, viewport, interaction, and reduced-motion context.
+- Summarised responsive target sizes, wrapping, image outlines, transitions, `will-change`, route titles, overflow, and console health.
+- Visual inspection confirmed the desktop homepage and Southern hero render cleanly, and exposed two capture-state defects (slowed modal exit and an over-specific FAQ selector); corrected both in the audit harness only.
+- Final audit rerun completed successfully; inspected corrected home mobile/desktop, FAQ open-at-0.1×, and Southern desktop hero screenshots.
+- Inspected representative full-page captures and separated their intentional 0.1× mid-transition state from product-level visual conclusions.
+- Regenerated fully settled route screenshots successfully.
+- State probe RED: an unscoped `ITINERARIES` role query matched three intentional shared-label instances. Mapped the `SiteChrome` ownership topology and corrected the harness to require named-surface scope.
+- State probe RED 2: the homepage intentionally repeats “Explore Tanzania” in hero and editorial copy. Reviewed every remaining role locator and narrowed the one unscoped CTA to the hero section.
+- State probe RED 3 triggered the required architecture stop. Source mapping showed explicit `data-home-section` boundaries are the intended cross-component contract, so the probe now targets that stable boundary instead of inferring a generic section hierarchy.
+- State probe then reached the card active check; the trusted mouse-up correctly followed the card link. Added a one-shot diagnostic-only `preventDefault` so evidence can serialize without altering product code.
+- RED: the route-wide audit timed out on the drawer CTA because 10% playback intentionally stretched the drawer travel to 5 seconds.
+- Hypothesis: capturing the 10% mid-state and then finishing active animations before the dependent click will preserve slow-motion evidence while making the state walk deterministic.
+- Implemented that harness correction and reran the route-wide audit successfully.
+- Corrected all state-probe selector/navigation issues and completed the interaction-state probe with exit code 0.
+- Inspected mobile and desktop image-failure frames; confirmed the hero has no intentional media fallback ground and exposes broken-image glyphs/washed gradient bands when critical assets fail.
+- Inspected the slowed primary-button active frame and desktop navigation focus frame. Confirmed a transient button-label contrast collapse; desktop nav focus remains visually discoverable.
+- Calculated the slowed button frame's exact contrast at 1.216:1.
+- Focus-frame lookup error: `mobile-menu-focus.png` does not exist; enumerated the state assets and narrowed the next check to the emitted drawer-close frame.
+- Inspected drawer-close and destination-card focus/hover frames; both focus rings are clear, while drawer contact links remain visibly undersized touch targets.
+- Fresh verification: `npm run lint` exited 0 with three warnings confined to generated `.wrangler/tmp` files; `npm run build` exited 0 and statically generated all five application routes plus the not-found page.
+- Fresh syntax checks for both audit scripts exited 0.
+- Verification server error: `npm run start` is incompatible with this project's `output: export` setting. Reverting to the established `npm run dev` browser-probe path.
+- Fresh final browser verification: `state-probe.mjs` exited 0; `audit.mjs` exited 0 after its longer route sweep.
+- Fresh reports confirm zero horizontal overflow, zero console/page errors, zero non-zero `transition: all`, and zero persistent `will-change` across five routes at mobile, desktop, and reduced-motion contexts.
+- Recomputed the final slowed primary-button sample at 1.300:1 contrast; confirmed animated counter figures still compute `font-variant-numeric: normal` and blocked critical images still yield nine broken image elements in both checked viewports.
+- Stopped the verification dev server cleanly.
+- Confirmed both final JSON reports parse successfully. Git status shows the review is isolated to the new untracked audit directory; no product-code write was made by this review.

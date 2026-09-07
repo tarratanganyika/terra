@@ -1,0 +1,38 @@
+{
+  "base": "http://127.0.0.1:3000",
+  "results": [
+    {
+      "width": 1440,
+      "automaticLoop": true,
+      "animatedOpacity": 0.699519,
+      "manualSelection": true,
+      "pauseResume": true,
+      "keyboard": true,
+      "offscreen": true,
+      "hiddenDocument": true,
+      "reducedMotion": true,
+      "delayedAutoplayCancelled": true,
+      "rapidSelection": true,
+      "stableBounds": true
+    },
+    {
+      "width": 390,
+      "automaticLoop": true,
+      "animatedOpacity": 0.653578,
+      "manualSelection": true,
+      "pauseResume": true,
+      "keyboard": true,
+      "offscreen": true,
+      "hiddenDocument": true,
+      "reducedMotion": true,
+      "delayedAutoplayCancelled": true,
+      "rapidSelection": true,
+      "stableBounds": true
+    },
+    {
+      "noJavaScript": true,
+      "staticFallback": true
+    }
+  ],
+  "errors": []
+}

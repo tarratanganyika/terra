@@ -1,0 +1,5183 @@
+{
+  "measuredAt": "2026-08-31T22:11:49.238Z",
+  "widths": {
+    "390": {
+      "label": "phone",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "label": "phone"
+      },
+      "moments": {
+        "hero": {
+          "height": 844,
+          "heightVh": 1,
+          "images": 1,
+          "imagesVisible": 1,
+          "imageArea": 329160,
+          "largestImageArea": 329160,
+          "imageScreenfuls": 1,
+          "imageShareOfMoment": 100
+        },
+        "manifesto": {
+          "height": 942,
+          "heightVh": 1.12,
+          "images": 1,
+          "imagesVisible": 1,
+          "imageArea": 76050,
+          "largestImageArea": 76050,
+          "imageScreenfuls": 0.23,
+          "imageShareOfMoment": 20.7
+        },
+        "beyond-iconic": {
+          "height": 830,
+          "heightVh": 0.98,
+          "images": 1,
+          "imagesVisible": 1,
+          "imageArea": 101400,
+          "largestImageArea": 101400,
+          "imageScreenfuls": 0.31,
+          "imageShareOfMoment": 31.3
+        },
+        "destinations": {
+          "height": 1070,
+          "heightVh": 1.27,
+          "images": 4,
+          "imagesVisible": 4,
+          "imageArea": 246723,
+          "largestImageArea": 105596,
+          "imageScreenfuls": 0.75,
+          "imageShareOfMoment": 59.1
+        },
+        "experiences": {
+          "height": 1890,
+          "heightVh": 2.24,
+          "images": 3,
+          "imagesVisible": 3,
+          "imageArea": 246402,
+          "largestImageArea": 82134,
+          "imageScreenfuls": 0.75,
+          "imageShareOfMoment": 33.4
+        },
+        "itineraries": {
+          "height": 1528,
+          "heightVh": 1.81,
+          "images": 3,
+          "imagesVisible": 3,
+          "imageArea": 207903,
+          "largestImageArea": 69301,
+          "imageScreenfuls": 0.63,
+          "imageShareOfMoment": 34.9
+        },
+        "reasons": {
+          "height": 595,
+          "heightVh": 0.7,
+          "images": 0,
+          "imagesVisible": 0,
+          "imageArea": 0,
+          "largestImageArea": 0,
+          "imageScreenfuls": 0,
+          "imageShareOfMoment": 0
+        },
+        "travel-purpose": {
+          "height": 844,
+          "heightVh": 1,
+          "images": 1,
+          "imagesVisible": 1,
+          "imageArea": 329160,
+          "largestImageArea": 329160,
+          "imageScreenfuls": 1,
+          "imageShareOfMoment": 100
+        },
+        "reviews": {
+          "height": 377,
+          "heightVh": 0.45,
+          "images": 0,
+          "imagesVisible": 0,
+          "imageArea": 0,
+          "largestImageArea": 0,
+          "imageScreenfuls": 0,
+          "imageShareOfMoment": 0
+        },
+        "trust": {
+          "height": 132,
+          "heightVh": 0.16,
+          "images": 3,
+          "imagesVisible": 3,
+          "imageArea": 8888,
+          "largestImageArea": 3764,
+          "imageScreenfuls": 0.03,
+          "imageShareOfMoment": 17.3
+        },
+        "plan": {
+          "height": 480,
+          "heightVh": 0.57,
+          "images": 0,
+          "imagesVisible": 0,
+          "imageArea": 0,
+          "largestImageArea": 0,
+          "imageScreenfuls": 0,
+          "imageShareOfMoment": 0
+        }
+      },
+      "byPhoto": [
+        {
+          "rank": 1,
+          "moment": "hero",
+          "imageArea": 329160
+        },
+        {
+          "rank": 2,
+          "moment": "travel-purpose",
+          "imageArea": 329160
+        },
+        {
+          "rank": 3,
+          "moment": "destinations",
+          "imageArea": 246723
+        },
+        {
+          "rank": 4,
+          "moment": "experiences",
+          "imageArea": 246402
+        },
+        {
+          "rank": 5,
+          "moment": "itineraries",
+          "imageArea": 207903
+        },
+        {
+          "rank": 6,
+          "moment": "beyond-iconic",
+          "imageArea": 101400
+        },
+        {
+          "rank": 7,
+          "moment": "manifesto",
+          "imageArea": 76050
+        },
+        {
+          "rank": 8,
+          "moment": "trust",
+          "imageArea": 8888
+        },
+        {
+          "rank": 9,
+          "moment": "reasons",
+          "imageArea": 0
+        },
+        {
+          "rank": 10,
+          "moment": "reviews",
+          "imageArea": 0
+        },
+        {
+          "rank": 11,
+          "moment": "plan",
+          "imageArea": 0
+        }
+      ],
+      "byHeight": [
+        {
+          "rank": 1,
+          "moment": "experiences",
+          "height": 1890
+        },
+        {
+          "rank": 2,
+          "moment": "itineraries",
+          "height": 1528
+        },
+        {
+          "rank": 3,
+          "moment": "destinations",
+          "height": 1070
+        },
+        {
+          "rank": 4,
+          "moment": "manifesto",
+          "height": 942
+        },
+        {
+          "rank": 5,
+          "moment": "hero",
+          "height": 844
+        },
+        {
+          "rank": 6,
+          "moment": "travel-purpose",
+          "height": 844
+        },
+        {
+          "rank": 7,
+          "moment": "beyond-iconic",
+          "height": 830
+        },
+        {
+          "rank": 8,
+          "moment": "reasons",
+          "height": 595
+        },
+        {
+          "rank": 9,
+          "moment": "plan",
+          "height": 480
+        },
+        {
+          "rank": 10,
+          "moment": "reviews",
+          "height": 377
+        },
+        {
+          "rank": 11,
+          "moment": "trust",
+          "height": 132
+        }
+      ],
+      "mosaic": {
+        "section": {
+          "box": {
+            "x": 0,
+            "y": 2616,
+            "w": 390,
+            "h": 1070
+          },
+          "heightVh": 1.27,
+          "ground": "rgb(252, 246, 236)",
+          "padTop": 0,
+          "padBottom": 0,
+          "decoration": {
+            "background": "rgb(252, 246, 236)",
+            "ownFill": false,
+            "border": null,
+            "radius": null,
+            "shadow": null,
+            "display": "block"
+          },
+          "pageGround": "rgb(252, 246, 236)"
+        },
+        "container": {
+          "box": {
+            "x": 0,
+            "y": 2616,
+            "w": 390,
+            "h": 1070
+          },
+          "contentWidth": 351,
+          "maxWidth": "1280px",
+          "padding": "64px 19.5px 64px 19.5px"
+        },
+        "headBlock": {
+          "box": {
+            "x": 20,
+            "y": 2680,
+            "w": 351,
+            "h": 208
+          },
+          "maxWidth": "760px",
+          "runs": [
+            {
+              "role": "eyebrow",
+              "tag": "p",
+              "text": "DESTINATIONS",
+              "words": 1,
+              "fontPx": 12,
+              "lineHeightPx": 24,
+              "weight": "600",
+              "family": "bodySans",
+              "color": "rgb(36, 43, 48)",
+              "transform": "uppercase",
+              "letterSpacing": "normal",
+              "lines": 1,
+              "inkWidth": 95,
+              "ink": {
+                "top": 2684,
+                "bottom": 2699,
+                "left": 20,
+                "right": 115,
+                "lines": 1
+              }
+            },
+            {
+              "role": "heading",
+              "tag": "h2",
+              "text": "Four Tanzanias, and they are not alike",
+              "words": 7,
+              "fontPx": 40,
+              "lineHeightPx": 44,
+              "weight": "400",
+              "family": "displaySerif",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "letterSpacing": "normal",
+              "lines": 3,
+              "inkWidth": 294,
+              "ink": {
+                "top": 2714,
+                "bottom": 2849,
+                "left": 20,
+                "right": 314,
+                "lines": 3
+              }
+            }
+          ]
+        },
+        "gallery": {
+          "box": {
+            "x": 20,
+            "y": 2888,
+            "w": 351,
+            "h": 734
+          },
+          "display": "grid",
+          "gridTemplateColumns": "169.5px 169.5px",
+          "gridTemplateRows": "300.844px 211.875px 197.438px",
+          "gap": "12px / 12px",
+          "height": "734.156px",
+          "pctOfSection": 68.6,
+          "heightVh": 0.87
+        },
+        "tiles": [
+          {
+            "index": 0,
+            "id": "north",
+            "className": "col-span-2 aspect-[7/6] nav:col-span-8 nav:aspect-auto",
+            "box": {
+              "x": 20,
+              "y": 2888,
+              "w": 351,
+              "h": 301
+            },
+            "area": 105596,
+            "aspect": 1.167,
+            "gridColumn": "span 2 / span 2",
+            "gridRow": "auto",
+            "decoration": {
+              "background": "rgb(22, 26, 29)",
+              "ownFill": true,
+              "border": null,
+              "radius": "6px",
+              "shadow": null,
+              "display": "block"
+            },
+            "focusRule": {
+              "outlineWidth": "3px",
+              "outlineStyle": "none",
+              "outlineColor": "oklab(0.680881 0.0277276 0.138854 / 0.5)",
+              "outlineOffset": "0px"
+            },
+            "image": {
+              "src": "/assets/from-serengeti.jpg",
+              "file": "from-serengeti.jpg",
+              "alt": "A safari vehicle among a herd of buffalo on the open Serengeti plains, sunlight breaking through cloud",
+              "natural": {
+                "w": 1696,
+                "h": 978
+              },
+              "rendered": {
+                "w": 351,
+                "h": 301
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "sizes": null,
+              "loading": "lazy",
+              "complete": true,
+              "cover": {
+                "scale": 0.3078,
+                "window": {
+                  "x": 278,
+                  "y": 0,
+                  "w": 1140,
+                  "h": 978
+                },
+                "sharePct": 67.2
+              }
+            },
+            "overlay": {
+              "box": {
+                "x": 20,
+                "y": 3089,
+                "w": 351,
+                "h": 100
+              },
+              "padding": "20px 20px 20px 20px",
+              "heightPctOfTile": 33.2
+            },
+            "scrim": {
+              "band": "95px",
+              "bandPctOfTile": 31.6,
+              "clearAtPctOfTile": 72.6,
+              "overlayHeight": 100,
+              "overflowPx": 5
+            },
+            "textRuns": [
+              {
+                "role": "p-0",
+                "tag": "p",
+                "text": "CHAPTER 01",
+                "words": 2,
+                "fontPx": 12,
+                "lineHeightPx": 24,
+                "weight": "600",
+                "family": "bodySans",
+                "color": "rgb(255, 255, 255)",
+                "transform": "uppercase",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 77,
+                "ink": {
+                  "top": 3113,
+                  "bottom": 3128,
+                  "left": 40,
+                  "right": 117,
+                  "lines": 1
+                }
+              },
+              {
+                "role": "h3-1",
+                "tag": "h3",
+                "text": "The North",
+                "words": 2,
+                "fontPx": 24,
+                "lineHeightPx": 28,
+                "weight": "400",
+                "family": "displaySerif",
+                "color": "rgb(255, 255, 255)",
+                "transform": "none",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 114,
+                "ink": {
+                  "top": 3140,
+                  "bottom": 3169,
+                  "left": 40,
+                  "right": 154,
+                  "lines": 1
+                }
+              }
+            ],
+            "actions": [
+              {
+                "label": "CHAPTER 01The North",
+                "tag": "a",
+                "href": "/destinations/northern-tanzania/",
+                "background": "rgb(22, 26, 29)",
+                "color": "rgb(22, 26, 29)",
+                "fontPx": 18,
+                "box": {
+                  "x": 20,
+                  "y": 2888,
+                  "w": 351,
+                  "h": 301
+                },
+                "kind": "filled",
+                "goldFill": false
+              }
+            ],
+            "bandSample": {
+              "p5": 12.53,
+              "worst": 1.08,
+              "best": 16.6,
+              "meanLum": 0.0253,
+              "pixels": 35100,
+              "band": {
+                "x": 20,
+                "y": 359,
+                "width": 351,
+                "height": 100
+              }
+            },
+            "labelSample": {
+              "p5": 12.84,
+              "worst": 11.82,
+              "best": 16.6,
+              "meanLum": 0.0245,
+              "pixels": 9952,
+              "band": {
+                "x": 40,
+                "y": 406,
+                "width": 311,
+                "height": 32
+              }
+            },
+            "nameSample": {
+              "p5": 13.08,
+              "worst": 12.21,
+              "best": 16.6,
+              "meanLum": 0.0238,
+              "pixels": 8708,
+              "band": {
+                "x": 40,
+                "y": 408,
+                "width": 311,
+                "height": 28
+              }
+            }
+          },
+          {
+            "index": 1,
+            "id": "south",
+            "className": "col-span-1 aspect-[4/5] nav:col-span-4 nav:aspect-auto",
+            "box": {
+              "x": 20,
+              "y": 3201,
+              "w": 170,
+              "h": 212
+            },
+            "area": 35913,
+            "aspect": 0.8,
+            "gridColumn": "span 1 / span 1",
+            "gridRow": "auto",
+            "decoration": {
+              "background": "rgb(22, 26, 29)",
+              "ownFill": true,
+              "border": null,
+              "radius": "6px",
+              "shadow": null,
+              "display": "block"
+            },
+            "focusRule": {
+              "outlineWidth": "3px",
+              "outlineStyle": "none",
+              "outlineColor": "oklab(0.680881 0.0277276 0.138854 / 0.5)",
+              "outlineOffset": "0px"
+            },
+            "image": {
+              "src": "/assets/zebra-at-mikumi.jpg",
+              "file": "zebra-at-mikumi.jpg",
+              "alt": "A zebra standing in golden grass in Mikumi National Park",
+              "natural": {
+                "w": 1243,
+                "h": 822
+              },
+              "rendered": {
+                "w": 170,
+                "h": 212
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "sizes": null,
+              "loading": "lazy",
+              "complete": true,
+              "cover": {
+                "scale": 0.2579,
+                "window": {
+                  "x": 292,
+                  "y": 0,
+                  "w": 659,
+                  "h": 822
+                },
+                "sharePct": 53
+              }
+            },
+            "overlay": {
+              "box": {
+                "x": 20,
+                "y": 3313,
+                "w": 170,
+                "h": 100
+              },
+              "padding": "20px 20px 20px 20px",
+              "heightPctOfTile": 47.2
+            },
+            "scrim": {
+              "band": "95px",
+              "bandPctOfTile": 44.8,
+              "clearAtPctOfTile": 103.1,
+              "overlayHeight": 100,
+              "overflowPx": 5
+            },
+            "textRuns": [
+              {
+                "role": "p-0",
+                "tag": "p",
+                "text": "CHAPTER 02",
+                "words": 2,
+                "fontPx": 12,
+                "lineHeightPx": 24,
+                "weight": "600",
+                "family": "bodySans",
+                "color": "rgb(255, 255, 255)",
+                "transform": "uppercase",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 79,
+                "ink": {
+                  "top": 3337,
+                  "bottom": 3352,
+                  "left": 40,
+                  "right": 119,
+                  "lines": 1
+                }
+              },
+              {
+                "role": "h3-1",
+                "tag": "h3",
+                "text": "The South",
+                "words": 2,
+                "fontPx": 24,
+                "lineHeightPx": 28,
+                "weight": "400",
+                "family": "displaySerif",
+                "color": "rgb(255, 255, 255)",
+                "transform": "none",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 113,
+                "ink": {
+                  "top": 3364,
+                  "bottom": 3393,
+                  "left": 40,
+                  "right": 153,
+                  "lines": 1
+                }
+              }
+            ],
+            "actions": [
+              {
+                "label": "CHAPTER 02The South",
+                "tag": "a",
+                "href": "/destinations/southern-tanzania/",
+                "background": "rgb(22, 26, 29)",
+                "color": "rgb(22, 26, 29)",
+                "fontPx": 18,
+                "box": {
+                  "x": 20,
+                  "y": 3201,
+                  "w": 170,
+                  "h": 212
+                },
+                "kind": "filled",
+                "goldFill": false
+              }
+            ],
+            "bandSample": {
+              "p5": 10.89,
+              "worst": 1.08,
+              "best": 17.12,
+              "meanLum": 0.0335,
+              "pixels": 17000,
+              "band": {
+                "x": 20,
+                "y": 372,
+                "width": 170,
+                "height": 100
+              }
+            },
+            "labelSample": {
+              "p5": 10.89,
+              "worst": 10.58,
+              "best": 17.07,
+              "meanLum": 0.0262,
+              "pixels": 4160,
+              "band": {
+                "x": 40,
+                "y": 406,
+                "width": 130,
+                "height": 32
+              }
+            },
+            "nameSample": {
+              "p5": 10.87,
+              "worst": 10.46,
+              "best": 16.83,
+              "meanLum": 0.0311,
+              "pixels": 3640,
+              "band": {
+                "x": 40,
+                "y": 408,
+                "width": 130,
+                "height": 28
+              }
+            }
+          },
+          {
+            "index": 2,
+            "id": "west",
+            "className": "col-span-1 aspect-[4/5] nav:col-span-5 nav:aspect-auto",
+            "box": {
+              "x": 201,
+              "y": 3201,
+              "w": 170,
+              "h": 212
+            },
+            "area": 35913,
+            "aspect": 0.8,
+            "gridColumn": "span 1 / span 1",
+            "gridRow": "auto",
+            "decoration": {
+              "background": "rgb(22, 26, 29)",
+              "ownFill": true,
+              "border": null,
+              "radius": "6px",
+              "shadow": null,
+              "display": "block"
+            },
+            "focusRule": {
+              "outlineWidth": "3px",
+              "outlineStyle": "none",
+              "outlineColor": "oklab(0.680881 0.0277276 0.138854 / 0.5)",
+              "outlineOffset": "0px"
+            },
+            "image": {
+              "src": "/assets/lake-tanganyika.jpg",
+              "file": "lake-tanganyika.jpg",
+              "alt": "Forested escarpment falling to a sand shoreline on Lake Tanganyika, deep blue water and cloud over the ridge",
+              "natural": {
+                "w": 2048,
+                "h": 1502
+              },
+              "rendered": {
+                "w": 170,
+                "h": 212
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "sizes": null,
+              "loading": "lazy",
+              "complete": true,
+              "cover": {
+                "scale": 0.1411,
+                "window": {
+                  "x": 422,
+                  "y": 0,
+                  "w": 1204,
+                  "h": 1502
+                },
+                "sharePct": 58.8
+              }
+            },
+            "overlay": {
+              "box": {
+                "x": 201,
+                "y": 3313,
+                "w": 170,
+                "h": 100
+              },
+              "padding": "20px 20px 20px 20px",
+              "heightPctOfTile": 47.2
+            },
+            "scrim": {
+              "band": "95px",
+              "bandPctOfTile": 44.8,
+              "clearAtPctOfTile": 103.1,
+              "overlayHeight": 100,
+              "overflowPx": 5
+            },
+            "textRuns": [
+              {
+                "role": "p-0",
+                "tag": "p",
+                "text": "CHAPTER 03",
+                "words": 2,
+                "fontPx": 12,
+                "lineHeightPx": 24,
+                "weight": "600",
+                "family": "bodySans",
+                "color": "rgb(255, 255, 255)",
+                "transform": "uppercase",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 79,
+                "ink": {
+                  "top": 3337,
+                  "bottom": 3352,
+                  "left": 221,
+                  "right": 300,
+                  "lines": 1
+                }
+              },
+              {
+                "role": "h3-1",
+                "tag": "h3",
+                "text": "The West",
+                "words": 2,
+                "fontPx": 24,
+                "lineHeightPx": 28,
+                "weight": "400",
+                "family": "displaySerif",
+                "color": "rgb(255, 255, 255)",
+                "transform": "none",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 101,
+                "ink": {
+                  "top": 3364,
+                  "bottom": 3393,
+                  "left": 221,
+                  "right": 322,
+                  "lines": 1
+                }
+              }
+            ],
+            "actions": [
+              {
+                "label": "CHAPTER 03The West",
+                "tag": "a",
+                "href": "/destinations/western-tanzania/",
+                "background": "rgb(22, 26, 29)",
+                "color": "rgb(22, 26, 29)",
+                "fontPx": 18,
+                "box": {
+                  "x": 201,
+                  "y": 3201,
+                  "w": 170,
+                  "h": 212
+                },
+                "kind": "filled",
+                "goldFill": false
+              }
+            ],
+            "bandSample": {
+              "p5": 13.84,
+              "worst": 1.08,
+              "best": 17.01,
+              "meanLum": 0.0205,
+              "pixels": 17000,
+              "band": {
+                "x": 201,
+                "y": 372,
+                "width": 170,
+                "height": 100
+              }
+            },
+            "labelSample": {
+              "p5": 13.83,
+              "worst": 11.7,
+              "best": 16.89,
+              "meanLum": 0.0215,
+              "pixels": 4160,
+              "band": {
+                "x": 221,
+                "y": 406,
+                "width": 130,
+                "height": 32
+              }
+            },
+            "nameSample": {
+              "p5": 14.79,
+              "worst": 14.41,
+              "best": 16.05,
+              "meanLum": 0.0188,
+              "pixels": 3640,
+              "band": {
+                "x": 221,
+                "y": 408,
+                "width": 130,
+                "height": 28
+              }
+            }
+          },
+          {
+            "index": 3,
+            "id": "coast",
+            "className": "col-span-2 aspect-[16/9] nav:col-span-7 nav:aspect-auto",
+            "box": {
+              "x": 20,
+              "y": 3425,
+              "w": 351,
+              "h": 197
+            },
+            "area": 69301,
+            "aspect": 1.778,
+            "gridColumn": "span 2 / span 2",
+            "gridRow": "auto",
+            "decoration": {
+              "background": "rgb(22, 26, 29)",
+              "ownFill": true,
+              "border": null,
+              "radius": "6px",
+              "shadow": null,
+              "display": "block"
+            },
+            "focusRule": {
+              "outlineWidth": "3px",
+              "outlineStyle": "none",
+              "outlineColor": "oklab(0.680881 0.0277276 0.138854 / 0.5)",
+              "outlineOffset": "0px"
+            },
+            "image": {
+              "src": "/assets/zanzibar-3.jpg",
+              "file": "zanzibar-3.jpg",
+              "alt": "Aerial view of a Zanzibar beach: thatched parasols and palms above white sand, turquoise surf breaking along the shore",
+              "natural": {
+                "w": 1443,
+                "h": 960
+              },
+              "rendered": {
+                "w": 351,
+                "h": 197
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "sizes": null,
+              "loading": "lazy",
+              "complete": true,
+              "cover": {
+                "scale": 0.2432,
+                "window": {
+                  "x": 0,
+                  "y": 75,
+                  "w": 1443,
+                  "h": 810
+                },
+                "sharePct": 84.4
+              }
+            },
+            "overlay": {
+              "box": {
+                "x": 20,
+                "y": 3522,
+                "w": 351,
+                "h": 100
+              },
+              "padding": "20px 20px 20px 20px",
+              "heightPctOfTile": 50.6
+            },
+            "scrim": {
+              "band": "95px",
+              "bandPctOfTile": 48.1,
+              "clearAtPctOfTile": 110.7,
+              "overlayHeight": 100,
+              "overflowPx": 5
+            },
+            "textRuns": [
+              {
+                "role": "p-0",
+                "tag": "p",
+                "text": "CHAPTER 04",
+                "words": 2,
+                "fontPx": 12,
+                "lineHeightPx": 24,
+                "weight": "600",
+                "family": "bodySans",
+                "color": "rgb(255, 255, 255)",
+                "transform": "uppercase",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 80,
+                "ink": {
+                  "top": 3546,
+                  "bottom": 3561,
+                  "left": 40,
+                  "right": 120,
+                  "lines": 1
+                }
+              },
+              {
+                "role": "h3-1",
+                "tag": "h3",
+                "text": "The Coast",
+                "words": 2,
+                "fontPx": 24,
+                "lineHeightPx": 28,
+                "weight": "400",
+                "family": "displaySerif",
+                "color": "rgb(255, 255, 255)",
+                "transform": "none",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 108,
+                "ink": {
+                  "top": 3573,
+                  "bottom": 3602,
+                  "left": 40,
+                  "right": 148,
+                  "lines": 1
+                }
+              }
+            ],
+            "actions": [
+              {
+                "label": "CHAPTER 04The Coast",
+                "tag": "a",
+                "href": "/destinations/coast-and-islands/",
+                "background": "rgb(22, 26, 29)",
+                "color": "rgb(22, 26, 29)",
+                "fontPx": 18,
+                "box": {
+                  "x": 20,
+                  "y": 3425,
+                  "w": 351,
+                  "h": 197
+                },
+                "kind": "filled",
+                "goldFill": false
+              }
+            ],
+            "bandSample": {
+              "p5": 11.08,
+              "worst": 1.08,
+              "best": 16.01,
+              "meanLum": 0.0348,
+              "pixels": 35100,
+              "band": {
+                "x": 20,
+                "y": 372,
+                "width": 351,
+                "height": 100
+              }
+            },
+            "labelSample": {
+              "p5": 11.12,
+              "worst": 10.91,
+              "best": 15.56,
+              "meanLum": 0.036,
+              "pixels": 9952,
+              "band": {
+                "x": 40,
+                "y": 406,
+                "width": 311,
+                "height": 32
+              }
+            },
+            "nameSample": {
+              "p5": 11.08,
+              "worst": 10.91,
+              "best": 16.01,
+              "meanLum": 0.0346,
+              "pixels": 8708,
+              "band": {
+                "x": 40,
+                "y": 408,
+                "width": 311,
+                "height": 28
+              }
+            }
+          }
+        ],
+        "composition": {
+          "tileAreaTotal": 246723,
+          "tileAreaPctOfSection": 59.1,
+          "tileAreaScreenfuls": 0.75,
+          "areasSorted": [
+            105596,
+            69301,
+            35913,
+            35913
+          ],
+          "northVsNextLargest": 1.52,
+          "northVsSmallest": 2.94,
+          "northIsLargest": true,
+          "distinctWidths": 2,
+          "distinctHeights": 3,
+          "distinctAreas": 3,
+          "areaSpreadPct": 113,
+          "runsPerTile": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "wordsPerTile": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "filledActionsInTiles": 4,
+          "goldActionsInTiles": 0,
+          "paragraphsBeyondLabel": 0
+        },
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "focus": {
+          "found": {
+            "north": {
+              "tag": "a",
+              "label": "CHAPTER 01The North",
+              "chapter": "north",
+              "focusVisible": true,
+              "outline": "2px solid rgb(22, 26, 29)",
+              "outlineWidth": "2px",
+              "outlineStyle": "solid",
+              "outlineColor": "rgb(22, 26, 29)",
+              "outlineOffset": "4px",
+              "box": {
+                "w": 351,
+                "h": 301
+              },
+              "tabIndex": 7
+            },
+            "south": {
+              "tag": "a",
+              "label": "CHAPTER 02The South",
+              "chapter": "south",
+              "focusVisible": true,
+              "outline": "2px solid rgb(22, 26, 29)",
+              "outlineWidth": "2px",
+              "outlineStyle": "solid",
+              "outlineColor": "rgb(22, 26, 29)",
+              "outlineOffset": "4px",
+              "box": {
+                "w": 170,
+                "h": 212
+              },
+              "tabIndex": 8
+            },
+            "west": {
+              "tag": "a",
+              "label": "CHAPTER 03The West",
+              "chapter": "west",
+              "focusVisible": true,
+              "outline": "2px solid rgb(22, 26, 29)",
+              "outlineWidth": "2px",
+              "outlineStyle": "solid",
+              "outlineColor": "rgb(22, 26, 29)",
+              "outlineOffset": "4px",
+              "box": {
+                "w": 170,
+                "h": 212
+              },
+              "tabIndex": 9
+            },
+            "coast": {
+              "tag": "a",
+              "label": "CHAPTER 04The Coast",
+              "chapter": "coast",
+              "focusVisible": true,
+              "outline": "2px solid rgb(22, 26, 29)",
+              "outlineWidth": "2px",
+              "outlineStyle": "solid",
+              "outlineColor": "rgb(22, 26, 29)",
+              "outlineOffset": "4px",
+              "box": {
+                "w": 351,
+                "h": 197
+              },
+              "tabIndex": 10
+            }
+          },
+          "stops": 10,
+          "trail": [
+            {
+              "index": 1,
+              "tag": "button",
+              "label": "",
+              "chapter": null
+            },
+            {
+              "index": 2,
+              "tag": "a",
+              "label": "",
+              "chapter": null
+            },
+            {
+              "index": 3,
+              "tag": "button",
+              "label": "PLAN MY JOURNEY",
+              "chapter": null
+            },
+            {
+              "index": 4,
+              "tag": "a",
+              "label": "Explore Tanzania",
+              "chapter": null
+            },
+            {
+              "index": 5,
+              "tag": "button",
+              "label": "Plan my journey",
+              "chapter": null
+            },
+            {
+              "index": 6,
+              "tag": "a",
+              "label": "Explore Tanzania",
+              "chapter": null
+            },
+            {
+              "index": 7,
+              "tag": "a",
+              "label": "CHAPTER 01The North",
+              "chapter": "north"
+            },
+            {
+              "index": 8,
+              "tag": "a",
+              "label": "CHAPTER 02The South",
+              "chapter": "south"
+            },
+            {
+              "index": 9,
+              "tag": "a",
+              "label": "CHAPTER 03The West",
+              "chapter": "west"
+            },
+            {
+              "index": 10,
+              "tag": "a",
+              "label": "CHAPTER 04The Coast",
+              "chapter": "coast"
+            }
+          ]
+        },
+        "contrastCompatibility": {
+          "p5": {
+            "min": 10.89,
+            "max": 13.84,
+            "mean": 12.085,
+            "range": 2.95,
+            "rangePctOfMean": 24.4
+          },
+          "meanLum": {
+            "min": 0.021,
+            "max": 0.035,
+            "mean": 0.029,
+            "range": 0.014,
+            "rangePctOfMean": 50.1
+          },
+          "labelP5": {
+            "min": 10.89,
+            "max": 13.83,
+            "mean": 12.17,
+            "range": 2.94,
+            "rangePctOfMean": 24.2
+          },
+          "nameP5": {
+            "min": 10.87,
+            "max": 14.79,
+            "mean": 12.455,
+            "range": 3.92,
+            "rangePctOfMean": 31.5
+          },
+          "floors": {
+            "label": 9.22,
+            "name": 3
+          },
+          "labelFailures": [],
+          "perTile": {
+            "north": {
+              "file": "from-serengeti.jpg",
+              "p5": 12.53,
+              "labelP5": 12.84,
+              "nameP5": 13.08,
+              "meanLum": 0.0253
+            },
+            "south": {
+              "file": "zebra-at-mikumi.jpg",
+              "p5": 10.89,
+              "labelP5": 10.89,
+              "nameP5": 10.87,
+              "meanLum": 0.0335
+            },
+            "west": {
+              "file": "lake-tanganyika.jpg",
+              "p5": 13.84,
+              "labelP5": 13.83,
+              "nameP5": 14.79,
+              "meanLum": 0.0205
+            },
+            "coast": {
+              "file": "zanzibar-3.jpg",
+              "p5": 11.08,
+              "labelP5": 11.12,
+              "nameP5": 11.08,
+              "meanLum": 0.0348
+            }
+          }
+        }
+      }
+    },
+    "768": {
+      "label": "tablet",
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "label": "tablet"
+      },
+      "moments": {
+        "hero": {
+          "height": 1024,
+          "heightVh": 1,
+          "images": 1,
+          "imagesVisible": 1,
+          "imageArea": 786432,
+          "largestImageArea": 786432,
+          "imageScreenfuls": 1,
+          "imageShareOfMoment": 100
+        },
+        "manifesto": {
+          "height": 912,
+          "heightVh": 0.89,
+          "images": 1,
+          "imagesVisible": 1,
+          "imageArea": 294912,
+          "largestImageArea": 294912,
+          "imageScreenfuls": 0.38,
+          "imageShareOfMoment": 42.1
+        },
+        "beyond-iconic": {
+          "height": 978,
+          "heightVh": 0.96,
+          "images": 1,
+          "imagesVisible": 1,
+          "imageArea": 393216,
+          "largestImageArea": 393216,
+          "imageScreenfuls": 0.5,
+          "imageShareOfMoment": 52.4
+        },
+        "destinations": {
+          "height": 1678,
+          "heightVh": 1.64,
+          "images": 4,
+          "imagesVisible": 4,
+          "imageArea": 966598,
+          "largestImageArea": 409526,
+          "imageScreenfuls": 1.23,
+          "imageShareOfMoment": 75
+        },
+        "experiences": {
+          "height": 2406,
+          "heightVh": 2.35,
+          "images": 3,
+          "imagesVisible": 3,
+          "imageArea": 955566,
+          "largestImageArea": 318522,
+          "imageScreenfuls": 1.22,
+          "imageShareOfMoment": 51.7
+        },
+        "itineraries": {
+          "height": 1044,
+          "heightVh": 1.02,
+          "images": 3,
+          "imagesVisible": 3,
+          "imageArea": 183318,
+          "largestImageArea": 61106,
+          "imageScreenfuls": 0.23,
+          "imageShareOfMoment": 22.9
+        },
+        "reasons": {
+          "height": 353,
+          "heightVh": 0.34,
+          "images": 0,
+          "imagesVisible": 0,
+          "imageArea": 0,
+          "largestImageArea": 0,
+          "imageScreenfuls": 0,
+          "imageShareOfMoment": 0
+        },
+        "travel-purpose": {
+          "height": 1024,
+          "heightVh": 1,
+          "images": 1,
+          "imagesVisible": 1,
+          "imageArea": 786432,
+          "largestImageArea": 786432,
+          "imageScreenfuls": 1,
+          "imageShareOfMoment": 100
+        },
+        "reviews": {
+          "height": 268,
+          "heightVh": 0.26,
+          "images": 0,
+          "imagesVisible": 0,
+          "imageArea": 0,
+          "largestImageArea": 0,
+          "imageScreenfuls": 0,
+          "imageShareOfMoment": 0
+        },
+        "trust": {
+          "height": 132,
+          "heightVh": 0.13,
+          "images": 3,
+          "imagesVisible": 3,
+          "imageArea": 8888,
+          "largestImageArea": 3764,
+          "imageScreenfuls": 0.01,
+          "imageShareOfMoment": 8.8
+        },
+        "plan": {
+          "height": 376,
+          "heightVh": 0.37,
+          "images": 0,
+          "imagesVisible": 0,
+          "imageArea": 0,
+          "largestImageArea": 0,
+          "imageScreenfuls": 0,
+          "imageShareOfMoment": 0
+        }
+      },
+      "byPhoto": [
+        {
+          "rank": 1,
+          "moment": "destinations",
+          "imageArea": 966598
+        },
+        {
+          "rank": 2,
+          "moment": "experiences",
+          "imageArea": 955566
+        },
+        {
+          "rank": 3,
+          "moment": "hero",
+          "imageArea": 786432
+        },
+        {
+          "rank": 4,
+          "moment": "travel-purpose",
+          "imageArea": 786432
+        },
+        {
+          "rank": 5,
+          "moment": "beyond-iconic",
+          "imageArea": 393216
+        },
+        {
+          "rank": 6,
+          "moment": "manifesto",
+          "imageArea": 294912
+        },
+        {
+          "rank": 7,
+          "moment": "itineraries",
+          "imageArea": 183318
+        },
+        {
+          "rank": 8,
+          "moment": "trust",
+          "imageArea": 8888
+        },
+        {
+          "rank": 9,
+          "moment": "reasons",
+          "imageArea": 0
+        },
+        {
+          "rank": 10,
+          "moment": "reviews",
+          "imageArea": 0
+        },
+        {
+          "rank": 11,
+          "moment": "plan",
+          "imageArea": 0
+        }
+      ],
+      "byHeight": [
+        {
+          "rank": 1,
+          "moment": "experiences",
+          "height": 2406
+        },
+        {
+          "rank": 2,
+          "moment": "destinations",
+          "height": 1678
+        },
+        {
+          "rank": 3,
+          "moment": "itineraries",
+          "height": 1044
+        },
+        {
+          "rank": 4,
+          "moment": "hero",
+          "height": 1024
+        },
+        {
+          "rank": 5,
+          "moment": "travel-purpose",
+          "height": 1024
+        },
+        {
+          "rank": 6,
+          "moment": "beyond-iconic",
+          "height": 978
+        },
+        {
+          "rank": 7,
+          "moment": "manifesto",
+          "height": 912
+        },
+        {
+          "rank": 8,
+          "moment": "plan",
+          "height": 376
+        },
+        {
+          "rank": 9,
+          "moment": "reasons",
+          "height": 353
+        },
+        {
+          "rank": 10,
+          "moment": "reviews",
+          "height": 268
+        },
+        {
+          "rank": 11,
+          "moment": "trust",
+          "height": 132
+        }
+      ],
+      "mosaic": {
+        "section": {
+          "box": {
+            "x": 0,
+            "y": 2914,
+            "w": 768,
+            "h": 1678
+          },
+          "heightVh": 1.64,
+          "ground": "rgb(252, 246, 236)",
+          "padTop": 0,
+          "padBottom": 0,
+          "decoration": {
+            "background": "rgb(252, 246, 236)",
+            "ownFill": false,
+            "border": null,
+            "radius": null,
+            "shadow": null,
+            "display": "block"
+          },
+          "pageGround": "rgb(252, 246, 236)"
+        },
+        "container": {
+          "box": {
+            "x": 0,
+            "y": 2914,
+            "w": 768,
+            "h": 1678
+          },
+          "contentWidth": 691,
+          "maxWidth": "1280px",
+          "padding": "64px 38.3906px 64px 38.3906px"
+        },
+        "headBlock": {
+          "box": {
+            "x": 38,
+            "y": 2978,
+            "w": 691,
+            "h": 120
+          },
+          "maxWidth": "760px",
+          "runs": [
+            {
+              "role": "eyebrow",
+              "tag": "p",
+              "text": "DESTINATIONS",
+              "words": 1,
+              "fontPx": 12,
+              "lineHeightPx": 24,
+              "weight": "600",
+              "family": "bodySans",
+              "color": "rgb(36, 43, 48)",
+              "transform": "uppercase",
+              "letterSpacing": "normal",
+              "lines": 1,
+              "inkWidth": 95,
+              "ink": {
+                "top": 2982,
+                "bottom": 2997,
+                "left": 38,
+                "right": 133,
+                "lines": 1
+              }
+            },
+            {
+              "role": "heading",
+              "tag": "h2",
+              "text": "Four Tanzanias, and they are not alike",
+              "words": 7,
+              "fontPx": 40,
+              "lineHeightPx": 44,
+              "weight": "400",
+              "family": "displaySerif",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "letterSpacing": "normal",
+              "lines": 1,
+              "inkWidth": 684,
+              "ink": {
+                "top": 3012,
+                "bottom": 3059,
+                "left": 38,
+                "right": 722,
+                "lines": 1
+              }
+            }
+          ]
+        },
+        "gallery": {
+          "box": {
+            "x": 38,
+            "y": 3098,
+            "w": 691,
+            "h": 1430
+          },
+          "display": "grid",
+          "gridTemplateColumns": "339.609px 339.609px",
+          "gridTemplateRows": "592.469px 424.5px 388.797px",
+          "gap": "12px / 12px",
+          "height": "1429.77px",
+          "pctOfSection": 85.2,
+          "heightVh": 1.4
+        },
+        "tiles": [
+          {
+            "index": 0,
+            "id": "north",
+            "className": "col-span-2 aspect-[7/6] nav:col-span-8 nav:aspect-auto",
+            "box": {
+              "x": 38,
+              "y": 3098,
+              "w": 691,
+              "h": 592
+            },
+            "area": 409526,
+            "aspect": 1.167,
+            "gridColumn": "span 2 / span 2",
+            "gridRow": "auto",
+            "decoration": {
+              "background": "rgb(22, 26, 29)",
+              "ownFill": true,
+              "border": null,
+              "radius": "6px",
+              "shadow": null,
+              "display": "block"
+            },
+            "focusRule": {
+              "outlineWidth": "3px",
+              "outlineStyle": "none",
+              "outlineColor": "oklab(0.680881 0.0277276 0.138854 / 0.5)",
+              "outlineOffset": "0px"
+            },
+            "image": {
+              "src": "/assets/from-serengeti.jpg",
+              "file": "from-serengeti.jpg",
+              "alt": "A safari vehicle among a herd of buffalo on the open Serengeti plains, sunlight breaking through cloud",
+              "natural": {
+                "w": 1696,
+                "h": 978
+              },
+              "rendered": {
+                "w": 691,
+                "h": 592
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "sizes": null,
+              "loading": "lazy",
+              "complete": true,
+              "cover": {
+                "scale": 0.6053,
+                "window": {
+                  "x": 277,
+                  "y": 0,
+                  "w": 1142,
+                  "h": 978
+                },
+                "sharePct": 67.3
+              }
+            },
+            "overlay": {
+              "box": {
+                "x": 38,
+                "y": 3590,
+                "w": 691,
+                "h": 100
+              },
+              "padding": "20px 20px 20px 20px",
+              "heightPctOfTile": 16.9
+            },
+            "scrim": {
+              "band": "95px",
+              "bandPctOfTile": 16,
+              "clearAtPctOfTile": 36.9,
+              "overlayHeight": 100,
+              "overflowPx": 5
+            },
+            "textRuns": [
+              {
+                "role": "p-0",
+                "tag": "p",
+                "text": "CHAPTER 01",
+                "words": 2,
+                "fontPx": 12,
+                "lineHeightPx": 24,
+                "weight": "600",
+                "family": "bodySans",
+                "color": "rgb(255, 255, 255)",
+                "transform": "uppercase",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 77,
+                "ink": {
+                  "top": 3614,
+                  "bottom": 3629,
+                  "left": 58,
+                  "right": 135,
+                  "lines": 1
+                }
+              },
+              {
+                "role": "h3-1",
+                "tag": "h3",
+                "text": "The North",
+                "words": 2,
+                "fontPx": 24,
+                "lineHeightPx": 28,
+                "weight": "400",
+                "family": "displaySerif",
+                "color": "rgb(255, 255, 255)",
+                "transform": "none",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 114,
+                "ink": {
+                  "top": 3641,
+                  "bottom": 3670,
+                  "left": 58,
+                  "right": 172,
+                  "lines": 1
+                }
+              }
+            ],
+            "actions": [
+              {
+                "label": "CHAPTER 01The North",
+                "tag": "a",
+                "href": "/destinations/northern-tanzania/",
+                "background": "rgb(22, 26, 29)",
+                "color": "rgb(22, 26, 29)",
+                "fontPx": 18,
+                "box": {
+                  "x": 38,
+                  "y": 3098,
+                  "w": 691,
+                  "h": 592
+                },
+                "kind": "filled",
+                "goldFill": false
+              }
+            ],
+            "bandSample": {
+              "p5": 12.89,
+              "worst": 1.08,
+              "best": 16.66,
+              "meanLum": 0.0249,
+              "pixels": 69100,
+              "band": {
+                "x": 38,
+                "y": 449,
+                "width": 691,
+                "height": 100
+              }
+            },
+            "labelSample": {
+              "p5": 13.03,
+              "worst": 11.64,
+              "best": 16.66,
+              "meanLum": 0.024,
+              "pixels": 20832,
+              "band": {
+                "x": 58,
+                "y": 496,
+                "width": 651,
+                "height": 32
+              }
+            },
+            "nameSample": {
+              "p5": 12.75,
+              "worst": 11.97,
+              "best": 16.06,
+              "meanLum": 0.0266,
+              "pixels": 18228,
+              "band": {
+                "x": 58,
+                "y": 498,
+                "width": 651,
+                "height": 28
+              }
+            }
+          },
+          {
+            "index": 1,
+            "id": "south",
+            "className": "col-span-1 aspect-[4/5] nav:col-span-4 nav:aspect-auto",
+            "box": {
+              "x": 38,
+              "y": 3702,
+              "w": 340,
+              "h": 425
+            },
+            "area": 144164,
+            "aspect": 0.8,
+            "gridColumn": "span 1 / span 1",
+            "gridRow": "auto",
+            "decoration": {
+              "background": "rgb(22, 26, 29)",
+              "ownFill": true,
+              "border": null,
+              "radius": "6px",
+              "shadow": null,
+              "display": "block"
+            },
+            "focusRule": {
+              "outlineWidth": "3px",
+              "outlineStyle": "none",
+              "outlineColor": "oklab(0.680881 0.0277276 0.138854 / 0.5)",
+              "outlineOffset": "0px"
+            },
+            "image": {
+              "src": "/assets/zebra-at-mikumi.jpg",
+              "file": "zebra-at-mikumi.jpg",
+              "alt": "A zebra standing in golden grass in Mikumi National Park",
+              "natural": {
+                "w": 1243,
+                "h": 822
+              },
+              "rendered": {
+                "w": 340,
+                "h": 425
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "sizes": null,
+              "loading": "lazy",
+              "complete": true,
+              "cover": {
+                "scale": 0.517,
+                "window": {
+                  "x": 293,
+                  "y": 0,
+                  "w": 658,
+                  "h": 822
+                },
+                "sharePct": 52.9
+              }
+            },
+            "overlay": {
+              "box": {
+                "x": 38,
+                "y": 4027,
+                "w": 340,
+                "h": 100
+              },
+              "padding": "20px 20px 20px 20px",
+              "heightPctOfTile": 23.6
+            },
+            "scrim": {
+              "band": "95px",
+              "bandPctOfTile": 22.4,
+              "clearAtPctOfTile": 51.5,
+              "overlayHeight": 100,
+              "overflowPx": 5
+            },
+            "textRuns": [
+              {
+                "role": "p-0",
+                "tag": "p",
+                "text": "CHAPTER 02",
+                "words": 2,
+                "fontPx": 12,
+                "lineHeightPx": 24,
+                "weight": "600",
+                "family": "bodySans",
+                "color": "rgb(255, 255, 255)",
+                "transform": "uppercase",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 79,
+                "ink": {
+                  "top": 4051,
+                  "bottom": 4066,
+                  "left": 58,
+                  "right": 137,
+                  "lines": 1
+                }
+              },
+              {
+                "role": "h3-1",
+                "tag": "h3",
+                "text": "The South",
+                "words": 2,
+                "fontPx": 24,
+                "lineHeightPx": 28,
+                "weight": "400",
+                "family": "displaySerif",
+                "color": "rgb(255, 255, 255)",
+                "transform": "none",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 113,
+                "ink": {
+                  "top": 4078,
+                  "bottom": 4107,
+                  "left": 58,
+                  "right": 171,
+                  "lines": 1
+                }
+              }
+            ],
+            "actions": [
+              {
+                "label": "CHAPTER 02The South",
+                "tag": "a",
+                "href": "/destinations/southern-tanzania/",
+                "background": "rgb(22, 26, 29)",
+                "color": "rgb(22, 26, 29)",
+                "fontPx": 18,
+                "box": {
+                  "x": 38,
+                  "y": 3702,
+                  "w": 340,
+                  "h": 425
+                },
+                "kind": "filled",
+                "goldFill": false
+              }
+            ],
+            "bandSample": {
+              "p5": 10.77,
+              "worst": 1.08,
+              "best": 17.06,
+              "meanLum": 0.0309,
+              "pixels": 34000,
+              "band": {
+                "x": 38,
+                "y": 462,
+                "width": 340,
+                "height": 100
+              }
+            },
+            "labelSample": {
+              "p5": 10.89,
+              "worst": 10.46,
+              "best": 16.71,
+              "meanLum": 0.0315,
+              "pixels": 9600,
+              "band": {
+                "x": 58,
+                "y": 496,
+                "width": 300,
+                "height": 32
+              }
+            },
+            "nameSample": {
+              "p5": 10.87,
+              "worst": 10.48,
+              "best": 16.66,
+              "meanLum": 0.0307,
+              "pixels": 8400,
+              "band": {
+                "x": 58,
+                "y": 498,
+                "width": 300,
+                "height": 28
+              }
+            }
+          },
+          {
+            "index": 2,
+            "id": "west",
+            "className": "col-span-1 aspect-[4/5] nav:col-span-5 nav:aspect-auto",
+            "box": {
+              "x": 390,
+              "y": 3702,
+              "w": 340,
+              "h": 425
+            },
+            "area": 144164,
+            "aspect": 0.8,
+            "gridColumn": "span 1 / span 1",
+            "gridRow": "auto",
+            "decoration": {
+              "background": "rgb(22, 26, 29)",
+              "ownFill": true,
+              "border": null,
+              "radius": "6px",
+              "shadow": null,
+              "display": "block"
+            },
+            "focusRule": {
+              "outlineWidth": "3px",
+              "outlineStyle": "none",
+              "outlineColor": "oklab(0.680881 0.0277276 0.138854 / 0.5)",
+              "outlineOffset": "0px"
+            },
+            "image": {
+              "src": "/assets/lake-tanganyika.jpg",
+              "file": "lake-tanganyika.jpg",
+              "alt": "Forested escarpment falling to a sand shoreline on Lake Tanganyika, deep blue water and cloud over the ridge",
+              "natural": {
+                "w": 2048,
+                "h": 1502
+              },
+              "rendered": {
+                "w": 340,
+                "h": 425
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "sizes": null,
+              "loading": "lazy",
+              "complete": true,
+              "cover": {
+                "scale": 0.283,
+                "window": {
+                  "x": 423,
+                  "y": 0,
+                  "w": 1202,
+                  "h": 1502
+                },
+                "sharePct": 58.7
+              }
+            },
+            "overlay": {
+              "box": {
+                "x": 390,
+                "y": 4027,
+                "w": 340,
+                "h": 100
+              },
+              "padding": "20px 20px 20px 20px",
+              "heightPctOfTile": 23.6
+            },
+            "scrim": {
+              "band": "95px",
+              "bandPctOfTile": 22.4,
+              "clearAtPctOfTile": 51.5,
+              "overlayHeight": 100,
+              "overflowPx": 5
+            },
+            "textRuns": [
+              {
+                "role": "p-0",
+                "tag": "p",
+                "text": "CHAPTER 03",
+                "words": 2,
+                "fontPx": 12,
+                "lineHeightPx": 24,
+                "weight": "600",
+                "family": "bodySans",
+                "color": "rgb(255, 255, 255)",
+                "transform": "uppercase",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 79,
+                "ink": {
+                  "top": 4051,
+                  "bottom": 4066,
+                  "left": 410,
+                  "right": 489,
+                  "lines": 1
+                }
+              },
+              {
+                "role": "h3-1",
+                "tag": "h3",
+                "text": "The West",
+                "words": 2,
+                "fontPx": 24,
+                "lineHeightPx": 28,
+                "weight": "400",
+                "family": "displaySerif",
+                "color": "rgb(255, 255, 255)",
+                "transform": "none",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 101,
+                "ink": {
+                  "top": 4078,
+                  "bottom": 4107,
+                  "left": 410,
+                  "right": 511,
+                  "lines": 1
+                }
+              }
+            ],
+            "actions": [
+              {
+                "label": "CHAPTER 03The West",
+                "tag": "a",
+                "href": "/destinations/western-tanzania/",
+                "background": "rgb(22, 26, 29)",
+                "color": "rgb(22, 26, 29)",
+                "fontPx": 18,
+                "box": {
+                  "x": 390,
+                  "y": 3702,
+                  "w": 340,
+                  "h": 425
+                },
+                "kind": "filled",
+                "goldFill": false
+              }
+            ],
+            "bandSample": {
+              "p5": 14.66,
+              "worst": 1.08,
+              "best": 16.47,
+              "meanLum": 0.0186,
+              "pixels": 34000,
+              "band": {
+                "x": 390,
+                "y": 462,
+                "width": 340,
+                "height": 100
+              }
+            },
+            "labelSample": {
+              "p5": 14.94,
+              "worst": 14.26,
+              "best": 16.37,
+              "meanLum": 0.0184,
+              "pixels": 9600,
+              "band": {
+                "x": 410,
+                "y": 496,
+                "width": 300,
+                "height": 32
+              }
+            },
+            "nameSample": {
+              "p5": 15.13,
+              "worst": 14.4,
+              "best": 16.47,
+              "meanLum": 0.0178,
+              "pixels": 8400,
+              "band": {
+                "x": 410,
+                "y": 498,
+                "width": 300,
+                "height": 28
+              }
+            }
+          },
+          {
+            "index": 3,
+            "id": "coast",
+            "className": "col-span-2 aspect-[16/9] nav:col-span-7 nav:aspect-auto",
+            "box": {
+              "x": 38,
+              "y": 4139,
+              "w": 691,
+              "h": 389
+            },
+            "area": 268744,
+            "aspect": 1.778,
+            "gridColumn": "span 2 / span 2",
+            "gridRow": "auto",
+            "decoration": {
+              "background": "rgb(22, 26, 29)",
+              "ownFill": true,
+              "border": null,
+              "radius": "6px",
+              "shadow": null,
+              "display": "block"
+            },
+            "focusRule": {
+              "outlineWidth": "3px",
+              "outlineStyle": "none",
+              "outlineColor": "oklab(0.680881 0.0277276 0.138854 / 0.5)",
+              "outlineOffset": "0px"
+            },
+            "image": {
+              "src": "/assets/zanzibar-3.jpg",
+              "file": "zanzibar-3.jpg",
+              "alt": "Aerial view of a Zanzibar beach: thatched parasols and palms above white sand, turquoise surf breaking along the shore",
+              "natural": {
+                "w": 1443,
+                "h": 960
+              },
+              "rendered": {
+                "w": 691,
+                "h": 389
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "sizes": null,
+              "loading": "lazy",
+              "complete": true,
+              "cover": {
+                "scale": 0.4789,
+                "window": {
+                  "x": 0,
+                  "y": 74,
+                  "w": 1443,
+                  "h": 812
+                },
+                "sharePct": 84.6
+              }
+            },
+            "overlay": {
+              "box": {
+                "x": 38,
+                "y": 4428,
+                "w": 691,
+                "h": 100
+              },
+              "padding": "20px 20px 20px 20px",
+              "heightPctOfTile": 25.7
+            },
+            "scrim": {
+              "band": "95px",
+              "bandPctOfTile": 24.4,
+              "clearAtPctOfTile": 56.2,
+              "overlayHeight": 100,
+              "overflowPx": 5
+            },
+            "textRuns": [
+              {
+                "role": "p-0",
+                "tag": "p",
+                "text": "CHAPTER 04",
+                "words": 2,
+                "fontPx": 12,
+                "lineHeightPx": 24,
+                "weight": "600",
+                "family": "bodySans",
+                "color": "rgb(255, 255, 255)",
+                "transform": "uppercase",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 80,
+                "ink": {
+                  "top": 4452,
+                  "bottom": 4467,
+                  "left": 58,
+                  "right": 138,
+                  "lines": 1
+                }
+              },
+              {
+                "role": "h3-1",
+                "tag": "h3",
+                "text": "The Coast",
+                "words": 2,
+                "fontPx": 24,
+                "lineHeightPx": 28,
+                "weight": "400",
+                "family": "displaySerif",
+                "color": "rgb(255, 255, 255)",
+                "transform": "none",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 108,
+                "ink": {
+                  "top": 4479,
+                  "bottom": 4508,
+                  "left": 58,
+                  "right": 166,
+                  "lines": 1
+                }
+              }
+            ],
+            "actions": [
+              {
+                "label": "CHAPTER 04The Coast",
+                "tag": "a",
+                "href": "/destinations/coast-and-islands/",
+                "background": "rgb(22, 26, 29)",
+                "color": "rgb(22, 26, 29)",
+                "fontPx": 18,
+                "box": {
+                  "x": 38,
+                  "y": 4139,
+                  "w": 691,
+                  "h": 389
+                },
+                "kind": "filled",
+                "goldFill": false
+              }
+            ],
+            "bandSample": {
+              "p5": 11.03,
+              "worst": 1.08,
+              "best": 16.15,
+              "meanLum": 0.0343,
+              "pixels": 69100,
+              "band": {
+                "x": 38,
+                "y": 462,
+                "width": 691,
+                "height": 100
+              }
+            },
+            "labelSample": {
+              "p5": 11.08,
+              "worst": 10.79,
+              "best": 16.15,
+              "meanLum": 0.0343,
+              "pixels": 20832,
+              "band": {
+                "x": 58,
+                "y": 496,
+                "width": 651,
+                "height": 32
+              }
+            },
+            "nameSample": {
+              "p5": 11.12,
+              "worst": 10.75,
+              "best": 15.89,
+              "meanLum": 0.0331,
+              "pixels": 18228,
+              "band": {
+                "x": 58,
+                "y": 498,
+                "width": 651,
+                "height": 28
+              }
+            }
+          }
+        ],
+        "composition": {
+          "tileAreaTotal": 966598,
+          "tileAreaPctOfSection": 75,
+          "tileAreaScreenfuls": 1.23,
+          "areasSorted": [
+            409526,
+            268744,
+            144164,
+            144164
+          ],
+          "northVsNextLargest": 1.52,
+          "northVsSmallest": 2.84,
+          "northIsLargest": true,
+          "distinctWidths": 2,
+          "distinctHeights": 3,
+          "distinctAreas": 3,
+          "areaSpreadPct": 109.8,
+          "runsPerTile": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "wordsPerTile": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "filledActionsInTiles": 4,
+          "goldActionsInTiles": 0,
+          "paragraphsBeyondLabel": 0
+        },
+        "viewport": {
+          "w": 768,
+          "h": 1024
+        },
+        "focus": {
+          "found": {
+            "north": {
+              "tag": "a",
+              "label": "CHAPTER 01The North",
+              "chapter": "north",
+              "focusVisible": true,
+              "outline": "2px solid rgb(22, 26, 29)",
+              "outlineWidth": "2px",
+              "outlineStyle": "solid",
+              "outlineColor": "rgb(22, 26, 29)",
+              "outlineOffset": "4px",
+              "box": {
+                "w": 691,
+                "h": 592
+              },
+              "tabIndex": 7
+            },
+            "south": {
+              "tag": "a",
+              "label": "CHAPTER 02The South",
+              "chapter": "south",
+              "focusVisible": true,
+              "outline": "2px solid rgb(22, 26, 29)",
+              "outlineWidth": "2px",
+              "outlineStyle": "solid",
+              "outlineColor": "rgb(22, 26, 29)",
+              "outlineOffset": "4px",
+              "box": {
+                "w": 340,
+                "h": 425
+              },
+              "tabIndex": 8
+            },
+            "west": {
+              "tag": "a",
+              "label": "CHAPTER 03The West",
+              "chapter": "west",
+              "focusVisible": true,
+              "outline": "2px solid rgb(22, 26, 29)",
+              "outlineWidth": "2px",
+              "outlineStyle": "solid",
+              "outlineColor": "rgb(22, 26, 29)",
+              "outlineOffset": "4px",
+              "box": {
+                "w": 340,
+                "h": 425
+              },
+              "tabIndex": 9
+            },
+            "coast": {
+              "tag": "a",
+              "label": "CHAPTER 04The Coast",
+              "chapter": "coast",
+              "focusVisible": true,
+              "outline": "2px solid rgb(22, 26, 29)",
+              "outlineWidth": "2px",
+              "outlineStyle": "solid",
+              "outlineColor": "rgb(22, 26, 29)",
+              "outlineOffset": "4px",
+              "box": {
+                "w": 691,
+                "h": 389
+              },
+              "tabIndex": 10
+            }
+          },
+          "stops": 10,
+          "trail": [
+            {
+              "index": 1,
+              "tag": "button",
+              "label": "",
+              "chapter": null
+            },
+            {
+              "index": 2,
+              "tag": "a",
+              "label": "",
+              "chapter": null
+            },
+            {
+              "index": 3,
+              "tag": "button",
+              "label": "PLAN MY JOURNEY",
+              "chapter": null
+            },
+            {
+              "index": 4,
+              "tag": "a",
+              "label": "Explore Tanzania",
+              "chapter": null
+            },
+            {
+              "index": 5,
+              "tag": "button",
+              "label": "Plan my journey",
+              "chapter": null
+            },
+            {
+              "index": 6,
+              "tag": "a",
+              "label": "Explore Tanzania",
+              "chapter": null
+            },
+            {
+              "index": 7,
+              "tag": "a",
+              "label": "CHAPTER 01The North",
+              "chapter": "north"
+            },
+            {
+              "index": 8,
+              "tag": "a",
+              "label": "CHAPTER 02The South",
+              "chapter": "south"
+            },
+            {
+              "index": 9,
+              "tag": "a",
+              "label": "CHAPTER 03The West",
+              "chapter": "west"
+            },
+            {
+              "index": 10,
+              "tag": "a",
+              "label": "CHAPTER 04The Coast",
+              "chapter": "coast"
+            }
+          ]
+        },
+        "contrastCompatibility": {
+          "p5": {
+            "min": 10.77,
+            "max": 14.66,
+            "mean": 12.338,
+            "range": 3.89,
+            "rangePctOfMean": 31.5
+          },
+          "meanLum": {
+            "min": 0.019,
+            "max": 0.034,
+            "mean": 0.027,
+            "range": 0.016,
+            "rangePctOfMean": 57.8
+          },
+          "labelP5": {
+            "min": 10.89,
+            "max": 14.94,
+            "mean": 12.485,
+            "range": 4.05,
+            "rangePctOfMean": 32.4
+          },
+          "nameP5": {
+            "min": 10.87,
+            "max": 15.13,
+            "mean": 12.467,
+            "range": 4.26,
+            "rangePctOfMean": 34.2
+          },
+          "floors": {
+            "label": 9.22,
+            "name": 3
+          },
+          "labelFailures": [],
+          "perTile": {
+            "north": {
+              "file": "from-serengeti.jpg",
+              "p5": 12.89,
+              "labelP5": 13.03,
+              "nameP5": 12.75,
+              "meanLum": 0.0249
+            },
+            "south": {
+              "file": "zebra-at-mikumi.jpg",
+              "p5": 10.77,
+              "labelP5": 10.89,
+              "nameP5": 10.87,
+              "meanLum": 0.0309
+            },
+            "west": {
+              "file": "lake-tanganyika.jpg",
+              "p5": 14.66,
+              "labelP5": 14.94,
+              "nameP5": 15.13,
+              "meanLum": 0.0186
+            },
+            "coast": {
+              "file": "zanzibar-3.jpg",
+              "p5": 11.03,
+              "labelP5": 11.08,
+              "nameP5": 11.12,
+              "meanLum": 0.0343
+            }
+          }
+        }
+      }
+    },
+    "1440": {
+      "label": "laptop",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "label": "laptop"
+      },
+      "moments": {
+        "hero": {
+          "height": 900,
+          "heightVh": 1,
+          "images": 1,
+          "imagesVisible": 1,
+          "imageArea": 1296000,
+          "largestImageArea": 1296000,
+          "imageScreenfuls": 1,
+          "imageShareOfMoment": 100
+        },
+        "manifesto": {
+          "height": 1221,
+          "heightVh": 1.36,
+          "images": 1,
+          "imagesVisible": 1,
+          "imageArea": 839808,
+          "largestImageArea": 839808,
+          "imageScreenfuls": 0.65,
+          "imageShareOfMoment": 47.8
+        },
+        "beyond-iconic": {
+          "height": 720,
+          "heightVh": 0.8,
+          "images": 1,
+          "imagesVisible": 1,
+          "imageArea": 497664,
+          "largestImageArea": 497664,
+          "imageScreenfuls": 0.38,
+          "imageShareOfMoment": 48
+        },
+        "destinations": {
+          "height": 1014,
+          "heightVh": 1.13,
+          "images": 4,
+          "imagesVisible": 4,
+          "imageArea": 743663,
+          "largestImageArea": 303503,
+          "imageScreenfuls": 0.57,
+          "imageShareOfMoment": 50.9
+        },
+        "experiences": {
+          "height": 1673,
+          "heightVh": 1.86,
+          "images": 3,
+          "imagesVisible": 3,
+          "imageArea": 613404,
+          "largestImageArea": 278204,
+          "imageScreenfuls": 0.47,
+          "imageShareOfMoment": 25.5
+        },
+        "itineraries": {
+          "height": 671,
+          "heightVh": 0.75,
+          "images": 3,
+          "imagesVisible": 3,
+          "imageArea": 215460,
+          "largestImageArea": 71826,
+          "imageScreenfuls": 0.17,
+          "imageShareOfMoment": 22.3
+        },
+        "reasons": {
+          "height": 309,
+          "heightVh": 0.34,
+          "images": 0,
+          "imagesVisible": 0,
+          "imageArea": 0,
+          "largestImageArea": 0,
+          "imageScreenfuls": 0,
+          "imageShareOfMoment": 0
+        },
+        "travel-purpose": {
+          "height": 900,
+          "heightVh": 1,
+          "images": 1,
+          "imagesVisible": 1,
+          "imageArea": 1296000,
+          "largestImageArea": 1296000,
+          "imageScreenfuls": 1,
+          "imageShareOfMoment": 100
+        },
+        "reviews": {
+          "height": 381,
+          "heightVh": 0.42,
+          "images": 0,
+          "imagesVisible": 0,
+          "imageArea": 0,
+          "largestImageArea": 0,
+          "imageScreenfuls": 0,
+          "imageShareOfMoment": 0
+        },
+        "trust": {
+          "height": 100,
+          "heightVh": 0.11,
+          "images": 3,
+          "imagesVisible": 3,
+          "imageArea": 8888,
+          "largestImageArea": 3764,
+          "imageScreenfuls": 0.01,
+          "imageShareOfMoment": 6.2
+        },
+        "plan": {
+          "height": 360,
+          "heightVh": 0.4,
+          "images": 0,
+          "imagesVisible": 0,
+          "imageArea": 0,
+          "largestImageArea": 0,
+          "imageScreenfuls": 0,
+          "imageShareOfMoment": 0
+        }
+      },
+      "byPhoto": [
+        {
+          "rank": 1,
+          "moment": "hero",
+          "imageArea": 1296000
+        },
+        {
+          "rank": 2,
+          "moment": "travel-purpose",
+          "imageArea": 1296000
+        },
+        {
+          "rank": 3,
+          "moment": "manifesto",
+          "imageArea": 839808
+        },
+        {
+          "rank": 4,
+          "moment": "destinations",
+          "imageArea": 743663
+        },
+        {
+          "rank": 5,
+          "moment": "experiences",
+          "imageArea": 613404
+        },
+        {
+          "rank": 6,
+          "moment": "beyond-iconic",
+          "imageArea": 497664
+        },
+        {
+          "rank": 7,
+          "moment": "itineraries",
+          "imageArea": 215460
+        },
+        {
+          "rank": 8,
+          "moment": "trust",
+          "imageArea": 8888
+        },
+        {
+          "rank": 9,
+          "moment": "reasons",
+          "imageArea": 0
+        },
+        {
+          "rank": 10,
+          "moment": "reviews",
+          "imageArea": 0
+        },
+        {
+          "rank": 11,
+          "moment": "plan",
+          "imageArea": 0
+        }
+      ],
+      "byHeight": [
+        {
+          "rank": 1,
+          "moment": "experiences",
+          "height": 1673
+        },
+        {
+          "rank": 2,
+          "moment": "manifesto",
+          "height": 1221
+        },
+        {
+          "rank": 3,
+          "moment": "destinations",
+          "height": 1014
+        },
+        {
+          "rank": 4,
+          "moment": "hero",
+          "height": 900
+        },
+        {
+          "rank": 5,
+          "moment": "travel-purpose",
+          "height": 900
+        },
+        {
+          "rank": 6,
+          "moment": "beyond-iconic",
+          "height": 720
+        },
+        {
+          "rank": 7,
+          "moment": "itineraries",
+          "height": 671
+        },
+        {
+          "rank": 8,
+          "moment": "reviews",
+          "height": 381
+        },
+        {
+          "rank": 9,
+          "moment": "plan",
+          "height": 360
+        },
+        {
+          "rank": 10,
+          "moment": "reasons",
+          "height": 309
+        },
+        {
+          "rank": 11,
+          "moment": "trust",
+          "height": 100
+        }
+      ],
+      "mosaic": {
+        "section": {
+          "box": {
+            "x": 0,
+            "y": 2841,
+            "w": 1440,
+            "h": 1014
+          },
+          "heightVh": 1.13,
+          "ground": "rgb(252, 246, 236)",
+          "padTop": 0,
+          "padBottom": 0,
+          "decoration": {
+            "background": "rgb(252, 246, 236)",
+            "ownFill": false,
+            "border": null,
+            "radius": null,
+            "shadow": null,
+            "display": "block"
+          },
+          "pageGround": "rgb(252, 246, 236)"
+        },
+        "container": {
+          "box": {
+            "x": 80,
+            "y": 2841,
+            "w": 1280,
+            "h": 1014
+          },
+          "contentWidth": 1136,
+          "maxWidth": "1280px",
+          "padding": "72px 72px 72px 72px"
+        },
+        "headBlock": {
+          "box": {
+            "x": 152,
+            "y": 2913,
+            "w": 760,
+            "h": 190
+          },
+          "maxWidth": "760px",
+          "runs": [
+            {
+              "role": "eyebrow",
+              "tag": "p",
+              "text": "DESTINATIONS",
+              "words": 1,
+              "fontPx": 12,
+              "lineHeightPx": 24,
+              "weight": "600",
+              "family": "bodySans",
+              "color": "rgb(36, 43, 48)",
+              "transform": "uppercase",
+              "letterSpacing": "normal",
+              "lines": 1,
+              "inkWidth": 95,
+              "ink": {
+                "top": 2917,
+                "bottom": 2932,
+                "left": 152,
+                "right": 247,
+                "lines": 1
+              }
+            },
+            {
+              "role": "heading",
+              "tag": "h2",
+              "text": "Four Tanzanias, and they are not alike",
+              "words": 7,
+              "fontPx": 52,
+              "lineHeightPx": 57.2,
+              "weight": "400",
+              "family": "displaySerif",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "letterSpacing": "normal",
+              "lines": 2,
+              "inkWidth": 681,
+              "ink": {
+                "top": 2946,
+                "bottom": 3065,
+                "left": 152,
+                "right": 833,
+                "lines": 2
+              }
+            }
+          ]
+        },
+        "gallery": {
+          "box": {
+            "x": 152,
+            "y": 3103,
+            "w": 1136,
+            "h": 680
+          },
+          "display": "grid",
+          "gridTemplateColumns": "80px 80px 80px 80px 80px 80px 80px 80px 80px 80px 80px 80px",
+          "gridTemplateRows": "403.594px 260.391px",
+          "gap": "16px / 16px",
+          "height": "680px",
+          "pctOfSection": 67,
+          "heightVh": 0.76
+        },
+        "tiles": [
+          {
+            "index": 0,
+            "id": "north",
+            "className": "col-span-2 aspect-[7/6] nav:col-span-8 nav:aspect-auto",
+            "box": {
+              "x": 152,
+              "y": 3103,
+              "w": 752,
+              "h": 404
+            },
+            "area": 303503,
+            "aspect": 1.863,
+            "gridColumn": "span 8 / span 8",
+            "gridRow": "auto",
+            "decoration": {
+              "background": "rgb(22, 26, 29)",
+              "ownFill": true,
+              "border": null,
+              "radius": "6px",
+              "shadow": null,
+              "display": "block"
+            },
+            "focusRule": {
+              "outlineWidth": "3px",
+              "outlineStyle": "none",
+              "outlineColor": "oklab(0.680881 0.0277276 0.138854 / 0.5)",
+              "outlineOffset": "0px"
+            },
+            "image": {
+              "src": "/assets/from-serengeti.jpg",
+              "file": "from-serengeti.jpg",
+              "alt": "A safari vehicle among a herd of buffalo on the open Serengeti plains, sunlight breaking through cloud",
+              "natural": {
+                "w": 1696,
+                "h": 978
+              },
+              "rendered": {
+                "w": 752,
+                "h": 404
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "sizes": null,
+              "loading": "lazy",
+              "complete": true,
+              "cover": {
+                "scale": 0.4434,
+                "window": {
+                  "x": 0,
+                  "y": 33,
+                  "w": 1696,
+                  "h": 911
+                },
+                "sharePct": 93.2
+              }
+            },
+            "overlay": {
+              "box": {
+                "x": 152,
+                "y": 3370,
+                "w": 752,
+                "h": 137
+              },
+              "padding": "24px 24px 24px 24px",
+              "heightPctOfTile": 34
+            },
+            "scrim": {
+              "band": "130px",
+              "bandPctOfTile": 32.2,
+              "clearAtPctOfTile": 74.1,
+              "overlayHeight": 137,
+              "overflowPx": 7
+            },
+            "textRuns": [
+              {
+                "role": "p-0",
+                "tag": "p",
+                "text": "CHAPTER 01",
+                "words": 2,
+                "fontPx": 12,
+                "lineHeightPx": 24,
+                "weight": "600",
+                "family": "bodySans",
+                "color": "rgb(255, 255, 255)",
+                "transform": "uppercase",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 77,
+                "ink": {
+                  "top": 3398,
+                  "bottom": 3413,
+                  "left": 176,
+                  "right": 253,
+                  "lines": 1
+                }
+              },
+              {
+                "role": "h3-1",
+                "tag": "h3",
+                "text": "The North",
+                "words": 2,
+                "fontPx": 52,
+                "lineHeightPx": 57.2,
+                "weight": "400",
+                "family": "displaySerif",
+                "color": "rgb(255, 255, 255)",
+                "transform": "none",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 245,
+                "ink": {
+                  "top": 3423,
+                  "bottom": 3485,
+                  "left": 176,
+                  "right": 421,
+                  "lines": 1
+                }
+              }
+            ],
+            "actions": [
+              {
+                "label": "CHAPTER 01The North",
+                "tag": "a",
+                "href": "/destinations/northern-tanzania/",
+                "background": "rgb(22, 26, 29)",
+                "color": "rgb(22, 26, 29)",
+                "fontPx": 18,
+                "box": {
+                  "x": 152,
+                  "y": 3103,
+                  "w": 752,
+                  "h": 404
+                },
+                "kind": "filled",
+                "goldFill": false
+              }
+            ],
+            "bandSample": {
+              "p5": 12.35,
+              "worst": 1.08,
+              "best": 16.7,
+              "meanLum": 0.0251,
+              "pixels": 103024,
+              "band": {
+                "x": 152,
+                "y": 375,
+                "width": 752,
+                "height": 137
+              }
+            },
+            "labelSample": {
+              "p5": 12.7,
+              "worst": 11.82,
+              "best": 16.59,
+              "meanLum": 0.0225,
+              "pixels": 22528,
+              "band": {
+                "x": 176,
+                "y": 434,
+                "width": 704,
+                "height": 32
+              }
+            },
+            "nameSample": {
+              "p5": 13.07,
+              "worst": 12.3,
+              "best": 16.65,
+              "meanLum": 0.024,
+              "pixels": 40128,
+              "band": {
+                "x": 176,
+                "y": 422,
+                "width": 704,
+                "height": 57
+              }
+            }
+          },
+          {
+            "index": 1,
+            "id": "south",
+            "className": "col-span-1 aspect-[4/5] nav:col-span-4 nav:aspect-auto",
+            "box": {
+              "x": 920,
+              "y": 3103,
+              "w": 368,
+              "h": 404
+            },
+            "area": 148523,
+            "aspect": 0.912,
+            "gridColumn": "span 4 / span 4",
+            "gridRow": "auto",
+            "decoration": {
+              "background": "rgb(22, 26, 29)",
+              "ownFill": true,
+              "border": null,
+              "radius": "6px",
+              "shadow": null,
+              "display": "block"
+            },
+            "focusRule": {
+              "outlineWidth": "3px",
+              "outlineStyle": "none",
+              "outlineColor": "oklab(0.680881 0.0277276 0.138854 / 0.5)",
+              "outlineOffset": "0px"
+            },
+            "image": {
+              "src": "/assets/zebra-at-mikumi.jpg",
+              "file": "zebra-at-mikumi.jpg",
+              "alt": "A zebra standing in golden grass in Mikumi National Park",
+              "natural": {
+                "w": 1243,
+                "h": 822
+              },
+              "rendered": {
+                "w": 368,
+                "h": 404
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "sizes": null,
+              "loading": "lazy",
+              "complete": true,
+              "cover": {
+                "scale": 0.4915,
+                "window": {
+                  "x": 247,
+                  "y": 0,
+                  "w": 749,
+                  "h": 822
+                },
+                "sharePct": 60.2
+              }
+            },
+            "overlay": {
+              "box": {
+                "x": 920,
+                "y": 3370,
+                "w": 368,
+                "h": 137
+              },
+              "padding": "24px 24px 24px 24px",
+              "heightPctOfTile": 34
+            },
+            "scrim": {
+              "band": "130px",
+              "bandPctOfTile": 32.2,
+              "clearAtPctOfTile": 74.1,
+              "overlayHeight": 137,
+              "overflowPx": 7
+            },
+            "textRuns": [
+              {
+                "role": "p-0",
+                "tag": "p",
+                "text": "CHAPTER 02",
+                "words": 2,
+                "fontPx": 12,
+                "lineHeightPx": 24,
+                "weight": "600",
+                "family": "bodySans",
+                "color": "rgb(255, 255, 255)",
+                "transform": "uppercase",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 79,
+                "ink": {
+                  "top": 3398,
+                  "bottom": 3413,
+                  "left": 944,
+                  "right": 1023,
+                  "lines": 1
+                }
+              },
+              {
+                "role": "h3-1",
+                "tag": "h3",
+                "text": "The South",
+                "words": 2,
+                "fontPx": 52,
+                "lineHeightPx": 57.2,
+                "weight": "400",
+                "family": "displaySerif",
+                "color": "rgb(255, 255, 255)",
+                "transform": "none",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 244,
+                "ink": {
+                  "top": 3423,
+                  "bottom": 3485,
+                  "left": 944,
+                  "right": 1188,
+                  "lines": 1
+                }
+              }
+            ],
+            "actions": [
+              {
+                "label": "CHAPTER 02The South",
+                "tag": "a",
+                "href": "/destinations/southern-tanzania/",
+                "background": "rgb(22, 26, 29)",
+                "color": "rgb(22, 26, 29)",
+                "fontPx": 18,
+                "box": {
+                  "x": 920,
+                  "y": 3103,
+                  "w": 368,
+                  "h": 404
+                },
+                "kind": "filled",
+                "goldFill": false
+              }
+            ],
+            "bandSample": {
+              "p5": 10.89,
+              "worst": 1.08,
+              "best": 17.24,
+              "meanLum": 0.0295,
+              "pixels": 50416,
+              "band": {
+                "x": 920,
+                "y": 382,
+                "width": 368,
+                "height": 137
+              }
+            },
+            "labelSample": {
+              "p5": 10.76,
+              "worst": 10.58,
+              "best": 17.07,
+              "meanLum": 0.0292,
+              "pixels": 10240,
+              "band": {
+                "x": 944,
+                "y": 434,
+                "width": 320,
+                "height": 32
+              }
+            },
+            "nameSample": {
+              "p5": 10.89,
+              "worst": 10.46,
+              "best": 16.83,
+              "meanLum": 0.031,
+              "pixels": 18240,
+              "band": {
+                "x": 944,
+                "y": 422,
+                "width": 320,
+                "height": 57
+              }
+            }
+          },
+          {
+            "index": 2,
+            "id": "west",
+            "className": "col-span-1 aspect-[4/5] nav:col-span-5 nav:aspect-auto",
+            "box": {
+              "x": 152,
+              "y": 3523,
+              "w": 464,
+              "h": 260
+            },
+            "area": 120821,
+            "aspect": 1.782,
+            "gridColumn": "span 5 / span 5",
+            "gridRow": "auto",
+            "decoration": {
+              "background": "rgb(22, 26, 29)",
+              "ownFill": true,
+              "border": null,
+              "radius": "6px",
+              "shadow": null,
+              "display": "block"
+            },
+            "focusRule": {
+              "outlineWidth": "3px",
+              "outlineStyle": "none",
+              "outlineColor": "oklab(0.680881 0.0277276 0.138854 / 0.5)",
+              "outlineOffset": "0px"
+            },
+            "image": {
+              "src": "/assets/lake-tanganyika.jpg",
+              "file": "lake-tanganyika.jpg",
+              "alt": "Forested escarpment falling to a sand shoreline on Lake Tanganyika, deep blue water and cloud over the ridge",
+              "natural": {
+                "w": 2048,
+                "h": 1502
+              },
+              "rendered": {
+                "w": 464,
+                "h": 260
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "sizes": null,
+              "loading": "lazy",
+              "complete": true,
+              "cover": {
+                "scale": 0.2266,
+                "window": {
+                  "x": 0,
+                  "y": 177,
+                  "w": 2048,
+                  "h": 1148
+                },
+                "sharePct": 76.4
+              }
+            },
+            "overlay": {
+              "box": {
+                "x": 152,
+                "y": 3646,
+                "w": 464,
+                "h": 137
+              },
+              "padding": "24px 24px 24px 24px",
+              "heightPctOfTile": 52.7
+            },
+            "scrim": {
+              "band": "130px",
+              "bandPctOfTile": 49.9,
+              "clearAtPctOfTile": 114.8,
+              "overlayHeight": 137,
+              "overflowPx": 7
+            },
+            "textRuns": [
+              {
+                "role": "p-0",
+                "tag": "p",
+                "text": "CHAPTER 03",
+                "words": 2,
+                "fontPx": 12,
+                "lineHeightPx": 24,
+                "weight": "600",
+                "family": "bodySans",
+                "color": "rgb(255, 255, 255)",
+                "transform": "uppercase",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 79,
+                "ink": {
+                  "top": 3674,
+                  "bottom": 3689,
+                  "left": 176,
+                  "right": 255,
+                  "lines": 1
+                }
+              },
+              {
+                "role": "h3-1",
+                "tag": "h3",
+                "text": "The West",
+                "words": 2,
+                "fontPx": 52,
+                "lineHeightPx": 57.2,
+                "weight": "400",
+                "family": "displaySerif",
+                "color": "rgb(255, 255, 255)",
+                "transform": "none",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 219,
+                "ink": {
+                  "top": 3699,
+                  "bottom": 3761,
+                  "left": 176,
+                  "right": 395,
+                  "lines": 1
+                }
+              }
+            ],
+            "actions": [
+              {
+                "label": "CHAPTER 03The West",
+                "tag": "a",
+                "href": "/destinations/western-tanzania/",
+                "background": "rgb(22, 26, 29)",
+                "color": "rgb(22, 26, 29)",
+                "fontPx": 18,
+                "box": {
+                  "x": 152,
+                  "y": 3523,
+                  "w": 464,
+                  "h": 260
+                },
+                "kind": "filled",
+                "goldFill": false
+              }
+            ],
+            "bandSample": {
+              "p5": 10.92,
+              "worst": 1.08,
+              "best": 17.06,
+              "meanLum": 0.0222,
+              "pixels": 63568,
+              "band": {
+                "x": 152,
+                "y": 381,
+                "width": 464,
+                "height": 137
+              }
+            },
+            "labelSample": {
+              "p5": 11.04,
+              "worst": 10.87,
+              "best": 17.02,
+              "meanLum": 0.0223,
+              "pixels": 13312,
+              "band": {
+                "x": 176,
+                "y": 434,
+                "width": 416,
+                "height": 32
+              }
+            },
+            "nameSample": {
+              "p5": 13.86,
+              "worst": 12.74,
+              "best": 17.02,
+              "meanLum": 0.0204,
+              "pixels": 23712,
+              "band": {
+                "x": 176,
+                "y": 421,
+                "width": 416,
+                "height": 57
+              }
+            }
+          },
+          {
+            "index": 3,
+            "id": "coast",
+            "className": "col-span-2 aspect-[16/9] nav:col-span-7 nav:aspect-auto",
+            "box": {
+              "x": 632,
+              "y": 3523,
+              "w": 656,
+              "h": 260
+            },
+            "area": 170816,
+            "aspect": 2.519,
+            "gridColumn": "span 7 / span 7",
+            "gridRow": "auto",
+            "decoration": {
+              "background": "rgb(22, 26, 29)",
+              "ownFill": true,
+              "border": null,
+              "radius": "6px",
+              "shadow": null,
+              "display": "block"
+            },
+            "focusRule": {
+              "outlineWidth": "3px",
+              "outlineStyle": "none",
+              "outlineColor": "oklab(0.680881 0.0277276 0.138854 / 0.5)",
+              "outlineOffset": "0px"
+            },
+            "image": {
+              "src": "/assets/zanzibar-3.jpg",
+              "file": "zanzibar-3.jpg",
+              "alt": "Aerial view of a Zanzibar beach: thatched parasols and palms above white sand, turquoise surf breaking along the shore",
+              "natural": {
+                "w": 1443,
+                "h": 960
+              },
+              "rendered": {
+                "w": 656,
+                "h": 260
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "sizes": null,
+              "loading": "lazy",
+              "complete": true,
+              "cover": {
+                "scale": 0.4546,
+                "window": {
+                  "x": 0,
+                  "y": 194,
+                  "w": 1443,
+                  "h": 572
+                },
+                "sharePct": 59.6
+              }
+            },
+            "overlay": {
+              "box": {
+                "x": 632,
+                "y": 3646,
+                "w": 656,
+                "h": 137
+              },
+              "padding": "24px 24px 24px 24px",
+              "heightPctOfTile": 52.7
+            },
+            "scrim": {
+              "band": "130px",
+              "bandPctOfTile": 49.9,
+              "clearAtPctOfTile": 114.8,
+              "overlayHeight": 137,
+              "overflowPx": 7
+            },
+            "textRuns": [
+              {
+                "role": "p-0",
+                "tag": "p",
+                "text": "CHAPTER 04",
+                "words": 2,
+                "fontPx": 12,
+                "lineHeightPx": 24,
+                "weight": "600",
+                "family": "bodySans",
+                "color": "rgb(255, 255, 255)",
+                "transform": "uppercase",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 80,
+                "ink": {
+                  "top": 3674,
+                  "bottom": 3689,
+                  "left": 656,
+                  "right": 736,
+                  "lines": 1
+                }
+              },
+              {
+                "role": "h3-1",
+                "tag": "h3",
+                "text": "The Coast",
+                "words": 2,
+                "fontPx": 52,
+                "lineHeightPx": 57.2,
+                "weight": "400",
+                "family": "displaySerif",
+                "color": "rgb(255, 255, 255)",
+                "transform": "none",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 236,
+                "ink": {
+                  "top": 3699,
+                  "bottom": 3761,
+                  "left": 656,
+                  "right": 892,
+                  "lines": 1
+                }
+              }
+            ],
+            "actions": [
+              {
+                "label": "CHAPTER 04The Coast",
+                "tag": "a",
+                "href": "/destinations/coast-and-islands/",
+                "background": "rgb(22, 26, 29)",
+                "color": "rgb(22, 26, 29)",
+                "fontPx": 18,
+                "box": {
+                  "x": 632,
+                  "y": 3523,
+                  "w": 656,
+                  "h": 260
+                },
+                "kind": "filled",
+                "goldFill": false
+              }
+            ],
+            "bandSample": {
+              "p5": 11.08,
+              "worst": 1.08,
+              "best": 16.41,
+              "meanLum": 0.0351,
+              "pixels": 89872,
+              "band": {
+                "x": 632,
+                "y": 381,
+                "width": 656,
+                "height": 137
+              }
+            },
+            "labelSample": {
+              "p5": 11.08,
+              "worst": 10.74,
+              "best": 16.41,
+              "meanLum": 0.0357,
+              "pixels": 19456,
+              "band": {
+                "x": 656,
+                "y": 434,
+                "width": 608,
+                "height": 32
+              }
+            },
+            "nameSample": {
+              "p5": 11.08,
+              "worst": 10.75,
+              "best": 15.74,
+              "meanLum": 0.0356,
+              "pixels": 34656,
+              "band": {
+                "x": 656,
+                "y": 421,
+                "width": 608,
+                "height": 57
+              }
+            }
+          }
+        ],
+        "composition": {
+          "tileAreaTotal": 743663,
+          "tileAreaPctOfSection": 50.9,
+          "tileAreaScreenfuls": 0.57,
+          "areasSorted": [
+            303503,
+            170816,
+            148523,
+            120821
+          ],
+          "northVsNextLargest": 1.78,
+          "northVsSmallest": 2.51,
+          "northIsLargest": true,
+          "distinctWidths": 4,
+          "distinctHeights": 2,
+          "distinctAreas": 4,
+          "areaSpreadPct": 98.3,
+          "runsPerTile": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "wordsPerTile": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "filledActionsInTiles": 4,
+          "goldActionsInTiles": 0,
+          "paragraphsBeyondLabel": 0
+        },
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "focus": {
+          "found": {
+            "north": {
+              "tag": "a",
+              "label": "CHAPTER 01The North",
+              "chapter": "north",
+              "focusVisible": true,
+              "outline": "2px solid rgb(22, 26, 29)",
+              "outlineWidth": "2px",
+              "outlineStyle": "solid",
+              "outlineColor": "rgb(22, 26, 29)",
+              "outlineOffset": "4px",
+              "box": {
+                "w": 752,
+                "h": 404
+              },
+              "tabIndex": 11
+            },
+            "south": {
+              "tag": "a",
+              "label": "CHAPTER 02The South",
+              "chapter": "south",
+              "focusVisible": true,
+              "outline": "2px solid rgb(22, 26, 29)",
+              "outlineWidth": "2px",
+              "outlineStyle": "solid",
+              "outlineColor": "rgb(22, 26, 29)",
+              "outlineOffset": "4px",
+              "box": {
+                "w": 368,
+                "h": 404
+              },
+              "tabIndex": 12
+            },
+            "west": {
+              "tag": "a",
+              "label": "CHAPTER 03The West",
+              "chapter": "west",
+              "focusVisible": true,
+              "outline": "2px solid rgb(22, 26, 29)",
+              "outlineWidth": "2px",
+              "outlineStyle": "solid",
+              "outlineColor": "rgb(22, 26, 29)",
+              "outlineOffset": "4px",
+              "box": {
+                "w": 464,
+                "h": 260
+              },
+              "tabIndex": 13
+            },
+            "coast": {
+              "tag": "a",
+              "label": "CHAPTER 04The Coast",
+              "chapter": "coast",
+              "focusVisible": true,
+              "outline": "2px solid rgb(22, 26, 29)",
+              "outlineWidth": "2px",
+              "outlineStyle": "solid",
+              "outlineColor": "rgb(22, 26, 29)",
+              "outlineOffset": "4px",
+              "box": {
+                "w": 656,
+                "h": 260
+              },
+              "tabIndex": 14
+            }
+          },
+          "stops": 14,
+          "trail": [
+            {
+              "index": 1,
+              "tag": "a",
+              "label": "",
+              "chapter": null
+            },
+            {
+              "index": 2,
+              "tag": "button",
+              "label": "SAFARIS",
+              "chapter": null
+            },
+            {
+              "index": 3,
+              "tag": "a",
+              "label": "ITINERARIES",
+              "chapter": null
+            },
+            {
+              "index": 4,
+              "tag": "button",
+              "label": "TRAVEL WITH PURPOSE",
+              "chapter": null
+            },
+            {
+              "index": 5,
+              "tag": "button",
+              "label": "ABOUT US",
+              "chapter": null
+            },
+            {
+              "index": 6,
+              "tag": "a",
+              "label": "CONTACT",
+              "chapter": null
+            },
+            {
+              "index": 7,
+              "tag": "button",
+              "label": "PLAN MY JOURNEY",
+              "chapter": null
+            },
+            {
+              "index": 8,
+              "tag": "a",
+              "label": "Explore Tanzania",
+              "chapter": null
+            },
+            {
+              "index": 9,
+              "tag": "button",
+              "label": "Plan my journey",
+              "chapter": null
+            },
+            {
+              "index": 10,
+              "tag": "a",
+              "label": "Explore Tanzania",
+              "chapter": null
+            },
+            {
+              "index": 11,
+              "tag": "a",
+              "label": "CHAPTER 01The North",
+              "chapter": "north"
+            },
+            {
+              "index": 12,
+              "tag": "a",
+              "label": "CHAPTER 02The South",
+              "chapter": "south"
+            },
+            {
+              "index": 13,
+              "tag": "a",
+              "label": "CHAPTER 03The West",
+              "chapter": "west"
+            },
+            {
+              "index": 14,
+              "tag": "a",
+              "label": "CHAPTER 04The Coast",
+              "chapter": "coast"
+            }
+          ]
+        },
+        "contrastCompatibility": {
+          "p5": {
+            "min": 10.89,
+            "max": 12.35,
+            "mean": 11.31,
+            "range": 1.46,
+            "rangePctOfMean": 12.9
+          },
+          "meanLum": {
+            "min": 0.022,
+            "max": 0.035,
+            "mean": 0.028,
+            "range": 0.013,
+            "rangePctOfMean": 46.1
+          },
+          "labelP5": {
+            "min": 10.76,
+            "max": 12.7,
+            "mean": 11.395,
+            "range": 1.94,
+            "rangePctOfMean": 17
+          },
+          "nameP5": {
+            "min": 10.89,
+            "max": 13.86,
+            "mean": 12.225,
+            "range": 2.97,
+            "rangePctOfMean": 24.3
+          },
+          "floors": {
+            "label": 9.22,
+            "name": 3
+          },
+          "labelFailures": [],
+          "perTile": {
+            "north": {
+              "file": "from-serengeti.jpg",
+              "p5": 12.35,
+              "labelP5": 12.7,
+              "nameP5": 13.07,
+              "meanLum": 0.0251
+            },
+            "south": {
+              "file": "zebra-at-mikumi.jpg",
+              "p5": 10.89,
+              "labelP5": 10.76,
+              "nameP5": 10.89,
+              "meanLum": 0.0295
+            },
+            "west": {
+              "file": "lake-tanganyika.jpg",
+              "p5": 10.92,
+              "labelP5": 11.04,
+              "nameP5": 13.86,
+              "meanLum": 0.0222
+            },
+            "coast": {
+              "file": "zanzibar-3.jpg",
+              "p5": 11.08,
+              "labelP5": 11.08,
+              "nameP5": 11.08,
+              "meanLum": 0.0351
+            }
+          }
+        }
+      }
+    },
+    "1800": {
+      "label": "desktop",
+      "viewport": {
+        "width": 1800,
+        "height": 1000,
+        "label": "desktop"
+      },
+      "moments": {
+        "hero": {
+          "height": 1000,
+          "heightVh": 1,
+          "images": 1,
+          "imagesVisible": 1,
+          "imageArea": 1800000,
+          "largestImageArea": 1800000,
+          "imageScreenfuls": 1,
+          "imageShareOfMoment": 100
+        },
+        "manifesto": {
+          "height": 1467,
+          "heightVh": 1.47,
+          "images": 1,
+          "imagesVisible": 1,
+          "imageArea": 1280000,
+          "largestImageArea": 1280000,
+          "imageScreenfuls": 0.71,
+          "imageShareOfMoment": 48.5
+        },
+        "beyond-iconic": {
+          "height": 893,
+          "heightVh": 0.89,
+          "images": 1,
+          "imagesVisible": 1,
+          "imageArea": 777600,
+          "largestImageArea": 777600,
+          "imageScreenfuls": 0.43,
+          "imageShareOfMoment": 48.4
+        },
+        "destinations": {
+          "height": 1078,
+          "heightVh": 1.08,
+          "images": 4,
+          "imagesVisible": 4,
+          "imageArea": 714197,
+          "largestImageArea": 291979,
+          "imageScreenfuls": 0.4,
+          "imageShareOfMoment": 36.8
+        },
+        "experiences": {
+          "height": 1800,
+          "heightVh": 1.8,
+          "images": 3,
+          "imagesVisible": 3,
+          "imageArea": 565533,
+          "largestImageArea": 257638,
+          "imageScreenfuls": 0.31,
+          "imageShareOfMoment": 17.5
+        },
+        "itineraries": {
+          "height": 737,
+          "heightVh": 0.74,
+          "images": 3,
+          "imagesVisible": 3,
+          "imageArea": 196296,
+          "largestImageArea": 65434,
+          "imageScreenfuls": 0.11,
+          "imageShareOfMoment": 14.8
+        },
+        "reasons": {
+          "height": 382,
+          "heightVh": 0.38,
+          "images": 0,
+          "imagesVisible": 0,
+          "imageArea": 0,
+          "largestImageArea": 0,
+          "imageScreenfuls": 0,
+          "imageShareOfMoment": 0
+        },
+        "travel-purpose": {
+          "height": 1000,
+          "heightVh": 1,
+          "images": 1,
+          "imagesVisible": 1,
+          "imageArea": 1800000,
+          "largestImageArea": 1800000,
+          "imageScreenfuls": 1,
+          "imageShareOfMoment": 100
+        },
+        "reviews": {
+          "height": 510,
+          "heightVh": 0.51,
+          "images": 0,
+          "imagesVisible": 0,
+          "imageArea": 0,
+          "largestImageArea": 0,
+          "imageScreenfuls": 0,
+          "imageShareOfMoment": 0
+        },
+        "trust": {
+          "height": 110,
+          "heightVh": 0.11,
+          "images": 3,
+          "imagesVisible": 3,
+          "imageArea": 8888,
+          "largestImageArea": 3764,
+          "imageScreenfuls": 0,
+          "imageShareOfMoment": 4.5
+        },
+        "plan": {
+          "height": 491,
+          "heightVh": 0.49,
+          "images": 0,
+          "imagesVisible": 0,
+          "imageArea": 0,
+          "largestImageArea": 0,
+          "imageScreenfuls": 0,
+          "imageShareOfMoment": 0
+        }
+      },
+      "byPhoto": [
+        {
+          "rank": 1,
+          "moment": "hero",
+          "imageArea": 1800000
+        },
+        {
+          "rank": 2,
+          "moment": "travel-purpose",
+          "imageArea": 1800000
+        },
+        {
+          "rank": 3,
+          "moment": "manifesto",
+          "imageArea": 1280000
+        },
+        {
+          "rank": 4,
+          "moment": "beyond-iconic",
+          "imageArea": 777600
+        },
+        {
+          "rank": 5,
+          "moment": "destinations",
+          "imageArea": 714197
+        },
+        {
+          "rank": 6,
+          "moment": "experiences",
+          "imageArea": 565533
+        },
+        {
+          "rank": 7,
+          "moment": "itineraries",
+          "imageArea": 196296
+        },
+        {
+          "rank": 8,
+          "moment": "trust",
+          "imageArea": 8888
+        },
+        {
+          "rank": 9,
+          "moment": "reasons",
+          "imageArea": 0
+        },
+        {
+          "rank": 10,
+          "moment": "reviews",
+          "imageArea": 0
+        },
+        {
+          "rank": 11,
+          "moment": "plan",
+          "imageArea": 0
+        }
+      ],
+      "byHeight": [
+        {
+          "rank": 1,
+          "moment": "experiences",
+          "height": 1800
+        },
+        {
+          "rank": 2,
+          "moment": "manifesto",
+          "height": 1467
+        },
+        {
+          "rank": 3,
+          "moment": "destinations",
+          "height": 1078
+        },
+        {
+          "rank": 4,
+          "moment": "hero",
+          "height": 1000
+        },
+        {
+          "rank": 5,
+          "moment": "travel-purpose",
+          "height": 1000
+        },
+        {
+          "rank": 6,
+          "moment": "beyond-iconic",
+          "height": 893
+        },
+        {
+          "rank": 7,
+          "moment": "itineraries",
+          "height": 737
+        },
+        {
+          "rank": 8,
+          "moment": "reviews",
+          "height": 510
+        },
+        {
+          "rank": 9,
+          "moment": "plan",
+          "height": 491
+        },
+        {
+          "rank": 10,
+          "moment": "reasons",
+          "height": 382
+        },
+        {
+          "rank": 11,
+          "moment": "trust",
+          "height": 110
+        }
+      ],
+      "mosaic": {
+        "section": {
+          "box": {
+            "x": 0,
+            "y": 3360,
+            "w": 1800,
+            "h": 1078
+          },
+          "heightVh": 1.08,
+          "ground": "rgb(252, 246, 236)",
+          "padTop": 0,
+          "padBottom": 0,
+          "decoration": {
+            "background": "rgb(252, 246, 236)",
+            "ownFill": false,
+            "border": null,
+            "radius": null,
+            "shadow": null,
+            "display": "block"
+          },
+          "pageGround": "rgb(252, 246, 236)"
+        },
+        "container": {
+          "box": {
+            "x": 260,
+            "y": 3360,
+            "w": 1280,
+            "h": 1078
+          },
+          "contentWidth": 1100,
+          "maxWidth": "1280px",
+          "padding": "86.4px 90px 86.4px 90px"
+        },
+        "headBlock": {
+          "box": {
+            "x": 350,
+            "y": 3447,
+            "w": 760,
+            "h": 226
+          },
+          "maxWidth": "760px",
+          "runs": [
+            {
+              "role": "eyebrow",
+              "tag": "p",
+              "text": "DESTINATIONS",
+              "words": 1,
+              "fontPx": 13,
+              "lineHeightPx": 26,
+              "weight": "600",
+              "family": "bodySans",
+              "color": "rgb(36, 43, 48)",
+              "transform": "uppercase",
+              "letterSpacing": "normal",
+              "lines": 1,
+              "inkWidth": 103,
+              "ink": {
+                "top": 3452,
+                "bottom": 3468,
+                "left": 350,
+                "right": 453,
+                "lines": 1
+              }
+            },
+            {
+              "role": "heading",
+              "tag": "h2",
+              "text": "Four Tanzanias, and they are not alike",
+              "words": 7,
+              "fontPx": 62.4,
+              "lineHeightPx": 68.6,
+              "weight": "400",
+              "family": "displaySerif",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "letterSpacing": "normal",
+              "lines": 2,
+              "inkWidth": 713,
+              "ink": {
+                "top": 3483,
+                "bottom": 3627,
+                "left": 350,
+                "right": 1063,
+                "lines": 2
+              }
+            }
+          ]
+        },
+        "gallery": {
+          "box": {
+            "x": 350,
+            "y": 3672,
+            "w": 1100,
+            "h": 680
+          },
+          "display": "grid",
+          "gridTemplateColumns": "74.0781px 74.0781px 74.0781px 74.0781px 74.0781px 74.0781px 74.0781px 74.0781px 74.0781px 74.0781px 74.0781px 74.0781px",
+          "gridTemplateRows": "401.656px 259.141px",
+          "gap": "19.2px / 19.2px",
+          "height": "680px",
+          "pctOfSection": 63.1,
+          "heightVh": 0.68
+        },
+        "tiles": [
+          {
+            "index": 0,
+            "id": "north",
+            "className": "col-span-2 aspect-[7/6] nav:col-span-8 nav:aspect-auto",
+            "box": {
+              "x": 350,
+              "y": 3672,
+              "w": 727,
+              "h": 402
+            },
+            "area": 291979,
+            "aspect": 1.81,
+            "gridColumn": "span 8 / span 8",
+            "gridRow": "auto",
+            "decoration": {
+              "background": "rgb(22, 26, 29)",
+              "ownFill": true,
+              "border": null,
+              "radius": "6px",
+              "shadow": null,
+              "display": "block"
+            },
+            "focusRule": {
+              "outlineWidth": "3px",
+              "outlineStyle": "none",
+              "outlineColor": "oklab(0.680881 0.0277276 0.138854 / 0.5)",
+              "outlineOffset": "0px"
+            },
+            "image": {
+              "src": "/assets/from-serengeti.jpg",
+              "file": "from-serengeti.jpg",
+              "alt": "A safari vehicle among a herd of buffalo on the open Serengeti plains, sunlight breaking through cloud",
+              "natural": {
+                "w": 1696,
+                "h": 978
+              },
+              "rendered": {
+                "w": 727,
+                "h": 402
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "sizes": null,
+              "loading": "lazy",
+              "complete": true,
+              "cover": {
+                "scale": 0.4287,
+                "window": {
+                  "x": 0,
+                  "y": 20,
+                  "w": 1696,
+                  "h": 938
+                },
+                "sharePct": 95.9
+              }
+            },
+            "overlay": {
+              "box": {
+                "x": 350,
+                "y": 3912,
+                "w": 727,
+                "h": 162
+              },
+              "padding": "28.8px 28.8px 28.8px 28.8px",
+              "heightPctOfTile": 40.3
+            },
+            "scrim": {
+              "band": "130px",
+              "bandPctOfTile": 32.4,
+              "clearAtPctOfTile": 74.4,
+              "overlayHeight": 162,
+              "overflowPx": 32
+            },
+            "textRuns": [
+              {
+                "role": "p-0",
+                "tag": "p",
+                "text": "CHAPTER 01",
+                "words": 2,
+                "fontPx": 13,
+                "lineHeightPx": 26,
+                "weight": "600",
+                "family": "bodySans",
+                "color": "rgb(255, 255, 255)",
+                "transform": "uppercase",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 83,
+                "ink": {
+                  "top": 3946,
+                  "bottom": 3962,
+                  "left": 379,
+                  "right": 462,
+                  "lines": 1
+                }
+              },
+              {
+                "role": "h3-1",
+                "tag": "h3",
+                "text": "The North",
+                "words": 2,
+                "fontPx": 62.4,
+                "lineHeightPx": 68.6,
+                "weight": "400",
+                "family": "displaySerif",
+                "color": "rgb(255, 255, 255)",
+                "transform": "none",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 298,
+                "ink": {
+                  "top": 3972,
+                  "bottom": 4047,
+                  "left": 379,
+                  "right": 677,
+                  "lines": 1
+                }
+              }
+            ],
+            "actions": [
+              {
+                "label": "CHAPTER 01The North",
+                "tag": "a",
+                "href": "/destinations/northern-tanzania/",
+                "background": "rgb(22, 26, 29)",
+                "color": "rgb(22, 26, 29)",
+                "fontPx": 19,
+                "box": {
+                  "x": 350,
+                  "y": 3672,
+                  "w": 727,
+                  "h": 402
+                },
+                "kind": "filled",
+                "goldFill": false
+              }
+            ],
+            "bandSample": {
+              "p5": 8.84,
+              "worst": 1.08,
+              "best": 16.7,
+              "meanLum": 0.0306,
+              "pixels": 117774,
+              "band": {
+                "x": 350,
+                "y": 412,
+                "width": 727,
+                "height": 162
+              }
+            },
+            "labelSample": {
+              "p5": 12.18,
+              "worst": 11.47,
+              "best": 16.53,
+              "meanLum": 0.0262,
+              "pixels": 24084,
+              "band": {
+                "x": 379,
+                "y": 482,
+                "width": 669,
+                "height": 36
+              }
+            },
+            "nameSample": {
+              "p5": 13.03,
+              "worst": 11.94,
+              "best": 16.66,
+              "meanLum": 0.0238,
+              "pixels": 46161,
+              "band": {
+                "x": 379,
+                "y": 465,
+                "width": 669,
+                "height": 69
+              }
+            }
+          },
+          {
+            "index": 1,
+            "id": "south",
+            "className": "col-span-1 aspect-[4/5] nav:col-span-4 nav:aspect-auto",
+            "box": {
+              "x": 1096,
+              "y": 3672,
+              "w": 354,
+              "h": 402
+            },
+            "area": 142136,
+            "aspect": 0.881,
+            "gridColumn": "span 4 / span 4",
+            "gridRow": "auto",
+            "decoration": {
+              "background": "rgb(22, 26, 29)",
+              "ownFill": true,
+              "border": null,
+              "radius": "6px",
+              "shadow": null,
+              "display": "block"
+            },
+            "focusRule": {
+              "outlineWidth": "3px",
+              "outlineStyle": "none",
+              "outlineColor": "oklab(0.680881 0.0277276 0.138854 / 0.5)",
+              "outlineOffset": "0px"
+            },
+            "image": {
+              "src": "/assets/zebra-at-mikumi.jpg",
+              "file": "zebra-at-mikumi.jpg",
+              "alt": "A zebra standing in golden grass in Mikumi National Park",
+              "natural": {
+                "w": 1243,
+                "h": 822
+              },
+              "rendered": {
+                "w": 354,
+                "h": 402
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "sizes": null,
+              "loading": "lazy",
+              "complete": true,
+              "cover": {
+                "scale": 0.4891,
+                "window": {
+                  "x": 260,
+                  "y": 0,
+                  "w": 724,
+                  "h": 822
+                },
+                "sharePct": 58.2
+              }
+            },
+            "overlay": {
+              "box": {
+                "x": 1096,
+                "y": 3912,
+                "w": 354,
+                "h": 162
+              },
+              "padding": "28.8px 28.8px 28.8px 28.8px",
+              "heightPctOfTile": 40.3
+            },
+            "scrim": {
+              "band": "130px",
+              "bandPctOfTile": 32.4,
+              "clearAtPctOfTile": 74.4,
+              "overlayHeight": 162,
+              "overflowPx": 32
+            },
+            "textRuns": [
+              {
+                "role": "p-0",
+                "tag": "p",
+                "text": "CHAPTER 02",
+                "words": 2,
+                "fontPx": 13,
+                "lineHeightPx": 26,
+                "weight": "600",
+                "family": "bodySans",
+                "color": "rgb(255, 255, 255)",
+                "transform": "uppercase",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 86,
+                "ink": {
+                  "top": 3946,
+                  "bottom": 3962,
+                  "left": 1125,
+                  "right": 1211,
+                  "lines": 1
+                }
+              },
+              {
+                "role": "h3-1",
+                "tag": "h3",
+                "text": "The South",
+                "words": 2,
+                "fontPx": 62.4,
+                "lineHeightPx": 68.6,
+                "weight": "400",
+                "family": "displaySerif",
+                "color": "rgb(255, 255, 255)",
+                "transform": "none",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 295,
+                "ink": {
+                  "top": 3972,
+                  "bottom": 4047,
+                  "left": 1125,
+                  "right": 1420,
+                  "lines": 1
+                }
+              }
+            ],
+            "actions": [
+              {
+                "label": "CHAPTER 02The South",
+                "tag": "a",
+                "href": "/destinations/southern-tanzania/",
+                "background": "rgb(22, 26, 29)",
+                "color": "rgb(22, 26, 29)",
+                "fontPx": 19,
+                "box": {
+                  "x": 1096,
+                  "y": 3672,
+                  "w": 354,
+                  "h": 402
+                },
+                "kind": "filled",
+                "goldFill": false
+              }
+            ],
+            "bandSample": {
+              "p5": 10.49,
+              "worst": 1.08,
+              "best": 18.01,
+              "meanLum": 0.0306,
+              "pixels": 57348,
+              "band": {
+                "x": 1096,
+                "y": 419,
+                "width": 354,
+                "height": 162
+              }
+            },
+            "labelSample": {
+              "p5": 10.88,
+              "worst": 10.24,
+              "best": 17.07,
+              "meanLum": 0.0273,
+              "pixels": 10656,
+              "band": {
+                "x": 1125,
+                "y": 482,
+                "width": 296,
+                "height": 36
+              }
+            },
+            "nameSample": {
+              "p5": 10.83,
+              "worst": 10.46,
+              "best": 16.89,
+              "meanLum": 0.0309,
+              "pixels": 20424,
+              "band": {
+                "x": 1125,
+                "y": 465,
+                "width": 296,
+                "height": 69
+              }
+            }
+          },
+          {
+            "index": 2,
+            "id": "west",
+            "className": "col-span-1 aspect-[4/5] nav:col-span-5 nav:aspect-auto",
+            "box": {
+              "x": 350,
+              "y": 4093,
+              "w": 447,
+              "h": 259
+            },
+            "area": 115872,
+            "aspect": 1.725,
+            "gridColumn": "span 5 / span 5",
+            "gridRow": "auto",
+            "decoration": {
+              "background": "rgb(22, 26, 29)",
+              "ownFill": true,
+              "border": null,
+              "radius": "6px",
+              "shadow": null,
+              "display": "block"
+            },
+            "focusRule": {
+              "outlineWidth": "3px",
+              "outlineStyle": "none",
+              "outlineColor": "oklab(0.680881 0.0277276 0.138854 / 0.5)",
+              "outlineOffset": "0px"
+            },
+            "image": {
+              "src": "/assets/lake-tanganyika.jpg",
+              "file": "lake-tanganyika.jpg",
+              "alt": "Forested escarpment falling to a sand shoreline on Lake Tanganyika, deep blue water and cloud over the ridge",
+              "natural": {
+                "w": 2048,
+                "h": 1502
+              },
+              "rendered": {
+                "w": 447,
+                "h": 259
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "sizes": null,
+              "loading": "lazy",
+              "complete": true,
+              "cover": {
+                "scale": 0.2183,
+                "window": {
+                  "x": 0,
+                  "y": 158,
+                  "w": 2048,
+                  "h": 1187
+                },
+                "sharePct": 79
+              }
+            },
+            "overlay": {
+              "box": {
+                "x": 350,
+                "y": 4190,
+                "w": 447,
+                "h": 162
+              },
+              "padding": "28.8px 28.8px 28.8px 28.8px",
+              "heightPctOfTile": 62.4
+            },
+            "scrim": {
+              "band": "130px",
+              "bandPctOfTile": 50.2,
+              "clearAtPctOfTile": 115.4,
+              "overlayHeight": 162,
+              "overflowPx": 32
+            },
+            "textRuns": [
+              {
+                "role": "p-0",
+                "tag": "p",
+                "text": "CHAPTER 03",
+                "words": 2,
+                "fontPx": 13,
+                "lineHeightPx": 26,
+                "weight": "600",
+                "family": "bodySans",
+                "color": "rgb(255, 255, 255)",
+                "transform": "uppercase",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 86,
+                "ink": {
+                  "top": 4224,
+                  "bottom": 4240,
+                  "left": 379,
+                  "right": 465,
+                  "lines": 1
+                }
+              },
+              {
+                "role": "h3-1",
+                "tag": "h3",
+                "text": "The West",
+                "words": 2,
+                "fontPx": 62.4,
+                "lineHeightPx": 68.6,
+                "weight": "400",
+                "family": "displaySerif",
+                "color": "rgb(255, 255, 255)",
+                "transform": "none",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 264,
+                "ink": {
+                  "top": 4251,
+                  "bottom": 4326,
+                  "left": 379,
+                  "right": 643,
+                  "lines": 1
+                }
+              }
+            ],
+            "actions": [
+              {
+                "label": "CHAPTER 03The West",
+                "tag": "a",
+                "href": "/destinations/western-tanzania/",
+                "background": "rgb(22, 26, 29)",
+                "color": "rgb(22, 26, 29)",
+                "fontPx": 19,
+                "box": {
+                  "x": 350,
+                  "y": 4093,
+                  "w": 447,
+                  "h": 259
+                },
+                "kind": "filled",
+                "goldFill": false
+              }
+            ],
+            "bandSample": {
+              "p5": 8.46,
+              "worst": 1.08,
+              "best": 17.11,
+              "meanLum": 0.0274,
+              "pixels": 72414,
+              "band": {
+                "x": 350,
+                "y": 419,
+                "width": 447,
+                "height": 162
+              }
+            },
+            "labelSample": {
+              "p5": 10.91,
+              "worst": 10.57,
+              "best": 16.89,
+              "meanLum": 0.0265,
+              "pixels": 14040,
+              "band": {
+                "x": 379,
+                "y": 482,
+                "width": 390,
+                "height": 36
+              }
+            },
+            "nameSample": {
+              "p5": 13.68,
+              "worst": 11.97,
+              "best": 16.89,
+              "meanLum": 0.0205,
+              "pixels": 26910,
+              "band": {
+                "x": 379,
+                "y": 466,
+                "width": 390,
+                "height": 69
+              }
+            }
+          },
+          {
+            "index": 3,
+            "id": "coast",
+            "className": "col-span-2 aspect-[16/9] nav:col-span-7 nav:aspect-auto",
+            "box": {
+              "x": 816,
+              "y": 4093,
+              "w": 634,
+              "h": 259
+            },
+            "area": 164210,
+            "aspect": 2.445,
+            "gridColumn": "span 7 / span 7",
+            "gridRow": "auto",
+            "decoration": {
+              "background": "rgb(22, 26, 29)",
+              "ownFill": true,
+              "border": null,
+              "radius": "6px",
+              "shadow": null,
+              "display": "block"
+            },
+            "focusRule": {
+              "outlineWidth": "3px",
+              "outlineStyle": "none",
+              "outlineColor": "oklab(0.680881 0.0277276 0.138854 / 0.5)",
+              "outlineOffset": "0px"
+            },
+            "image": {
+              "src": "/assets/zanzibar-3.jpg",
+              "file": "zanzibar-3.jpg",
+              "alt": "Aerial view of a Zanzibar beach: thatched parasols and palms above white sand, turquoise surf breaking along the shore",
+              "natural": {
+                "w": 1443,
+                "h": 960
+              },
+              "rendered": {
+                "w": 634,
+                "h": 259
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "sizes": null,
+              "loading": "lazy",
+              "complete": true,
+              "cover": {
+                "scale": 0.4394,
+                "window": {
+                  "x": 0,
+                  "y": 185,
+                  "w": 1443,
+                  "h": 589
+                },
+                "sharePct": 61.4
+              }
+            },
+            "overlay": {
+              "box": {
+                "x": 816,
+                "y": 4190,
+                "w": 634,
+                "h": 162
+              },
+              "padding": "28.8px 28.8px 28.8px 28.8px",
+              "heightPctOfTile": 62.4
+            },
+            "scrim": {
+              "band": "130px",
+              "bandPctOfTile": 50.2,
+              "clearAtPctOfTile": 115.4,
+              "overlayHeight": 162,
+              "overflowPx": 32
+            },
+            "textRuns": [
+              {
+                "role": "p-0",
+                "tag": "p",
+                "text": "CHAPTER 04",
+                "words": 2,
+                "fontPx": 13,
+                "lineHeightPx": 26,
+                "weight": "600",
+                "family": "bodySans",
+                "color": "rgb(255, 255, 255)",
+                "transform": "uppercase",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 87,
+                "ink": {
+                  "top": 4224,
+                  "bottom": 4240,
+                  "left": 845,
+                  "right": 932,
+                  "lines": 1
+                }
+              },
+              {
+                "role": "h3-1",
+                "tag": "h3",
+                "text": "The Coast",
+                "words": 2,
+                "fontPx": 62.4,
+                "lineHeightPx": 68.6,
+                "weight": "400",
+                "family": "displaySerif",
+                "color": "rgb(255, 255, 255)",
+                "transform": "none",
+                "letterSpacing": "normal",
+                "lines": 1,
+                "inkWidth": 284,
+                "ink": {
+                  "top": 4251,
+                  "bottom": 4326,
+                  "left": 845,
+                  "right": 1129,
+                  "lines": 1
+                }
+              }
+            ],
+            "actions": [
+              {
+                "label": "CHAPTER 04The Coast",
+                "tag": "a",
+                "href": "/destinations/coast-and-islands/",
+                "background": "rgb(22, 26, 29)",
+                "color": "rgb(22, 26, 29)",
+                "fontPx": 19,
+                "box": {
+                  "x": 816,
+                  "y": 4093,
+                  "w": 634,
+                  "h": 259
+                },
+                "kind": "filled",
+                "goldFill": false
+              }
+            ],
+            "bandSample": {
+              "p5": 8.74,
+              "worst": 1.08,
+              "best": 16.63,
+              "meanLum": 0.039,
+              "pixels": 102708,
+              "band": {
+                "x": 816,
+                "y": 419,
+                "width": 634,
+                "height": 162
+              }
+            },
+            "labelSample": {
+              "p5": 11.07,
+              "worst": 10.13,
+              "best": 16.46,
+              "meanLum": 0.0353,
+              "pixels": 20736,
+              "band": {
+                "x": 845,
+                "y": 482,
+                "width": 576,
+                "height": 36
+              }
+            },
+            "nameSample": {
+              "p5": 11.08,
+              "worst": 10.75,
+              "best": 15.74,
+              "meanLum": 0.0358,
+              "pixels": 39744,
+              "band": {
+                "x": 845,
+                "y": 466,
+                "width": 576,
+                "height": 69
+              }
+            }
+          }
+        ],
+        "composition": {
+          "tileAreaTotal": 714197,
+          "tileAreaPctOfSection": 36.8,
+          "tileAreaScreenfuls": 0.4,
+          "areasSorted": [
+            291979,
+            164210,
+            142136,
+            115872
+          ],
+          "northVsNextLargest": 1.78,
+          "northVsSmallest": 2.52,
+          "northIsLargest": true,
+          "distinctWidths": 4,
+          "distinctHeights": 2,
+          "distinctAreas": 4,
+          "areaSpreadPct": 98.6,
+          "runsPerTile": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "wordsPerTile": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "filledActionsInTiles": 4,
+          "goldActionsInTiles": 0,
+          "paragraphsBeyondLabel": 0
+        },
+        "viewport": {
+          "w": 1800,
+          "h": 1000
+        },
+        "focus": {
+          "found": {
+            "north": {
+              "tag": "a",
+              "label": "CHAPTER 01The North",
+              "chapter": "north",
+              "focusVisible": true,
+              "outline": "2px solid rgb(22, 26, 29)",
+              "outlineWidth": "2px",
+              "outlineStyle": "solid",
+              "outlineColor": "rgb(22, 26, 29)",
+              "outlineOffset": "4px",
+              "box": {
+                "w": 727,
+                "h": 402
+              },
+              "tabIndex": 12
+            },
+            "south": {
+              "tag": "a",
+              "label": "CHAPTER 02The South",
+              "chapter": "south",
+              "focusVisible": true,
+              "outline": "2px solid rgb(22, 26, 29)",
+              "outlineWidth": "2px",
+              "outlineStyle": "solid",
+              "outlineColor": "rgb(22, 26, 29)",
+              "outlineOffset": "4px",
+              "box": {
+                "w": 354,
+                "h": 402
+              },
+              "tabIndex": 13
+            },
+            "west": {
+              "tag": "a",
+              "label": "CHAPTER 03The West",
+              "chapter": "west",
+              "focusVisible": true,
+              "outline": "2px solid rgb(22, 26, 29)",
+              "outlineWidth": "2px",
+              "outlineStyle": "solid",
+              "outlineColor": "rgb(22, 26, 29)",
+              "outlineOffset": "4px",
+              "box": {
+                "w": 447,
+                "h": 259
+              },
+              "tabIndex": 14
+            },
+            "coast": {
+              "tag": "a",
+              "label": "CHAPTER 04The Coast",
+              "chapter": "coast",
+              "focusVisible": true,
+              "outline": "2px solid rgb(22, 26, 29)",
+              "outlineWidth": "2px",
+              "outlineStyle": "solid",
+              "outlineColor": "rgb(22, 26, 29)",
+              "outlineOffset": "4px",
+              "box": {
+                "w": 634,
+                "h": 259
+              },
+              "tabIndex": 15
+            }
+          },
+          "stops": 15,
+          "trail": [
+            {
+              "index": 1,
+              "tag": "a",
+              "label": "",
+              "chapter": null
+            },
+            {
+              "index": 2,
+              "tag": "button",
+              "label": "SAFARIS",
+              "chapter": null
+            },
+            {
+              "index": 3,
+              "tag": "a",
+              "label": "ITINERARIES",
+              "chapter": null
+            },
+            {
+              "index": 4,
+              "tag": "button",
+              "label": "TRAVEL WITH PURPOSE",
+              "chapter": null
+            },
+            {
+              "index": 5,
+              "tag": "button",
+              "label": "ABOUT US",
+              "chapter": null
+            },
+            {
+              "index": 6,
+              "tag": "a",
+              "label": "CONTACT",
+              "chapter": null
+            },
+            {
+              "index": 7,
+              "tag": "a",
+              "label": "+39 371 176 4350",
+              "chapter": null
+            },
+            {
+              "index": 8,
+              "tag": "button",
+              "label": "PLAN MY JOURNEY",
+              "chapter": null
+            },
+            {
+              "index": 9,
+              "tag": "a",
+              "label": "Explore Tanzania",
+              "chapter": null
+            },
+            {
+              "index": 10,
+              "tag": "button",
+              "label": "Plan my journey",
+              "chapter": null
+            },
+            {
+              "index": 11,
+              "tag": "a",
+              "label": "Explore Tanzania",
+              "chapter": null
+            },
+            {
+              "index": 12,
+              "tag": "a",
+              "label": "CHAPTER 01The North",
+              "chapter": "north"
+            },
+            {
+              "index": 13,
+              "tag": "a",
+              "label": "CHAPTER 02The South",
+              "chapter": "south"
+            },
+            {
+              "index": 14,
+              "tag": "a",
+              "label": "CHAPTER 03The West",
+              "chapter": "west"
+            },
+            {
+              "index": 15,
+              "tag": "a",
+              "label": "CHAPTER 04The Coast",
+              "chapter": "coast"
+            }
+          ]
+        },
+        "contrastCompatibility": {
+          "p5": {
+            "min": 8.46,
+            "max": 10.49,
+            "mean": 9.133,
+            "range": 2.03,
+            "rangePctOfMean": 22.2
+          },
+          "meanLum": {
+            "min": 0.027,
+            "max": 0.039,
+            "mean": 0.032,
+            "range": 0.012,
+            "rangePctOfMean": 36.4
+          },
+          "labelP5": {
+            "min": 10.88,
+            "max": 12.18,
+            "mean": 11.26,
+            "range": 1.3,
+            "rangePctOfMean": 11.5
+          },
+          "nameP5": {
+            "min": 10.83,
+            "max": 13.68,
+            "mean": 12.155,
+            "range": 2.85,
+            "rangePctOfMean": 23.4
+          },
+          "floors": {
+            "label": 9.22,
+            "name": 3
+          },
+          "labelFailures": [],
+          "perTile": {
+            "north": {
+              "file": "from-serengeti.jpg",
+              "p5": 8.84,
+              "labelP5": 12.18,
+              "nameP5": 13.03,
+              "meanLum": 0.0306
+            },
+            "south": {
+              "file": "zebra-at-mikumi.jpg",
+              "p5": 10.49,
+              "labelP5": 10.88,
+              "nameP5": 10.83,
+              "meanLum": 0.0306
+            },
+            "west": {
+              "file": "lake-tanganyika.jpg",
+              "p5": 8.46,
+              "labelP5": 10.91,
+              "nameP5": 13.68,
+              "meanLum": 0.0274
+            },
+            "coast": {
+              "file": "zanzibar-3.jpg",
+              "p5": 8.74,
+              "labelP5": 11.07,
+              "nameP5": 11.08,
+              "meanLum": 0.039
+            }
+          }
+        }
+      }
+    }
+  }
+}

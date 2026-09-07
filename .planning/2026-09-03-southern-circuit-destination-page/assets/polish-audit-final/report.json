@@ -1,0 +1,2529 @@
+{
+  "360": {
+    "pageHeight": 13844,
+    "overflowX": 0,
+    "boxes": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "heading": "The parks get larger. The vehicle becomes optional.",
+        "top": 0,
+        "height": 823,
+        "background": "rgb(43, 30, 10)"
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "the-south-begins",
+        "heading": "Tanzania’s other half",
+        "top": 823,
+        "height": 1245,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "nyerere",
+        "heading": "Tanzania’s largest park, and its largest river.",
+        "top": 2068,
+        "height": 1040,
+        "background": "rgb(82, 58, 20)"
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "ruaha",
+        "heading": "Two Africas meet in one valley.",
+        "top": 3108,
+        "height": 1328,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "ruaha-convergence",
+        "heading": "The southern limit of one Africa.",
+        "top": 4436,
+        "height": 852,
+        "background": "rgb(255, 255, 255)"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "udzungwa",
+        "heading": "Then the plain hits a wall of forest.",
+        "top": 5288,
+        "height": 1469,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "mikumi",
+        "heading": "Where the water still runs the other way.",
+        "top": 6757,
+        "height": 1073,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "id": "iringa",
+        "heading": "Ruaha is a Hehe word. It means river.",
+        "top": 7830,
+        "height": 902,
+        "background": "rgb(82, 58, 20)"
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "id": "ways-to-travel",
+        "heading": "How you move changes what you see.",
+        "top": 8733,
+        "height": 1353,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 9,
+        "tag": "div",
+        "id": null,
+        "heading": "There is no single route.",
+        "top": 10086,
+        "height": 2108,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "id": "south-close",
+        "heading": "The river takes its time getting to the sea.",
+        "top": 12194,
+        "height": 673,
+        "background": "rgb(43, 30, 10)"
+      }
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "The parks get larger. The vehicle becomes optional.",
+        "top": 176,
+        "left": 18,
+        "width": 324,
+        "height": 181,
+        "fontSize": "42px",
+        "lineHeight": "45.36px"
+      },
+      {
+        "tag": "h2",
+        "text": "Tanzania’s other half",
+        "top": 947,
+        "left": 18,
+        "width": 324,
+        "height": 88,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Tanzania’s largest park, and its largest river.",
+        "top": 2204,
+        "left": 18,
+        "width": 324,
+        "height": 132,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Two Africas meet in one valley.",
+        "top": 3292,
+        "left": 18,
+        "width": 324,
+        "height": 155,
+        "fontSize": "48px",
+        "lineHeight": "51.84px"
+      },
+      {
+        "tag": "h2",
+        "text": "The southern limit of one Africa.",
+        "top": 4516,
+        "left": 18,
+        "width": 324,
+        "height": 132,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Then the plain hits a wall of forest.",
+        "top": 5916,
+        "left": 18,
+        "width": 324,
+        "height": 132,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Where the water still runs the other way.",
+        "top": 6901,
+        "left": 18,
+        "width": 324,
+        "height": 132,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Ruaha is a Hehe word. It means river.",
+        "top": 7958,
+        "left": 18,
+        "width": 324,
+        "height": 132,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "How you move changes what you see.",
+        "top": 8805,
+        "left": 18,
+        "width": 324,
+        "height": 132,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h3",
+        "text": "The river is the road.",
+        "top": 9118,
+        "left": 70,
+        "width": 272,
+        "height": 28,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "The bush at the scale of a footprint.",
+        "top": 9339,
+        "left": 70,
+        "width": 272,
+        "height": 56,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "Dawn, dusk, and after dark.",
+        "top": 9588,
+        "left": 70,
+        "width": 272,
+        "height": 56,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "Half a day to a waterfall. Two to a ridge.",
+        "top": 9837,
+        "left": 70,
+        "width": 272,
+        "height": 56,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h2",
+        "text": "There is no single route.",
+        "top": 10166,
+        "left": 18,
+        "width": 324,
+        "height": 88,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h3",
+        "text": "BY ROAD AND RAIL",
+        "top": 10834,
+        "left": 18,
+        "width": 342,
+        "height": 37,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h3",
+        "text": "BY AIR",
+        "top": 11219,
+        "left": 18,
+        "width": 342,
+        "height": 37,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h3",
+        "text": "WHEN",
+        "top": 11662,
+        "left": 18,
+        "width": 324,
+        "height": 24,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h2",
+        "text": "The river takes its time getting to the sea.",
+        "top": 12274,
+        "left": 18,
+        "width": 324,
+        "height": 211,
+        "fontSize": "48px",
+        "lineHeight": "52.8px"
+      }
+    ],
+    "images": [
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 10,
+        "left": 78,
+        "width": 65,
+        "height": 40,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 16,
+        "left": -293,
+        "width": 174,
+        "height": 47,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "A lioness at the edge of shallow water in Ruaha, dry grass and low scrub behind her",
+        "src": "lion-at-ruaha.jpg",
+        "top": 3503,
+        "left": 18,
+        "width": 324,
+        "height": 216,
+        "naturalWidth": 1524,
+        "naturalHeight": 933,
+        "objectFit": "cover",
+        "objectPosition": "50% 42%"
+      },
+      {
+        "alt": "The forested Udzungwa escarpment rising straight off flat farmland, a waterfall dropping through the trees and cloud caught along the ridge",
+        "src": "udzungwa.jpg",
+        "top": 5288,
+        "left": 0,
+        "width": 360,
+        "height": 480,
+        "naturalWidth": 2333,
+        "naturalHeight": 1360,
+        "objectFit": "cover",
+        "objectPosition": "50% 62%"
+      },
+      {
+        "alt": "A zebra standing in tall dry grass on the Mkata floodplain at Mikumi",
+        "src": "zebra-at-mikumi.jpg",
+        "top": 7065,
+        "left": 18,
+        "width": 324,
+        "height": 216,
+        "naturalWidth": 1243,
+        "naturalHeight": 822,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 12930,
+        "left": 18,
+        "width": 220,
+        "height": 59,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      }
+    ]
+  },
+  "390": {
+    "pageHeight": 13337,
+    "overflowX": 0,
+    "boxes": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "heading": "The parks get larger. The vehicle becomes optional.",
+        "top": 0,
+        "height": 861,
+        "background": "rgb(43, 30, 10)"
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "the-south-begins",
+        "heading": "Tanzania’s other half",
+        "top": 861,
+        "height": 1218,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "nyerere",
+        "heading": "Tanzania’s largest park, and its largest river.",
+        "top": 2079,
+        "height": 986,
+        "background": "rgb(82, 58, 20)"
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "ruaha",
+        "heading": "Two Africas meet in one valley.",
+        "top": 3065,
+        "height": 1260,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "ruaha-convergence",
+        "heading": "The southern limit of one Africa.",
+        "top": 4325,
+        "height": 788,
+        "background": "rgb(255, 255, 255)"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "udzungwa",
+        "heading": "Then the plain hits a wall of forest.",
+        "top": 5113,
+        "height": 1365,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "mikumi",
+        "heading": "Where the water still runs the other way.",
+        "top": 6478,
+        "height": 1037,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "id": "iringa",
+        "heading": "Ruaha is a Hehe word. It means river.",
+        "top": 7515,
+        "height": 844,
+        "background": "rgb(82, 58, 20)"
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "id": "ways-to-travel",
+        "heading": "How you move changes what you see.",
+        "top": 8359,
+        "height": 1325,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 9,
+        "tag": "div",
+        "id": null,
+        "heading": "There is no single route.",
+        "top": 9684,
+        "height": 2086,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "id": "south-close",
+        "heading": "The river takes its time getting to the sea.",
+        "top": 11770,
+        "height": 620,
+        "background": "rgb(43, 30, 10)"
+      }
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "The parks get larger. The vehicle becomes optional.",
+        "top": 176,
+        "left": 20,
+        "width": 351,
+        "height": 199,
+        "fontSize": "46px",
+        "lineHeight": "49.68px"
+      },
+      {
+        "tag": "h2",
+        "text": "Tanzania’s other half",
+        "top": 985,
+        "left": 20,
+        "width": 351,
+        "height": 88,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Tanzania’s largest park, and its largest river.",
+        "top": 2215,
+        "left": 20,
+        "width": 351,
+        "height": 132,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Two Africas meet in one valley.",
+        "top": 3217,
+        "left": 20,
+        "width": 351,
+        "height": 155,
+        "fontSize": "48px",
+        "lineHeight": "51.84px"
+      },
+      {
+        "tag": "h2",
+        "text": "The southern limit of one Africa.",
+        "top": 4405,
+        "left": 20,
+        "width": 351,
+        "height": 88,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Then the plain hits a wall of forest.",
+        "top": 5767,
+        "left": 20,
+        "width": 351,
+        "height": 88,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Where the water still runs the other way.",
+        "top": 6622,
+        "left": 20,
+        "width": 351,
+        "height": 132,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Ruaha is a Hehe word. It means river.",
+        "top": 7643,
+        "left": 20,
+        "width": 351,
+        "height": 132,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "How you move changes what you see.",
+        "top": 8431,
+        "left": 20,
+        "width": 351,
+        "height": 132,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h3",
+        "text": "The river is the road.",
+        "top": 8744,
+        "left": 72,
+        "width": 299,
+        "height": 28,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "The bush at the scale of a footprint.",
+        "top": 8965,
+        "left": 72,
+        "width": 299,
+        "height": 56,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "Dawn, dusk, and after dark.",
+        "top": 9214,
+        "left": 72,
+        "width": 299,
+        "height": 28,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "Half a day to a waterfall. Two to a ridge.",
+        "top": 9435,
+        "left": 72,
+        "width": 299,
+        "height": 56,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h2",
+        "text": "There is no single route.",
+        "top": 9764,
+        "left": 20,
+        "width": 351,
+        "height": 88,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h3",
+        "text": "BY ROAD AND RAIL",
+        "top": 10430,
+        "left": 20,
+        "width": 371,
+        "height": 37,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h3",
+        "text": "BY AIR",
+        "top": 10815,
+        "left": 20,
+        "width": 371,
+        "height": 37,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h3",
+        "text": "WHEN",
+        "top": 11238,
+        "left": 20,
+        "width": 351,
+        "height": 24,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h2",
+        "text": "The river takes its time getting to the sea.",
+        "top": 11850,
+        "left": 20,
+        "width": 351,
+        "height": 158,
+        "fontSize": "48px",
+        "lineHeight": "52.8px"
+      }
+    ],
+    "images": [
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 10,
+        "left": 80,
+        "width": 92,
+        "height": 40,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 16,
+        "left": -319,
+        "width": 174,
+        "height": 47,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "A lioness at the edge of shallow water in Ruaha, dry grass and low scrub behind her",
+        "src": "lion-at-ruaha.jpg",
+        "top": 3428,
+        "left": 20,
+        "width": 351,
+        "height": 234,
+        "naturalWidth": 1524,
+        "naturalHeight": 933,
+        "objectFit": "cover",
+        "objectPosition": "50% 42%"
+      },
+      {
+        "alt": "The forested Udzungwa escarpment rising straight off flat farmland, a waterfall dropping through the trees and cloud caught along the ridge",
+        "src": "udzungwa.jpg",
+        "top": 5113,
+        "left": 0,
+        "width": 390,
+        "height": 506,
+        "naturalWidth": 2333,
+        "naturalHeight": 1360,
+        "objectFit": "cover",
+        "objectPosition": "50% 62%"
+      },
+      {
+        "alt": "A zebra standing in tall dry grass on the Mkata floodplain at Mikumi",
+        "src": "zebra-at-mikumi.jpg",
+        "top": 6786,
+        "left": 20,
+        "width": 351,
+        "height": 234,
+        "naturalWidth": 1243,
+        "naturalHeight": 822,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 12454,
+        "left": 20,
+        "width": 220,
+        "height": 59,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      }
+    ]
+  },
+  "430": {
+    "pageHeight": 13097,
+    "overflowX": 0,
+    "boxes": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "heading": "The parks get larger. The vehicle becomes optional.",
+        "top": 0,
+        "height": 892,
+        "background": "rgb(43, 30, 10)"
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "the-south-begins",
+        "heading": "Tanzania’s other half",
+        "top": 892,
+        "height": 1079,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "nyerere",
+        "heading": "Tanzania’s largest park, and its largest river.",
+        "top": 1971,
+        "height": 955,
+        "background": "rgb(82, 58, 20)"
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "ruaha",
+        "heading": "Two Africas meet in one valley.",
+        "top": 2926,
+        "height": 1233,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "ruaha-convergence",
+        "heading": "The southern limit of one Africa.",
+        "top": 4158,
+        "height": 788,
+        "background": "rgb(255, 255, 255)"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "udzungwa",
+        "heading": "Then the plain hits a wall of forest.",
+        "top": 4946,
+        "height": 1418,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "mikumi",
+        "heading": "Where the water still runs the other way.",
+        "top": 6365,
+        "height": 1017,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "id": "iringa",
+        "heading": "Ruaha is a Hehe word. It means river.",
+        "top": 7382,
+        "height": 800,
+        "background": "rgb(82, 58, 20)"
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "id": "ways-to-travel",
+        "heading": "How you move changes what you see.",
+        "top": 8181,
+        "height": 1305,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 9,
+        "tag": "div",
+        "id": null,
+        "heading": "There is no single route.",
+        "top": 9486,
+        "height": 2099,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "id": "south-close",
+        "heading": "The river takes its time getting to the sea.",
+        "top": 11586,
+        "height": 594,
+        "background": "rgb(43, 30, 10)"
+      }
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "The parks get larger. The vehicle becomes optional.",
+        "top": 176,
+        "left": 22,
+        "width": 387,
+        "height": 229,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Tanzania’s other half",
+        "top": 1016,
+        "left": 22,
+        "width": 387,
+        "height": 44,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Tanzania’s largest park, and its largest river.",
+        "top": 2107,
+        "left": 22,
+        "width": 387,
+        "height": 132,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Two Africas meet in one valley.",
+        "top": 3078,
+        "left": 22,
+        "width": 387,
+        "height": 104,
+        "fontSize": "48px",
+        "lineHeight": "51.84px"
+      },
+      {
+        "tag": "h2",
+        "text": "The southern limit of one Africa.",
+        "top": 4238,
+        "left": 22,
+        "width": 387,
+        "height": 88,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Then the plain hits a wall of forest.",
+        "top": 5654,
+        "left": 22,
+        "width": 387,
+        "height": 88,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Where the water still runs the other way.",
+        "top": 6509,
+        "left": 22,
+        "width": 387,
+        "height": 88,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Ruaha is a Hehe word. It means river.",
+        "top": 7510,
+        "left": 22,
+        "width": 387,
+        "height": 88,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "How you move changes what you see.",
+        "top": 8253,
+        "left": 22,
+        "width": 387,
+        "height": 132,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h3",
+        "text": "The river is the road.",
+        "top": 8566,
+        "left": 74,
+        "width": 335,
+        "height": 28,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "The bush at the scale of a footprint.",
+        "top": 8787,
+        "left": 74,
+        "width": 335,
+        "height": 56,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "Dawn, dusk, and after dark.",
+        "top": 9036,
+        "left": 74,
+        "width": 335,
+        "height": 28,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "Half a day to a waterfall. Two to a ridge.",
+        "top": 9257,
+        "left": 74,
+        "width": 335,
+        "height": 56,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h2",
+        "text": "There is no single route.",
+        "top": 9566,
+        "left": 22,
+        "width": 387,
+        "height": 88,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h3",
+        "text": "BY ROAD AND RAIL",
+        "top": 10266,
+        "left": 22,
+        "width": 409,
+        "height": 37,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h3",
+        "text": "BY AIR",
+        "top": 10651,
+        "left": 22,
+        "width": 409,
+        "height": 37,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h3",
+        "text": "WHEN",
+        "top": 11074,
+        "left": 22,
+        "width": 387,
+        "height": 24,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h2",
+        "text": "The river takes its time getting to the sea.",
+        "top": 11666,
+        "left": 22,
+        "width": 387,
+        "height": 158,
+        "fontSize": "48px",
+        "lineHeight": "52.8px"
+      }
+    ],
+    "images": [
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 10,
+        "left": 82,
+        "width": 128,
+        "height": 40,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 16,
+        "left": -354,
+        "width": 174,
+        "height": 47,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "A lioness at the edge of shallow water in Ruaha, dry grass and low scrub behind her",
+        "src": "lion-at-ruaha.jpg",
+        "top": 3237,
+        "left": 22,
+        "width": 387,
+        "height": 258,
+        "naturalWidth": 1524,
+        "naturalHeight": 933,
+        "objectFit": "cover",
+        "objectPosition": "50% 42%"
+      },
+      {
+        "alt": "The forested Udzungwa escarpment rising straight off flat farmland, a waterfall dropping through the trees and cloud caught along the ridge",
+        "src": "udzungwa.jpg",
+        "top": 4946,
+        "left": 0,
+        "width": 430,
+        "height": 559,
+        "naturalWidth": 2333,
+        "naturalHeight": 1360,
+        "objectFit": "cover",
+        "objectPosition": "50% 62%"
+      },
+      {
+        "alt": "A zebra standing in tall dry grass on the Mkata floodplain at Mikumi",
+        "src": "zebra-at-mikumi.jpg",
+        "top": 6629,
+        "left": 22,
+        "width": 387,
+        "height": 258,
+        "naturalWidth": 1243,
+        "naturalHeight": 822,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 12243,
+        "left": 22,
+        "width": 220,
+        "height": 59,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      }
+    ]
+  },
+  "768": {
+    "pageHeight": 12352,
+    "overflowX": 0,
+    "boxes": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "heading": "The parks get larger. The vehicle becomes optional.",
+        "top": 0,
+        "height": 1095,
+        "background": "rgb(43, 30, 10)"
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "the-south-begins",
+        "heading": "Tanzania’s other half",
+        "top": 1095,
+        "height": 863,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "nyerere",
+        "heading": "Tanzania’s largest park, and its largest river.",
+        "top": 1959,
+        "height": 709,
+        "background": "rgb(82, 58, 20)"
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "ruaha",
+        "heading": "Two Africas meet in one valley.",
+        "top": 2668,
+        "height": 1241,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "ruaha-convergence",
+        "heading": "The southern limit of one Africa.",
+        "top": 3909,
+        "height": 788,
+        "background": "rgb(255, 255, 255)"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "udzungwa",
+        "heading": "Then the plain hits a wall of forest.",
+        "top": 4697,
+        "height": 1251,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "mikumi",
+        "heading": "Where the water still runs the other way.",
+        "top": 5949,
+        "height": 1080,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "id": "iringa",
+        "heading": "Ruaha is a Hehe word. It means river.",
+        "top": 7029,
+        "height": 687,
+        "background": "rgb(82, 58, 20)"
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "id": "ways-to-travel",
+        "heading": "How you move changes what you see.",
+        "top": 7715,
+        "height": 1181,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 9,
+        "tag": "div",
+        "id": null,
+        "heading": "There is no single route.",
+        "top": 8896,
+        "height": 2190,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "id": "south-close",
+        "heading": "The river takes its time getting to the sea.",
+        "top": 11086,
+        "height": 458,
+        "background": "rgb(43, 30, 10)"
+      }
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "The parks get larger. The vehicle becomes optional.",
+        "top": 176,
+        "left": 38,
+        "width": 691,
+        "height": 198,
+        "fontSize": "60px",
+        "lineHeight": "66px"
+      },
+      {
+        "tag": "h2",
+        "text": "Tanzania’s other half",
+        "top": 1219,
+        "left": 38,
+        "width": 392,
+        "height": 44,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Tanzania’s largest park, and its largest river.",
+        "top": 2095,
+        "left": 38,
+        "width": 476,
+        "height": 88,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Two Africas meet in one valley.",
+        "top": 2820,
+        "left": 38,
+        "width": 612,
+        "height": 104,
+        "fontSize": "48px",
+        "lineHeight": "51.84px"
+      },
+      {
+        "tag": "h2",
+        "text": "The southern limit of one Africa.",
+        "top": 3989,
+        "left": 38,
+        "width": 504,
+        "height": 88,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Then the plain hits a wall of forest.",
+        "top": 5432,
+        "left": 38,
+        "width": 448,
+        "height": 88,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Where the water still runs the other way.",
+        "top": 6093,
+        "left": 38,
+        "width": 476,
+        "height": 88,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "Ruaha is a Hehe word. It means river.",
+        "top": 7157,
+        "left": 38,
+        "width": 504,
+        "height": 88,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h2",
+        "text": "How you move changes what you see.",
+        "top": 7787,
+        "left": 38,
+        "width": 476,
+        "height": 88,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h3",
+        "text": "The river is the road.",
+        "top": 8056,
+        "left": 90,
+        "width": 374,
+        "height": 28,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "The bush at the scale of a footprint.",
+        "top": 8257,
+        "left": 90,
+        "width": 374,
+        "height": 56,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "Dawn, dusk, and after dark.",
+        "top": 8486,
+        "left": 90,
+        "width": 374,
+        "height": 28,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "Half a day to a waterfall. Two to a ridge.",
+        "top": 8687,
+        "left": 90,
+        "width": 374,
+        "height": 56,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h2",
+        "text": "There is no single route.",
+        "top": 8976,
+        "left": 38,
+        "width": 448,
+        "height": 44,
+        "fontSize": "40px",
+        "lineHeight": "44px"
+      },
+      {
+        "tag": "h3",
+        "text": "BY ROAD AND RAIL",
+        "top": 9886,
+        "left": 38,
+        "width": 730,
+        "height": 37,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h3",
+        "text": "BY AIR",
+        "top": 10251,
+        "left": 38,
+        "width": 730,
+        "height": 37,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h3",
+        "text": "WHEN",
+        "top": 10654,
+        "left": 38,
+        "width": 691,
+        "height": 24,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h2",
+        "text": "The river takes its time getting to the sea.",
+        "top": 11166,
+        "left": 38,
+        "width": 691,
+        "height": 106,
+        "fontSize": "48px",
+        "lineHeight": "52.8px"
+      }
+    ],
+    "images": [
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 10,
+        "left": 240,
+        "width": 148,
+        "height": 40,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 16,
+        "left": -366,
+        "width": 174,
+        "height": 47,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "A lioness at the edge of shallow water in Ruaha, dry grass and low scrub behind her",
+        "src": "lion-at-ruaha.jpg",
+        "top": 2980,
+        "left": 38,
+        "width": 691,
+        "height": 461,
+        "naturalWidth": 1524,
+        "naturalHeight": 933,
+        "objectFit": "cover",
+        "objectPosition": "50% 42%"
+      },
+      {
+        "alt": "The forested Udzungwa escarpment rising straight off flat farmland, a waterfall dropping through the trees and cloud caught along the ridge",
+        "src": "udzungwa.jpg",
+        "top": 4697,
+        "left": 0,
+        "width": 768,
+        "height": 614,
+        "naturalWidth": 2333,
+        "naturalHeight": 1360,
+        "objectFit": "cover",
+        "objectPosition": "50% 62%"
+      },
+      {
+        "alt": "A zebra standing in tall dry grass on the Mkata floodplain at Mikumi",
+        "src": "zebra-at-mikumi.jpg",
+        "top": 6213,
+        "left": 38,
+        "width": 691,
+        "height": 461,
+        "naturalWidth": 1243,
+        "naturalHeight": 822,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 11609,
+        "left": 38,
+        "width": 220,
+        "height": 59,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      }
+    ]
+  },
+  "1024": {
+    "pageHeight": 11856,
+    "overflowX": 0,
+    "boxes": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "heading": "The parks get larger. The vehicle becomes optional.",
+        "top": 0,
+        "height": 705,
+        "background": "rgb(43, 30, 10)"
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "the-south-begins",
+        "heading": "Tanzania’s other half",
+        "top": 705,
+        "height": 868,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "nyerere",
+        "heading": "Tanzania’s largest park, and its largest river.",
+        "top": 1573,
+        "height": 768,
+        "background": "rgb(82, 58, 20)"
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "ruaha",
+        "heading": "Two Africas meet in one valley.",
+        "top": 2341,
+        "height": 1460,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "ruaha-convergence",
+        "heading": "The southern limit of one Africa.",
+        "top": 3801,
+        "height": 638,
+        "background": "rgb(255, 255, 255)"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "udzungwa",
+        "heading": "Then the plain hits a wall of forest.",
+        "top": 4439,
+        "height": 1279,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "mikumi",
+        "heading": "Where the water still runs the other way.",
+        "top": 5718,
+        "height": 1292,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "id": "iringa",
+        "heading": "Ruaha is a Hehe word. It means river.",
+        "top": 7010,
+        "height": 745,
+        "background": "rgb(82, 58, 20)"
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "id": "ways-to-travel",
+        "heading": "How you move changes what you see.",
+        "top": 7755,
+        "height": 955,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 9,
+        "tag": "div",
+        "id": null,
+        "heading": "There is no single route.",
+        "top": 8710,
+        "height": 2091,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "id": "south-close",
+        "heading": "The river takes its time getting to the sea.",
+        "top": 10801,
+        "height": 473,
+        "background": "rgb(43, 30, 10)"
+      }
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "The parks get larger. The vehicle becomes optional.",
+        "top": 201,
+        "left": 51,
+        "width": 608,
+        "height": 238,
+        "fontSize": "72px",
+        "lineHeight": "79.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Tanzania’s other half",
+        "top": 829,
+        "left": 51,
+        "width": 504,
+        "height": 57,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Tanzania’s largest park, and its largest river.",
+        "top": 1725,
+        "left": 51,
+        "width": 720,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Two Africas meet in one valley.",
+        "top": 2525,
+        "left": 51,
+        "width": 648,
+        "height": 112,
+        "fontSize": "52px",
+        "lineHeight": "56.16px"
+      },
+      {
+        "tag": "h2",
+        "text": "The southern limit of one Africa.",
+        "top": 3897,
+        "left": 51,
+        "width": 648,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Then the plain hits a wall of forest.",
+        "top": 5159,
+        "left": 51,
+        "width": 576,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Where the water still runs the other way.",
+        "top": 5878,
+        "left": 51,
+        "width": 612,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Ruaha is a Hehe word. It means river.",
+        "top": 7154,
+        "left": 51,
+        "width": 648,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "How you move changes what you see.",
+        "top": 7851,
+        "left": 51,
+        "width": 612,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h3",
+        "text": "The river is the road.",
+        "top": 8106,
+        "left": 288,
+        "width": 291,
+        "height": 60,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "The bush at the scale of a footprint.",
+        "top": 8239,
+        "left": 288,
+        "width": 291,
+        "height": 56,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "Dawn, dusk, and after dark.",
+        "top": 8368,
+        "left": 288,
+        "width": 291,
+        "height": 76,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "Half a day to a waterfall. Two to a ridge.",
+        "top": 8517,
+        "left": 288,
+        "width": 291,
+        "height": 60,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h2",
+        "text": "There is no single route.",
+        "top": 8790,
+        "left": 51,
+        "width": 576,
+        "height": 57,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h3",
+        "text": "BY ROAD AND RAIL",
+        "top": 9729,
+        "left": 51,
+        "width": 973,
+        "height": 37,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h3",
+        "text": "BY AIR",
+        "top": 10094,
+        "left": 51,
+        "width": 973,
+        "height": 37,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h3",
+        "text": "WHEN",
+        "top": 10497,
+        "left": 51,
+        "width": 922,
+        "height": 24,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h2",
+        "text": "The river takes its time getting to the sea.",
+        "top": 10897,
+        "left": 51,
+        "width": 922,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      }
+    ],
+    "images": [
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 10,
+        "left": 368,
+        "width": 148,
+        "height": 40,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 16,
+        "left": -366,
+        "width": 174,
+        "height": 47,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "A lioness at the edge of shallow water in Ruaha, dry grass and low scrub behind her",
+        "src": "lion-at-ruaha.jpg",
+        "top": 2717,
+        "left": 51,
+        "width": 922,
+        "height": 614,
+        "naturalWidth": 1524,
+        "naturalHeight": 933,
+        "objectFit": "cover",
+        "objectPosition": "50% 42%"
+      },
+      {
+        "alt": "The forested Udzungwa escarpment rising straight off flat farmland, a waterfall dropping through the trees and cloud caught along the ridge",
+        "src": "udzungwa.jpg",
+        "top": 4439,
+        "left": 0,
+        "width": 1024,
+        "height": 584,
+        "naturalWidth": 2333,
+        "naturalHeight": 1360,
+        "objectFit": "cover",
+        "objectPosition": "50% 62%"
+      },
+      {
+        "alt": "A zebra standing in tall dry grass on the Mkata floodplain at Mikumi",
+        "src": "zebra-at-mikumi.jpg",
+        "top": 6024,
+        "left": 51,
+        "width": 922,
+        "height": 614,
+        "naturalWidth": 1243,
+        "naturalHeight": 822,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 11338,
+        "left": 51,
+        "width": 220,
+        "height": 59,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      }
+    ]
+  },
+  "1280": {
+    "pageHeight": 10236,
+    "overflowX": 0,
+    "boxes": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "heading": "The parks get larger. The vehicle becomes optional.",
+        "top": 0,
+        "height": 800,
+        "background": "rgb(43, 30, 10)"
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "the-south-begins",
+        "heading": "Tanzania’s other half",
+        "top": 800,
+        "height": 866,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "nyerere",
+        "heading": "Tanzania’s largest park, and its largest river.",
+        "top": 1666,
+        "height": 804,
+        "background": "rgb(82, 58, 20)"
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "ruaha",
+        "heading": "Two Africas meet in one valley.",
+        "top": 2470,
+        "height": 1037,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "ruaha-convergence",
+        "heading": "The southern limit of one Africa.",
+        "top": 3507,
+        "height": 670,
+        "background": "rgb(255, 255, 255)"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "udzungwa",
+        "heading": "Then the plain hits a wall of forest.",
+        "top": 4177,
+        "height": 1275,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "mikumi",
+        "heading": "Where the water still runs the other way.",
+        "top": 5452,
+        "height": 723,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "id": "iringa",
+        "heading": "Ruaha is a Hehe word. It means river.",
+        "top": 6175,
+        "height": 723,
+        "background": "rgb(82, 58, 20)"
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "id": "ways-to-travel",
+        "heading": "How you move changes what you see.",
+        "top": 6898,
+        "height": 935,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 9,
+        "tag": "div",
+        "id": null,
+        "heading": "There is no single route.",
+        "top": 7833,
+        "height": 1350,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "id": "south-close",
+        "heading": "The river takes its time getting to the sea.",
+        "top": 9184,
+        "height": 531,
+        "background": "rgb(43, 30, 10)"
+      }
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "The parks get larger. The vehicle becomes optional.",
+        "top": 248,
+        "left": 64,
+        "width": 714,
+        "height": 238,
+        "fontSize": "72px",
+        "lineHeight": "79.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Tanzania’s other half",
+        "top": 956,
+        "left": 64,
+        "width": 443,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Tanzania’s largest park, and its largest river.",
+        "top": 1850,
+        "left": 64,
+        "width": 720,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Two Africas meet in one valley.",
+        "top": 2686,
+        "left": 64,
+        "width": 810,
+        "height": 138,
+        "fontSize": "64px",
+        "lineHeight": "69.12px"
+      },
+      {
+        "tag": "h2",
+        "text": "The southern limit of one Africa.",
+        "top": 3619,
+        "left": 160,
+        "width": 648,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Then the plain hits a wall of forest.",
+        "top": 4937,
+        "left": 64,
+        "width": 544,
+        "height": 419,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Where the water still runs the other way.",
+        "top": 5651,
+        "left": 64,
+        "width": 612,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Ruaha is a Hehe word. It means river.",
+        "top": 6326,
+        "left": 469,
+        "width": 648,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "How you move changes what you see.",
+        "top": 7010,
+        "left": 64,
+        "width": 612,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h3",
+        "text": "The river is the road.",
+        "top": 7225,
+        "left": 362,
+        "width": 357,
+        "height": 52,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "The bush at the scale of a footprint.",
+        "top": 7350,
+        "left": 362,
+        "width": 357,
+        "height": 56,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "Dawn, dusk, and after dark.",
+        "top": 7479,
+        "left": 362,
+        "width": 357,
+        "height": 76,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "Half a day to a waterfall. Two to a ridge.",
+        "top": 7628,
+        "left": 362,
+        "width": 357,
+        "height": 56,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h2",
+        "text": "There is no single route.",
+        "top": 7945,
+        "left": 64,
+        "width": 443,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h3",
+        "text": "BY ROAD AND RAIL",
+        "top": 8124,
+        "left": 773,
+        "width": 443,
+        "height": 37,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h3",
+        "text": "BY AIR",
+        "top": 8509,
+        "left": 773,
+        "width": 443,
+        "height": 37,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h3",
+        "text": "WHEN",
+        "top": 8932,
+        "left": 64,
+        "width": 1152,
+        "height": 24,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h2",
+        "text": "The river takes its time getting to the sea.",
+        "top": 9296,
+        "left": 64,
+        "width": 783,
+        "height": 141,
+        "fontSize": "64px",
+        "lineHeight": "70.4px"
+      }
+    ],
+    "images": [
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 10,
+        "left": 38,
+        "width": 175,
+        "height": 57,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 16,
+        "left": -376,
+        "width": 174,
+        "height": 47,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "A lioness at the edge of shallow water in Ruaha, dry grass and low scrub behind her",
+        "src": "lion-at-ruaha.jpg",
+        "top": 2936,
+        "left": 64,
+        "width": 341,
+        "height": 427,
+        "naturalWidth": 1524,
+        "naturalHeight": 933,
+        "objectFit": "cover",
+        "objectPosition": "50% 42%"
+      },
+      {
+        "alt": "The forested Udzungwa escarpment rising straight off flat farmland, a waterfall dropping through the trees and cloud caught along the ridge",
+        "src": "udzungwa.jpg",
+        "top": 4177,
+        "left": 0,
+        "width": 1280,
+        "height": 608,
+        "naturalWidth": 2333,
+        "naturalHeight": 1360,
+        "objectFit": "cover",
+        "objectPosition": "50% 62%"
+      },
+      {
+        "alt": "A zebra standing in tall dry grass on the Mkata floodplain at Mikumi",
+        "src": "zebra-at-mikumi.jpg",
+        "top": 5571,
+        "left": 875,
+        "width": 341,
+        "height": 485,
+        "naturalWidth": 1243,
+        "naturalHeight": 822,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 9779,
+        "left": 64,
+        "width": 220,
+        "height": 59,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      }
+    ]
+  },
+  "1440": {
+    "pageHeight": 10456,
+    "overflowX": 0,
+    "boxes": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "heading": "The parks get larger. The vehicle becomes optional.",
+        "top": 0,
+        "height": 800,
+        "background": "rgb(43, 30, 10)"
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "the-south-begins",
+        "heading": "Tanzania’s other half",
+        "top": 800,
+        "height": 866,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "nyerere",
+        "heading": "Tanzania’s largest park, and its largest river.",
+        "top": 1666,
+        "height": 823,
+        "background": "rgb(82, 58, 20)"
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "ruaha",
+        "heading": "Two Africas meet in one valley.",
+        "top": 2489,
+        "height": 1097,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "ruaha-convergence",
+        "heading": "The southern limit of one Africa.",
+        "top": 3585,
+        "height": 670,
+        "background": "rgb(255, 255, 255)"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "udzungwa",
+        "heading": "Then the plain hits a wall of forest.",
+        "top": 4256,
+        "height": 1280,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "mikumi",
+        "heading": "Where the water still runs the other way.",
+        "top": 5536,
+        "height": 823,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "id": "iringa",
+        "heading": "Ruaha is a Hehe word. It means river.",
+        "top": 6359,
+        "height": 823,
+        "background": "rgb(82, 58, 20)"
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "id": "ways-to-travel",
+        "heading": "How you move changes what you see.",
+        "top": 7182,
+        "height": 911,
+        "background": "rgb(252, 246, 236)"
+      },
+      {
+        "index": 9,
+        "tag": "div",
+        "id": null,
+        "heading": "There is no single route.",
+        "top": 8093,
+        "height": 1310,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "id": "south-close",
+        "heading": "The river takes its time getting to the sea.",
+        "top": 9404,
+        "height": 531,
+        "background": "rgb(43, 30, 10)"
+      }
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "The parks get larger. The vehicle becomes optional.",
+        "top": 248,
+        "left": 72,
+        "width": 804,
+        "height": 238,
+        "fontSize": "72px",
+        "lineHeight": "79.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Tanzania’s other half",
+        "top": 956,
+        "left": 72,
+        "width": 503,
+        "height": 57,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Tanzania’s largest park, and its largest river.",
+        "top": 1860,
+        "left": 72,
+        "width": 720,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Two Africas meet in one valley.",
+        "top": 2705,
+        "left": 72,
+        "width": 810,
+        "height": 138,
+        "fontSize": "64px",
+        "lineHeight": "69.12px"
+      },
+      {
+        "tag": "h2",
+        "text": "The southern limit of one Africa.",
+        "top": 3697,
+        "left": 180,
+        "width": 648,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Then the plain hits a wall of forest.",
+        "top": 5080,
+        "left": 72,
+        "width": 576,
+        "height": 360,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Where the water still runs the other way.",
+        "top": 5785,
+        "left": 72,
+        "width": 612,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "Ruaha is a Hehe word. It means river.",
+        "top": 6560,
+        "left": 525,
+        "width": 648,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h2",
+        "text": "How you move changes what you see.",
+        "top": 7294,
+        "left": 72,
+        "width": 612,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h3",
+        "text": "The river is the road.",
+        "top": 7509,
+        "left": 406,
+        "width": 374,
+        "height": 52,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "The bush at the scale of a footprint.",
+        "top": 7634,
+        "left": 406,
+        "width": 374,
+        "height": 56,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "Dawn, dusk, and after dark.",
+        "top": 7763,
+        "left": 406,
+        "width": 374,
+        "height": 52,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h3",
+        "text": "Half a day to a waterfall. Two to a ridge.",
+        "top": 7888,
+        "left": 406,
+        "width": 374,
+        "height": 56,
+        "fontSize": "24px",
+        "lineHeight": "28.0008px"
+      },
+      {
+        "tag": "h2",
+        "text": "There is no single route.",
+        "top": 8205,
+        "left": 72,
+        "width": 503,
+        "height": 114,
+        "fontSize": "52px",
+        "lineHeight": "57.2px"
+      },
+      {
+        "tag": "h3",
+        "text": "BY ROAD AND RAIL",
+        "top": 8384,
+        "left": 865,
+        "width": 503,
+        "height": 37,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h3",
+        "text": "BY AIR",
+        "top": 8749,
+        "left": 865,
+        "width": 503,
+        "height": 37,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h3",
+        "text": "WHEN",
+        "top": 9152,
+        "left": 72,
+        "width": 1296,
+        "height": 24,
+        "fontSize": "12px",
+        "lineHeight": "24px"
+      },
+      {
+        "tag": "h2",
+        "text": "The river takes its time getting to the sea.",
+        "top": 9516,
+        "left": 72,
+        "width": 881,
+        "height": 141,
+        "fontSize": "64px",
+        "lineHeight": "70.4px"
+      }
+    ],
+    "images": [
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 10,
+        "left": 43,
+        "width": 175,
+        "height": 57,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 16,
+        "left": -376,
+        "width": 174,
+        "height": 47,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "A lioness at the edge of shallow water in Ruaha, dry grass and low scrub behind her",
+        "src": "lion-at-ruaha.jpg",
+        "top": 2955,
+        "left": 72,
+        "width": 389,
+        "height": 487,
+        "naturalWidth": 1524,
+        "naturalHeight": 933,
+        "objectFit": "cover",
+        "objectPosition": "50% 42%"
+      },
+      {
+        "alt": "The forested Udzungwa escarpment rising straight off flat farmland, a waterfall dropping through the trees and cloud caught along the ridge",
+        "src": "udzungwa.jpg",
+        "top": 4256,
+        "left": 0,
+        "width": 1440,
+        "height": 672,
+        "naturalWidth": 2333,
+        "naturalHeight": 1360,
+        "objectFit": "cover",
+        "objectPosition": "50% 62%"
+      },
+      {
+        "alt": "A zebra standing in tall dry grass on the Mkata floodplain at Mikumi",
+        "src": "zebra-at-mikumi.jpg",
+        "top": 5705,
+        "left": 979,
+        "width": 389,
+        "height": 485,
+        "naturalWidth": 1243,
+        "naturalHeight": 822,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "alt": "Terra Tanganyika Safaris",
+        "src": "terra-logo-web.png",
+        "top": 9999,
+        "left": 152,
+        "width": 220,
+        "height": 59,
+        "naturalWidth": 629,
+        "naturalHeight": 170,
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      }
+    ]
+  }
+}

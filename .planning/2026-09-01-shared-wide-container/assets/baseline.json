@@ -1,0 +1,2261 @@
+{
+  "measuredAt": "2026-09-01T13:28:24.556Z",
+  "widths": {
+    "390": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "overflow": {
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "pixels": 0
+      },
+      "reference": {
+        "section": {
+          "left": 0,
+          "right": 390,
+          "width": 390,
+          "top": 1785.8,
+          "bottom": 2615.8,
+          "height": 830,
+          "widthPctVw": 100,
+          "gutterLeft": 0,
+          "gutterRight": 0
+        },
+        "grid": {
+          "left": 0,
+          "right": 390,
+          "width": 390,
+          "top": 1849.8,
+          "bottom": 2551.8,
+          "height": 702,
+          "widthPctVw": 100,
+          "gutterLeft": 0,
+          "gutterRight": 0
+        },
+        "figure": {
+          "left": 0,
+          "right": 390,
+          "width": 390,
+          "top": 1849.8,
+          "bottom": 2109.8,
+          "height": 260,
+          "widthPctVw": 100,
+          "gutterLeft": 0,
+          "gutterRight": 0
+        },
+        "copyBorder": {
+          "left": 0,
+          "right": 390,
+          "width": 390,
+          "top": 2141.8,
+          "bottom": 2551.8,
+          "height": 410,
+          "widthPctVw": 100,
+          "gutterLeft": 0,
+          "gutterRight": 0
+        },
+        "copyContent": {
+          "left": 19.5,
+          "right": 370.5,
+          "width": 351,
+          "widthPctVw": 90,
+          "gutterLeft": 19.5,
+          "gutterRight": 19.5,
+          "paddingLeft": "19.5px",
+          "paddingRight": "19.5px",
+          "maxWidth": "none"
+        },
+        "meaningfulUnion": {
+          "left": 0,
+          "right": 390,
+          "width": 390,
+          "widthPctVw": 100,
+          "gutterLeft": 0,
+          "gutterRight": 0
+        },
+        "templateColumns": "390px"
+      },
+      "frames": {
+        "manifesto": {
+          "topBorder": {
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "top": 844,
+            "bottom": 1305.6,
+            "height": 461.6,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "topContent": {
+            "left": 19.5,
+            "right": 370.5,
+            "width": 351,
+            "widthPctVw": 90,
+            "gutterLeft": 19.5,
+            "gutterRight": 19.5,
+            "paddingLeft": "19.5px",
+            "paddingRight": "19.5px",
+            "maxWidth": "1280px"
+          },
+          "image": {
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "top": 1305.6,
+            "bottom": 1500.6,
+            "height": 195,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "bottomBorder": {
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "top": 1500.6,
+            "bottom": 1785.8,
+            "height": 285.2,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "bottomContent": {
+            "left": 19.5,
+            "right": 370.5,
+            "width": 351,
+            "widthPctVw": 90,
+            "gutterLeft": 19.5,
+            "gutterRight": 19.5,
+            "paddingLeft": "19.5px",
+            "paddingRight": "19.5px",
+            "maxWidth": "1280px"
+          }
+        },
+        "destinations": {
+          "border": {
+            "left": 19.5,
+            "right": 370.5,
+            "width": 351,
+            "top": 2615.8,
+            "bottom": 3685.9,
+            "height": 1070.2,
+            "widthPctVw": 90,
+            "gutterLeft": 19.5,
+            "gutterRight": 19.5
+          },
+          "content": {
+            "left": 19.5,
+            "right": 370.5,
+            "width": 351,
+            "widthPctVw": 90,
+            "gutterLeft": 19.5,
+            "gutterRight": 19.5,
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "maxWidth": "1280px"
+          }
+        },
+        "experiences": {
+          "border": {
+            "left": 19.5,
+            "right": 370.5,
+            "width": 351,
+            "top": 3685.9,
+            "bottom": 5591.9,
+            "height": 1906,
+            "widthPctVw": 90,
+            "gutterLeft": 19.5,
+            "gutterRight": 19.5
+          },
+          "content": {
+            "left": 19.5,
+            "right": 370.5,
+            "width": 351,
+            "widthPctVw": 90,
+            "gutterLeft": 19.5,
+            "gutterRight": 19.5,
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "maxWidth": "1280px"
+          }
+        },
+        "itineraries": {
+          "border": {
+            "left": 19.5,
+            "right": 370.5,
+            "width": 351,
+            "top": 5591.9,
+            "bottom": 7119.5,
+            "height": 1527.5,
+            "widthPctVw": 90,
+            "gutterLeft": 19.5,
+            "gutterRight": 19.5
+          },
+          "content": {
+            "left": 19.5,
+            "right": 370.5,
+            "width": 351,
+            "widthPctVw": 90,
+            "gutterLeft": 19.5,
+            "gutterRight": 19.5,
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "maxWidth": "1280px"
+          }
+        },
+        "reasons": {
+          "border": {
+            "left": 19.5,
+            "right": 370.5,
+            "width": 351,
+            "top": 7119.5,
+            "bottom": 7788.5,
+            "height": 669,
+            "widthPctVw": 90,
+            "gutterLeft": 19.5,
+            "gutterRight": 19.5
+          },
+          "content": {
+            "left": 19.5,
+            "right": 370.5,
+            "width": 351,
+            "widthPctVw": 90,
+            "gutterLeft": 19.5,
+            "gutterRight": 19.5,
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "maxWidth": "1280px"
+          }
+        },
+        "travelPurpose": {
+          "section": {
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "top": 7788.5,
+            "bottom": 8632.5,
+            "height": 844,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "content": {
+            "left": 19.5,
+            "right": 370.5,
+            "width": 351,
+            "top": 8099.1,
+            "bottom": 8548.1,
+            "height": 449,
+            "widthPctVw": 90,
+            "gutterLeft": 19.5,
+            "gutterRight": 19.5
+          }
+        },
+        "trust": {
+          "border": {
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "top": 8632.5,
+            "bottom": 8792.5,
+            "height": 160,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "content": {
+            "left": 19.5,
+            "right": 370.5,
+            "width": 351,
+            "widthPctVw": 90,
+            "gutterLeft": 19.5,
+            "gutterRight": 19.5,
+            "paddingLeft": "19.5px",
+            "paddingRight": "19.5px",
+            "maxWidth": "none"
+          }
+        },
+        "plan": {
+          "border": {
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "top": 8792.5,
+            "bottom": 9272.9,
+            "height": 480.4,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "content": {
+            "left": 19.5,
+            "right": 370.5,
+            "width": 351,
+            "widthPctVw": 90,
+            "gutterLeft": 19.5,
+            "gutterRight": 19.5,
+            "paddingLeft": "19.5px",
+            "paddingRight": "19.5px",
+            "maxWidth": "none"
+          }
+        }
+      },
+      "preservation": {
+        "hero": {
+          "section": {
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "top": 0,
+            "bottom": 844,
+            "height": 844,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "heading": "Remarkable Safaris",
+          "headingBox": {
+            "left": 19.5,
+            "right": 370.5,
+            "width": 351,
+            "top": 463.2,
+            "bottom": 601.6,
+            "height": 138.4,
+            "widthPctVw": 90,
+            "gutterLeft": 19.5,
+            "gutterRight": 19.5
+          },
+          "image": {
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "top": 0,
+            "bottom": 844,
+            "height": 844,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "imageFile": "katavi.jpg",
+          "objectPosition": "30% 50%"
+        },
+        "footer": {
+          "box": {
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "top": 9272.9,
+            "bottom": 10132.3,
+            "height": 859.5,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "background": "rgb(36, 43, 48)",
+          "text": "At Terra Tanganyika, we specialize in crafting extraordinary and authentic safari adventures that immerse you in the heart of Tanzania's stunning landscapes, rich wildlife, and diverse cultures.GalleryGet In TouchArusha, Tanzania+39 371 176 4350info@terratanganyikasafaris.comFollow Our Social MediaReach to us through social media and have a look of our safaris experience."
+        },
+        "natron": {
+          "figure": {
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "top": 1305.6,
+            "bottom": 1500.6,
+            "height": 195,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "image": {
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "top": 1305.6,
+            "bottom": 1500.6,
+            "height": 195,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "objectFit": "cover",
+          "objectPosition": "50% 100%",
+          "aspectRatio": "2 / 1"
+        },
+        "mosaic": {
+          "box": {
+            "left": 19.5,
+            "right": 370.5,
+            "width": 351,
+            "top": 2887.8,
+            "bottom": 3621.9,
+            "height": 734.2,
+            "widthPctVw": 90,
+            "gutterLeft": 19.5,
+            "gutterRight": 19.5
+          },
+          "aspectRatio": "auto",
+          "tiles": [
+            {
+              "id": "north",
+              "left": 19.5,
+              "right": 370.5,
+              "width": 351,
+              "top": 2887.8,
+              "bottom": 3188.6,
+              "height": 300.8,
+              "widthPctVw": 90,
+              "gutterLeft": 19.5,
+              "gutterRight": 19.5
+            },
+            {
+              "id": "south",
+              "left": 19.5,
+              "right": 189,
+              "width": 169.5,
+              "top": 3200.6,
+              "bottom": 3412.5,
+              "height": 211.9,
+              "widthPctVw": 43.5,
+              "gutterLeft": 19.5,
+              "gutterRight": 201
+            },
+            {
+              "id": "west",
+              "left": 201,
+              "right": 370.5,
+              "width": 169.5,
+              "top": 3200.6,
+              "bottom": 3412.5,
+              "height": 211.9,
+              "widthPctVw": 43.5,
+              "gutterLeft": 201,
+              "gutterRight": 19.5
+            },
+            {
+              "id": "coast",
+              "left": 19.5,
+              "right": 370.5,
+              "width": 351,
+              "top": 3424.5,
+              "bottom": 3621.9,
+              "height": 197.4,
+              "widthPctVw": 90,
+              "gutterLeft": 19.5,
+              "gutterRight": 19.5
+            }
+          ]
+        },
+        "experiences": [
+          {
+            "id": "mahale",
+            "frame": {
+              "left": 19.5,
+              "right": 370.5,
+              "width": 351,
+              "top": 4047.9,
+              "bottom": 4475.9,
+              "height": 428,
+              "widthPctVw": 90,
+              "gutterLeft": 19.5,
+              "gutterRight": 19.5
+            },
+            "figure": {
+              "left": 19.5,
+              "right": 370.5,
+              "width": 351,
+              "top": 4047.9,
+              "bottom": 4281.9,
+              "height": 234,
+              "widthPctVw": 90,
+              "gutterLeft": 19.5,
+              "gutterRight": 19.5
+            },
+            "copy": {
+              "left": 19.5,
+              "right": 370.5,
+              "width": 351,
+              "top": 4305.9,
+              "bottom": 4475.9,
+              "height": 170,
+              "widthPctVw": 90,
+              "gutterLeft": 19.5,
+              "gutterRight": 19.5
+            },
+            "imageSide": "right"
+          },
+          {
+            "id": "ruaha",
+            "frame": {
+              "left": 19.5,
+              "right": 370.5,
+              "width": 351,
+              "top": 4531.9,
+              "bottom": 4959.9,
+              "height": 428,
+              "widthPctVw": 90,
+              "gutterLeft": 19.5,
+              "gutterRight": 19.5
+            },
+            "figure": {
+              "left": 19.5,
+              "right": 370.5,
+              "width": 351,
+              "top": 4531.9,
+              "bottom": 4765.9,
+              "height": 234,
+              "widthPctVw": 90,
+              "gutterLeft": 19.5,
+              "gutterRight": 19.5
+            },
+            "copy": {
+              "left": 19.5,
+              "right": 370.5,
+              "width": 351,
+              "top": 4789.9,
+              "bottom": 4959.9,
+              "height": 170,
+              "widthPctVw": 90,
+              "gutterLeft": 19.5,
+              "gutterRight": 19.5
+            },
+            "imageSide": "right"
+          },
+          {
+            "id": "mafia",
+            "frame": {
+              "left": 19.5,
+              "right": 370.5,
+              "width": 351,
+              "top": 5015.9,
+              "bottom": 5443.9,
+              "height": 428,
+              "widthPctVw": 90,
+              "gutterLeft": 19.5,
+              "gutterRight": 19.5
+            },
+            "figure": {
+              "left": 19.5,
+              "right": 370.5,
+              "width": 351,
+              "top": 5015.9,
+              "bottom": 5249.9,
+              "height": 234,
+              "widthPctVw": 90,
+              "gutterLeft": 19.5,
+              "gutterRight": 19.5
+            },
+            "copy": {
+              "left": 19.5,
+              "right": 370.5,
+              "width": 351,
+              "top": 5273.9,
+              "bottom": 5443.9,
+              "height": 170,
+              "widthPctVw": 90,
+              "gutterLeft": 19.5,
+              "gutterRight": 19.5
+            },
+            "imageSide": "right"
+          }
+        ],
+        "purposeHeight": 844
+      }
+    },
+    "768": {
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "overflow": {
+        "clientWidth": 768,
+        "scrollWidth": 768,
+        "pixels": 0
+      },
+      "reference": {
+        "section": {
+          "left": 0,
+          "right": 768,
+          "width": 768,
+          "top": 1935.8,
+          "bottom": 2913.8,
+          "height": 978,
+          "widthPctVw": 100,
+          "gutterLeft": 0,
+          "gutterRight": 0
+        },
+        "grid": {
+          "left": 0,
+          "right": 768,
+          "width": 768,
+          "top": 1999.8,
+          "bottom": 2849.8,
+          "height": 850,
+          "widthPctVw": 100,
+          "gutterLeft": 0,
+          "gutterRight": 0
+        },
+        "figure": {
+          "left": 0,
+          "right": 768,
+          "width": 768,
+          "top": 1999.8,
+          "bottom": 2511.8,
+          "height": 512,
+          "widthPctVw": 100,
+          "gutterLeft": 0,
+          "gutterRight": 0
+        },
+        "copyBorder": {
+          "left": 0,
+          "right": 768,
+          "width": 768,
+          "top": 2543.8,
+          "bottom": 2849.8,
+          "height": 306,
+          "widthPctVw": 100,
+          "gutterLeft": 0,
+          "gutterRight": 0
+        },
+        "copyContent": {
+          "left": 38.4,
+          "right": 729.6,
+          "width": 691.2,
+          "widthPctVw": 90,
+          "gutterLeft": 38.4,
+          "gutterRight": 38.4,
+          "paddingLeft": "38.3906px",
+          "paddingRight": "38.3906px",
+          "maxWidth": "none"
+        },
+        "meaningfulUnion": {
+          "left": 0,
+          "right": 768,
+          "width": 768,
+          "widthPctVw": 100,
+          "gutterLeft": 0,
+          "gutterRight": 0
+        },
+        "templateColumns": "768px"
+      },
+      "frames": {
+        "manifesto": {
+          "topBorder": {
+            "left": 0,
+            "right": 768,
+            "width": 768,
+            "top": 1024,
+            "bottom": 1347.2,
+            "height": 323.2,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "topContent": {
+            "left": 38.4,
+            "right": 729.6,
+            "width": 691.2,
+            "widthPctVw": 90,
+            "gutterLeft": 38.4,
+            "gutterRight": 38.4,
+            "paddingLeft": "38.3906px",
+            "paddingRight": "38.3906px",
+            "maxWidth": "1280px"
+          },
+          "image": {
+            "left": 0,
+            "right": 768,
+            "width": 768,
+            "top": 1347.2,
+            "bottom": 1731.2,
+            "height": 384,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "bottomBorder": {
+            "left": 0,
+            "right": 768,
+            "width": 768,
+            "top": 1731.2,
+            "bottom": 1935.8,
+            "height": 204.6,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "bottomContent": {
+            "left": 38.4,
+            "right": 729.6,
+            "width": 691.2,
+            "widthPctVw": 90,
+            "gutterLeft": 38.4,
+            "gutterRight": 38.4,
+            "paddingLeft": "38.3906px",
+            "paddingRight": "38.3906px",
+            "maxWidth": "1280px"
+          }
+        },
+        "destinations": {
+          "border": {
+            "left": 38.4,
+            "right": 729.6,
+            "width": 691.2,
+            "top": 2913.8,
+            "bottom": 4591.5,
+            "height": 1677.7,
+            "widthPctVw": 90,
+            "gutterLeft": 38.4,
+            "gutterRight": 38.4
+          },
+          "content": {
+            "left": 38.4,
+            "right": 729.6,
+            "width": 691.2,
+            "widthPctVw": 90,
+            "gutterLeft": 38.4,
+            "gutterRight": 38.4,
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "maxWidth": "1280px"
+          }
+        },
+        "experiences": {
+          "border": {
+            "left": 38.4,
+            "right": 729.6,
+            "width": 691.2,
+            "top": 4591.5,
+            "bottom": 7013.8,
+            "height": 2422.3,
+            "widthPctVw": 90,
+            "gutterLeft": 38.4,
+            "gutterRight": 38.4
+          },
+          "content": {
+            "left": 38.4,
+            "right": 729.6,
+            "width": 691.2,
+            "widthPctVw": 90,
+            "gutterLeft": 38.4,
+            "gutterRight": 38.4,
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "maxWidth": "1280px"
+          }
+        },
+        "itineraries": {
+          "border": {
+            "left": 38.4,
+            "right": 729.6,
+            "width": 691.2,
+            "top": 7013.8,
+            "bottom": 8057.4,
+            "height": 1043.6,
+            "widthPctVw": 90,
+            "gutterLeft": 38.4,
+            "gutterRight": 38.4
+          },
+          "content": {
+            "left": 38.4,
+            "right": 729.6,
+            "width": 691.2,
+            "widthPctVw": 90,
+            "gutterLeft": 38.4,
+            "gutterRight": 38.4,
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "maxWidth": "1280px"
+          }
+        },
+        "reasons": {
+          "border": {
+            "left": 38.4,
+            "right": 729.6,
+            "width": 691.2,
+            "top": 8057.4,
+            "bottom": 8462.4,
+            "height": 405,
+            "widthPctVw": 90,
+            "gutterLeft": 38.4,
+            "gutterRight": 38.4
+          },
+          "content": {
+            "left": 38.4,
+            "right": 729.6,
+            "width": 691.2,
+            "widthPctVw": 90,
+            "gutterLeft": 38.4,
+            "gutterRight": 38.4,
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "maxWidth": "1280px"
+          }
+        },
+        "travelPurpose": {
+          "section": {
+            "left": 0,
+            "right": 768,
+            "width": 768,
+            "top": 8462.4,
+            "bottom": 9486.4,
+            "height": 1024,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "content": {
+            "left": 38.4,
+            "right": 729.6,
+            "width": 691.2,
+            "top": 9039,
+            "bottom": 9384,
+            "height": 345,
+            "widthPctVw": 90,
+            "gutterLeft": 38.4,
+            "gutterRight": 38.4
+          }
+        },
+        "trust": {
+          "border": {
+            "left": 0,
+            "right": 768,
+            "width": 768,
+            "top": 9486.4,
+            "bottom": 9646.4,
+            "height": 160,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "content": {
+            "left": 38.4,
+            "right": 729.6,
+            "width": 691.2,
+            "widthPctVw": 90,
+            "gutterLeft": 38.4,
+            "gutterRight": 38.4,
+            "paddingLeft": "38.3906px",
+            "paddingRight": "38.3906px",
+            "maxWidth": "none"
+          }
+        },
+        "plan": {
+          "border": {
+            "left": 0,
+            "right": 768,
+            "width": 768,
+            "top": 9646.4,
+            "bottom": 9992.8,
+            "height": 346.4,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "content": {
+            "left": 38.4,
+            "right": 729.6,
+            "width": 691.2,
+            "widthPctVw": 90,
+            "gutterLeft": 38.4,
+            "gutterRight": 38.4,
+            "paddingLeft": "38.3906px",
+            "paddingRight": "38.3906px",
+            "maxWidth": "none"
+          }
+        }
+      },
+      "preservation": {
+        "hero": {
+          "section": {
+            "left": 0,
+            "right": 768,
+            "width": 768,
+            "top": 0,
+            "bottom": 1024,
+            "height": 1024,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "heading": "Remarkable Safaris",
+          "headingBox": {
+            "left": 38.4,
+            "right": 576.4,
+            "width": 538,
+            "top": 725.6,
+            "bottom": 815.6,
+            "height": 90,
+            "widthPctVw": 70.1,
+            "gutterLeft": 38.4,
+            "gutterRight": 191.6
+          },
+          "image": {
+            "left": 0,
+            "right": 768,
+            "width": 768,
+            "top": 0,
+            "bottom": 1024,
+            "height": 1024,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "imageFile": "katavi.jpg",
+          "objectPosition": "30% 50%"
+        },
+        "footer": {
+          "box": {
+            "left": 0,
+            "right": 768,
+            "width": 768,
+            "top": 9992.8,
+            "bottom": 10732.3,
+            "height": 739.5,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "background": "rgb(36, 43, 48)",
+          "text": "At Terra Tanganyika, we specialize in crafting extraordinary and authentic safari adventures that immerse you in the heart of Tanzania's stunning landscapes, rich wildlife, and diverse cultures.GalleryGet In TouchArusha, Tanzania+39 371 176 4350info@terratanganyikasafaris.comFollow Our Social MediaReach to us through social media and have a look of our safaris experience."
+        },
+        "natron": {
+          "figure": {
+            "left": 0,
+            "right": 768,
+            "width": 768,
+            "top": 1347.2,
+            "bottom": 1731.2,
+            "height": 384,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "image": {
+            "left": 0,
+            "right": 768,
+            "width": 768,
+            "top": 1347.2,
+            "bottom": 1731.2,
+            "height": 384,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "objectFit": "cover",
+          "objectPosition": "50% 100%",
+          "aspectRatio": "2 / 1"
+        },
+        "mosaic": {
+          "box": {
+            "left": 38.4,
+            "right": 729.6,
+            "width": 691.2,
+            "top": 3097.8,
+            "bottom": 4527.5,
+            "height": 1429.7,
+            "widthPctVw": 90,
+            "gutterLeft": 38.4,
+            "gutterRight": 38.4
+          },
+          "aspectRatio": "auto",
+          "tiles": [
+            {
+              "id": "north",
+              "left": 38.4,
+              "right": 729.6,
+              "width": 691.2,
+              "top": 3097.8,
+              "bottom": 3690.2,
+              "height": 592.4,
+              "widthPctVw": 90,
+              "gutterLeft": 38.4,
+              "gutterRight": 38.4
+            },
+            {
+              "id": "south",
+              "left": 38.4,
+              "right": 378,
+              "width": 339.6,
+              "top": 3702.2,
+              "bottom": 4126.7,
+              "height": 424.5,
+              "widthPctVw": 44.2,
+              "gutterLeft": 38.4,
+              "gutterRight": 390
+            },
+            {
+              "id": "west",
+              "left": 390,
+              "right": 729.6,
+              "width": 339.6,
+              "top": 3702.2,
+              "bottom": 4126.7,
+              "height": 424.5,
+              "widthPctVw": 44.2,
+              "gutterLeft": 390,
+              "gutterRight": 38.4
+            },
+            {
+              "id": "coast",
+              "left": 38.4,
+              "right": 729.6,
+              "width": 691.2,
+              "top": 4138.7,
+              "bottom": 4527.5,
+              "height": 388.8,
+              "widthPctVw": 90,
+              "gutterLeft": 38.4,
+              "gutterRight": 38.4
+            }
+          ]
+        },
+        "experiences": [
+          {
+            "id": "mahale",
+            "frame": {
+              "left": 38.4,
+              "right": 729.6,
+              "width": 691.2,
+              "top": 4879.5,
+              "bottom": 5504.3,
+              "height": 624.8,
+              "widthPctVw": 90,
+              "gutterLeft": 38.4,
+              "gutterRight": 38.4
+            },
+            "figure": {
+              "left": 38.4,
+              "right": 729.6,
+              "width": 691.2,
+              "top": 4879.5,
+              "bottom": 5340.3,
+              "height": 460.8,
+              "widthPctVw": 90,
+              "gutterLeft": 38.4,
+              "gutterRight": 38.4
+            },
+            "copy": {
+              "left": 38.4,
+              "right": 729.6,
+              "width": 691.2,
+              "top": 5364.3,
+              "bottom": 5504.3,
+              "height": 140,
+              "widthPctVw": 90,
+              "gutterLeft": 38.4,
+              "gutterRight": 38.4
+            },
+            "imageSide": "right"
+          },
+          {
+            "id": "ruaha",
+            "frame": {
+              "left": 38.4,
+              "right": 729.6,
+              "width": 691.2,
+              "top": 5560.3,
+              "bottom": 6185,
+              "height": 624.8,
+              "widthPctVw": 90,
+              "gutterLeft": 38.4,
+              "gutterRight": 38.4
+            },
+            "figure": {
+              "left": 38.4,
+              "right": 729.6,
+              "width": 691.2,
+              "top": 5560.3,
+              "bottom": 6021,
+              "height": 460.8,
+              "widthPctVw": 90,
+              "gutterLeft": 38.4,
+              "gutterRight": 38.4
+            },
+            "copy": {
+              "left": 38.4,
+              "right": 729.6,
+              "width": 691.2,
+              "top": 6045,
+              "bottom": 6185,
+              "height": 140,
+              "widthPctVw": 90,
+              "gutterLeft": 38.4,
+              "gutterRight": 38.4
+            },
+            "imageSide": "right"
+          },
+          {
+            "id": "mafia",
+            "frame": {
+              "left": 38.4,
+              "right": 729.6,
+              "width": 691.2,
+              "top": 6241,
+              "bottom": 6865.8,
+              "height": 624.8,
+              "widthPctVw": 90,
+              "gutterLeft": 38.4,
+              "gutterRight": 38.4
+            },
+            "figure": {
+              "left": 38.4,
+              "right": 729.6,
+              "width": 691.2,
+              "top": 6241,
+              "bottom": 6701.8,
+              "height": 460.8,
+              "widthPctVw": 90,
+              "gutterLeft": 38.4,
+              "gutterRight": 38.4
+            },
+            "copy": {
+              "left": 38.4,
+              "right": 729.6,
+              "width": 691.2,
+              "top": 6725.8,
+              "bottom": 6865.8,
+              "height": 140,
+              "widthPctVw": 90,
+              "gutterLeft": 38.4,
+              "gutterRight": 38.4
+            },
+            "imageSide": "right"
+          }
+        ],
+        "purposeHeight": 1024
+      }
+    },
+    "1440": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "overflow": {
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "pixels": 0
+      },
+      "reference": {
+        "section": {
+          "left": 0,
+          "right": 1440,
+          "width": 1440,
+          "top": 2121,
+          "bottom": 2841,
+          "height": 720,
+          "widthPctVw": 100,
+          "gutterLeft": 0,
+          "gutterRight": 0
+        },
+        "grid": {
+          "left": 0,
+          "right": 1440,
+          "width": 1440,
+          "top": 2193,
+          "bottom": 2769,
+          "height": 576,
+          "widthPctVw": 100,
+          "gutterLeft": 0,
+          "gutterRight": 0
+        },
+        "figure": {
+          "left": 0,
+          "right": 864,
+          "width": 864,
+          "top": 2193,
+          "bottom": 2769,
+          "height": 576,
+          "widthPctVw": 60,
+          "gutterLeft": 0,
+          "gutterRight": 576
+        },
+        "copyBorder": {
+          "left": 864,
+          "right": 1440,
+          "width": 576,
+          "top": 2285.8,
+          "bottom": 2676.2,
+          "height": 390.4,
+          "widthPctVw": 40,
+          "gutterLeft": 864,
+          "gutterRight": 0
+        },
+        "copyContent": {
+          "left": 920,
+          "right": 1404,
+          "width": 484,
+          "widthPctVw": 33.6,
+          "gutterLeft": 920,
+          "gutterRight": 36,
+          "paddingLeft": "56px",
+          "paddingRight": "36px",
+          "maxWidth": "none"
+        },
+        "meaningfulUnion": {
+          "left": 0,
+          "right": 1404,
+          "width": 1404,
+          "widthPctVw": 97.5,
+          "gutterLeft": 0,
+          "gutterRight": 36
+        },
+        "templateColumns": "864px 576px"
+      },
+      "frames": {
+        "manifesto": {
+          "topBorder": {
+            "left": 80,
+            "right": 1360,
+            "width": 1280,
+            "top": 900,
+            "bottom": 1252.4,
+            "height": 352.4,
+            "widthPctVw": 88.9,
+            "gutterLeft": 80,
+            "gutterRight": 80
+          },
+          "topContent": {
+            "left": 152,
+            "right": 1288,
+            "width": 1136,
+            "widthPctVw": 78.9,
+            "gutterLeft": 152,
+            "gutterRight": 152,
+            "paddingLeft": "72px",
+            "paddingRight": "72px",
+            "maxWidth": "1280px"
+          },
+          "image": {
+            "left": 72,
+            "right": 1368,
+            "width": 1296,
+            "top": 1252.4,
+            "bottom": 1900.4,
+            "height": 648,
+            "widthPctVw": 90,
+            "gutterLeft": 72,
+            "gutterRight": 72
+          },
+          "bottomBorder": {
+            "left": 80,
+            "right": 1360,
+            "width": 1280,
+            "top": 1900.4,
+            "bottom": 2121,
+            "height": 220.6,
+            "widthPctVw": 88.9,
+            "gutterLeft": 80,
+            "gutterRight": 80
+          },
+          "bottomContent": {
+            "left": 152,
+            "right": 1288,
+            "width": 1136,
+            "widthPctVw": 78.9,
+            "gutterLeft": 152,
+            "gutterRight": 152,
+            "paddingLeft": "72px",
+            "paddingRight": "72px",
+            "maxWidth": "1280px"
+          }
+        },
+        "destinations": {
+          "border": {
+            "left": 36,
+            "right": 1404,
+            "width": 1368,
+            "top": 2841,
+            "bottom": 3994.2,
+            "height": 1153.2,
+            "widthPctVw": 95,
+            "gutterLeft": 36,
+            "gutterRight": 36
+          },
+          "content": {
+            "left": 36,
+            "right": 1404,
+            "width": 1368,
+            "widthPctVw": 95,
+            "gutterLeft": 36,
+            "gutterRight": 36,
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "maxWidth": "1824px"
+          }
+        },
+        "experiences": {
+          "border": {
+            "left": 36,
+            "right": 1404,
+            "width": 1368,
+            "top": 3994.2,
+            "bottom": 5923.4,
+            "height": 1929.2,
+            "widthPctVw": 95,
+            "gutterLeft": 36,
+            "gutterRight": 36
+          },
+          "content": {
+            "left": 36,
+            "right": 1404,
+            "width": 1368,
+            "widthPctVw": 95,
+            "gutterLeft": 36,
+            "gutterRight": 36,
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "maxWidth": "1824px"
+          }
+        },
+        "itineraries": {
+          "border": {
+            "left": 36,
+            "right": 1404,
+            "width": 1368,
+            "top": 5923.4,
+            "bottom": 6607.5,
+            "height": 684.1,
+            "widthPctVw": 95,
+            "gutterLeft": 36,
+            "gutterRight": 36
+          },
+          "content": {
+            "left": 36,
+            "right": 1404,
+            "width": 1368,
+            "widthPctVw": 95,
+            "gutterLeft": 36,
+            "gutterRight": 36,
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "maxWidth": "1824px"
+          }
+        },
+        "reasons": {
+          "border": {
+            "left": 36,
+            "right": 1404,
+            "width": 1368,
+            "top": 6607.5,
+            "bottom": 6912.5,
+            "height": 305,
+            "widthPctVw": 95,
+            "gutterLeft": 36,
+            "gutterRight": 36
+          },
+          "content": {
+            "left": 36,
+            "right": 1404,
+            "width": 1368,
+            "widthPctVw": 95,
+            "gutterLeft": 36,
+            "gutterRight": 36,
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "maxWidth": "1824px"
+          }
+        },
+        "travelPurpose": {
+          "section": {
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "top": 6912.5,
+            "bottom": 7812.5,
+            "height": 900,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "content": {
+            "left": 80,
+            "right": 1360,
+            "width": 1280,
+            "top": 7540.5,
+            "bottom": 7722.5,
+            "height": 182,
+            "widthPctVw": 88.9,
+            "gutterLeft": 80,
+            "gutterRight": 80
+          }
+        },
+        "trust": {
+          "border": {
+            "left": 180,
+            "right": 1260,
+            "width": 1080,
+            "top": 7812.5,
+            "bottom": 7952.5,
+            "height": 140,
+            "widthPctVw": 75,
+            "gutterLeft": 180,
+            "gutterRight": 180
+          },
+          "content": {
+            "left": 252,
+            "right": 1188,
+            "width": 936,
+            "widthPctVw": 65,
+            "gutterLeft": 252,
+            "gutterRight": 252,
+            "paddingLeft": "72px",
+            "paddingRight": "72px",
+            "maxWidth": "none"
+          }
+        },
+        "plan": {
+          "border": {
+            "left": 180,
+            "right": 1260,
+            "width": 1080,
+            "top": 7952.5,
+            "bottom": 8312.1,
+            "height": 359.6,
+            "widthPctVw": 75,
+            "gutterLeft": 180,
+            "gutterRight": 180
+          },
+          "content": {
+            "left": 252,
+            "right": 1188,
+            "width": 936,
+            "widthPctVw": 65,
+            "gutterLeft": 252,
+            "gutterRight": 252,
+            "paddingLeft": "72px",
+            "paddingRight": "72px",
+            "maxWidth": "none"
+          }
+        }
+      },
+      "preservation": {
+        "hero": {
+          "section": {
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "top": 0,
+            "bottom": 900,
+            "height": 900,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "heading": "Remarkable Safaris",
+          "headingBox": {
+            "left": 72,
+            "right": 711,
+            "width": 639,
+            "top": 600.8,
+            "bottom": 704,
+            "height": 103.2,
+            "widthPctVw": 44.4,
+            "gutterLeft": 72,
+            "gutterRight": 729
+          },
+          "image": {
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "top": 0,
+            "bottom": 900,
+            "height": 900,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "imageFile": "katavi.jpg",
+          "objectPosition": "30% 50%"
+        },
+        "footer": {
+          "box": {
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "top": 8312.1,
+            "bottom": 8765.5,
+            "height": 453.5,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "background": "rgb(36, 43, 48)",
+          "text": "At Terra Tanganyika, we specialize in crafting extraordinary and authentic safari adventures that immerse you in the heart of Tanzania's stunning landscapes, rich wildlife, and diverse cultures.GalleryGet In TouchArusha, Tanzania+39 371 176 4350info@terratanganyikasafaris.comFollow Our Social MediaReach to us through social media and have a look of our safaris experience."
+        },
+        "natron": {
+          "figure": {
+            "left": 72,
+            "right": 1368,
+            "width": 1296,
+            "top": 1252.4,
+            "bottom": 1900.4,
+            "height": 648,
+            "widthPctVw": 90,
+            "gutterLeft": 72,
+            "gutterRight": 72
+          },
+          "image": {
+            "left": 72,
+            "right": 1368,
+            "width": 1296,
+            "top": 1252.4,
+            "bottom": 1900.4,
+            "height": 648,
+            "widthPctVw": 90,
+            "gutterLeft": 72,
+            "gutterRight": 72
+          },
+          "objectFit": "cover",
+          "objectPosition": "50% 100%",
+          "aspectRatio": "2 / 1"
+        },
+        "mosaic": {
+          "box": {
+            "left": 36,
+            "right": 1404,
+            "width": 1368,
+            "top": 3103.4,
+            "bottom": 3922.2,
+            "height": 818.9,
+            "widthPctVw": 95,
+            "gutterLeft": 36,
+            "gutterRight": 36
+          },
+          "aspectRatio": "1136 / 680",
+          "tiles": [
+            {
+              "id": "north",
+              "left": 36,
+              "right": 942.7,
+              "width": 906.7,
+              "top": 3103.4,
+              "bottom": 3591.4,
+              "height": 488,
+              "widthPctVw": 63,
+              "gutterLeft": 36,
+              "gutterRight": 497.3
+            },
+            {
+              "id": "south",
+              "left": 958.7,
+              "right": 1404,
+              "width": 445.3,
+              "top": 3103.4,
+              "bottom": 3591.4,
+              "height": 488,
+              "widthPctVw": 30.9,
+              "gutterLeft": 958.7,
+              "gutterRight": 36
+            },
+            {
+              "id": "west",
+              "left": 36,
+              "right": 596.7,
+              "width": 560.7,
+              "top": 3607.4,
+              "bottom": 3922.2,
+              "height": 314.9,
+              "widthPctVw": 38.9,
+              "gutterLeft": 36,
+              "gutterRight": 843.3
+            },
+            {
+              "id": "coast",
+              "left": 612.7,
+              "right": 1404,
+              "width": 791.3,
+              "top": 3607.4,
+              "bottom": 3922.2,
+              "height": 314.9,
+              "widthPctVw": 55,
+              "gutterLeft": 612.7,
+              "gutterRight": 36
+            }
+          ]
+        },
+        "experiences": [
+          {
+            "id": "mahale",
+            "frame": {
+              "left": 36,
+              "right": 1404,
+              "width": 1368,
+              "top": 4311.4,
+              "bottom": 4832.3,
+              "height": 520.9,
+              "widthPctVw": 95,
+              "gutterLeft": 36,
+              "gutterRight": 36
+            },
+            "figure": {
+              "left": 36,
+              "right": 817.3,
+              "width": 781.3,
+              "top": 4311.4,
+              "bottom": 4832.3,
+              "height": 520.9,
+              "widthPctVw": 54.3,
+              "gutterLeft": 36,
+              "gutterRight": 622.7
+            },
+            "copy": {
+              "left": 857.3,
+              "right": 1404,
+              "width": 546.7,
+              "top": 4487.3,
+              "bottom": 4656.4,
+              "height": 169.2,
+              "widthPctVw": 38,
+              "gutterLeft": 857.3,
+              "gutterRight": 36
+            },
+            "imageSide": "left"
+          },
+          {
+            "id": "ruaha",
+            "frame": {
+              "left": 36,
+              "right": 1404,
+              "width": 1368,
+              "top": 4896.3,
+              "bottom": 5338.9,
+              "height": 442.7,
+              "widthPctVw": 95,
+              "gutterLeft": 36,
+              "gutterRight": 36
+            },
+            "figure": {
+              "left": 622.7,
+              "right": 1286.7,
+              "width": 664,
+              "top": 4896.3,
+              "bottom": 5338.9,
+              "height": 442.7,
+              "widthPctVw": 46.1,
+              "gutterLeft": 622.7,
+              "gutterRight": 153.3
+            },
+            "copy": {
+              "left": 36,
+              "right": 582.7,
+              "width": 546.7,
+              "top": 5004.4,
+              "bottom": 5230.8,
+              "height": 226.4,
+              "widthPctVw": 38,
+              "gutterLeft": 36,
+              "gutterRight": 857.3
+            },
+            "imageSide": "right"
+          },
+          {
+            "id": "mafia",
+            "frame": {
+              "left": 36,
+              "right": 1404,
+              "width": 1368,
+              "top": 5402.9,
+              "bottom": 5767.4,
+              "height": 364.4,
+              "widthPctVw": 95,
+              "gutterLeft": 36,
+              "gutterRight": 36
+            },
+            "figure": {
+              "left": 36,
+              "right": 582.7,
+              "width": 546.7,
+              "top": 5402.9,
+              "bottom": 5767.4,
+              "height": 364.4,
+              "widthPctVw": 38,
+              "gutterLeft": 36,
+              "gutterRight": 857.3
+            },
+            "copy": {
+              "left": 622.7,
+              "right": 1286.7,
+              "width": 664,
+              "top": 5472,
+              "bottom": 5698.3,
+              "height": 226.4,
+              "widthPctVw": 46.1,
+              "gutterLeft": 622.7,
+              "gutterRight": 153.3
+            },
+            "imageSide": "left"
+          }
+        ],
+        "purposeHeight": 900
+      }
+    },
+    "1800": {
+      "viewport": {
+        "width": 1800,
+        "height": 1000
+      },
+      "overflow": {
+        "clientWidth": 1800,
+        "scrollWidth": 1800,
+        "pixels": 0
+      },
+      "reference": {
+        "section": {
+          "left": 0,
+          "right": 1800,
+          "width": 1800,
+          "top": 2467.3,
+          "bottom": 3360.1,
+          "height": 892.8,
+          "widthPctVw": 100,
+          "gutterLeft": 0,
+          "gutterRight": 0
+        },
+        "grid": {
+          "left": 0,
+          "right": 1800,
+          "width": 1800,
+          "top": 2553.7,
+          "bottom": 3273.7,
+          "height": 720,
+          "widthPctVw": 100,
+          "gutterLeft": 0,
+          "gutterRight": 0
+        },
+        "figure": {
+          "left": 0,
+          "right": 1080,
+          "width": 1080,
+          "top": 2553.7,
+          "bottom": 3273.7,
+          "height": 720,
+          "widthPctVw": 60,
+          "gutterLeft": 0,
+          "gutterRight": 720
+        },
+        "copyBorder": {
+          "left": 1080,
+          "right": 1800,
+          "width": 720,
+          "top": 2693.4,
+          "bottom": 3134.1,
+          "height": 440.8,
+          "widthPctVw": 40,
+          "gutterLeft": 1080,
+          "gutterRight": 0
+        },
+        "copyContent": {
+          "left": 1147.2,
+          "right": 1755,
+          "width": 607.8,
+          "widthPctVw": 33.8,
+          "gutterLeft": 1147.2,
+          "gutterRight": 45,
+          "paddingLeft": "67.2px",
+          "paddingRight": "45px",
+          "maxWidth": "none"
+        },
+        "meaningfulUnion": {
+          "left": 0,
+          "right": 1755,
+          "width": 1755,
+          "widthPctVw": 97.5,
+          "gutterLeft": 0,
+          "gutterRight": 45
+        },
+        "templateColumns": "1080px 720px"
+      },
+      "frames": {
+        "manifesto": {
+          "topBorder": {
+            "left": 260,
+            "right": 1540,
+            "width": 1280,
+            "top": 1000,
+            "bottom": 1407,
+            "height": 407,
+            "widthPctVw": 71.1,
+            "gutterLeft": 260,
+            "gutterRight": 260
+          },
+          "topContent": {
+            "left": 350,
+            "right": 1450,
+            "width": 1100,
+            "widthPctVw": 61.1,
+            "gutterLeft": 350,
+            "gutterRight": 350,
+            "paddingLeft": "90px",
+            "paddingRight": "90px",
+            "maxWidth": "1280px"
+          },
+          "image": {
+            "left": 100,
+            "right": 1700,
+            "width": 1600,
+            "top": 1407,
+            "bottom": 2207,
+            "height": 800,
+            "widthPctVw": 88.9,
+            "gutterLeft": 100,
+            "gutterRight": 100
+          },
+          "bottomBorder": {
+            "left": 260,
+            "right": 1540,
+            "width": 1280,
+            "top": 2207,
+            "bottom": 2467.3,
+            "height": 260.3,
+            "widthPctVw": 71.1,
+            "gutterLeft": 260,
+            "gutterRight": 260
+          },
+          "bottomContent": {
+            "left": 350,
+            "right": 1450,
+            "width": 1100,
+            "widthPctVw": 61.1,
+            "gutterLeft": 350,
+            "gutterRight": 350,
+            "paddingLeft": "90px",
+            "paddingRight": "90px",
+            "maxWidth": "1280px"
+          }
+        },
+        "destinations": {
+          "border": {
+            "left": 45,
+            "right": 1755,
+            "width": 1710,
+            "top": 3360.1,
+            "bottom": 4782.2,
+            "height": 1422,
+            "widthPctVw": 95,
+            "gutterLeft": 45,
+            "gutterRight": 45
+          },
+          "content": {
+            "left": 45,
+            "right": 1755,
+            "width": 1710,
+            "widthPctVw": 95,
+            "gutterLeft": 45,
+            "gutterRight": 45,
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "maxWidth": "1824px"
+          }
+        },
+        "experiences": {
+          "border": {
+            "left": 45,
+            "right": 1755,
+            "width": 1710,
+            "top": 4782.2,
+            "bottom": 7152.1,
+            "height": 2370,
+            "widthPctVw": 95,
+            "gutterLeft": 45,
+            "gutterRight": 45
+          },
+          "content": {
+            "left": 45,
+            "right": 1755,
+            "width": 1710,
+            "widthPctVw": 95,
+            "gutterLeft": 45,
+            "gutterRight": 45,
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "maxWidth": "1824px"
+          }
+        },
+        "itineraries": {
+          "border": {
+            "left": 45,
+            "right": 1755,
+            "width": 1710,
+            "top": 7152.1,
+            "bottom": 7971.5,
+            "height": 819.4,
+            "widthPctVw": 95,
+            "gutterLeft": 45,
+            "gutterRight": 45
+          },
+          "content": {
+            "left": 45,
+            "right": 1755,
+            "width": 1710,
+            "widthPctVw": 95,
+            "gutterLeft": 45,
+            "gutterRight": 45,
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "maxWidth": "1824px"
+          }
+        },
+        "reasons": {
+          "border": {
+            "left": 45,
+            "right": 1755,
+            "width": 1710,
+            "top": 7971.5,
+            "bottom": 8325.8,
+            "height": 354.3,
+            "widthPctVw": 95,
+            "gutterLeft": 45,
+            "gutterRight": 45
+          },
+          "content": {
+            "left": 45,
+            "right": 1755,
+            "width": 1710,
+            "widthPctVw": 95,
+            "gutterLeft": 45,
+            "gutterRight": 45,
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "maxWidth": "1824px"
+          }
+        },
+        "travelPurpose": {
+          "section": {
+            "left": 0,
+            "right": 1800,
+            "width": 1800,
+            "top": 8325.8,
+            "bottom": 9325.8,
+            "height": 1000,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "content": {
+            "left": 260,
+            "right": 1540,
+            "width": 1280,
+            "top": 9022.3,
+            "bottom": 9225.8,
+            "height": 203.4,
+            "widthPctVw": 71.1,
+            "gutterLeft": 260,
+            "gutterRight": 260
+          }
+        },
+        "trust": {
+          "border": {
+            "left": 225,
+            "right": 1575,
+            "width": 1350,
+            "top": 9325.8,
+            "bottom": 9483.4,
+            "height": 157.6,
+            "widthPctVw": 75,
+            "gutterLeft": 225,
+            "gutterRight": 225
+          },
+          "content": {
+            "left": 315,
+            "right": 1485,
+            "width": 1170,
+            "widthPctVw": 65,
+            "gutterLeft": 315,
+            "gutterRight": 315,
+            "paddingLeft": "90px",
+            "paddingRight": "90px",
+            "maxWidth": "none"
+          }
+        },
+        "plan": {
+          "border": {
+            "left": 225,
+            "right": 1575,
+            "width": 1350,
+            "top": 9483.4,
+            "bottom": 9906.2,
+            "height": 422.8,
+            "widthPctVw": 75,
+            "gutterLeft": 225,
+            "gutterRight": 225
+          },
+          "content": {
+            "left": 315,
+            "right": 1485,
+            "width": 1170,
+            "widthPctVw": 65,
+            "gutterLeft": 315,
+            "gutterRight": 315,
+            "paddingLeft": "90px",
+            "paddingRight": "90px",
+            "maxWidth": "none"
+          }
+        }
+      },
+      "preservation": {
+        "hero": {
+          "section": {
+            "left": 0,
+            "right": 1800,
+            "width": 1800,
+            "top": 0,
+            "bottom": 1000,
+            "height": 1000,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "heading": "Remarkable Safaris",
+          "headingBox": {
+            "left": 90,
+            "right": 861,
+            "width": 771,
+            "top": 658.1,
+            "bottom": 782,
+            "height": 123.8,
+            "widthPctVw": 42.8,
+            "gutterLeft": 90,
+            "gutterRight": 939
+          },
+          "image": {
+            "left": 0,
+            "right": 1800,
+            "width": 1800,
+            "top": 0,
+            "bottom": 1000,
+            "height": 1000,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "imageFile": "katavi.jpg",
+          "objectPosition": "30% 50%"
+        },
+        "footer": {
+          "box": {
+            "left": 0,
+            "right": 1800,
+            "width": 1800,
+            "top": 9906.2,
+            "bottom": 10406.9,
+            "height": 500.7,
+            "widthPctVw": 100,
+            "gutterLeft": 0,
+            "gutterRight": 0
+          },
+          "background": "rgb(36, 43, 48)",
+          "text": "At Terra Tanganyika, we specialize in crafting extraordinary and authentic safari adventures that immerse you in the heart of Tanzania's stunning landscapes, rich wildlife, and diverse cultures.GalleryGet In TouchArusha, Tanzania+39 371 176 4350info@terratanganyikasafaris.comFollow Our Social MediaReach to us through social media and have a look of our safaris experience."
+        },
+        "natron": {
+          "figure": {
+            "left": 100,
+            "right": 1700,
+            "width": 1600,
+            "top": 1407,
+            "bottom": 2207,
+            "height": 800,
+            "widthPctVw": 88.9,
+            "gutterLeft": 100,
+            "gutterRight": 100
+          },
+          "image": {
+            "left": 100,
+            "right": 1700,
+            "width": 1600,
+            "top": 1407,
+            "bottom": 2207,
+            "height": 800,
+            "widthPctVw": 88.9,
+            "gutterLeft": 100,
+            "gutterRight": 100
+          },
+          "objectFit": "cover",
+          "objectPosition": "50% 100%",
+          "aspectRatio": "2 / 1"
+        },
+        "mosaic": {
+          "box": {
+            "left": 45,
+            "right": 1755,
+            "width": 1710,
+            "top": 3672.2,
+            "bottom": 4695.8,
+            "height": 1023.6,
+            "widthPctVw": 95,
+            "gutterLeft": 45,
+            "gutterRight": 45
+          },
+          "aspectRatio": "1136 / 680",
+          "tiles": [
+            {
+              "id": "north",
+              "left": 45,
+              "right": 1178.6,
+              "width": 1133.6,
+              "top": 3672.2,
+              "bottom": 4282.7,
+              "height": 610.5,
+              "widthPctVw": 63,
+              "gutterLeft": 45,
+              "gutterRight": 621.4
+            },
+            {
+              "id": "south",
+              "left": 1197.8,
+              "right": 1755,
+              "width": 557.2,
+              "top": 3672.2,
+              "bottom": 4282.7,
+              "height": 610.5,
+              "widthPctVw": 31,
+              "gutterLeft": 1197.8,
+              "gutterRight": 45
+            },
+            {
+              "id": "west",
+              "left": 45,
+              "right": 746.3,
+              "width": 701.3,
+              "top": 4301.9,
+              "bottom": 4695.8,
+              "height": 393.9,
+              "widthPctVw": 39,
+              "gutterLeft": 45,
+              "gutterRight": 1053.7
+            },
+            {
+              "id": "coast",
+              "left": 765.5,
+              "right": 1755,
+              "width": 989.5,
+              "top": 4301.9,
+              "bottom": 4695.8,
+              "height": 393.9,
+              "widthPctVw": 55,
+              "gutterLeft": 765.5,
+              "gutterRight": 45
+            }
+          ]
+        },
+        "experiences": [
+          {
+            "id": "mahale",
+            "frame": {
+              "left": 45,
+              "right": 1755,
+              "width": 1710,
+              "top": 5151.3,
+              "bottom": 5802.9,
+              "height": 651.7,
+              "widthPctVw": 95,
+              "gutterLeft": 45,
+              "gutterRight": 45
+            },
+            "figure": {
+              "left": 45,
+              "right": 1022.5,
+              "width": 977.5,
+              "top": 5151.3,
+              "bottom": 5802.9,
+              "height": 651.7,
+              "widthPctVw": 54.3,
+              "gutterLeft": 45,
+              "gutterRight": 777.5
+            },
+            "copy": {
+              "left": 1070.5,
+              "right": 1755,
+              "width": 684.5,
+              "top": 5381.3,
+              "bottom": 5572.9,
+              "height": 191.5,
+              "widthPctVw": 38,
+              "gutterLeft": 1070.5,
+              "gutterRight": 45
+            },
+            "imageSide": "left"
+          },
+          {
+            "id": "ruaha",
+            "frame": {
+              "left": 45,
+              "right": 1755,
+              "width": 1710,
+              "top": 5879.7,
+              "bottom": 6433.7,
+              "height": 554,
+              "widthPctVw": 95,
+              "gutterLeft": 45,
+              "gutterRight": 45
+            },
+            "figure": {
+              "left": 777.5,
+              "right": 1608.5,
+              "width": 831,
+              "top": 5879.7,
+              "bottom": 6433.7,
+              "height": 554,
+              "widthPctVw": 46.2,
+              "gutterLeft": 777.5,
+              "gutterRight": 191.5
+            },
+            "copy": {
+              "left": 45,
+              "right": 729.5,
+              "width": 684.5,
+              "top": 6061,
+              "bottom": 6252.5,
+              "height": 191.5,
+              "widthPctVw": 38,
+              "gutterLeft": 45,
+              "gutterRight": 1070.5
+            },
+            "imageSide": "right"
+          },
+          {
+            "id": "mafia",
+            "frame": {
+              "left": 45,
+              "right": 1755,
+              "width": 1710,
+              "top": 6510.5,
+              "bottom": 6966.9,
+              "height": 456.3,
+              "widthPctVw": 95,
+              "gutterLeft": 45,
+              "gutterRight": 45
+            },
+            "figure": {
+              "left": 45,
+              "right": 729.5,
+              "width": 684.5,
+              "top": 6510.5,
+              "bottom": 6966.9,
+              "height": 456.3,
+              "widthPctVw": 38,
+              "gutterLeft": 45,
+              "gutterRight": 1070.5
+            },
+            "copy": {
+              "left": 777.5,
+              "right": 1608.5,
+              "width": 831,
+              "top": 6658.8,
+              "bottom": 6818.6,
+              "height": 159.9,
+              "widthPctVw": 46.2,
+              "gutterLeft": 777.5,
+              "gutterRight": 191.5
+            },
+            "imageSide": "left"
+          }
+        ],
+        "purposeHeight": 1000
+      }
+    }
+  }
+}

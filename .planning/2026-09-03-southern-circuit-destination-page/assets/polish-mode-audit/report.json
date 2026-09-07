@@ -1,0 +1,54 @@
+{
+  "reduced-motion": {
+    "pageHeight": 10456,
+    "overflowX": 0,
+    "reducedMotion": true,
+    "hiddenLogos": 0,
+    "revealStates": [
+      {
+        "state": "shown",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ]
+  },
+  "no-logo": {
+    "pageHeight": 10456,
+    "overflowX": 0,
+    "reducedMotion": false,
+    "hiddenLogos": 3,
+    "revealStates": [
+      {
+        "state": "shown",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ]
+  },
+  "grayscale": {
+    "pageHeight": 10456,
+    "overflowX": 0,
+    "reducedMotion": false,
+    "hiddenLogos": 0,
+    "revealStates": [
+      {
+        "state": "shown",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ]
+  },
+  "blur": {
+    "pageHeight": 10456,
+    "overflowX": 0,
+    "reducedMotion": false,
+    "hiddenLogos": 0,
+    "revealStates": [
+      {
+        "state": "shown",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ]
+  }
+}

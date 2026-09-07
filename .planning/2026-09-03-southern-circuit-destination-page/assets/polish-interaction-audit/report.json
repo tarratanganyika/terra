@@ -1,0 +1,60 @@
+{
+  "firstFocus": {
+    "tag": "button",
+    "label": "Open menu",
+    "width": 44,
+    "height": 44,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(255, 254, 253)",
+    "background": "rgba(0, 0, 0, 0)"
+  },
+  "touchTargets": {
+    "menu": {
+      "tag": "button",
+      "label": "Open menu",
+      "width": 44,
+      "height": 44,
+      "outlineWidth": "2px",
+      "outlineStyle": "solid",
+      "outlineColor": "rgb(238, 213, 150)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    "cta": {
+      "tag": "button",
+      "label": "PLAN MY JOURNEY",
+      "width": 183,
+      "height": 44,
+      "outlineWidth": "3px",
+      "outlineStyle": "none",
+      "outlineColor": "rgb(22, 26, 29)",
+      "background": "rgb(217, 162, 26)"
+    }
+  },
+  "drawerOpen": {
+    "exists": true,
+    "visible": true,
+    "activeInside": true,
+    "bodyPosition": "fixed",
+    "bodyOverflow": "hidden"
+  },
+  "focusStayedInside": true,
+  "drawerClosed": {
+    "focusRestored": true,
+    "bodyPosition": "static",
+    "bodyOverflow": "visible"
+  },
+  "headerStates": {
+    "initial": {
+      "background": "rgba(0, 0, 0, 0)",
+      "transitionProperty": "background-color, box-shadow",
+      "transitionDuration": "0.25s"
+    },
+    "sticky": {
+      "background": "rgb(36, 43, 48)",
+      "transitionProperty": "background-color, box-shadow",
+      "transitionDuration": "0.25s"
+    }
+  },
+  "consoleErrors": []
+}

@@ -1,61 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Terra Tanganyika Safaris
 
-## Getting Started
+A static Astro website with 12 main pages, a custom 404 page, locally hosted fonts and responsive WebP photographs. Page content is rendered at build time; small browser scripts handle navigation and email drafts.
 
-First, run the development server:
+## Develop
 
-```bash
+Use Node.js 22.12 or newer and npm 9.6.5 or newer (`nvm use` selects Node 22).
+
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000. Routes live in `src/pages`, shared UI in `src/components`, copy in `src/content`, photographs in `src/assets/images`, and global styles in `src/styles/global.css`. Files in `public` are copied unchanged.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Web assets
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```text
+src/assets/images/          # Source images; Astro generates responsive WebP output
+├── backgrounds/            # Decorative textures
+├── culture/                # Hosts, communities and guided visits
+├── destinations/
+│   ├── coast/
+│   ├── north/
+│   ├── south/
+│   └── west/
+├── editorial/              # Press and publication imagery
+├── manifesto/              # The four homepage slideshow photographs
+├── safari/                 # Vehicles, aircraft and camp scenes
+└── trekking/               # Mountains and trekking routes
 
-## Learn More
+public/
+├── favicon.svg             # Conventional root URL: /favicon.svg
+└── assets/                 # Files served at stable /assets/... URLs
+    ├── brand/              # Terra logo
+    ├── fonts/              # Locally hosted WOFF2 fonts
+    ├── partners/           # TANAPA, TATO and TTB logos
+    └── social/             # Social sharing preview image
+```
 
-To learn more about Next.js, take a look at the following resources:
+Use lowercase, descriptive filenames separated by hyphens. Keep each photograph in one source folder, even when multiple pages use it. Reference its path relative to `src/assets/images` in `Photo`:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```astro
+<Photo name="destinations/north/serengeti-safari.jpg" alt="A safari vehicle among buffalo on the Serengeti plains" />
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The manifesto imports its four images directly from `src/assets/images/manifesto/`. Replace an image at its existing path to retain all references; if renaming or moving it, update its imports or `Photo` names. `npm run build` catches missing source photographs. Do not create another root `assets/` folder or copy source photographs into `public`; the social preview is the deliberate exception because it needs a stable public URL. Generated files in `dist/_astro/` are build output and should not be edited.
+
+Original website downloads, design screenshots and documents outside `src` and `public` are reference material, not build inputs. Duplicate public photographs and the retired WordPress `copy-assets.mjs` script are preserved locally under `old/assets-before-organization-2026-09-07/` (git-ignored). That script belongs to the archived migration workflow and should not be used to populate the current site.
+
+## Verify
+
+```sh
+npm run check
+npm run build
+npm run start
+```
+
+In another terminal, run `npm run verify`. The browser audit requires Playwright Chromium (`npx playwright install chromium` on a fresh machine). It checks all 12 main pages at phone, tablet and desktop widths, image loading, all four manifesto scenes, font/favicon/social image URLs, internal routes and anchors, navigation keyboard behavior, FAQs and the enquiry draft flow. Screenshots and a JSON report are saved under `.planning/2026-09-05-terra-rebuild/browser`. Set `TERRA_URL` to audit a different local preview URL and `TERRA_ARTIFACT_DIR` to choose a different report directory.
 
 ## Deploy
 
-A static export — no platform adapter, no server:
+`npm run build` produces `dist/`. `npm run start` previews that production output locally.
 
-```bash
-npm run build      # next build, writes out/
-npx serve out      # preview the export locally
-```
+The existing Cloudflare Worker name is `terra`; `wrangler.toml` serves static assets from `dist/` and uses `404.html` for missing pages. Run `npm run deploy:check` to validate the deployment bundle without publishing. When ready to publish, `npm run deploy` checks, builds and deploys using your Cloudflare credentials. For another static host, use build command `npm run build` and publish directory `dist` with Node 22.12 or newer. No server adapter is required for this static output ([Astro deployment guide](https://docs.astro.build/en/guides/deploy/cloudflare/)).
 
-Every route is prerendered, so `output: "export"` in `next.config.ts` turns the
-build into a directory of HTML/CSS/JS. Upload `out/` anywhere that serves static
-files — S3, Netlify, GitHub Pages, nginx, a Cloudflare Pages project. On a host
-that builds for you: `npm ci && npm run build`, publish directory `out`.
+## Enquiries
 
-`npm run start` does **not** apply here; `next start` needs a server build.
+The contact form prepares an email draft addressed to the team. Visitors review and send it in their email app, or copy the message. It does not submit to a backend or send mail automatically.
 
-Two consequences of exporting, both currently fine and both worth knowing before
-adding a page:
+## Migration archive
 
-- **`next/image` is unoptimized.** A static export has no `/_next/image`
-  endpoint, so `images.unoptimized` is on and the ~5 MB in `public/assets` ships
-  at full size to every viewport. A `loader: "custom"` pointing at an image CDN
-  is the upgrade path.
-- **Nothing may need a request.** No ISR, no route handlers, no middleware, no
-  `cookies()`/`headers()` — the build fails on any of them.
-
-One thing a clean checkout needs: `docs/research/terratanganyikasafaris.com/raw/public-assets.json`
-is a **build input**, imported by `src/app/foundation/page.tsx` and
-`src/app/components/fixtures.ts`. It is committed (see the exception in
-`.gitignore`) — without it the build fails with `Module not found`.
+The previous Next.js source and configuration, including uncommitted work, were preserved locally in `old/next-before-astro-2026-09-05/` (git-ignored). The old `rebuild/` staging directory is also ignored; the active Astro application now lives at the repository root. Neither archive is a build input.

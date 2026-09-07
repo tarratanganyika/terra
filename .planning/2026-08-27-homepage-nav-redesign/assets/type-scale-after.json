@@ -1,0 +1,4951 @@
+{
+  "label": "Petrona 106.2% + Montserrat 102% (incoming)",
+  "measuredAt": "2026-08-28T10:37:33.503Z",
+  "fontRequests": [
+    "200 /_next/static/media/Montserrat_Variable-s.p.0s216eisv2o7-.woff2",
+    "200 /_next/static/media/Petrona_Variable-s.p.20ekox1kef3ie.woff2",
+    "200 /_next/static/media/Sacramento_Regular-s.p.30b-hstyq4xbt.woff2"
+  ],
+  "snapshots": {
+    "/ @390": {
+      "root": 16,
+      "ladder": {
+        "h1": 36,
+        "h2": 24,
+        "h3": 24,
+        "body": 16
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 54,
+          "capHeight": 70,
+          "specimen": 1629
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Terra Tanganyika Safaris",
+          "size": 36,
+          "lineHeight": 39.6,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Working under known regulatories",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 2,
+          "container": 390,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Welcome to Terra Tanganyika",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Expert Local Guides",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 1,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Tailored Experiences",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 1,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Commitment to Conservation",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 1,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Exclusive Experiences",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 1,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Hot Air Balloon Safari",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 287,
+          "lines": 1,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Bush Dinners & Sundowners",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 287,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Walking Safaris",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 287,
+          "lines": 1,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Our Most selling Safaris Itineraries",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Great Migration Safari: Serengeti & Mara River C",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 303,
+          "lines": 3,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Luxury Tanzania Safari & Zanzibar Beach Escape",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 303,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Family-Friendly Tanzania Safari",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 303,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Cultural & Wildlife Safari: Tribes of Tanzania",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 303,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Zanzibar Holiday",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 303,
+          "lines": 1,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "6 Days Marangu Route",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 303,
+          "lines": 1,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Our Signature Safari Experience",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Tanzania’s Northern Circuit Safari",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 303,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Kilimanjaro Climb & Safari",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 303,
+          "lines": 1,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Zanzibar Beach & Safari Combo",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 303,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Serengeti & Ngorongoro Crater Adventure",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 303,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Trip Advisor Reviews here",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Help me plan My next safari Adventure!",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 2,
+          "container": 390,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Subscribe to Our Newsletter for the Latest Safar",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 4,
+          "container": 390,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "At Terra Tanganyika, we specialize in cr",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 438,
+          "lines": 11,
+          "charsPerLine": 39.8,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "Our guides are not just knowledgeable ab",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 122,
+          "lines": 4,
+          "charsPerLine": 30.5,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "We offer customized safaris that cater t",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 140,
+          "lines": 4,
+          "charsPerLine": 35,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "Experience the Serengeti from a bird’s-e",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 287,
+          "chars": 240,
+          "lines": 8,
+          "charsPerLine": 30,
+          "advance": 9.04,
+          "measure": 31.8
+        },
+        {
+          "text": "End your safari days in style with a bus",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 287,
+          "chars": 252,
+          "lines": 8,
+          "charsPerLine": 31.5,
+          "advance": 9.04,
+          "measure": 31.8
+        },
+        {
+          "text": "For a more immersive experience, join on",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 287,
+          "chars": 241,
+          "lines": 8,
+          "charsPerLine": 30.1,
+          "advance": 9.04,
+          "measure": 31.8
+        },
+        {
+          "text": "Marangu route Climbing Kilimanjaro Progr",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 303,
+          "chars": 171,
+          "lines": 5,
+          "charsPerLine": 34.2,
+          "advance": 9.04,
+          "measure": 33.5
+        },
+        {
+          "text": "Explore the highlights of Northern Tanza",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 303,
+          "chars": 211,
+          "lines": 6,
+          "charsPerLine": 35.2,
+          "advance": 9.04,
+          "measure": 33.5
+        },
+        {
+          "text": "For the adventurous traveler, this packa",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 303,
+          "chars": 197,
+          "lines": 6,
+          "charsPerLine": 32.8,
+          "advance": 9.04,
+          "measure": 33.5
+        },
+        {
+          "text": "Combine the best of safari adventure wit",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 303,
+          "chars": 234,
+          "lines": 7,
+          "charsPerLine": 33.4,
+          "advance": 9.04,
+          "measure": 33.5
+        },
+        {
+          "text": "This classic safari takes you through Ta",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 303,
+          "chars": 309,
+          "lines": 9,
+          "charsPerLine": 34.3,
+          "advance": 9.04,
+          "measure": 33.5
+        },
+        {
+          "text": "Turpis id pellentesque ac eleifend penat",
+          "size": 20,
+          "lineHeight": 24,
+          "width": 351,
+          "chars": 180,
+          "lines": 6,
+          "charsPerLine": 30,
+          "advance": 10.11,
+          "measure": 34.7
+        },
+        {
+          "text": "Are you ready to embark on the safari of",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 274,
+          "lines": 7,
+          "charsPerLine": 39.1,
+          "advance": 9.04,
+          "measure": 38.8
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/ @768": {
+      "root": 16,
+      "ladder": {
+        "h1": 40,
+        "h2": 24,
+        "h3": 24,
+        "body": 16
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 54,
+          "capHeight": 70,
+          "specimen": 1629
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Terra Tanganyika Safaris",
+          "size": 40,
+          "lineHeight": 44,
+          "width": 493,
+          "lines": 1,
+          "container": 493,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Working under known regulatories",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 378,
+          "lines": 1,
+          "container": 768,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Welcome to Terra Tanganyika",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Expert Local Guides",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 330,
+          "lines": 1,
+          "container": 330,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Tailored Experiences",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 330,
+          "lines": 1,
+          "container": 330,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Commitment to Conservation",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 330,
+          "lines": 1,
+          "container": 330,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Exclusive Experiences",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Hot Air Balloon Safari",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 627,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Bush Dinners & Sundowners",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 627,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Walking Safaris",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 627,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Our Most selling Safaris Itineraries",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Great Migration Safari: Serengeti & Mara River C",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 643,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Luxury Tanzania Safari & Zanzibar Beach Escape",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 643,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Family-Friendly Tanzania Safari",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 643,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Cultural & Wildlife Safari: Tribes of Tanzania",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 643,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Zanzibar Holiday",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 643,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "6 Days Marangu Route",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 643,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Our Signature Safari Experience",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 560,
+          "lines": 1,
+          "container": 560,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Tanzania’s Northern Circuit Safari",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 643,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Kilimanjaro Climb & Safari",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 643,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Zanzibar Beach & Safari Combo",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 643,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Serengeti & Ngorongoro Crater Adventure",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 643,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Trip Advisor Reviews here",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Help me plan My next safari Adventure!",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 768,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Subscribe to Our Newsletter for the Latest Safar",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 2,
+          "container": 768,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "At Terra Tanganyika, we specialize in cr",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 438,
+          "lines": 6,
+          "charsPerLine": 73,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "Our guides are not just knowledgeable ab",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 330,
+          "chars": 122,
+          "lines": 4,
+          "charsPerLine": 30.5,
+          "advance": 9.04,
+          "measure": 36.5
+        },
+        {
+          "text": "We offer customized safaris that cater t",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 330,
+          "chars": 140,
+          "lines": 4,
+          "charsPerLine": 35,
+          "advance": 9.04,
+          "measure": 36.5
+        },
+        {
+          "text": "Experience the Serengeti from a bird’s-e",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 627,
+          "chars": 240,
+          "lines": 4,
+          "charsPerLine": 60,
+          "advance": 9.04,
+          "measure": 69.4
+        },
+        {
+          "text": "End your safari days in style with a bus",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 627,
+          "chars": 252,
+          "lines": 4,
+          "charsPerLine": 63,
+          "advance": 9.04,
+          "measure": 69.4
+        },
+        {
+          "text": "For a more immersive experience, join on",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 627,
+          "chars": 241,
+          "lines": 4,
+          "charsPerLine": 60.3,
+          "advance": 9.04,
+          "measure": 69.4
+        },
+        {
+          "text": "Marangu route Climbing Kilimanjaro Progr",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 643,
+          "chars": 171,
+          "lines": 3,
+          "charsPerLine": 57,
+          "advance": 9.04,
+          "measure": 71.2
+        },
+        {
+          "text": "Explore the highlights of Northern Tanza",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 643,
+          "chars": 211,
+          "lines": 3,
+          "charsPerLine": 70.3,
+          "advance": 9.04,
+          "measure": 71.2
+        },
+        {
+          "text": "For the adventurous traveler, this packa",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 643,
+          "chars": 197,
+          "lines": 3,
+          "charsPerLine": 65.7,
+          "advance": 9.04,
+          "measure": 71.2
+        },
+        {
+          "text": "Combine the best of safari adventure wit",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 643,
+          "chars": 234,
+          "lines": 3,
+          "charsPerLine": 78,
+          "advance": 9.04,
+          "measure": 71.2
+        },
+        {
+          "text": "This classic safari takes you through Ta",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 643,
+          "chars": 309,
+          "lines": 4,
+          "charsPerLine": 77.3,
+          "advance": 9.04,
+          "measure": 71.2
+        },
+        {
+          "text": "Turpis id pellentesque ac eleifend penat",
+          "size": 20,
+          "lineHeight": 24,
+          "width": 576,
+          "chars": 180,
+          "lines": 4,
+          "charsPerLine": 45,
+          "advance": 10.11,
+          "measure": 57
+        },
+        {
+          "text": "Are you ready to embark on the safari of",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 274,
+          "lines": 4,
+          "charsPerLine": 68.5,
+          "advance": 9.04,
+          "measure": 76.5
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/ @1440": {
+      "root": 16,
+      "ladder": {
+        "h1": 56,
+        "h2": 24,
+        "h3": 24,
+        "body": 16
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 54,
+          "capHeight": 70,
+          "specimen": 1629
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Terra Tanganyika Safaris",
+          "size": 56,
+          "lineHeight": 61.6,
+          "width": 696,
+          "lines": 1,
+          "container": 696,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Working under known regulatories",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 378,
+          "lines": 1,
+          "container": 1280,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Welcome to Terra Tanganyika",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 1136,
+          "lines": 1,
+          "container": 1136,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Expert Local Guides",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 357,
+          "lines": 1,
+          "container": 357,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Tailored Experiences",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 357,
+          "lines": 1,
+          "container": 357,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Commitment to Conservation",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 357,
+          "lines": 1,
+          "container": 357,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Exclusive Experiences",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 720,
+          "lines": 1,
+          "container": 720,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Hot Air Balloon Safari",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 283,
+          "lines": 1,
+          "container": 363,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Bush Dinners & Sundowners",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 283,
+          "lines": 2,
+          "container": 363,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Walking Safaris",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 283,
+          "lines": 1,
+          "container": 363,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Our Most selling Safaris Itineraries",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 720,
+          "lines": 2,
+          "container": 720,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Great Migration Safari: Serengeti & Mara River C",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 315,
+          "lines": 3,
+          "container": 363,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Luxury Tanzania Safari & Zanzibar Beach Escape",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 315,
+          "lines": 2,
+          "container": 363,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Family-Friendly Tanzania Safari",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 315,
+          "lines": 2,
+          "container": 363,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Cultural & Wildlife Safari: Tribes of Tanzania",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 315,
+          "lines": 2,
+          "container": 363,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Zanzibar Holiday",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 315,
+          "lines": 1,
+          "container": 363,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "6 Days Marangu Route",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 315,
+          "lines": 1,
+          "container": 363,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Our Signature Safari Experience",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 560,
+          "lines": 2,
+          "container": 560,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Tanzania’s Northern Circuit Safari",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 488,
+          "lines": 1,
+          "container": 552,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Kilimanjaro Climb & Safari",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 488,
+          "lines": 1,
+          "container": 552,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Zanzibar Beach & Safari Combo",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 488,
+          "lines": 1,
+          "container": 552,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Serengeti & Ngorongoro Crater Adventure",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 488,
+          "lines": 1,
+          "container": 552,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Trip Advisor Reviews here",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 544,
+          "lines": 2,
+          "container": 544,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Help me plan My next safari Adventure!",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 716,
+          "lines": 2,
+          "container": 860,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Subscribe to Our Newsletter for the Latest Safar",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 716,
+          "lines": 3,
+          "container": 860,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "At Terra Tanganyika, we specialize in cr",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 1136,
+          "chars": 438,
+          "lines": 4,
+          "charsPerLine": 109.5,
+          "advance": 9.04,
+          "measure": 125.7
+        },
+        {
+          "text": "Our guides are not just knowledgeable ab",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 357,
+          "chars": 122,
+          "lines": 3,
+          "charsPerLine": 40.7,
+          "advance": 9.04,
+          "measure": 39.5
+        },
+        {
+          "text": "We offer customized safaris that cater t",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 357,
+          "chars": 140,
+          "lines": 4,
+          "charsPerLine": 35,
+          "advance": 9.04,
+          "measure": 39.5
+        },
+        {
+          "text": "Experience the Serengeti from a bird’s-e",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 283,
+          "chars": 240,
+          "lines": 8,
+          "charsPerLine": 30,
+          "advance": 9.04,
+          "measure": 31.3
+        },
+        {
+          "text": "End your safari days in style with a bus",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 283,
+          "chars": 252,
+          "lines": 8,
+          "charsPerLine": 31.5,
+          "advance": 9.04,
+          "measure": 31.3
+        },
+        {
+          "text": "For a more immersive experience, join on",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 283,
+          "chars": 241,
+          "lines": 8,
+          "charsPerLine": 30.1,
+          "advance": 9.04,
+          "measure": 31.3
+        },
+        {
+          "text": "Marangu route Climbing Kilimanjaro Progr",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 315,
+          "chars": 171,
+          "lines": 5,
+          "charsPerLine": 34.2,
+          "advance": 9.04,
+          "measure": 34.8
+        },
+        {
+          "text": "Explore the highlights of Northern Tanza",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 488,
+          "chars": 211,
+          "lines": 4,
+          "charsPerLine": 52.8,
+          "advance": 9.04,
+          "measure": 54
+        },
+        {
+          "text": "For the adventurous traveler, this packa",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 488,
+          "chars": 197,
+          "lines": 4,
+          "charsPerLine": 49.3,
+          "advance": 9.04,
+          "measure": 54
+        },
+        {
+          "text": "Combine the best of safari adventure wit",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 488,
+          "chars": 234,
+          "lines": 4,
+          "charsPerLine": 58.5,
+          "advance": 9.04,
+          "measure": 54
+        },
+        {
+          "text": "This classic safari takes you through Ta",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 488,
+          "chars": 309,
+          "lines": 6,
+          "charsPerLine": 51.5,
+          "advance": 9.04,
+          "measure": 54
+        },
+        {
+          "text": "Turpis id pellentesque ac eleifend penat",
+          "size": 20,
+          "lineHeight": 24,
+          "width": 544,
+          "chars": 180,
+          "lines": 4,
+          "charsPerLine": 45,
+          "advance": 10.11,
+          "measure": 53.8
+        },
+        {
+          "text": "Are you ready to embark on the safari of",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 716,
+          "chars": 274,
+          "lines": 4,
+          "charsPerLine": 68.5,
+          "advance": 9.04,
+          "measure": 79.2
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/ @1800": {
+      "root": 19.2,
+      "ladder": {
+        "h1": 67.2,
+        "h2": 28.8,
+        "h3": 28.8,
+        "body": 19.2
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 54,
+          "capHeight": 70,
+          "specimen": 1629
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Terra Tanganyika Safaris",
+          "size": 67.2,
+          "lineHeight": 73.92,
+          "width": 825,
+          "lines": 1,
+          "container": 825,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Working under known regulatories",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 420,
+          "lines": 2,
+          "container": 1280,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Welcome to Terra Tanganyika",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 1100,
+          "lines": 1,
+          "container": 1100,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Expert Local Guides",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 341,
+          "lines": 1,
+          "container": 341,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Tailored Experiences",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 341,
+          "lines": 1,
+          "container": 341,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Commitment to Conservation",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 341,
+          "lines": 2,
+          "container": 341,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Exclusive Experiences",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 720,
+          "lines": 1,
+          "container": 720,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Hot Air Balloon Safari",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 251,
+          "lines": 2,
+          "container": 347,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Bush Dinners & Sundowners",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 251,
+          "lines": 2,
+          "container": 347,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Walking Safaris",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 251,
+          "lines": 1,
+          "container": 347,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Our Most selling Safaris Itineraries",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 720,
+          "lines": 2,
+          "container": 720,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Great Migration Safari: Serengeti & Mara River C",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 290,
+          "lines": 3,
+          "container": 347,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Luxury Tanzania Safari & Zanzibar Beach Escape",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 290,
+          "lines": 3,
+          "container": 347,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Family-Friendly Tanzania Safari",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 290,
+          "lines": 2,
+          "container": 347,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Cultural & Wildlife Safari: Tribes of Tanzania",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 290,
+          "lines": 3,
+          "container": 347,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Zanzibar Holiday",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 290,
+          "lines": 1,
+          "container": 347,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "6 Days Marangu Route",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 290,
+          "lines": 2,
+          "container": 347,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Our Signature Safari Experience",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 560,
+          "lines": 2,
+          "container": 560,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Tanzania’s Northern Circuit Safari",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 454,
+          "lines": 2,
+          "container": 531,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Kilimanjaro Climb & Safari",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 454,
+          "lines": 1,
+          "container": 531,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Zanzibar Beach & Safari Combo",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 454,
+          "lines": 1,
+          "container": 531,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Serengeti & Ngorongoro Crater Adventure",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 454,
+          "lines": 2,
+          "container": 531,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Trip Advisor Reviews here",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 521,
+          "lines": 2,
+          "container": 521,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Help me plan My next safari Adventure!",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 680,
+          "lines": 2,
+          "container": 860,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Subscribe to Our Newsletter for the Latest Safar",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 680,
+          "lines": 4,
+          "container": 860,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "At Terra Tanganyika, we specialize in cr",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 1100,
+          "chars": 438,
+          "lines": 4,
+          "charsPerLine": 109.5,
+          "advance": 10.67,
+          "measure": 103.1
+        },
+        {
+          "text": "Our guides are not just knowledgeable ab",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 341,
+          "chars": 122,
+          "lines": 5,
+          "charsPerLine": 24.4,
+          "advance": 10.67,
+          "measure": 32
+        },
+        {
+          "text": "We offer customized safaris that cater t",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 341,
+          "chars": 140,
+          "lines": 5,
+          "charsPerLine": 28,
+          "advance": 10.67,
+          "measure": 32
+        },
+        {
+          "text": "Experience the Serengeti from a bird’s-e",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 251,
+          "chars": 240,
+          "lines": 10,
+          "charsPerLine": 24,
+          "advance": 10.67,
+          "measure": 23.6
+        },
+        {
+          "text": "End your safari days in style with a bus",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 251,
+          "chars": 252,
+          "lines": 11,
+          "charsPerLine": 22.9,
+          "advance": 10.67,
+          "measure": 23.6
+        },
+        {
+          "text": "For a more immersive experience, join on",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 251,
+          "chars": 241,
+          "lines": 10,
+          "charsPerLine": 24.1,
+          "advance": 10.67,
+          "measure": 23.6
+        },
+        {
+          "text": "Marangu route Climbing Kilimanjaro Progr",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 290,
+          "chars": 171,
+          "lines": 7,
+          "charsPerLine": 24.4,
+          "advance": 10.67,
+          "measure": 27.2
+        },
+        {
+          "text": "Explore the highlights of Northern Tanza",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 454,
+          "chars": 211,
+          "lines": 5,
+          "charsPerLine": 42.2,
+          "advance": 10.67,
+          "measure": 42.6
+        },
+        {
+          "text": "For the adventurous traveler, this packa",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 454,
+          "chars": 197,
+          "lines": 5,
+          "charsPerLine": 39.4,
+          "advance": 10.67,
+          "measure": 42.6
+        },
+        {
+          "text": "Combine the best of safari adventure wit",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 454,
+          "chars": 234,
+          "lines": 5,
+          "charsPerLine": 46.8,
+          "advance": 10.67,
+          "measure": 42.6
+        },
+        {
+          "text": "This classic safari takes you through Ta",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 454,
+          "chars": 309,
+          "lines": 7,
+          "charsPerLine": 44.1,
+          "advance": 10.67,
+          "measure": 42.6
+        },
+        {
+          "text": "Turpis id pellentesque ac eleifend penat",
+          "size": 24,
+          "lineHeight": 28.8,
+          "width": 521,
+          "chars": 180,
+          "lines": 5,
+          "charsPerLine": 36,
+          "advance": 12.04,
+          "measure": 43.3
+        },
+        {
+          "text": "Are you ready to embark on the safari of",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 680,
+          "chars": 274,
+          "lines": 4,
+          "charsPerLine": 68.5,
+          "advance": 10.67,
+          "measure": 63.8
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/terra-tanganyika/ @390": {
+      "root": 16,
+      "ladder": {
+        "h1": 36,
+        "h2": 32,
+        "h3": null,
+        "body": 16
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 53,
+          "capHeight": 70,
+          "specimen": 1582
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "About Us",
+          "size": 36,
+          "lineHeight": 39.6,
+          "width": 351,
+          "lines": 1,
+          "container": 390,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Welcome to Terra Tanganyika",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Vision",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 1,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Mission",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 1,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Our Commitment to Sustainability",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 2,
+          "container": 390,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Help me plan My next safari Adventure!",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 2,
+          "container": 390,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Meet our expert team behind your safari",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Subscribe to Our Newsletter for the Latest Safar",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 4,
+          "container": 390,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "At Terra Tanganyika, we specialize in cr",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 438,
+          "lines": 11,
+          "charsPerLine": 39.8,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "To be the leading provider of authentic ",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 227,
+          "lines": 6,
+          "charsPerLine": 37.8,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "To deliver unforgettable and personalize",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 312,
+          "lines": 8,
+          "charsPerLine": 39,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "At Terra Tanganyika Safaris, we are deep",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 358,
+          "lines": 10,
+          "charsPerLine": 35.8,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "Are you ready to embark on the safari of",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 274,
+          "lines": 7,
+          "charsPerLine": 39.1,
+          "advance": 9.04,
+          "measure": 38.8
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/terra-tanganyika/ @768": {
+      "root": 16,
+      "ladder": {
+        "h1": 40,
+        "h2": 32,
+        "h3": null,
+        "body": 16
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 53,
+          "capHeight": 70,
+          "specimen": 1582
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "About Us",
+          "size": 40,
+          "lineHeight": 44,
+          "width": 691,
+          "lines": 1,
+          "container": 768,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Welcome to Terra Tanganyika",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Vision",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Mission",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Our Commitment to Sustainability",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 768,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Help me plan My next safari Adventure!",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 768,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Meet our expert team behind your safari",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Subscribe to Our Newsletter for the Latest Safar",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 2,
+          "container": 768,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "At Terra Tanganyika, we specialize in cr",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 438,
+          "lines": 6,
+          "charsPerLine": 73,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "To be the leading provider of authentic ",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 227,
+          "lines": 3,
+          "charsPerLine": 75.7,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "To deliver unforgettable and personalize",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 312,
+          "lines": 4,
+          "charsPerLine": 78,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "At Terra Tanganyika Safaris, we are deep",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 358,
+          "lines": 5,
+          "charsPerLine": 71.6,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "Are you ready to embark on the safari of",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 274,
+          "lines": 4,
+          "charsPerLine": 68.5,
+          "advance": 9.04,
+          "measure": 76.5
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/terra-tanganyika/ @1440": {
+      "root": 16,
+      "ladder": {
+        "h1": 56,
+        "h2": 48,
+        "h3": null,
+        "body": 16
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 53,
+          "capHeight": 70,
+          "specimen": 1582
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "About Us",
+          "size": 56,
+          "lineHeight": 61.6,
+          "width": 1136,
+          "lines": 1,
+          "container": 1280,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Welcome to Terra Tanganyika",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 540,
+          "lines": 2,
+          "container": 540,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Vision",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 536,
+          "lines": 1,
+          "container": 536,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Mission",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 536,
+          "lines": 1,
+          "container": 536,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Our Commitment to Sustainability",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 1136,
+          "lines": 1,
+          "container": 1280,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Help me plan My next safari Adventure!",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 716,
+          "lines": 2,
+          "container": 860,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Meet our expert team behind your safari",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 720,
+          "lines": 2,
+          "container": 720,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Subscribe to Our Newsletter for the Latest Safar",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 716,
+          "lines": 3,
+          "container": 860,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "At Terra Tanganyika, we specialize in cr",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 540,
+          "chars": 438,
+          "lines": 7,
+          "charsPerLine": 62.6,
+          "advance": 9.04,
+          "measure": 59.8
+        },
+        {
+          "text": "To be the leading provider of authentic ",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 536,
+          "chars": 227,
+          "lines": 4,
+          "charsPerLine": 56.8,
+          "advance": 9.04,
+          "measure": 59.3
+        },
+        {
+          "text": "To deliver unforgettable and personalize",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 536,
+          "chars": 312,
+          "lines": 5,
+          "charsPerLine": 62.4,
+          "advance": 9.04,
+          "measure": 59.3
+        },
+        {
+          "text": "At Terra Tanganyika Safaris, we are deep",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 715,
+          "chars": 358,
+          "lines": 5,
+          "charsPerLine": 71.6,
+          "advance": 9.04,
+          "measure": 79.1
+        },
+        {
+          "text": "Are you ready to embark on the safari of",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 716,
+          "chars": 274,
+          "lines": 4,
+          "charsPerLine": 68.5,
+          "advance": 9.04,
+          "measure": 79.2
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/terra-tanganyika/ @1800": {
+      "root": 19.2,
+      "ladder": {
+        "h1": 67.2,
+        "h2": 57.6,
+        "h3": null,
+        "body": 19.2
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 53,
+          "capHeight": 70,
+          "specimen": 1582
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "About Us",
+          "size": 67.2,
+          "lineHeight": 73.92,
+          "width": 1100,
+          "lines": 1,
+          "container": 1280,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Welcome to Terra Tanganyika",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 516,
+          "lines": 2,
+          "container": 516,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Vision",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 512,
+          "lines": 1,
+          "container": 512,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Mission",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 512,
+          "lines": 1,
+          "container": 512,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Our Commitment to Sustainability",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 1100,
+          "lines": 1,
+          "container": 1280,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Help me plan My next safari Adventure!",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 680,
+          "lines": 2,
+          "container": 860,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Meet our expert team behind your safari",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 720,
+          "lines": 2,
+          "container": 720,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Subscribe to Our Newsletter for the Latest Safar",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 680,
+          "lines": 4,
+          "container": 860,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "At Terra Tanganyika, we specialize in cr",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 516,
+          "chars": 438,
+          "lines": 9,
+          "charsPerLine": 48.7,
+          "advance": 10.67,
+          "measure": 48.4
+        },
+        {
+          "text": "To be the leading provider of authentic ",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 512,
+          "chars": 227,
+          "lines": 5,
+          "charsPerLine": 45.4,
+          "advance": 10.67,
+          "measure": 48
+        },
+        {
+          "text": "To deliver unforgettable and personalize",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 512,
+          "chars": 312,
+          "lines": 7,
+          "charsPerLine": 44.6,
+          "advance": 10.67,
+          "measure": 48
+        },
+        {
+          "text": "At Terra Tanganyika Safaris, we are deep",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 845,
+          "chars": 358,
+          "lines": 5,
+          "charsPerLine": 71.6,
+          "advance": 10.67,
+          "measure": 79.2
+        },
+        {
+          "text": "Are you ready to embark on the safari of",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 680,
+          "chars": 274,
+          "lines": 4,
+          "charsPerLine": 68.5,
+          "advance": 10.67,
+          "measure": 63.8
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/cultural/ @390": {
+      "root": 16,
+      "ladder": {
+        "h1": 36,
+        "h2": 32,
+        "h3": 24,
+        "body": 16
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 53,
+          "capHeight": 70,
+          "specimen": 1582
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Cultural Experiences",
+          "size": 36,
+          "lineHeight": 39.6,
+          "width": 351,
+          "lines": 2,
+          "container": 390,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Every landscape carries a living story",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 2,
+          "container": 390,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "See the highlands through local eyes",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Make time to listen and learn",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Travel with curiosity and respect",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Local Expertise",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 1,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Tailored Experiences",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 1,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Responsible Tourism",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 1,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Add culture to your safari",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 1,
+          "container": 390,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Subscribe to Our Newsletter for the Latest Safar",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 4,
+          "container": 390,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "A safari becomes more meaningful when th",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 256,
+          "lines": 7,
+          "charsPerLine": 36.6,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "Around Ngorongoro, the landscape is also",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 163,
+          "lines": 4,
+          "charsPerLine": 40.8,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "The experience can be woven into a wider",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 124,
+          "lines": 3,
+          "charsPerLine": 41.3,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "At Lake Eyasi, time with Hadzabe hosts o",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 127,
+          "lines": 4,
+          "charsPerLine": 31.8,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "Our guides shape the visit around your i",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 133,
+          "lines": 4,
+          "charsPerLine": 33.3,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "Tell us how you want to travel and our t",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 128,
+          "lines": 3,
+          "charsPerLine": 42.7,
+          "advance": 9.04,
+          "measure": 38.8
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/cultural/ @768": {
+      "root": 16,
+      "ladder": {
+        "h1": 40,
+        "h2": 32,
+        "h3": 24,
+        "body": 16
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 53,
+          "capHeight": 70,
+          "specimen": 1582
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Cultural Experiences",
+          "size": 40,
+          "lineHeight": 44,
+          "width": 691,
+          "lines": 1,
+          "container": 768,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Every landscape carries a living story",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 768,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "See the highlands through local eyes",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Make time to listen and learn",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Travel with curiosity and respect",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Local Expertise",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 330,
+          "lines": 1,
+          "container": 330,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Tailored Experiences",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 330,
+          "lines": 1,
+          "container": 330,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Responsible Tourism",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 330,
+          "lines": 1,
+          "container": 330,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Add culture to your safari",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 768,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Subscribe to Our Newsletter for the Latest Safar",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 2,
+          "container": 768,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "A safari becomes more meaningful when th",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 256,
+          "lines": 4,
+          "charsPerLine": 64,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "Around Ngorongoro, the landscape is also",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 163,
+          "lines": 2,
+          "charsPerLine": 81.5,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "The experience can be woven into a wider",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 124,
+          "lines": 2,
+          "charsPerLine": 62,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "At Lake Eyasi, time with Hadzabe hosts o",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 127,
+          "lines": 2,
+          "charsPerLine": 63.5,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "Our guides shape the visit around your i",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 133,
+          "lines": 2,
+          "charsPerLine": 66.5,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "Tell us how you want to travel and our t",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 128,
+          "lines": 2,
+          "charsPerLine": 64,
+          "advance": 9.04,
+          "measure": 76.5
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/cultural/ @1440": {
+      "root": 16,
+      "ladder": {
+        "h1": 56,
+        "h2": 48,
+        "h3": 24,
+        "body": 16
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 53,
+          "capHeight": 70,
+          "specimen": 1582
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Cultural Experiences",
+          "size": 56,
+          "lineHeight": 61.6,
+          "width": 1136,
+          "lines": 1,
+          "container": 1280,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Every landscape carries a living story",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 1136,
+          "lines": 1,
+          "container": 1280,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "See the highlands through local eyes",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 540,
+          "lines": 2,
+          "container": 540,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Make time to listen and learn",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 540,
+          "lines": 2,
+          "container": 540,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Travel with curiosity and respect",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 1136,
+          "lines": 1,
+          "container": 1136,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Local Expertise",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 357,
+          "lines": 1,
+          "container": 357,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Tailored Experiences",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 357,
+          "lines": 1,
+          "container": 357,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Responsible Tourism",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 357,
+          "lines": 1,
+          "container": 357,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Add culture to your safari",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 716,
+          "lines": 1,
+          "container": 860,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Subscribe to Our Newsletter for the Latest Safar",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 716,
+          "lines": 3,
+          "container": 860,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "A safari becomes more meaningful when th",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 715,
+          "chars": 256,
+          "lines": 4,
+          "charsPerLine": 64,
+          "advance": 9.04,
+          "measure": 79.1
+        },
+        {
+          "text": "Around Ngorongoro, the landscape is also",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 540,
+          "chars": 163,
+          "lines": 3,
+          "charsPerLine": 54.3,
+          "advance": 9.04,
+          "measure": 59.8
+        },
+        {
+          "text": "The experience can be woven into a wider",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 540,
+          "chars": 124,
+          "lines": 2,
+          "charsPerLine": 62,
+          "advance": 9.04,
+          "measure": 59.8
+        },
+        {
+          "text": "At Lake Eyasi, time with Hadzabe hosts o",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 540,
+          "chars": 127,
+          "lines": 3,
+          "charsPerLine": 42.3,
+          "advance": 9.04,
+          "measure": 59.8
+        },
+        {
+          "text": "Our guides shape the visit around your i",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 540,
+          "chars": 133,
+          "lines": 3,
+          "charsPerLine": 44.3,
+          "advance": 9.04,
+          "measure": 59.8
+        },
+        {
+          "text": "Tell us how you want to travel and our t",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 716,
+          "chars": 128,
+          "lines": 2,
+          "charsPerLine": 64,
+          "advance": 9.04,
+          "measure": 79.2
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/cultural/ @1800": {
+      "root": 19.2,
+      "ladder": {
+        "h1": 67.2,
+        "h2": 57.6,
+        "h3": 28.8,
+        "body": 19.2
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 53,
+          "capHeight": 70,
+          "specimen": 1582
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Cultural Experiences",
+          "size": 67.2,
+          "lineHeight": 73.92,
+          "width": 1100,
+          "lines": 1,
+          "container": 1280,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Every landscape carries a living story",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 1100,
+          "lines": 1,
+          "container": 1280,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "See the highlands through local eyes",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 516,
+          "lines": 2,
+          "container": 516,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Make time to listen and learn",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 516,
+          "lines": 2,
+          "container": 516,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Travel with curiosity and respect",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 1100,
+          "lines": 1,
+          "container": 1100,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Local Expertise",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 341,
+          "lines": 1,
+          "container": 341,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Tailored Experiences",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 341,
+          "lines": 1,
+          "container": 341,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Responsible Tourism",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 341,
+          "lines": 1,
+          "container": 341,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Add culture to your safari",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 680,
+          "lines": 1,
+          "container": 860,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Subscribe to Our Newsletter for the Latest Safar",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 680,
+          "lines": 4,
+          "container": 860,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "A safari becomes more meaningful when th",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 845,
+          "chars": 256,
+          "lines": 4,
+          "charsPerLine": 64,
+          "advance": 10.67,
+          "measure": 79.2
+        },
+        {
+          "text": "Around Ngorongoro, the landscape is also",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 516,
+          "chars": 163,
+          "lines": 4,
+          "charsPerLine": 40.8,
+          "advance": 10.67,
+          "measure": 48.4
+        },
+        {
+          "text": "The experience can be woven into a wider",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 516,
+          "chars": 124,
+          "lines": 3,
+          "charsPerLine": 41.3,
+          "advance": 10.67,
+          "measure": 48.4
+        },
+        {
+          "text": "At Lake Eyasi, time with Hadzabe hosts o",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 516,
+          "chars": 127,
+          "lines": 3,
+          "charsPerLine": 42.3,
+          "advance": 10.67,
+          "measure": 48.4
+        },
+        {
+          "text": "Our guides shape the visit around your i",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 516,
+          "chars": 133,
+          "lines": 3,
+          "charsPerLine": 44.3,
+          "advance": 10.67,
+          "measure": 48.4
+        },
+        {
+          "text": "Tell us how you want to travel and our t",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 680,
+          "chars": 128,
+          "lines": 2,
+          "charsPerLine": 64,
+          "advance": 10.67,
+          "measure": 63.8
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/faqs/ @390": {
+      "root": 16,
+      "ladder": {
+        "h1": 36,
+        "h2": 32,
+        "h3": 24,
+        "body": 16
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 53,
+          "capHeight": 70,
+          "specimen": 1582
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "FAQs",
+          "size": 36,
+          "lineHeight": 39.6,
+          "width": 351,
+          "lines": 1,
+          "container": 390,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Safari Questions that we mostly receive",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 2,
+          "container": 390,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "1.What is the best time to go on a safari in Tan",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "2.What should I pack for my Tanzania safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "3.Do I need a visa to travel to Tanzania?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "4.What vaccinations are required for Tanzania?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "5.Is Tanzania safe for tourists?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 1,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "6.What wildlife will I see on a Tanzania safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "7.What is the Great Migration, and when can I se",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "8.What is a typical day like on safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "9.Can I go on a walking safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 1,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "10.What are the accommodation options on safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "11.How can I support wildlife conservation durin",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 3,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "12.Can I combine a safari with a visit to Zanzib",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "13.What type of vehicles are used on safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "14.What is included in a safari package?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "15.How much should I tip on safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 2,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "16.What is the currency in Tanzania, and how can",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 351,
+          "lines": 3,
+          "container": 351,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Help me plan My next safari Adventure!",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 2,
+          "container": 390,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Subscribe to Our Newsletter for the Latest Safar",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 351,
+          "lines": 4,
+          "container": 390,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "Yes, most travelers will require a visa ",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 228,
+          "lines": 6,
+          "charsPerLine": 38,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "It’s recommended to consult with your do",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 135,
+          "lines": 4,
+          "charsPerLine": 33.8,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "Tanzania is generally considered a safe ",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 288,
+          "lines": 7,
+          "charsPerLine": 41.1,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "The Great Migration is one of the world’",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 319,
+          "lines": 8,
+          "charsPerLine": 39.9,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "Yes, walking safaris are available in ce",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 302,
+          "lines": 8,
+          "charsPerLine": 37.8,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "Yes! Many visitors combine a safari with",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 260,
+          "lines": 7,
+          "charsPerLine": 37.1,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "Safari vehicles in Tanzania are typicall",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 231,
+          "lines": 6,
+          "charsPerLine": 38.5,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "The local currency is the Tanzanian Shil",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 294,
+          "lines": 8,
+          "charsPerLine": 36.8,
+          "advance": 9.04,
+          "measure": 38.8
+        },
+        {
+          "text": "Are you ready to embark on the safari of",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 351,
+          "chars": 274,
+          "lines": 7,
+          "charsPerLine": 39.1,
+          "advance": 9.04,
+          "measure": 38.8
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/faqs/ @768": {
+      "root": 16,
+      "ladder": {
+        "h1": 40,
+        "h2": 32,
+        "h3": 24,
+        "body": 16
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 53,
+          "capHeight": 70,
+          "specimen": 1582
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "FAQs",
+          "size": 40,
+          "lineHeight": 44,
+          "width": 691,
+          "lines": 1,
+          "container": 768,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Safari Questions that we mostly receive",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 768,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "1.What is the best time to go on a safari in Tan",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "2.What should I pack for my Tanzania safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "3.Do I need a visa to travel to Tanzania?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "4.What vaccinations are required for Tanzania?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "5.Is Tanzania safe for tourists?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "6.What wildlife will I see on a Tanzania safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "7.What is the Great Migration, and when can I se",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "8.What is a typical day like on safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "9.Can I go on a walking safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "10.What are the accommodation options on safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "11.How can I support wildlife conservation durin",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "12.Can I combine a safari with a visit to Zanzib",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "13.What type of vehicles are used on safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "14.What is included in a safari package?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "15.How much should I tip on safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "16.What is the currency in Tanzania, and how can",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 691,
+          "lines": 1,
+          "container": 691,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Help me plan My next safari Adventure!",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 1,
+          "container": 768,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Subscribe to Our Newsletter for the Latest Safar",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 691,
+          "lines": 2,
+          "container": 768,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "Yes, most travelers will require a visa ",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 228,
+          "lines": 3,
+          "charsPerLine": 76,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "It’s recommended to consult with your do",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 135,
+          "lines": 2,
+          "charsPerLine": 67.5,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "Tanzania is generally considered a safe ",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 288,
+          "lines": 4,
+          "charsPerLine": 72,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "The Great Migration is one of the world’",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 319,
+          "lines": 4,
+          "charsPerLine": 79.8,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "Yes, walking safaris are available in ce",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 302,
+          "lines": 4,
+          "charsPerLine": 75.5,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "Yes! Many visitors combine a safari with",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 260,
+          "lines": 4,
+          "charsPerLine": 65,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "Safari vehicles in Tanzania are typicall",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 231,
+          "lines": 3,
+          "charsPerLine": 77,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "The local currency is the Tanzanian Shil",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 294,
+          "lines": 4,
+          "charsPerLine": 73.5,
+          "advance": 9.04,
+          "measure": 76.5
+        },
+        {
+          "text": "Are you ready to embark on the safari of",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 691,
+          "chars": 274,
+          "lines": 4,
+          "charsPerLine": 68.5,
+          "advance": 9.04,
+          "measure": 76.5
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/faqs/ @1440": {
+      "root": 16,
+      "ladder": {
+        "h1": 56,
+        "h2": 48,
+        "h3": 24,
+        "body": 16
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 53,
+          "capHeight": 70,
+          "specimen": 1582
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "FAQs",
+          "size": 56,
+          "lineHeight": 61.6,
+          "width": 1136,
+          "lines": 1,
+          "container": 1280,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Safari Questions that we mostly receive",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 716,
+          "lines": 2,
+          "container": 860,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "1.What is the best time to go on a safari in Tan",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 716,
+          "lines": 1,
+          "container": 716,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "2.What should I pack for my Tanzania safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 716,
+          "lines": 1,
+          "container": 716,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "3.Do I need a visa to travel to Tanzania?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 716,
+          "lines": 1,
+          "container": 716,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "4.What vaccinations are required for Tanzania?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 716,
+          "lines": 1,
+          "container": 716,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "5.Is Tanzania safe for tourists?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 716,
+          "lines": 1,
+          "container": 716,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "6.What wildlife will I see on a Tanzania safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 716,
+          "lines": 1,
+          "container": 716,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "7.What is the Great Migration, and when can I se",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 716,
+          "lines": 1,
+          "container": 716,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "8.What is a typical day like on safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 716,
+          "lines": 1,
+          "container": 716,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "9.Can I go on a walking safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 716,
+          "lines": 1,
+          "container": 716,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "10.What are the accommodation options on safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 716,
+          "lines": 1,
+          "container": 716,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "11.How can I support wildlife conservation durin",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 716,
+          "lines": 1,
+          "container": 716,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "12.Can I combine a safari with a visit to Zanzib",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 716,
+          "lines": 1,
+          "container": 716,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "13.What type of vehicles are used on safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 716,
+          "lines": 1,
+          "container": 716,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "14.What is included in a safari package?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 716,
+          "lines": 1,
+          "container": 716,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "15.How much should I tip on safari?",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 716,
+          "lines": 1,
+          "container": 716,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "16.What is the currency in Tanzania, and how can",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 716,
+          "lines": 1,
+          "container": 716,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Help me plan My next safari Adventure!",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 716,
+          "lines": 2,
+          "container": 860,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Subscribe to Our Newsletter for the Latest Safar",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 716,
+          "lines": 3,
+          "container": 860,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "Yes, most travelers will require a visa ",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 716,
+          "chars": 228,
+          "lines": 3,
+          "charsPerLine": 76,
+          "advance": 9.04,
+          "measure": 79.2
+        },
+        {
+          "text": "It’s recommended to consult with your do",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 716,
+          "chars": 135,
+          "lines": 2,
+          "charsPerLine": 67.5,
+          "advance": 9.04,
+          "measure": 79.2
+        },
+        {
+          "text": "Tanzania is generally considered a safe ",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 716,
+          "chars": 288,
+          "lines": 4,
+          "charsPerLine": 72,
+          "advance": 9.04,
+          "measure": 79.2
+        },
+        {
+          "text": "The Great Migration is one of the world’",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 716,
+          "chars": 319,
+          "lines": 4,
+          "charsPerLine": 79.8,
+          "advance": 9.04,
+          "measure": 79.2
+        },
+        {
+          "text": "Yes, walking safaris are available in ce",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 716,
+          "chars": 302,
+          "lines": 4,
+          "charsPerLine": 75.5,
+          "advance": 9.04,
+          "measure": 79.2
+        },
+        {
+          "text": "Yes! Many visitors combine a safari with",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 716,
+          "chars": 260,
+          "lines": 3,
+          "charsPerLine": 86.7,
+          "advance": 9.04,
+          "measure": 79.2
+        },
+        {
+          "text": "Safari vehicles in Tanzania are typicall",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 716,
+          "chars": 231,
+          "lines": 3,
+          "charsPerLine": 77,
+          "advance": 9.04,
+          "measure": 79.2
+        },
+        {
+          "text": "The local currency is the Tanzanian Shil",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 716,
+          "chars": 294,
+          "lines": 4,
+          "charsPerLine": 73.5,
+          "advance": 9.04,
+          "measure": 79.2
+        },
+        {
+          "text": "Are you ready to embark on the safari of",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 716,
+          "chars": 274,
+          "lines": 4,
+          "charsPerLine": 68.5,
+          "advance": 9.04,
+          "measure": 79.2
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/faqs/ @1800": {
+      "root": 19.2,
+      "ladder": {
+        "h1": 67.2,
+        "h2": 57.6,
+        "h3": 28.8,
+        "body": 19.2
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 53,
+          "capHeight": 70,
+          "specimen": 1582
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "FAQs",
+          "size": 67.2,
+          "lineHeight": 73.92,
+          "width": 1100,
+          "lines": 1,
+          "container": 1280,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Safari Questions that we mostly receive",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 680,
+          "lines": 2,
+          "container": 860,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "1.What is the best time to go on a safari in Tan",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 680,
+          "lines": 1,
+          "container": 680,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "2.What should I pack for my Tanzania safari?",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 680,
+          "lines": 1,
+          "container": 680,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "3.Do I need a visa to travel to Tanzania?",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 680,
+          "lines": 1,
+          "container": 680,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "4.What vaccinations are required for Tanzania?",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 680,
+          "lines": 1,
+          "container": 680,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "5.Is Tanzania safe for tourists?",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 680,
+          "lines": 1,
+          "container": 680,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "6.What wildlife will I see on a Tanzania safari?",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 680,
+          "lines": 1,
+          "container": 680,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "7.What is the Great Migration, and when can I se",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 680,
+          "lines": 1,
+          "container": 680,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "8.What is a typical day like on safari?",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 680,
+          "lines": 1,
+          "container": 680,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "9.Can I go on a walking safari?",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 680,
+          "lines": 1,
+          "container": 680,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "10.What are the accommodation options on safari?",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 680,
+          "lines": 1,
+          "container": 680,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "11.How can I support wildlife conservation durin",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 680,
+          "lines": 2,
+          "container": 680,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "12.Can I combine a safari with a visit to Zanzib",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 680,
+          "lines": 1,
+          "container": 680,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "13.What type of vehicles are used on safari?",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 680,
+          "lines": 1,
+          "container": 680,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "14.What is included in a safari package?",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 680,
+          "lines": 1,
+          "container": 680,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "15.How much should I tip on safari?",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 680,
+          "lines": 1,
+          "container": 680,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "16.What is the currency in Tanzania, and how can",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 680,
+          "lines": 2,
+          "container": 680,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Help me plan My next safari Adventure!",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 680,
+          "lines": 2,
+          "container": 860,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Subscribe to Our Newsletter for the Latest Safar",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 680,
+          "lines": 4,
+          "container": 860,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "Yes, most travelers will require a visa ",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 680,
+          "chars": 228,
+          "lines": 4,
+          "charsPerLine": 57,
+          "advance": 10.67,
+          "measure": 63.8
+        },
+        {
+          "text": "It’s recommended to consult with your do",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 680,
+          "chars": 135,
+          "lines": 2,
+          "charsPerLine": 67.5,
+          "advance": 10.67,
+          "measure": 63.8
+        },
+        {
+          "text": "Tanzania is generally considered a safe ",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 680,
+          "chars": 288,
+          "lines": 4,
+          "charsPerLine": 72,
+          "advance": 10.67,
+          "measure": 63.8
+        },
+        {
+          "text": "The Great Migration is one of the world’",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 680,
+          "chars": 319,
+          "lines": 5,
+          "charsPerLine": 63.8,
+          "advance": 10.67,
+          "measure": 63.8
+        },
+        {
+          "text": "Yes, walking safaris are available in ce",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 680,
+          "chars": 302,
+          "lines": 5,
+          "charsPerLine": 60.4,
+          "advance": 10.67,
+          "measure": 63.8
+        },
+        {
+          "text": "Yes! Many visitors combine a safari with",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 680,
+          "chars": 260,
+          "lines": 4,
+          "charsPerLine": 65,
+          "advance": 10.67,
+          "measure": 63.8
+        },
+        {
+          "text": "Safari vehicles in Tanzania are typicall",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 680,
+          "chars": 231,
+          "lines": 4,
+          "charsPerLine": 57.8,
+          "advance": 10.67,
+          "measure": 63.8
+        },
+        {
+          "text": "The local currency is the Tanzanian Shil",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 680,
+          "chars": 294,
+          "lines": 5,
+          "charsPerLine": 58.8,
+          "advance": 10.67,
+          "measure": 63.8
+        },
+        {
+          "text": "Are you ready to embark on the safari of",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 680,
+          "chars": 274,
+          "lines": 4,
+          "charsPerLine": 68.5,
+          "advance": 10.67,
+          "measure": 63.8
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/foundation/ @390": {
+      "root": 16,
+      "ladder": {
+        "h1": 36,
+        "h2": 32,
+        "h3": 24,
+        "body": 16
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 53,
+          "capHeight": 70,
+          "specimen": 1582
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Foundation check",
+          "size": 36,
+          "lineHeight": 39.6,
+          "width": 342,
+          "lines": 1,
+          "container": 390,
+          "overflow": false
+        },
+        {
+          "tag": "h1",
+          "text": "Remarkable Safari Territory",
+          "size": 36,
+          "lineHeight": 39.6,
+          "width": 342,
+          "lines": 2,
+          "container": 342,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Our Signature Safari Experience",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 342,
+          "lines": 2,
+          "container": 342,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Exclusive Experiences",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 342,
+          "lines": 1,
+          "container": 342,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Welcome to Terra Tanganyika",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 342,
+          "lines": 2,
+          "container": 342,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "At Terra Tanganyika we specialise in cra",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 342,
+          "chars": 170,
+          "lines": 5,
+          "charsPerLine": 34,
+          "advance": 9.04,
+          "measure": 37.8
+        },
+        {
+          "text": "h1 upscales the em to 1.4em; h2 and h3 k",
+          "size": 14.4,
+          "lineHeight": 20,
+          "width": 342,
+          "chars": 131,
+          "lines": 3,
+          "charsPerLine": 43.7,
+          "advance": 7.81,
+          "measure": 43.8
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/foundation/ @768": {
+      "root": 16,
+      "ladder": {
+        "h1": 40,
+        "h2": 32,
+        "h3": 24,
+        "body": 16
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 53,
+          "capHeight": 70,
+          "specimen": 1582
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Foundation check",
+          "size": 40,
+          "lineHeight": 44,
+          "width": 720,
+          "lines": 1,
+          "container": 768,
+          "overflow": false
+        },
+        {
+          "tag": "h1",
+          "text": "Remarkable Safari Territory",
+          "size": 40,
+          "lineHeight": 44,
+          "width": 506,
+          "lines": 1,
+          "container": 506,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Our Signature Safari Experience",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 506,
+          "lines": 1,
+          "container": 506,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Exclusive Experiences",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 506,
+          "lines": 1,
+          "container": 506,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Welcome to Terra Tanganyika",
+          "size": 32,
+          "lineHeight": 35.2,
+          "width": 720,
+          "lines": 1,
+          "container": 720,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "At Terra Tanganyika we specialise in cra",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 506,
+          "chars": 170,
+          "lines": 3,
+          "charsPerLine": 56.7,
+          "advance": 9.04,
+          "measure": 56
+        },
+        {
+          "text": "h1 upscales the em to 1.4em; h2 and h3 k",
+          "size": 14.4,
+          "lineHeight": 20,
+          "width": 720,
+          "chars": 131,
+          "lines": 2,
+          "charsPerLine": 65.5,
+          "advance": 7.81,
+          "measure": 92.1
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/foundation/ @1440": {
+      "root": 16,
+      "ladder": {
+        "h1": 56,
+        "h2": 48,
+        "h3": 24,
+        "body": 16
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 53,
+          "capHeight": 70,
+          "specimen": 1582
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Foundation check",
+          "size": 56,
+          "lineHeight": 61.6,
+          "width": 1232,
+          "lines": 1,
+          "container": 1280,
+          "overflow": false
+        },
+        {
+          "tag": "h1",
+          "text": "Remarkable Safari Territory",
+          "size": 56,
+          "lineHeight": 61.6,
+          "width": 506,
+          "lines": 2,
+          "container": 506,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Our Signature Safari Experience",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 506,
+          "lines": 2,
+          "container": 506,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Exclusive Experiences",
+          "size": 24,
+          "lineHeight": 28,
+          "width": 506,
+          "lines": 1,
+          "container": 506,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Welcome to Terra Tanganyika",
+          "size": 48,
+          "lineHeight": 52.8,
+          "width": 1232,
+          "lines": 1,
+          "container": 1232,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "At Terra Tanganyika we specialise in cra",
+          "size": 16,
+          "lineHeight": 28,
+          "width": 506,
+          "chars": 170,
+          "lines": 3,
+          "charsPerLine": 56.7,
+          "advance": 9.04,
+          "measure": 56
+        },
+        {
+          "text": "h1 upscales the em to 1.4em; h2 and h3 k",
+          "size": 14.4,
+          "lineHeight": 20,
+          "width": 1232,
+          "chars": 131,
+          "lines": 1,
+          "charsPerLine": 131,
+          "advance": 7.81,
+          "measure": 157.6
+        }
+      ],
+      "pageOverflow": false
+    },
+    "/foundation/ @1800": {
+      "root": 19.2,
+      "ladder": {
+        "h1": 67.2,
+        "h2": 57.6,
+        "h3": 28.8,
+        "body": 19.2
+      },
+      "faces": {
+        "display": {
+          "family": "displaySerif",
+          "xHeight": 47,
+          "capHeight": 68,
+          "specimen": 1430
+        },
+        "body": {
+          "family": "bodySans",
+          "xHeight": 53,
+          "capHeight": 70,
+          "specimen": 1582
+        },
+        "script": {
+          "family": "displayScript",
+          "xHeight": 35,
+          "capHeight": 84,
+          "specimen": 1240
+        }
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Foundation check",
+          "size": 67.2,
+          "lineHeight": 73.92,
+          "width": 1222,
+          "lines": 1,
+          "container": 1280,
+          "overflow": false
+        },
+        {
+          "tag": "h1",
+          "text": "Remarkable Safari Territory",
+          "size": 67.2,
+          "lineHeight": 73.92,
+          "width": 598,
+          "lines": 2,
+          "container": 598,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Our Signature Safari Experience",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 598,
+          "lines": 2,
+          "container": 598,
+          "overflow": false
+        },
+        {
+          "tag": "h3",
+          "text": "Exclusive Experiences",
+          "size": 28.8,
+          "lineHeight": 33.6,
+          "width": 598,
+          "lines": 1,
+          "container": 598,
+          "overflow": false
+        },
+        {
+          "tag": "h2",
+          "text": "Welcome to Terra Tanganyika",
+          "size": 57.6,
+          "lineHeight": 63.36,
+          "width": 1222,
+          "lines": 1,
+          "container": 1222,
+          "overflow": false
+        }
+      ],
+      "paragraphs": [
+        {
+          "text": "At Terra Tanganyika we specialise in cra",
+          "size": 19.2,
+          "lineHeight": 33.6,
+          "width": 598,
+          "chars": 170,
+          "lines": 3,
+          "charsPerLine": 56.7,
+          "advance": 10.67,
+          "measure": 56.1
+        },
+        {
+          "text": "h1 upscales the em to 1.4em; h2 and h3 k",
+          "size": 17.28,
+          "lineHeight": 24,
+          "width": 1222,
+          "chars": 131,
+          "lines": 1,
+          "charsPerLine": 131,
+          "advance": 9.63,
+          "measure": 126.9
+        }
+      ],
+      "pageOverflow": false
+    }
+  }
+}

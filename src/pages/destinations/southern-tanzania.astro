@@ -1,0 +1,93 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import Photo from '../../components/Photo.astro';
+
+const practical = [
+  { when: 'Getting in', what: 'Light aircraft from Dar es Salaam or Arusha. Distances here are covered by air, not by road.' },
+  { when: 'When', what: 'June to October concentrates wildlife on the rivers. Green season is quieter and better for birds.' },
+  { when: 'How long', what: 'Seven nights minimum for two parks. The flights are the reason, not the game viewing.' },
+];
+---
+<SiteLayout hero title="The South" description="Nyerere, Ruaha, Udzungwa and Mikumi — river systems travelled by boat, miombo woodland and a rainforest with primates found nowhere else.">
+  <main id="main">
+
+    <section class="hero south-hero">
+      <Photo name="destinations/south/zebra-mikumi.jpg" alt="A zebra standing in golden grass in Mikumi National Park" class="cover" position="44% 50%" eager sizes="100vw" widths={[800, 1280, 1920]} />
+      <div class="hero-scrim"></div>
+      <div class="hero-copy">
+        <p class="kicker on-image">Chapter two — the south</p>
+        <h1 style="max-width:20ch">The quiet <em>half</em></h1>
+      </div>
+    </section>
+
+    <section class="shell-narrow pt-md">
+      <p class="lede strong" style="max-width:52ch">Nine in ten visitors go north. The south holds two of the largest parks in Africa, a rainforest with primates found nowhere else, and river systems you travel by boat. It is not a compromise on the north; it is a different kind of trip.</p>
+    </section>
+
+    <section class="mt-lg">
+      <Photo name="destinations/north/elephants-tarangire.jpg" alt="A family of elephants crossing the shallows" class="ratio-249" position="50% 55%" sizes="100vw" widths={[800, 1280, 1920]} />
+      <div class="shell split" style="padding-top:32px">
+        <div>
+          <p class="kicker">Nyerere</p>
+          <h2 class="h-md" style="max-width:22ch;margin-top:12px">You travel this one <em>by water</em></h2>
+        </div>
+        <p class="prose" style="max-width:50ch">Gazetted in 2019 out of the northern part of the Selous, Nyerere covers roughly 30,000 km² and is organised around the Rufiji. Channels, sandbanks and lakes mean a lot of the day is spent on a boat rather than in a vehicle, which changes the angle you see everything from — water level, not roof level.</p>
+      </div>
+    </section>
+
+    <section class="shell ruaha-title">
+      <p class="kicker">Ruaha</p>
+      <h2 style="margin-top:20px">Big, dry, and <em>almost nobody there</em></h2>
+    </section>
+    <Photo name="destinations/north/mkomazi-rhino.jpg" alt="A rhino grazing in long grass beneath an acacia" class="ratio-219" position="50% 60%" sizes="100vw" widths={[800, 1280, 1920]} />
+    <section class="shell ruaha-copy">
+      <p class="prose" style="max-width:48ch">More than 20,000 km² where the miombo woodland of southern Africa runs into the acacia country of the east. That overlap is why both greater and lesser kudu live here, and why the bird list runs long.</p>
+      <p class="prose" style="max-width:48ch">The Great Ruaha River shrinks to sand through the dry season, and the animals come to the remaining pools. Vehicle traffic is thin enough that a sighting is usually yours alone.</p>
+    </section>
+
+    <section class="band mt-lg">
+      <div class="shell pair">
+        <div class="placeholder sage" style="aspect-ratio:3/4"><span>image needed · Sanje Falls, tall crop, full drop in frame</span></div>
+        <div>
+          <p class="kicker">Udzungwa</p>
+          <h2 class="h-md" style="max-width:20ch;margin-top:12px">No roads through it, <em>only paths</em></h2>
+          <p class="prose" style="margin-top:20px;max-width:44ch">The Eastern Arc mountains have been forested long enough to evolve their own species. Two primates here — the Udzungwa red colobus and the Sanje mangabey — live nowhere else on earth. Sanje Falls drops around 170 m in three stages, and the only way to any of it is on foot.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell mikumi pt-half">
+      <Photo name="destinations/south/zebra-mikumi.jpg" alt="A zebra standing in golden grass in Mikumi National Park" class="ratio-1610 round" sizes="(max-width:900px) 100vw, 560px" />
+      <div>
+        <p class="kicker">Mikumi</p>
+        <h2 class="h-sm" style="max-width:22ch;margin-top:12px">The one you can drive to</h2>
+        <p class="prose" style="margin-top:18px;max-width:44ch">Closest of the southern parks to Dar es Salaam and reachable by road. The Mkata floodplain gives it open, easy game viewing, which makes it a sensible first or last stop rather than the centre of a trip.</p>
+      </div>
+    </section>
+
+    <section class="shell pt-half">
+      <div class="facts">
+        {practical.map(item => <div class="fact"><p class="kicker gold">{item.when}</p><p class="prose">{item.what}</p></div>)}
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2 style="max-width:20ch">Quiet is the <em>whole point</em></h2>
+      <div class="cta-row" style="margin-top:30px">
+        <button type="button" class="pill" data-enquire>Plan the south</button>
+        <a class="pill-ghost" href="/destinations/western-tanzania/">Next: the west →</a>
+      </div>
+    </section>
+
+  </main>
+</SiteLayout>
+
+<style>
+  .south-hero{min-height:var(--hero-page)}
+  .south-hero .hero-copy{padding-bottom:48px}
+  .ruaha-title{padding-top:var(--space-chapter);padding-bottom:clamp(28px,4vw,48px)}
+  .ruaha-title h2{font-size:clamp(2.25rem,6.4vw,4.5rem);line-height:1.05;max-width:20ch}
+  .ruaha-copy{padding-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(20px,4vw,64px)}
+  .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(28px,5vw,64px);align-items:center}
+  .mikumi{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(24px,4vw,56px);align-items:center}
+</style>

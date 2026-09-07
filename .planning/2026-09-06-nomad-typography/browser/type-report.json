@@ -1,0 +1,3398 @@
+[
+  {
+    "width": 360,
+    "route": "/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 77,
+        "right": 225,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 244,
+        "right": 342,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Beyond Serengeti and Zanzibar",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Serengeti and Zanzibar are the beginning",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "km² of country",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "national parks",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "under protection",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "office, in Arusha",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Beyond the icons",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Four regions",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Experiences",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Mahale Mountains",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Where you sleep",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "What we offer",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Travel with purpose",
+        "size": "13px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 360,
+    "route": "/destinations/northern-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 77,
+        "right": 225,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 244,
+        "right": 342,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter one — the north",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "December to March",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "May to July",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "July to September",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Ngorongoro — geology first",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Tarangire — vertical country",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Kilimanjaro — the north also rises",
+        "size": "13px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 360,
+    "route": "/destinations/southern-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 77,
+        "right": 225,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 244,
+        "right": 342,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter two — the south",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Nyerere",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Ruaha",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Udzungwa",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Mikumi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Getting in",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "When",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "How long",
+        "size": "13px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 360,
+    "route": "/destinations/western-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 77,
+        "right": 225,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 244,
+        "right": 342,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter three — the west",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kigoma — the way in",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Mahale Mountains",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Lake Tanganyika",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "maximum depth",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "north to south",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "countries on its shore",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "cichlids, mostly",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Katavi",
+        "size": "13px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 360,
+    "route": "/destinations/coast-and-islands/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 77,
+        "right": 225,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 244,
+        "right": 342,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter four — the coast",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "The Swahili towns",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kaskazi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kusi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Mafia",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Zanzibar — Unguja and Pemba",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Pangani",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Kilwa",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Tides",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "What we offer",
+        "size": "13px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 360,
+    "route": "/itineraries/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 77,
+        "right": 225,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 244,
+        "right": 342,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 360,
+    "route": "/mt-trekking/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 77,
+        "right": 225,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 244,
+        "right": 342,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Kilimanjaro and Meru",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Choose a route",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Days, not fitness",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Meru first",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Season",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "The crew",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Arusha National Park",
+        "size": "13px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 360,
+    "route": "/cultural/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 77,
+        "right": 225,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 244,
+        "right": 342,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 360,
+    "route": "/terra-tanganyika/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 77,
+        "right": 225,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 244,
+        "right": 342,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 360,
+    "route": "/faqs/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 77,
+        "right": 225,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 244,
+        "right": 342,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 360,
+    "route": "/contacts/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 77,
+        "right": 225,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 244,
+        "right": 342,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17px",
+    "h1": "56px"
+  },
+  {
+    "width": 360,
+    "route": "/travel-with-purpose/save-the-mountains/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 77,
+        "right": 225,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 244,
+        "right": 342,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17px",
+    "h1": "49px"
+  },
+  {
+    "width": 390,
+    "route": "/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Beyond Serengeti and Zanzibar",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Serengeti and Zanzibar are the beginning",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "km² of country",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "national parks",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "under protection",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "office, in Arusha",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Beyond the icons",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Four regions",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Experiences",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Mahale Mountains",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Where you sleep",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "What we offer",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Travel with purpose",
+        "size": "13px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/destinations/northern-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter one — the north",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "December to March",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "May to July",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "July to September",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Ngorongoro — geology first",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Tarangire — vertical country",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Kilimanjaro — the north also rises",
+        "size": "13px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/destinations/southern-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter two — the south",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Nyerere",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Ruaha",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Udzungwa",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Mikumi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Getting in",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "When",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "How long",
+        "size": "13px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/destinations/western-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter three — the west",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kigoma — the way in",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Mahale Mountains",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Lake Tanganyika",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "maximum depth",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "north to south",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "countries on its shore",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "cichlids, mostly",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Katavi",
+        "size": "13px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/destinations/coast-and-islands/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter four — the coast",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "The Swahili towns",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kaskazi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kusi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Mafia",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Zanzibar — Unguja and Pemba",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Pangani",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Kilwa",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Tides",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "What we offer",
+        "size": "13px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/itineraries/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/mt-trekking/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Kilimanjaro and Meru",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Choose a route",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Days, not fitness",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Meru first",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Season",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "The crew",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Arusha National Park",
+        "size": "13px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/cultural/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/terra-tanganyika/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/faqs/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/contacts/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17px",
+    "h1": "56px"
+  },
+  {
+    "width": 390,
+    "route": "/travel-with-purpose/save-the-mountains/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17px",
+    "h1": "49px"
+  },
+  {
+    "width": 768,
+    "route": "/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 281,
+        "right": 429,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 631.609375,
+        "right": 729.609375,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Beyond Serengeti and Zanzibar",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Serengeti and Zanzibar are the beginning",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "km² of country",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "national parks",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "under protection",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "office, in Arusha",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Beyond the icons",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Four regions",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Experiences",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Mahale Mountains",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Where you sleep",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "What we offer",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Travel with purpose",
+        "size": "13px"
+      }
+    ],
+    "body": "17.0752px",
+    "h1": "55.04px"
+  },
+  {
+    "width": 768,
+    "route": "/destinations/northern-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 281,
+        "right": 429,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 631.609375,
+        "right": 729.609375,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter one — the north",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "December to March",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "May to July",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "July to September",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Ngorongoro — geology first",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Tarangire — vertical country",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Kilimanjaro — the north also rises",
+        "size": "13px"
+      }
+    ],
+    "body": "17.0752px",
+    "h1": "55.04px"
+  },
+  {
+    "width": 768,
+    "route": "/destinations/southern-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 281,
+        "right": 429,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 631.609375,
+        "right": 729.609375,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter two — the south",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Nyerere",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Ruaha",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Udzungwa",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Mikumi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Getting in",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "When",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "How long",
+        "size": "13px"
+      }
+    ],
+    "body": "17.0752px",
+    "h1": "55.04px"
+  },
+  {
+    "width": 768,
+    "route": "/destinations/western-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 281,
+        "right": 429,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 631.609375,
+        "right": 729.609375,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter three — the west",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kigoma — the way in",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Mahale Mountains",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Lake Tanganyika",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "maximum depth",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "north to south",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "countries on its shore",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "cichlids, mostly",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Katavi",
+        "size": "13px"
+      }
+    ],
+    "body": "17.0752px",
+    "h1": "55.04px"
+  },
+  {
+    "width": 768,
+    "route": "/destinations/coast-and-islands/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 281,
+        "right": 429,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 631.609375,
+        "right": 729.609375,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter four — the coast",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "The Swahili towns",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kaskazi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kusi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Mafia",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Zanzibar — Unguja and Pemba",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Pangani",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Kilwa",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Tides",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "What we offer",
+        "size": "13px"
+      }
+    ],
+    "body": "17.0752px",
+    "h1": "55.04px"
+  },
+  {
+    "width": 768,
+    "route": "/itineraries/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 281,
+        "right": 429,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 631.609375,
+        "right": 729.609375,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17.0752px",
+    "h1": "55.04px"
+  },
+  {
+    "width": 768,
+    "route": "/mt-trekking/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 281,
+        "right": 429,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 631.609375,
+        "right": 729.609375,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Kilimanjaro and Meru",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Choose a route",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Days, not fitness",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Meru first",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Season",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "The crew",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Arusha National Park",
+        "size": "13px"
+      }
+    ],
+    "body": "17.0752px",
+    "h1": "55.04px"
+  },
+  {
+    "width": 768,
+    "route": "/cultural/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 281,
+        "right": 429,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 631.609375,
+        "right": 729.609375,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17.0752px",
+    "h1": "55.04px"
+  },
+  {
+    "width": 768,
+    "route": "/terra-tanganyika/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 281,
+        "right": 429,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 631.609375,
+        "right": 729.609375,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17.0752px",
+    "h1": "55.04px"
+  },
+  {
+    "width": 768,
+    "route": "/faqs/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 281,
+        "right": 429,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 631.609375,
+        "right": 729.609375,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17.0752px",
+    "h1": "55.04px"
+  },
+  {
+    "width": 768,
+    "route": "/contacts/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 281,
+        "right": 429,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 631.609375,
+        "right": 729.609375,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17.0752px",
+    "h1": "58px"
+  },
+  {
+    "width": 768,
+    "route": "/travel-with-purpose/save-the-mountains/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 281,
+        "right": 429,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 631.609375,
+        "right": 729.609375,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17.0752px",
+    "h1": "50px"
+  },
+  {
+    "width": 1241,
+    "route": "/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 37.21875,
+        "right": 248.109375,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 268.21875,
+        "right": 1089.78125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 821.5625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1105.78125,
+        "right": 1203.78125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Beyond Serengeti and Zanzibar",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Serengeti and Zanzibar are the beginning",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "km² of country",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "national parks",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "under protection",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "office, in Arusha",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Beyond the icons",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Four regions",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Experiences",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Mahale Mountains",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Where you sleep",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "What we offer",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Travel with purpose",
+        "size": "13px"
+      }
+    ],
+    "body": "17.7374px",
+    "h1": "64px"
+  },
+  {
+    "width": 1241,
+    "route": "/destinations/northern-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 37.21875,
+        "right": 248.109375,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 268.21875,
+        "right": 1089.78125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 821.5625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1105.78125,
+        "right": 1203.78125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter one — the north",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "December to March",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "May to July",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "July to September",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Ngorongoro — geology first",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Tarangire — vertical country",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Kilimanjaro — the north also rises",
+        "size": "13px"
+      }
+    ],
+    "body": "17.7374px",
+    "h1": "64px"
+  },
+  {
+    "width": 1241,
+    "route": "/destinations/southern-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 37.21875,
+        "right": 248.109375,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 268.21875,
+        "right": 1089.78125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 821.5625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1105.78125,
+        "right": 1203.78125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter two — the south",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Nyerere",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Ruaha",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Udzungwa",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Mikumi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Getting in",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "When",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "How long",
+        "size": "13px"
+      }
+    ],
+    "body": "17.7374px",
+    "h1": "64px"
+  },
+  {
+    "width": 1241,
+    "route": "/destinations/western-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 37.21875,
+        "right": 248.109375,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 268.21875,
+        "right": 1089.78125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 821.5625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1105.78125,
+        "right": 1203.78125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter three — the west",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kigoma — the way in",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Mahale Mountains",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Lake Tanganyika",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "maximum depth",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "north to south",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "countries on its shore",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "cichlids, mostly",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Katavi",
+        "size": "13px"
+      }
+    ],
+    "body": "17.7374px",
+    "h1": "64px"
+  },
+  {
+    "width": 1241,
+    "route": "/destinations/coast-and-islands/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 37.21875,
+        "right": 248.109375,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 268.21875,
+        "right": 1089.78125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 821.5625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1105.78125,
+        "right": 1203.78125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter four — the coast",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "The Swahili towns",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kaskazi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kusi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Mafia",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Zanzibar — Unguja and Pemba",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Pangani",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Kilwa",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Tides",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "What we offer",
+        "size": "13px"
+      }
+    ],
+    "body": "17.7374px",
+    "h1": "64px"
+  },
+  {
+    "width": 1241,
+    "route": "/itineraries/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 37.21875,
+        "right": 248.109375,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 268.21875,
+        "right": 1089.78125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 821.5625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1105.78125,
+        "right": 1203.78125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17.7374px",
+    "h1": "64px"
+  },
+  {
+    "width": 1241,
+    "route": "/mt-trekking/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 37.21875,
+        "right": 248.109375,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 268.21875,
+        "right": 1089.78125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 821.5625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1105.78125,
+        "right": 1203.78125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Kilimanjaro and Meru",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Choose a route",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Days, not fitness",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Meru first",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Season",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "The crew",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Arusha National Park",
+        "size": "13px"
+      }
+    ],
+    "body": "17.7374px",
+    "h1": "64px"
+  },
+  {
+    "width": 1241,
+    "route": "/cultural/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 37.21875,
+        "right": 248.109375,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 268.21875,
+        "right": 1089.78125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 821.5625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1105.78125,
+        "right": 1203.78125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17.7374px",
+    "h1": "64px"
+  },
+  {
+    "width": 1241,
+    "route": "/terra-tanganyika/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 37.21875,
+        "right": 248.109375,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 268.21875,
+        "right": 1089.78125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 821.5625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1105.78125,
+        "right": 1203.78125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17.7374px",
+    "h1": "64px"
+  },
+  {
+    "width": 1241,
+    "route": "/faqs/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 37.21875,
+        "right": 248.109375,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 268.21875,
+        "right": 1089.78125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 821.5625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1105.78125,
+        "right": 1203.78125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17.7374px",
+    "h1": "64px"
+  },
+  {
+    "width": 1241,
+    "route": "/contacts/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 37.21875,
+        "right": 248.109375,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 268.21875,
+        "right": 1089.78125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 821.5625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1105.78125,
+        "right": 1203.78125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17.7374px",
+    "h1": "68.255px"
+  },
+  {
+    "width": 1241,
+    "route": "/travel-with-purpose/save-the-mountains/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 37.21875,
+        "right": 248.109375,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 268.21875,
+        "right": 1089.78125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 821.5625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1105.78125,
+        "right": 1203.78125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "17.7374px",
+    "h1": "80.665px"
+  },
+  {
+    "width": 1440,
+    "route": "/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Beyond Serengeti and Zanzibar",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Serengeti and Zanzibar are the beginning",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "km² of country",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "national parks",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "under protection",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "office, in Arusha",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Beyond the icons",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Four regions",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Experiences",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Mahale Mountains",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Where you sleep",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "What we offer",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Travel with purpose",
+        "size": "13px"
+      }
+    ],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/destinations/northern-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter one — the north",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "December to March",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "May to July",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "July to September",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Ngorongoro — geology first",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Tarangire — vertical country",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Kilimanjaro — the north also rises",
+        "size": "13px"
+      }
+    ],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/destinations/southern-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter two — the south",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Nyerere",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Ruaha",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Udzungwa",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Mikumi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Getting in",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "When",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "How long",
+        "size": "13px"
+      }
+    ],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/destinations/western-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter three — the west",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kigoma — the way in",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Mahale Mountains",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Lake Tanganyika",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "maximum depth",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "north to south",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "countries on its shore",
+        "size": "13px"
+      },
+      {
+        "name": "stat-label",
+        "text": "cichlids, mostly",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Katavi",
+        "size": "13px"
+      }
+    ],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/destinations/coast-and-islands/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter four — the coast",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "The Swahili towns",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kaskazi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kusi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Mafia",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Zanzibar — Unguja and Pemba",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Pangani",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Kilwa",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Tides",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "What we offer",
+        "size": "13px"
+      }
+    ],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/itineraries/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/mt-trekking/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Kilimanjaro and Meru",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Choose a route",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Days, not fitness",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Meru first",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Season",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "The crew",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Arusha National Park",
+        "size": "13px"
+      }
+    ],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/cultural/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/terra-tanganyika/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/faqs/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/contacts/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "18px",
+    "h1": "79.2px"
+  },
+  {
+    "width": 1440,
+    "route": "/travel-with-purpose/save-the-mountains/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "body": "18px",
+    "h1": "92px"
+  }
+]

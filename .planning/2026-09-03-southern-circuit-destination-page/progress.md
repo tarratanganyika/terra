@@ -16,6 +16,95 @@
 ### Errors
 | Error | Resolution |
 |-------|------------|
+| Initial plan-update patch missed the exact Phase 8 line break | Located stable anchors with `rg` and applied a narrower patch |
+
+---
+
+## Session — 2026-09-03 — 100× editorial polish pass
+
+### Current Status
+- **Phase:** 9 — complete
+- Restored the existing plan, research findings, image ledger and prior verification state.
+- Confirmed the worktree has no tracked modifications before the new pass; unrelated
+  untracked user files remain untouched.
+- Recorded the brief's chosen direction: subtract/recompose, no new sections or effects.
+
+### Errors
+| Error | Resolution |
+|---|---|
+| A second `next dev` launch selected port 3001 and exited because this repo already has PID 18750 serving port 3000 | Reuse the existing repo-local server on port 3000; do not disturb the user's process |
+| Chromium crashed inside the managed sandbox (`sandbox_host_linux.cc`, operation not permitted) | Re-ran the exact audit capture with approved browser escalation; all seven captures and section frames completed |
+| `jq` is not installed while summarising capture geometry | Used a read-only Node JSON summary instead; no dependency added |
+| A multi-pattern `rg` used unescaped JSX braces and failed regex parsing | Re-ran with separate escaped `-e` patterns; no source impact |
+| First build after making chapter media optional failed because the Udzungwa branch passed `content.media` without narrowing | Added a branch-local presence guard; actual content still supplies the image and rendered media checks remain |
+| Generated CSS search assumed `out/_next/static/css/`, but Next 16 emitted assets elsewhere | Use `rg --files out/_next` before any follow-up; HTML class evidence already isolated the radius conflict |
+
+### Implementation pass 1
+- Removed public commissioning data/frames from Southern content and render paths.
+- Rebuilt Nyerere as a horizontal type-led chapter; Ruaha as the largest type moment with
+  landscape phone/tablet photography; Udzungwa as a photograph-led caption composition;
+  Mikumi as compact image-before-body on small screens.
+- Rebuilt Iringa as text-only and Ways as a tight semantic movement index; removed duplicate
+  photography.
+- Removed hero gradient/index and nine uniform section reveals; kept one explanatory atlas
+  reveal. Added Southern-specific squared header/closing controls.
+- Source scan now finds exactly three Southern `ImageFrame` calls, all real chapter images;
+  no `brief.*`, old chapter-head or hero-gradient/index references remain.
+- First post-change gate: 26/28. Remaining reds are header radius (custom token not merged
+  against arbitrary radius) and 360 hero wrap (five lines at 46px).
+- **GREEN:** `npm run build` PASS; `verify-southern-circuit` PASS 28/28 after forcing the
+  page-scoped 2px radius and adding the 360-only 42px hero step.
+
+### TDD / diagnosis
+- **RED:** focused browser repro expects the fixed header to become opaque after `scrollY >
+  20`; all scripted and real-wheel cases remain transparent. Exact class/background captured
+  before any production edit.
+- **Root cause:** the repro origin (`127.0.0.1`) was blocked by the repo's live Next dev
+  server, so no client boundary hydrated. `localhost` proves header scroll and drawer state
+  work. Corrected only the planning capture harness; no production header change.
+
+### Editorial TDD baseline
+- `npm run build`: PASS against the unchanged first draft.
+- `verify-southern-circuit`: expected RED, 17/28. Eleven failures exactly match the audit:
+  public briefs, duplicate images, hero index, gradient, 10 reveals, Ways images, 40px CTA,
+  53-word close, five-line narrow hero, portrait responsive crops and excessive page length.
+- No production code was changed before this failing gate was observed.
+
+---
+
+## Session — 2026-09-04 — 100× pass complete
+
+### Final implementation
+- Replaced public asset-gap panels and repeated visual modules with bespoke, type-led
+  compositions; shipped only the three place-accurate Southern Circuit photographs.
+- Repositioned the hero river system east of the copy at 1024–1440px and authored a separate
+  in-flow phone/tablet map treatment.
+- Corrected the 360px hero wrap, landscape tablet crops, short desktop half-states, phone
+  atlas width, compact close, button silhouette, and 44px header tap targets.
+- Removed obsolete placeholder types/rendering and left future commissions in the planning
+  image ledger only.
+
+### Final visual evidence
+- Re-captured full pages and all top-level section entrances at 1440 / 1280 / 1024 / 768 /
+  430 / 390 / 360 from the freshly built static export. All widths have zero overflow.
+- Inspected normal, reduced-motion, no-logo, grayscale and 2px-blur variants. Static hierarchy
+  and brand point of view survive all four adversarial tests.
+
+### Final verification
+| Check | Result |
+|---|---|
+| `npm run build` | PASS — Next 16 static export |
+| `node scripts/verify-southern-circuit.mjs` | PASS — 28/28 checks, eight widths |
+| `node scripts/verify-contrast.mjs` | PASS — 403 runs / five routes |
+| `interaction-audit.mjs` | PASS — focus, 44px targets, trap/restore, scroll lock, Escape, sticky header |
+
+### Errors resolved
+| Error | Resolution |
+|---|---|
+| Audit against `127.0.0.1:3000` did not hydrate the client boundary | Verified the dev-origin mismatch with a control capture; used the correct origin, then the production static export on an isolated port. |
+| Existing dev server stopped responding after a production build | Left the user-owned PID untouched and served `out/` on isolated port 4173 for final checks. |
+| Large cleanup patch accidentally removed `ImageFrame.tsx` while shortening it | Detected by an explicit worktree check, restored the simplified file, then forced a fresh optimized build and gate run. |
+| Blur test prevented its one observed reveal from entering | Forced the already-settled reveal state only in the audit stylesheet; re-capture shows the complete atlas and intended macro hierarchy. |
 
 ---
 

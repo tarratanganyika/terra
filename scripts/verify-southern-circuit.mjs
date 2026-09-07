@@ -19,9 +19,8 @@
  *   for. Check 6 walks the rendered backgrounds in order.
  *
  * The rest guard the things the brief was most insistent about: the banned copy
- * register, one heading level at a time, alt text on every photograph, a
- * commissioning brief on every frame that has no photograph, and no horizontal
- * scroll at any width.
+ * register, one heading level at a time, alt text on every photograph, no
+ * photograph used twice, and no horizontal scroll at any width.
  *
  * Run: node scripts/verify-southern-circuit.mjs
  */
@@ -31,7 +30,26 @@ import { startStaticServer } from './lib/server.mjs';
 
 const PORT = 3178;
 const ROUTE = '/destinations/southern-tanzania/';
-const WIDTHS = [360, 390, 768, 1024, 1440, 1800];
+const VIEWPORTS = [
+  { width: 360, height: 800 },
+  { width: 390, height: 844 },
+  { width: 430, height: 932 },
+  { width: 768, height: 1024 },
+  { width: 1024, height: 768 },
+  { width: 1280, height: 800 },
+  { width: 1440, height: 900 },
+  { width: 1800, height: 1000 },
+];
+
+const PAGE_HEIGHT_CAPS = new Map([
+  [360, 14_500],
+  [390, 14_000],
+  [430, 13_800],
+  [768, 13_200],
+  [1024, 12_600],
+  [1280, 11_000],
+  [1440, 11_200],
+]);
 
 /**
  * The register the brief bans outright, plus the close it names. Matched
@@ -63,7 +81,31 @@ const BANNED = [
 ];
 
 /** Figures printed on the page that must also appear in the source record. */
-const SOURCED_FIGURES = ['30,893', '20,226', '1,990', '3,230', '170', '440', '2,500'];
+const SOURCED_FIGURES = [
+  '30,893',
+  '2019',
+  '440',
+  '20,226',
+  '1,990',
+  '1992',
+  '170',
+  '11',
+  '3,230',
+  '1964',
+  '3–5',
+  '400',
+  '1891',
+  '1898',
+  '380',
+  '108',
+  '625',
+];
+
+const EXPECTED_STORY_IMAGES = [
+  'lion-at-ruaha.jpg',
+  'udzungwa.jpg',
+  'zebra-at-mikumi.jpg',
+];
 
 const results = [];
 const check = (ok, name, detail = '') => results.push({ ok, name, detail });
@@ -150,34 +192,72 @@ try {
       'all clear',
   );
 
-  /* 5 — pictures and the briefs that stand in for them ---------------------- */
+  /* 5 — every photograph carries alt text and appears once ------------------ */
   const media = await page.evaluate(() => ({
     imagesWithoutAlt: [...document.querySelectorAll('main img')].filter(
       (i) => !i.getAttribute('alt')?.trim(),
     ).length,
     images: document.querySelectorAll('main img').length,
-    briefs: [...document.querySelectorAll('[data-image-brief]')].map((f) => ({
-      hasPlace: /minimum [\d,]+ px wide/i.test(f.innerText),
-      ratio: getComputedStyle(f).aspectRatio,
-      overflows: f.scrollHeight > f.clientHeight + 1,
-    })),
+    sources: [...document.querySelectorAll('main img')].map((image) => image.currentSrc),
   }));
   check(media.imagesWithoutAlt === 0, 'every photograph carries alt text', `${media.images} images`);
+  const duplicateSources = media.sources.filter((source, index) => media.sources.indexOf(source) !== index);
   check(
-    media.briefs.length > 0 && media.briefs.every((b) => b.hasPlace),
-    'every image brief states its place and minimum width',
-    `${media.briefs.length} briefs`,
+    duplicateSources.length === 0,
+    'each photograph appears once in the story',
+    duplicateSources.map((source) => source.split('/').at(-1)).join(', ') || 'no repeats',
   );
+  const storyImageNames = media.sources
+    .map((source) => new URL(source).pathname.split('/').at(-1))
+    .sort();
+  const expectedStoryImageNames = [...EXPECTED_STORY_IMAGES].sort();
   check(
-    media.briefs.every((b) => b.ratio !== 'auto'),
-    'every brief reserves its space before it is filled',
-    'no unsized frames',
+    JSON.stringify(storyImageNames) === JSON.stringify(expectedStoryImageNames),
+    'the story uses only its three place-specific photographs',
+    storyImageNames.join(', '),
   );
+
+  /* 5b — first-draft visual machinery stays out of the published page ------- */
+  const editing = await page.evaluate(() => {
+    const textOf = (element) => element?.textContent?.replace(/\s+/g, ' ').trim() ?? '';
+    const cta = [...document.querySelectorAll('header a, header button')].find((element) =>
+      /plan my journey/i.test(textOf(element)),
+    );
+    const closeCta = [...document.querySelectorAll('#south-close a, #south-close button')].find(
+      (element) => /plan my journey/i.test(textOf(element)),
+    );
+    const close = document.querySelector('#south-close p');
+    return {
+      briefs: document.querySelectorAll('[data-image-brief]').length,
+      chapterIndexes: document.querySelectorAll('main nav[aria-label="Chapters"]').length,
+      gradients: [...document.querySelectorAll('main *')].filter((element) =>
+        /gradient\(/i.test(getComputedStyle(element).backgroundImage),
+      ).length,
+      reveals: document.querySelectorAll('main [data-reveal]').length,
+      waysImages: document.querySelectorAll('#ways-to-travel img').length,
+      ctaRadius: cta ? parseFloat(getComputedStyle(cta).borderTopLeftRadius) : null,
+      closeCtaRadius: closeCta
+        ? parseFloat(getComputedStyle(closeCta).borderTopLeftRadius)
+        : null,
+      clientProxyClasses: document.querySelectorAll('[class*="Attempted to call"]').length,
+      closeWords: textOf(close).split(/\s+/).filter(Boolean).length,
+    };
+  });
+  check(editing.briefs === 0, 'no production briefs are exposed to visitors', `${editing.briefs} found`);
+  check(editing.chapterIndexes === 0, 'the hero has no generic chapter index', `${editing.chapterIndexes} found`);
+  check(editing.gradients === 0, 'the story uses no decorative gradients', `${editing.gradients} found`);
+  check(editing.reveals <= 1, 'motion is reserved for one explanatory moment', `${editing.reveals} reveals`);
+  check(editing.waysImages === 0, 'travel modes avoid a repeated image grid', `${editing.waysImages} images`);
   check(
-    media.briefs.every((b) => !b.overflows),
-    'no brief overruns its own frame',
-    `${media.briefs.filter((b) => b.overflows).length} overflowing`,
+    editing.ctaRadius !== null &&
+      editing.ctaRadius <= 6 &&
+      editing.closeCtaRadius !== null &&
+      editing.closeCtaRadius <= 6 &&
+      editing.clientProxyClasses === 0,
+    'the destination CTAs are squared without client-proxy classes',
+    `header ${editing.ctaRadius ?? 'missing'}px, close ${editing.closeCtaRadius ?? 'missing'}px, proxies ${editing.clientProxyClasses}`,
   );
+  check(editing.closeWords <= 32, 'the close stays editorially concise', `${editing.closeWords} words`);
 
   /* 6 — grounds alternate --------------------------------------------------- */
   const grounds = await page.evaluate(() =>
@@ -223,26 +303,20 @@ try {
   );
 
   /* 8 — anchors clear the fixed header ------------------------------------- */
-  const anchors = await page.evaluate(() => {
-    const links = [...document.querySelectorAll('nav[aria-label="Chapters"] a')];
-    return links.map((a) => {
-      const target = document.querySelector(a.getAttribute('href'));
+  const anchors = await page.evaluate(() =>
+    ['nyerere', 'ruaha', 'udzungwa', 'mikumi'].map((id) => {
+      const target = document.getElementById(id);
       return {
-        href: a.getAttribute('href'),
+        id,
         exists: Boolean(target),
         scrollMargin: target ? parseFloat(getComputedStyle(target).scrollMarginTop) : 0,
       };
-    });
-  });
-  check(
-    anchors.length === 4 && anchors.every((a) => a.exists),
-    'every chapter link in the hero index has a target',
-    `${anchors.filter((a) => a.exists).length}/${anchors.length}`,
+    }),
   );
   check(
-    anchors.every((a) => a.scrollMargin >= 60),
+    anchors.every((a) => a.exists && a.scrollMargin >= 60),
     'anchored chapters clear the fixed header',
-    anchors.map((a) => `${a.href}:${a.scrollMargin}`).join(' '),
+    anchors.map((a) => `#${a.id}:${a.scrollMargin}`).join(' '),
   );
 
   /* 9 — reduced motion drops the movement ---------------------------------- */
@@ -302,18 +376,147 @@ try {
   await reduced.close();
 
   /* 10 — no horizontal scroll at any width --------------------------------- */
-  const overflows = [];
-  for (const width of WIDTHS) {
-    const c = await browser.newContext({ viewport: { width, height: 900 } });
+  const responsive = [];
+  for (const viewport of VIEWPORTS) {
+    const c = await browser.newContext({ viewport });
     const p = await c.newPage();
     await p.goto(base + ROUTE, { waitUntil: 'networkidle' });
-    const over = await p.evaluate(
-      () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
-    );
-    if (over > 0) overflows.push(`${width}px:+${over}`);
+    responsive.push(await p.evaluate(({ width, height }) => {
+      const h1 = document.querySelector('main > section:first-child h1');
+      const lines = h1
+        ? Math.round(h1.getBoundingClientRect().height / parseFloat(getComputedStyle(h1).lineHeight))
+        : 0;
+      const ratioOf = (selector) => {
+        const image = document.querySelector(selector);
+        if (!image) return null;
+        const box = image.getBoundingClientRect();
+        return box.width / box.height;
+      };
+      const mapLabelBoxes = [...document.querySelectorAll('#understand-the-south svg text')].map(
+        (label) => {
+          const box = label.getBoundingClientRect();
+          return {
+            text: label.textContent?.trim() ?? '',
+            left: box.left,
+            top: box.top,
+            right: box.right,
+            bottom: box.bottom,
+            height: box.height,
+          };
+        },
+      );
+      const mapLabelOverlaps = [];
+      for (let a = 0; a < mapLabelBoxes.length; a += 1) {
+        for (let b = a + 1; b < mapLabelBoxes.length; b += 1) {
+          const x =
+            Math.min(mapLabelBoxes[a].right, mapLabelBoxes[b].right) -
+            Math.max(mapLabelBoxes[a].left, mapLabelBoxes[b].left);
+          const y =
+            Math.min(mapLabelBoxes[a].bottom, mapLabelBoxes[b].bottom) -
+            Math.max(mapLabelBoxes[a].top, mapLabelBoxes[b].top);
+          if (x > 1 && y > 1) {
+            mapLabelOverlaps.push(`${mapLabelBoxes[a].text}/${mapLabelBoxes[b].text}`);
+          }
+        }
+      }
+      const logo = document.querySelector('header img');
+      const logoBox = logo?.getBoundingClientRect();
+      return {
+        width,
+        height,
+        overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+        pageHeight: document.documentElement.scrollHeight,
+        heroLines: lines,
+        ruahaRatio: ratioOf('#ruaha img'),
+        mikumiRatio: ratioOf('#mikumi img'),
+        smallestMapLabel: mapLabelBoxes.length
+          ? Math.min(...mapLabelBoxes.map((label) => label.height))
+          : 0,
+        mapLabelOverlaps,
+        mapLabelsOutside: mapLabelBoxes
+          .filter((label) => label.left < -0.5 || label.right > window.innerWidth + 0.5)
+          .map((label) => label.text),
+        logoRatio: logoBox && logoBox.height ? logoBox.width / logoBox.height : 0,
+        logoNaturalRatio:
+          logo && logo.naturalHeight ? logo.naturalWidth / logo.naturalHeight : 0,
+      };
+    }, viewport));
     await c.close();
   }
-  check(overflows.length === 0, 'no horizontal scroll at any width', overflows.join(' ') || WIDTHS.join(', '));
+  const overflows = responsive.filter((item) => item.overflow > 0);
+  check(
+    overflows.length === 0,
+    'no horizontal scroll at any width',
+    overflows.map((item) => `${item.width}px:+${item.overflow}`).join(' ') ||
+      VIEWPORTS.map((item) => item.width).join(', '),
+  );
+  const narrowHeroFailures = responsive.filter((item) => item.width <= 430 && item.heroLines > 4);
+  check(
+    narrowHeroFailures.length === 0,
+    'the narrow hero never exceeds four lines',
+    narrowHeroFailures.map((item) => `${item.width}px:${item.heroLines}`).join(' ') || '360–430px clear',
+  );
+  const cropFailures = responsive.filter(
+    (item) =>
+      item.width <= 1024 &&
+      ((item.ruahaRatio ?? 0) < 1.3 || (item.mikumiRatio ?? 0) < 1.3),
+  );
+  check(
+    cropFailures.length === 0,
+    'Ruaha and Mikumi use landscape crops through tablet',
+    cropFailures
+      .map((item) => `${item.width}px:${item.ruahaRatio?.toFixed(2)}/${item.mikumiRatio?.toFixed(2)}`)
+      .join(' ') || 'all at least 1.3:1',
+  );
+  const mapLabelFailures = responsive.filter(
+    (item) => item.width <= 430 && item.smallestMapLabel < 8,
+  );
+  check(
+    mapLabelFailures.length === 0,
+    'mobile atlas labels remain legible at rendered scale',
+    mapLabelFailures
+      .map((item) => `${item.width}px:${item.smallestMapLabel.toFixed(1)}px`)
+      .join(' ') || 'smallest label at least 8px high',
+  );
+  const mapCompositionFailures = responsive.filter(
+    (item) =>
+      item.width <= 430 &&
+      (item.mapLabelOverlaps.length > 0 || item.mapLabelsOutside.length > 0),
+  );
+  check(
+    mapCompositionFailures.length === 0,
+    'mobile atlas labels neither collide nor leave the viewport',
+    mapCompositionFailures
+      .map(
+        (item) =>
+          `${item.width}px overlaps:${item.mapLabelOverlaps.join('|') || 'none'} outside:${item.mapLabelsOutside.join('|') || 'none'}`,
+      )
+      .join(' ') || '360–430px clear',
+  );
+  const logoFailures = responsive.filter(
+    (item) =>
+      !item.logoRatio ||
+      !item.logoNaturalRatio ||
+      Math.abs(item.logoRatio / item.logoNaturalRatio - 1) > 0.02,
+  );
+  check(
+    logoFailures.length === 0,
+    'the header wordmark keeps its intrinsic proportions',
+    logoFailures
+      .map((item) => `${item.width}px:${item.logoRatio.toFixed(2)}/${item.logoNaturalRatio.toFixed(2)}`)
+      .join(' ') || 'all target widths within 2%',
+  );
+  const heightFailures = responsive.filter((item) => {
+    const cap = PAGE_HEIGHT_CAPS.get(item.width);
+    return cap !== undefined && item.pageHeight > cap;
+  });
+  check(
+    heightFailures.length === 0,
+    'the edit stays within its breakpoint length budgets',
+    heightFailures
+      .map((item) => `${item.width}px:${item.pageHeight}/${PAGE_HEIGHT_CAPS.get(item.width)}`)
+      .join(' ') || 'all target widths under cap',
+  );
 
   /* 11 — nothing threw ------------------------------------------------------ */
   check(consoleErrors.length === 0, 'no console errors', consoleErrors.join(' | ') || 'clean');

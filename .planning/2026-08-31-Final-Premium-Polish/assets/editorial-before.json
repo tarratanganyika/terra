@@ -1,0 +1,2909 @@
+{
+  "measuredAt": "2026-08-31T21:44:15.570Z",
+  "widths": {
+    "390": {
+      "label": "phone",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "label": "phone"
+      },
+      "sections": {
+        "manifesto": {
+          "section": {
+            "name": "manifesto",
+            "box": {
+              "x": 0,
+              "y": 844,
+              "w": 390,
+              "h": 922
+            },
+            "heightVh": 1.1,
+            "ground": "rgb(252, 246, 236)",
+            "padTop": 0,
+            "padBottom": 0,
+            "decoration": {
+              "background": "rgb(252, 246, 236)",
+              "ownFill": false,
+              "border": null,
+              "radius": null,
+              "shadow": null,
+              "display": "block",
+              "gridTemplateColumns": null
+            },
+            "pageGround": "rgb(252, 246, 236)",
+            "children": [
+              {
+                "tag": "div",
+                "box": {
+                  "x": 0,
+                  "y": 844,
+                  "w": 390,
+                  "h": 462
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                }
+              },
+              {
+                "tag": "figure",
+                "box": {
+                  "x": 20,
+                  "y": 1306,
+                  "w": 351,
+                  "h": 176
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": "6px",
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                }
+              },
+              {
+                "tag": "div",
+                "box": {
+                  "x": 0,
+                  "y": 1481,
+                  "w": 390,
+                  "h": 285
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                }
+              }
+            ]
+          },
+          "runs": [
+            {
+              "role": "eyebrow",
+              "tag": "p",
+              "text": "BEYOND SERENGETI AND ZANZIBAR",
+              "words": 4,
+              "chars": 29,
+              "fontPx": 12,
+              "lineHeightPx": 24,
+              "weight": "600",
+              "family": "bodySans",
+              "color": "rgb(36, 43, 48)",
+              "transform": "uppercase",
+              "maxWidth": "none",
+              "inkWidth": 230,
+              "lines": 1,
+              "measureCh": 29,
+              "ink": {
+                "top": 912,
+                "bottom": 927,
+                "left": 20,
+                "right": 250,
+                "lines": 1
+              }
+            },
+            {
+              "role": "lead",
+              "tag": "h2",
+              "text": "Tanzania is beyond.",
+              "words": 3,
+              "chars": 19,
+              "fontPx": 48,
+              "lineHeightPx": 52.8,
+              "weight": "400",
+              "family": "displaySerif",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "544px",
+              "inkWidth": 251,
+              "lines": 2,
+              "measureCh": 7,
+              "ink": {
+                "top": 945,
+                "bottom": 1056,
+                "left": 20,
+                "right": 271,
+                "lines": 2
+              }
+            },
+            {
+              "role": "examples",
+              "tag": "ul",
+              "text": "Kilimanjaro in snowLake Natron pink with flamingosMahale chimpanzees at the shoreRuaha ...",
+              "words": 22,
+              "chars": 168,
+              "fontPx": 18,
+              "lineHeightPx": 30,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "816px",
+              "inkWidth": 338,
+              "lines": 6,
+              "measureCh": 28,
+              "ink": {
+                "top": 1090,
+                "bottom": 1262,
+                "left": 20,
+                "right": 358,
+                "lines": 6
+              }
+            },
+            {
+              "role": "statement",
+              "tag": "p",
+              "text": "947,300 km² of stories.",
+              "words": 4,
+              "chars": 23,
+              "fontPx": 44,
+              "lineHeightPx": 50.6,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "580px",
+              "inkWidth": 329,
+              "lines": 2,
+              "measureCh": 11,
+              "ink": {
+                "top": 1519,
+                "bottom": 1624,
+                "left": 20,
+                "right": 349,
+                "lines": 2
+              }
+            },
+            {
+              "role": "kicker",
+              "tag": "p",
+              "text": "Come for the safari. Stay for everything else.",
+              "words": 8,
+              "chars": 46,
+              "fontPx": 18,
+              "lineHeightPx": 30,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(36, 43, 48)",
+              "transform": "none",
+              "maxWidth": "504px",
+              "inkWidth": 351,
+              "lines": 2,
+              "measureCh": 29,
+              "ink": {
+                "top": 1646,
+                "bottom": 1698,
+                "left": 20,
+                "right": 371,
+                "lines": 2
+              }
+            }
+          ],
+          "copyInk": {
+            "left": 20,
+            "right": 371
+          },
+          "copyInkWidth": 351,
+          "copyContainer": {
+            "box": {
+              "x": 0,
+              "y": 844,
+              "w": 390,
+              "h": 462
+            },
+            "contentWidth": 351,
+            "contentLeft": 20,
+            "contentRight": 371,
+            "maxWidth": "1280px",
+            "padding": "19.5px 19.5px"
+          },
+          "words": 41,
+          "images": [
+            {
+              "src": "/assets/flamingos-at-lake-natron.jpg",
+              "file": "flamingos-at-lake-natron.jpg",
+              "alt": "A dense flock of flamingos on the shallows of Lake Natron, grey juveniles among the adults and one bird in flight",
+              "natural": {
+                "w": 2048,
+                "h": 1366
+              },
+              "rendered": {
+                "w": 351,
+                "h": 176
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 100%",
+              "complete": true,
+              "figure": {
+                "box": {
+                  "x": 20,
+                  "y": 1306,
+                  "w": 351,
+                  "h": 176
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": "6px",
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                },
+                "gapLeft": 20,
+                "gapRight": 20
+              },
+              "widthPctOfViewport": 90,
+              "heightPctOfSection": 19,
+              "cover": {
+                "scale": 0.1714,
+                "window": {
+                  "x": 0,
+                  "y": 339,
+                  "w": 2048,
+                  "h": 1027
+                },
+                "sharePct": 75.2
+              },
+              "subject": {
+                "flying": {
+                  "source": {
+                    "x": 627,
+                    "y": 354,
+                    "w": 159,
+                    "h": 59
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 10.1,
+                  "distanceToTopEdgePx": 15
+                },
+                "standing": {
+                  "source": {
+                    "x": 0,
+                    "y": 800,
+                    "w": 2048,
+                    "h": 140
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 24,
+                  "distanceToTopEdgePx": 461
+                },
+                "dense": {
+                  "source": {
+                    "x": 0,
+                    "y": 936,
+                    "w": 2048,
+                    "h": 190
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 32.6,
+                  "distanceToTopEdgePx": 597
+                },
+                "reflections": {
+                  "source": {
+                    "x": 0,
+                    "y": 1126,
+                    "w": 2048,
+                    "h": 134
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 23,
+                  "distanceToTopEdgePx": 787
+                },
+                "union": {
+                  "source": {
+                    "x": 0,
+                    "y": 800,
+                    "w": 2048,
+                    "h": 460
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 78.8,
+                  "pctOfRenderedHeight": 44.8
+                }
+              }
+            }
+          ],
+          "actions": [],
+          "listProbe": {
+            "container": {
+              "background": "rgba(0, 0, 0, 0)",
+              "ownFill": false,
+              "border": null,
+              "radius": null,
+              "shadow": null,
+              "display": "block",
+              "gridTemplateColumns": null
+            },
+            "itemCount": 6,
+            "items": [
+              {
+                "text": "Kilimanjaro in snow",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 20,
+                  "y": 1090,
+                  "w": 181,
+                  "h": 22
+                }
+              },
+              {
+                "text": "Lake Natron pink with flamingos",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 20,
+                  "y": 1090,
+                  "w": 326,
+                  "h": 52
+                }
+              },
+              {
+                "text": "Mahale chimpanzees at the shore",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 20,
+                  "y": 1120,
+                  "w": 277,
+                  "h": 52
+                }
+              },
+              {
+                "text": "Ruaha wild and almost empty",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 20,
+                  "y": 1150,
+                  "w": 323,
+                  "h": 52
+                }
+              },
+              {
+                "text": "Udzungwa rainforest into cloud",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 20,
+                  "y": 1180,
+                  "w": 338,
+                  "h": 52
+                }
+              },
+              {
+                "text": "Mafia reef the mainland forgot",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 20,
+                  "y": 1210,
+                  "w": 336,
+                  "h": 52
+                }
+              }
+            ],
+            "distinctItemTops": 5,
+            "distinctItemLefts": 1
+          },
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "imageVsCopyWidth": 1,
+          "imageVsCopyContainer": 1
+        },
+        "beyond-iconic": {
+          "section": {
+            "name": "beyond-iconic",
+            "box": {
+              "x": 0,
+              "y": 883,
+              "w": 390,
+              "h": 830
+            },
+            "heightVh": 1,
+            "ground": "rgb(252, 246, 236)",
+            "padTop": 64,
+            "padBottom": 64,
+            "decoration": {
+              "background": "rgb(252, 246, 236)",
+              "ownFill": false,
+              "border": null,
+              "radius": null,
+              "shadow": null,
+              "display": "block",
+              "gridTemplateColumns": null
+            },
+            "pageGround": "rgb(252, 246, 236)",
+            "children": [
+              {
+                "tag": "div",
+                "box": {
+                  "x": 0,
+                  "y": 947,
+                  "w": 390,
+                  "h": 702
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "grid",
+                  "gridTemplateColumns": "390px"
+                }
+              }
+            ]
+          },
+          "runs": [
+            {
+              "role": "eyebrow",
+              "tag": "p",
+              "text": "BEYOND THE ICONIC",
+              "words": 3,
+              "chars": 17,
+              "fontPx": 12,
+              "lineHeightPx": 24,
+              "weight": "600",
+              "family": "bodySans",
+              "color": "rgb(36, 43, 48)",
+              "transform": "uppercase",
+              "maxWidth": "none",
+              "inkWidth": 132,
+              "lines": 1,
+              "measureCh": 17,
+              "ink": {
+                "top": 1243,
+                "bottom": 1258,
+                "left": 20,
+                "right": 152,
+                "lines": 1
+              }
+            },
+            {
+              "role": "heading",
+              "tag": "h2",
+              "text": "Two places, and then the rest of it",
+              "words": 8,
+              "chars": 35,
+              "fontPx": 40,
+              "lineHeightPx": 44,
+              "weight": "400",
+              "family": "displaySerif",
+              "color": "rgb(36, 43, 48)",
+              "transform": "none",
+              "maxWidth": "none",
+              "inkWidth": 310,
+              "lines": 2,
+              "measureCh": 11,
+              "ink": {
+                "top": 1273,
+                "bottom": 1364,
+                "left": 20,
+                "right": 330,
+                "lines": 2
+              }
+            },
+            {
+              "role": "body-1",
+              "tag": "p",
+              "text": "Most visitors see the Serengeti and Zanzibar. Both earn it. Neither is the whole country.",
+              "words": 15,
+              "chars": 89,
+              "fontPx": 18,
+              "lineHeightPx": 30,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "none",
+              "inkWidth": 326,
+              "lines": 3,
+              "measureCh": 27,
+              "ink": {
+                "top": 1391,
+                "bottom": 1473,
+                "left": 20,
+                "right": 346,
+                "lines": 3
+              }
+            },
+            {
+              "role": "body-2",
+              "tag": "p",
+              "text": "What lies further, quieter and harder to reach is what we were built for.",
+              "words": 14,
+              "chars": 73,
+              "fontPx": 18,
+              "lineHeightPx": 30,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "none",
+              "inkWidth": 331,
+              "lines": 2,
+              "measureCh": 28,
+              "ink": {
+                "top": 1497,
+                "bottom": 1549,
+                "left": 20,
+                "right": 351,
+                "lines": 2
+              }
+            }
+          ],
+          "copyInk": {
+            "left": 20,
+            "right": 351
+          },
+          "copyInkWidth": 331,
+          "copyContainer": {
+            "box": {
+              "x": 0,
+              "y": 1239,
+              "w": 390,
+              "h": 410
+            },
+            "contentWidth": 351,
+            "contentLeft": 20,
+            "contentRight": 371,
+            "maxWidth": "none",
+            "padding": "19.5px 19.5px"
+          },
+          "words": 40,
+          "images": [
+            {
+              "src": "/assets/udzungwa.jpg",
+              "file": "udzungwa.jpg",
+              "alt": "The forested escarpment of the Udzungwa Mountains falling away into cloud, a waterfall breaking through the canopy",
+              "natural": {
+                "w": 2333,
+                "h": 1360
+              },
+              "rendered": {
+                "w": 390,
+                "h": 260
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "complete": true,
+              "figure": {
+                "box": {
+                  "x": 0,
+                  "y": 947,
+                  "w": 390,
+                  "h": 260
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                },
+                "gapLeft": 0,
+                "gapRight": 0
+              },
+              "widthPctOfViewport": 100,
+              "heightPctOfSection": 31.3,
+              "cover": {
+                "scale": 0.1912,
+                "window": {
+                  "x": 146,
+                  "y": 0,
+                  "w": 2040,
+                  "h": 1360
+                },
+                "sharePct": 87.4
+              },
+              "subject": {}
+            }
+          ],
+          "actions": [
+            {
+              "label": "Explore Tanzania",
+              "tag": "a",
+              "href": "#explore-tanzania",
+              "background": "rgba(0, 0, 0, 0)",
+              "filled": false,
+              "border": null,
+              "color": "rgb(22, 26, 29)",
+              "fontPx": 14.4,
+              "box": {
+                "x": 20,
+                "y": 1591,
+                "w": 172,
+                "h": 36
+              },
+              "kind": "text-arrow"
+            }
+          ],
+          "listProbe": {
+            "copyColumn": {
+              "box": {
+                "x": 0,
+                "y": 1239,
+                "w": 390,
+                "h": 410
+              },
+              "decoration": {
+                "background": "rgba(0, 0, 0, 0)",
+                "ownFill": false,
+                "border": null,
+                "radius": null,
+                "shadow": null,
+                "display": "block",
+                "gridTemplateColumns": null
+              },
+              "gapRight": 0
+            }
+          },
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "imageVsCopyWidth": 1.18,
+          "imageVsCopyContainer": 1.111
+        }
+      }
+    },
+    "768": {
+      "label": "tablet",
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "label": "tablet"
+      },
+      "sections": {
+        "manifesto": {
+          "section": {
+            "name": "manifesto",
+            "box": {
+              "x": 0,
+              "y": 1022,
+              "w": 768,
+              "h": 873
+            },
+            "heightVh": 0.9,
+            "ground": "rgb(252, 246, 236)",
+            "padTop": 0,
+            "padBottom": 0,
+            "decoration": {
+              "background": "rgb(252, 246, 236)",
+              "ownFill": false,
+              "border": null,
+              "radius": null,
+              "shadow": null,
+              "display": "block",
+              "gridTemplateColumns": null
+            },
+            "pageGround": "rgb(252, 246, 236)",
+            "children": [
+              {
+                "tag": "div",
+                "box": {
+                  "x": 0,
+                  "y": 1022,
+                  "w": 768,
+                  "h": 323
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                }
+              },
+              {
+                "tag": "figure",
+                "box": {
+                  "x": 38,
+                  "y": 1345,
+                  "w": 691,
+                  "h": 346
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": "6px",
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                }
+              },
+              {
+                "tag": "div",
+                "box": {
+                  "x": 0,
+                  "y": 1691,
+                  "w": 768,
+                  "h": 205
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                }
+              }
+            ]
+          },
+          "runs": [
+            {
+              "role": "eyebrow",
+              "tag": "p",
+              "text": "BEYOND SERENGETI AND ZANZIBAR",
+              "words": 4,
+              "chars": 29,
+              "fontPx": 12,
+              "lineHeightPx": 24,
+              "weight": "600",
+              "family": "bodySans",
+              "color": "rgb(36, 43, 48)",
+              "transform": "uppercase",
+              "maxWidth": "none",
+              "inkWidth": 230,
+              "lines": 1,
+              "measureCh": 29,
+              "ink": {
+                "top": 1090,
+                "bottom": 1105,
+                "left": 38,
+                "right": 268,
+                "lines": 1
+              }
+            },
+            {
+              "role": "lead",
+              "tag": "h2",
+              "text": "Tanzania is beyond.",
+              "words": 3,
+              "chars": 19,
+              "fontPx": 52,
+              "lineHeightPx": 57.2,
+              "weight": "400",
+              "family": "displaySerif",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "576px",
+              "inkWidth": 468,
+              "lines": 1,
+              "measureCh": 13,
+              "ink": {
+                "top": 1123,
+                "bottom": 1185,
+                "left": 38,
+                "right": 506,
+                "lines": 1
+              }
+            },
+            {
+              "role": "examples",
+              "tag": "ul",
+              "text": "Kilimanjaro in snowLake Natron pink with flamingosMahale chimpanzees at the shoreRuaha ...",
+              "words": 22,
+              "chars": 168,
+              "fontPx": 18,
+              "lineHeightPx": 30,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "816px",
+              "inkWidth": 666,
+              "lines": 3,
+              "measureCh": 56,
+              "ink": {
+                "top": 1219,
+                "bottom": 1301,
+                "left": 38,
+                "right": 704,
+                "lines": 3
+              }
+            },
+            {
+              "role": "statement",
+              "tag": "p",
+              "text": "947,300 km² of stories.",
+              "words": 4,
+              "chars": 23,
+              "fontPx": 44,
+              "lineHeightPx": 50.6,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "580px",
+              "inkWidth": 494,
+              "lines": 1,
+              "measureCh": 17,
+              "ink": {
+                "top": 1729,
+                "bottom": 1783,
+                "left": 38,
+                "right": 532,
+                "lines": 1
+              }
+            },
+            {
+              "role": "kicker",
+              "tag": "p",
+              "text": "Come for the safari. Stay for everything else.",
+              "words": 8,
+              "chars": 46,
+              "fontPx": 18,
+              "lineHeightPx": 30,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(36, 43, 48)",
+              "transform": "none",
+              "maxWidth": "504px",
+              "inkWidth": 396,
+              "lines": 1,
+              "measureCh": 33,
+              "ink": {
+                "top": 1805,
+                "bottom": 1827,
+                "left": 38,
+                "right": 434,
+                "lines": 1
+              }
+            }
+          ],
+          "copyInk": {
+            "left": 38,
+            "right": 704
+          },
+          "copyInkWidth": 666,
+          "copyContainer": {
+            "box": {
+              "x": 0,
+              "y": 1022,
+              "w": 768,
+              "h": 323
+            },
+            "contentWidth": 691,
+            "contentLeft": 38,
+            "contentRight": 730,
+            "maxWidth": "1280px",
+            "padding": "38.3906px 38.3906px"
+          },
+          "words": 41,
+          "images": [
+            {
+              "src": "/assets/flamingos-at-lake-natron.jpg",
+              "file": "flamingos-at-lake-natron.jpg",
+              "alt": "A dense flock of flamingos on the shallows of Lake Natron, grey juveniles among the adults and one bird in flight",
+              "natural": {
+                "w": 2048,
+                "h": 1366
+              },
+              "rendered": {
+                "w": 691,
+                "h": 346
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 100%",
+              "complete": true,
+              "figure": {
+                "box": {
+                  "x": 38,
+                  "y": 1345,
+                  "w": 691,
+                  "h": 346
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": "6px",
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                },
+                "gapLeft": 38,
+                "gapRight": 38
+              },
+              "widthPctOfViewport": 90,
+              "heightPctOfSection": 39.6,
+              "cover": {
+                "scale": 0.3374,
+                "window": {
+                  "x": 0,
+                  "y": 341,
+                  "w": 2048,
+                  "h": 1025
+                },
+                "sharePct": 75.1
+              },
+              "subject": {
+                "flying": {
+                  "source": {
+                    "x": 627,
+                    "y": 354,
+                    "w": 159,
+                    "h": 59
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 19.9,
+                  "distanceToTopEdgePx": 13
+                },
+                "standing": {
+                  "source": {
+                    "x": 0,
+                    "y": 800,
+                    "w": 2048,
+                    "h": 140
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 47.2,
+                  "distanceToTopEdgePx": 459
+                },
+                "dense": {
+                  "source": {
+                    "x": 0,
+                    "y": 936,
+                    "w": 2048,
+                    "h": 190
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 64.1,
+                  "distanceToTopEdgePx": 595
+                },
+                "reflections": {
+                  "source": {
+                    "x": 0,
+                    "y": 1126,
+                    "w": 2048,
+                    "h": 134
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 45.2,
+                  "distanceToTopEdgePx": 785
+                },
+                "union": {
+                  "source": {
+                    "x": 0,
+                    "y": 800,
+                    "w": 2048,
+                    "h": 460
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 155.2,
+                  "pctOfRenderedHeight": 44.9
+                }
+              }
+            }
+          ],
+          "actions": [],
+          "listProbe": {
+            "container": {
+              "background": "rgba(0, 0, 0, 0)",
+              "ownFill": false,
+              "border": null,
+              "radius": null,
+              "shadow": null,
+              "display": "block",
+              "gridTemplateColumns": null
+            },
+            "itemCount": 6,
+            "items": [
+              {
+                "text": "Kilimanjaro in snow",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 38,
+                  "y": 1219,
+                  "w": 181,
+                  "h": 22
+                }
+              },
+              {
+                "text": "Lake Natron pink with flamingos",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 219,
+                  "y": 1219,
+                  "w": 330,
+                  "h": 22
+                }
+              },
+              {
+                "text": "Mahale chimpanzees at the shore",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 38,
+                  "y": 1219,
+                  "w": 608,
+                  "h": 52
+                }
+              },
+              {
+                "text": "Ruaha wild and almost empty",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 272,
+                  "y": 1249,
+                  "w": 302,
+                  "h": 22
+                }
+              },
+              {
+                "text": "Udzungwa rainforest into cloud",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 38,
+                  "y": 1249,
+                  "w": 666,
+                  "h": 52
+                }
+              },
+              {
+                "text": "Mafia reef the mainland forgot",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 218,
+                  "y": 1279,
+                  "w": 307,
+                  "h": 22
+                }
+              }
+            ],
+            "distinctItemTops": 3,
+            "distinctItemLefts": 4
+          },
+          "viewport": {
+            "w": 768,
+            "h": 1024
+          },
+          "imageVsCopyWidth": 1.04,
+          "imageVsCopyContainer": 1
+        },
+        "beyond-iconic": {
+          "section": {
+            "name": "beyond-iconic",
+            "box": {
+              "x": 0,
+              "y": 1024,
+              "w": 768,
+              "h": 978
+            },
+            "heightVh": 1,
+            "ground": "rgb(252, 246, 236)",
+            "padTop": 64,
+            "padBottom": 64,
+            "decoration": {
+              "background": "rgb(252, 246, 236)",
+              "ownFill": false,
+              "border": null,
+              "radius": null,
+              "shadow": null,
+              "display": "block",
+              "gridTemplateColumns": null
+            },
+            "pageGround": "rgb(252, 246, 236)",
+            "children": [
+              {
+                "tag": "div",
+                "box": {
+                  "x": 0,
+                  "y": 1088,
+                  "w": 768,
+                  "h": 850
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "grid",
+                  "gridTemplateColumns": "768px"
+                }
+              }
+            ]
+          },
+          "runs": [
+            {
+              "role": "eyebrow",
+              "tag": "p",
+              "text": "BEYOND THE ICONIC",
+              "words": 3,
+              "chars": 17,
+              "fontPx": 12,
+              "lineHeightPx": 24,
+              "weight": "600",
+              "family": "bodySans",
+              "color": "rgb(36, 43, 48)",
+              "transform": "uppercase",
+              "maxWidth": "none",
+              "inkWidth": 132,
+              "lines": 1,
+              "measureCh": 17,
+              "ink": {
+                "top": 1636,
+                "bottom": 1651,
+                "left": 38,
+                "right": 170,
+                "lines": 1
+              }
+            },
+            {
+              "role": "heading",
+              "tag": "h2",
+              "text": "Two places, and then the rest of it",
+              "words": 8,
+              "chars": 35,
+              "fontPx": 40,
+              "lineHeightPx": 44,
+              "weight": "400",
+              "family": "displaySerif",
+              "color": "rgb(36, 43, 48)",
+              "transform": "none",
+              "maxWidth": "none",
+              "inkWidth": 601,
+              "lines": 1,
+              "measureCh": 21,
+              "ink": {
+                "top": 1666,
+                "bottom": 1713,
+                "left": 38,
+                "right": 639,
+                "lines": 1
+              }
+            },
+            {
+              "role": "body-1",
+              "tag": "p",
+              "text": "Most visitors see the Serengeti and Zanzibar. Both earn it. Neither is the whole country.",
+              "words": 15,
+              "chars": 89,
+              "fontPx": 18,
+              "lineHeightPx": 30,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "none",
+              "inkWidth": 646,
+              "lines": 2,
+              "measureCh": 54,
+              "ink": {
+                "top": 1740,
+                "bottom": 1792,
+                "left": 38,
+                "right": 684,
+                "lines": 2
+              }
+            },
+            {
+              "role": "body-2",
+              "tag": "p",
+              "text": "What lies further, quieter and harder to reach is what we were built for.",
+              "words": 14,
+              "chars": 73,
+              "fontPx": 18,
+              "lineHeightPx": 30,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "none",
+              "inkWidth": 641,
+              "lines": 1,
+              "measureCh": 53,
+              "ink": {
+                "top": 1816,
+                "bottom": 1838,
+                "left": 38,
+                "right": 679,
+                "lines": 1
+              }
+            }
+          ],
+          "copyInk": {
+            "left": 38,
+            "right": 684
+          },
+          "copyInkWidth": 646,
+          "copyContainer": {
+            "box": {
+              "x": 0,
+              "y": 1632,
+              "w": 768,
+              "h": 306
+            },
+            "contentWidth": 691,
+            "contentLeft": 38,
+            "contentRight": 730,
+            "maxWidth": "none",
+            "padding": "38.3906px 38.3906px"
+          },
+          "words": 40,
+          "images": [
+            {
+              "src": "/assets/udzungwa.jpg",
+              "file": "udzungwa.jpg",
+              "alt": "The forested escarpment of the Udzungwa Mountains falling away into cloud, a waterfall breaking through the canopy",
+              "natural": {
+                "w": 2333,
+                "h": 1360
+              },
+              "rendered": {
+                "w": 768,
+                "h": 512
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "complete": true,
+              "figure": {
+                "box": {
+                  "x": 0,
+                  "y": 1088,
+                  "w": 768,
+                  "h": 512
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                },
+                "gapLeft": 0,
+                "gapRight": 0
+              },
+              "widthPctOfViewport": 100,
+              "heightPctOfSection": 52.4,
+              "cover": {
+                "scale": 0.3765,
+                "window": {
+                  "x": 146,
+                  "y": 0,
+                  "w": 2040,
+                  "h": 1360
+                },
+                "sharePct": 87.4
+              },
+              "subject": {}
+            }
+          ],
+          "actions": [
+            {
+              "label": "Explore Tanzania",
+              "tag": "a",
+              "href": "#explore-tanzania",
+              "background": "rgba(0, 0, 0, 0)",
+              "filled": false,
+              "border": null,
+              "color": "rgb(22, 26, 29)",
+              "fontPx": 14.4,
+              "box": {
+                "x": 38,
+                "y": 1880,
+                "w": 172,
+                "h": 36
+              },
+              "kind": "text-arrow"
+            }
+          ],
+          "listProbe": {
+            "copyColumn": {
+              "box": {
+                "x": 0,
+                "y": 1632,
+                "w": 768,
+                "h": 306
+              },
+              "decoration": {
+                "background": "rgba(0, 0, 0, 0)",
+                "ownFill": false,
+                "border": null,
+                "radius": null,
+                "shadow": null,
+                "display": "block",
+                "gridTemplateColumns": null
+              },
+              "gapRight": 0
+            }
+          },
+          "viewport": {
+            "w": 768,
+            "h": 1024
+          },
+          "imageVsCopyWidth": 1.19,
+          "imageVsCopyContainer": 1.111
+        }
+      }
+    },
+    "1440": {
+      "label": "laptop",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "label": "laptop"
+      },
+      "sections": {
+        "manifesto": {
+          "section": {
+            "name": "manifesto",
+            "box": {
+              "x": 0,
+              "y": 898,
+              "w": 1440,
+              "h": 1221
+            },
+            "heightVh": 1.4,
+            "ground": "rgb(252, 246, 236)",
+            "padTop": 0,
+            "padBottom": 0,
+            "decoration": {
+              "background": "rgb(252, 246, 236)",
+              "ownFill": false,
+              "border": null,
+              "radius": null,
+              "shadow": null,
+              "display": "block",
+              "gridTemplateColumns": null
+            },
+            "pageGround": "rgb(252, 246, 236)",
+            "children": [
+              {
+                "tag": "div",
+                "box": {
+                  "x": 80,
+                  "y": 898,
+                  "w": 1280,
+                  "h": 352
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                }
+              },
+              {
+                "tag": "figure",
+                "box": {
+                  "x": 72,
+                  "y": 1250,
+                  "w": 1296,
+                  "h": 648
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": "6px",
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                }
+              },
+              {
+                "tag": "div",
+                "box": {
+                  "x": 80,
+                  "y": 1898,
+                  "w": 1280,
+                  "h": 221
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                }
+              }
+            ]
+          },
+          "runs": [
+            {
+              "role": "eyebrow",
+              "tag": "p",
+              "text": "BEYOND SERENGETI AND ZANZIBAR",
+              "words": 4,
+              "chars": 29,
+              "fontPx": 12,
+              "lineHeightPx": 24,
+              "weight": "600",
+              "family": "bodySans",
+              "color": "rgb(36, 43, 48)",
+              "transform": "uppercase",
+              "maxWidth": "none",
+              "inkWidth": 230,
+              "lines": 1,
+              "measureCh": 29,
+              "ink": {
+                "top": 974,
+                "bottom": 989,
+                "left": 152,
+                "right": 382,
+                "lines": 1
+              }
+            },
+            {
+              "role": "lead",
+              "tag": "h2",
+              "text": "Tanzania is beyond.",
+              "words": 3,
+              "chars": 19,
+              "fontPx": 64,
+              "lineHeightPx": 70.4,
+              "weight": "400",
+              "family": "displaySerif",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "720px",
+              "inkWidth": 578,
+              "lines": 1,
+              "measureCh": 13,
+              "ink": {
+                "top": 1007,
+                "bottom": 1083,
+                "left": 152,
+                "right": 730,
+                "lines": 1
+              }
+            },
+            {
+              "role": "examples",
+              "tag": "ul",
+              "text": "Kilimanjaro in snowLake Natron pink with flamingosMahale chimpanzees at the shoreRuaha ...",
+              "words": 22,
+              "chars": 168,
+              "fontPx": 18,
+              "lineHeightPx": 30,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "816px",
+              "inkWidth": 792,
+              "lines": 3,
+              "measureCh": 66,
+              "ink": {
+                "top": 1116,
+                "bottom": 1198,
+                "left": 152,
+                "right": 944,
+                "lines": 3
+              }
+            },
+            {
+              "role": "statement",
+              "tag": "p",
+              "text": "947,300 km² of stories.",
+              "words": 4,
+              "chars": 23,
+              "fontPx": 44,
+              "lineHeightPx": 50.6,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "580px",
+              "inkWidth": 494,
+              "lines": 1,
+              "measureCh": 17,
+              "ink": {
+                "top": 1944,
+                "bottom": 1998,
+                "left": 152,
+                "right": 646,
+                "lines": 1
+              }
+            },
+            {
+              "role": "kicker",
+              "tag": "p",
+              "text": "Come for the safari. Stay for everything else.",
+              "words": 8,
+              "chars": 46,
+              "fontPx": 18,
+              "lineHeightPx": 30,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(36, 43, 48)",
+              "transform": "none",
+              "maxWidth": "504px",
+              "inkWidth": 396,
+              "lines": 1,
+              "measureCh": 33,
+              "ink": {
+                "top": 2021,
+                "bottom": 2043,
+                "left": 152,
+                "right": 548,
+                "lines": 1
+              }
+            }
+          ],
+          "copyInk": {
+            "left": 152,
+            "right": 944
+          },
+          "copyInkWidth": 792,
+          "copyContainer": {
+            "box": {
+              "x": 80,
+              "y": 898,
+              "w": 1280,
+              "h": 352
+            },
+            "contentWidth": 1136,
+            "contentLeft": 152,
+            "contentRight": 1288,
+            "maxWidth": "1280px",
+            "padding": "72px 72px"
+          },
+          "words": 41,
+          "images": [
+            {
+              "src": "/assets/flamingos-at-lake-natron.jpg",
+              "file": "flamingos-at-lake-natron.jpg",
+              "alt": "A dense flock of flamingos on the shallows of Lake Natron, grey juveniles among the adults and one bird in flight",
+              "natural": {
+                "w": 2048,
+                "h": 1366
+              },
+              "rendered": {
+                "w": 1296,
+                "h": 648
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 100%",
+              "complete": true,
+              "figure": {
+                "box": {
+                  "x": 72,
+                  "y": 1250,
+                  "w": 1296,
+                  "h": 648
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": "6px",
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                },
+                "gapLeft": 72,
+                "gapRight": 72
+              },
+              "widthPctOfViewport": 90,
+              "heightPctOfSection": 53.1,
+              "cover": {
+                "scale": 0.6328,
+                "window": {
+                  "x": 0,
+                  "y": 342,
+                  "w": 2048,
+                  "h": 1024
+                },
+                "sharePct": 75
+              },
+              "subject": {
+                "flying": {
+                  "source": {
+                    "x": 627,
+                    "y": 354,
+                    "w": 159,
+                    "h": 59
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 37.3,
+                  "distanceToTopEdgePx": 12
+                },
+                "standing": {
+                  "source": {
+                    "x": 0,
+                    "y": 800,
+                    "w": 2048,
+                    "h": 140
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 88.6,
+                  "distanceToTopEdgePx": 458
+                },
+                "dense": {
+                  "source": {
+                    "x": 0,
+                    "y": 936,
+                    "w": 2048,
+                    "h": 190
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 120.2,
+                  "distanceToTopEdgePx": 594
+                },
+                "reflections": {
+                  "source": {
+                    "x": 0,
+                    "y": 1126,
+                    "w": 2048,
+                    "h": 134
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 84.8,
+                  "distanceToTopEdgePx": 784
+                },
+                "union": {
+                  "source": {
+                    "x": 0,
+                    "y": 800,
+                    "w": 2048,
+                    "h": 460
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 291.1,
+                  "pctOfRenderedHeight": 44.9
+                }
+              }
+            }
+          ],
+          "actions": [],
+          "listProbe": {
+            "container": {
+              "background": "rgba(0, 0, 0, 0)",
+              "ownFill": false,
+              "border": null,
+              "radius": null,
+              "shadow": null,
+              "display": "block",
+              "gridTemplateColumns": null
+            },
+            "itemCount": 6,
+            "items": [
+              {
+                "text": "Kilimanjaro in snow",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 152,
+                  "y": 1116,
+                  "w": 181,
+                  "h": 22
+                }
+              },
+              {
+                "text": "Lake Natron pink with flamingos",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 333,
+                  "y": 1116,
+                  "w": 330,
+                  "h": 22
+                }
+              },
+              {
+                "text": "Mahale chimpanzees at the shore",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 152,
+                  "y": 1116,
+                  "w": 792,
+                  "h": 52
+                }
+              },
+              {
+                "text": "Ruaha wild and almost empty",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 202,
+                  "y": 1146,
+                  "w": 302,
+                  "h": 22
+                }
+              },
+              {
+                "text": "Udzungwa rainforest into cloud",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 504,
+                  "y": 1146,
+                  "w": 315,
+                  "h": 22
+                }
+              },
+              {
+                "text": "Mafia reef the mainland forgot",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 152,
+                  "y": 1146,
+                  "w": 788,
+                  "h": 52
+                }
+              }
+            ],
+            "distinctItemTops": 2,
+            "distinctItemLefts": 4
+          },
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "imageVsCopyWidth": 1.64,
+          "imageVsCopyContainer": 1.141
+        },
+        "beyond-iconic": {
+          "section": {
+            "name": "beyond-iconic",
+            "box": {
+              "x": 0,
+              "y": 1221,
+              "w": 1440,
+              "h": 720
+            },
+            "heightVh": 0.8,
+            "ground": "rgb(252, 246, 236)",
+            "padTop": 72,
+            "padBottom": 72,
+            "decoration": {
+              "background": "rgb(252, 246, 236)",
+              "ownFill": false,
+              "border": null,
+              "radius": null,
+              "shadow": null,
+              "display": "block",
+              "gridTemplateColumns": null
+            },
+            "pageGround": "rgb(252, 246, 236)",
+            "children": [
+              {
+                "tag": "div",
+                "box": {
+                  "x": 0,
+                  "y": 1293,
+                  "w": 1440,
+                  "h": 576
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "grid",
+                  "gridTemplateColumns": "864px 576px"
+                }
+              }
+            ]
+          },
+          "runs": [
+            {
+              "role": "eyebrow",
+              "tag": "p",
+              "text": "BEYOND THE ICONIC",
+              "words": 3,
+              "chars": 17,
+              "fontPx": 12,
+              "lineHeightPx": 24,
+              "weight": "600",
+              "family": "bodySans",
+              "color": "rgb(36, 43, 48)",
+              "transform": "uppercase",
+              "maxWidth": "none",
+              "inkWidth": 132,
+              "lines": 1,
+              "measureCh": 17,
+              "ink": {
+                "top": 1390,
+                "bottom": 1405,
+                "left": 920,
+                "right": 1052,
+                "lines": 1
+              }
+            },
+            {
+              "role": "heading",
+              "tag": "h2",
+              "text": "Two places, and then the rest of it",
+              "words": 8,
+              "chars": 35,
+              "fontPx": 52,
+              "lineHeightPx": 57.2,
+              "weight": "400",
+              "family": "displaySerif",
+              "color": "rgb(36, 43, 48)",
+              "transform": "none",
+              "maxWidth": "none",
+              "inkWidth": 404,
+              "lines": 2,
+              "measureCh": 11,
+              "ink": {
+                "top": 1419,
+                "bottom": 1538,
+                "left": 920,
+                "right": 1324,
+                "lines": 2
+              }
+            },
+            {
+              "role": "body-1",
+              "tag": "p",
+              "text": "Most visitors see the Serengeti and Zanzibar. Both earn it. Neither is the whole country.",
+              "words": 15,
+              "chars": 89,
+              "fontPx": 18,
+              "lineHeightPx": 30,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "none",
+              "inkWidth": 403,
+              "lines": 2,
+              "measureCh": 34,
+              "ink": {
+                "top": 1564,
+                "bottom": 1616,
+                "left": 920,
+                "right": 1323,
+                "lines": 2
+              }
+            },
+            {
+              "role": "body-2",
+              "tag": "p",
+              "text": "What lies further, quieter and harder to reach is what we were built for.",
+              "words": 14,
+              "chars": 73,
+              "fontPx": 18,
+              "lineHeightPx": 30,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "none",
+              "inkWidth": 429,
+              "lines": 2,
+              "measureCh": 36,
+              "ink": {
+                "top": 1640,
+                "bottom": 1692,
+                "left": 920,
+                "right": 1349,
+                "lines": 2
+              }
+            }
+          ],
+          "copyInk": {
+            "left": 920,
+            "right": 1349
+          },
+          "copyInkWidth": 429,
+          "copyContainer": {
+            "box": {
+              "x": 864,
+              "y": 1386,
+              "w": 576,
+              "h": 390
+            },
+            "contentWidth": 448,
+            "contentLeft": 920,
+            "contentRight": 1368,
+            "maxWidth": "none",
+            "padding": "56px 72px"
+          },
+          "words": 40,
+          "images": [
+            {
+              "src": "/assets/udzungwa.jpg",
+              "file": "udzungwa.jpg",
+              "alt": "The forested escarpment of the Udzungwa Mountains falling away into cloud, a waterfall breaking through the canopy",
+              "natural": {
+                "w": 2333,
+                "h": 1360
+              },
+              "rendered": {
+                "w": 864,
+                "h": 576
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "complete": true,
+              "figure": {
+                "box": {
+                  "x": 0,
+                  "y": 1293,
+                  "w": 864,
+                  "h": 576
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                },
+                "gapLeft": 0,
+                "gapRight": 576
+              },
+              "widthPctOfViewport": 60,
+              "heightPctOfSection": 80,
+              "cover": {
+                "scale": 0.4235,
+                "window": {
+                  "x": 147,
+                  "y": 0,
+                  "w": 2040,
+                  "h": 1360
+                },
+                "sharePct": 87.4
+              },
+              "subject": {}
+            }
+          ],
+          "actions": [
+            {
+              "label": "Explore Tanzania",
+              "tag": "a",
+              "href": "#explore-tanzania",
+              "background": "rgba(0, 0, 0, 0)",
+              "filled": false,
+              "border": null,
+              "color": "rgb(22, 26, 29)",
+              "fontPx": 14.4,
+              "box": {
+                "x": 920,
+                "y": 1726,
+                "w": 172,
+                "h": 36
+              },
+              "kind": "text-arrow"
+            }
+          ],
+          "listProbe": {
+            "copyColumn": {
+              "box": {
+                "x": 864,
+                "y": 1386,
+                "w": 576,
+                "h": 390
+              },
+              "decoration": {
+                "background": "rgba(0, 0, 0, 0)",
+                "ownFill": false,
+                "border": null,
+                "radius": null,
+                "shadow": null,
+                "display": "block",
+                "gridTemplateColumns": null
+              },
+              "gapRight": 0
+            }
+          },
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "imageVsCopyWidth": 2.01,
+          "imageVsCopyContainer": 1.929
+        }
+      }
+    },
+    "1800": {
+      "label": "desktop",
+      "viewport": {
+        "width": 1800,
+        "height": 1000,
+        "label": "desktop"
+      },
+      "sections": {
+        "manifesto": {
+          "section": {
+            "name": "manifesto",
+            "box": {
+              "x": 0,
+              "y": 1000,
+              "w": 1800,
+              "h": 1467
+            },
+            "heightVh": 1.5,
+            "ground": "rgb(252, 246, 236)",
+            "padTop": 0,
+            "padBottom": 0,
+            "decoration": {
+              "background": "rgb(252, 246, 236)",
+              "ownFill": false,
+              "border": null,
+              "radius": null,
+              "shadow": null,
+              "display": "block",
+              "gridTemplateColumns": null
+            },
+            "pageGround": "rgb(252, 246, 236)",
+            "children": [
+              {
+                "tag": "div",
+                "box": {
+                  "x": 260,
+                  "y": 1000,
+                  "w": 1280,
+                  "h": 407
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                }
+              },
+              {
+                "tag": "figure",
+                "box": {
+                  "x": 100,
+                  "y": 1407,
+                  "w": 1600,
+                  "h": 800
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": "6px",
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                }
+              },
+              {
+                "tag": "div",
+                "box": {
+                  "x": 260,
+                  "y": 2207,
+                  "w": 1280,
+                  "h": 260
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                }
+              }
+            ]
+          },
+          "runs": [
+            {
+              "role": "eyebrow",
+              "tag": "p",
+              "text": "BEYOND SERENGETI AND ZANZIBAR",
+              "words": 4,
+              "chars": 29,
+              "fontPx": 13,
+              "lineHeightPx": 26,
+              "weight": "600",
+              "family": "bodySans",
+              "color": "rgb(36, 43, 48)",
+              "transform": "uppercase",
+              "maxWidth": "none",
+              "inkWidth": 256,
+              "lines": 1,
+              "measureCh": 28,
+              "ink": {
+                "top": 1091,
+                "bottom": 1107,
+                "left": 350,
+                "right": 606,
+                "lines": 1
+              }
+            },
+            {
+              "role": "lead",
+              "tag": "h2",
+              "text": "Tanzania is beyond.",
+              "words": 3,
+              "chars": 19,
+              "fontPx": 76.8,
+              "lineHeightPx": 84.5,
+              "weight": "400",
+              "family": "displaySerif",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "864px",
+              "inkWidth": 696,
+              "lines": 1,
+              "measureCh": 13,
+              "ink": {
+                "top": 1128,
+                "bottom": 1220,
+                "left": 350,
+                "right": 1046,
+                "lines": 1
+              }
+            },
+            {
+              "role": "examples",
+              "tag": "ul",
+              "text": "Kilimanjaro in snowLake Natron pink with flamingosMahale chimpanzees at the shoreRuaha ...",
+              "words": 22,
+              "chars": 168,
+              "fontPx": 19,
+              "lineHeightPx": 31.7,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "884px",
+              "inkWidth": 880,
+              "lines": 3,
+              "measureCh": 68,
+              "ink": {
+                "top": 1258,
+                "bottom": 1345,
+                "left": 350,
+                "right": 1230,
+                "lines": 3
+              }
+            },
+            {
+              "role": "statement",
+              "tag": "p",
+              "text": "947,300 km² of stories.",
+              "words": 4,
+              "chars": 23,
+              "fontPx": 52.8,
+              "lineHeightPx": 60.7,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "700px",
+              "inkWidth": 592,
+              "lines": 1,
+              "measureCh": 17,
+              "ink": {
+                "top": 2263,
+                "bottom": 2327,
+                "left": 350,
+                "right": 942,
+                "lines": 1
+              }
+            },
+            {
+              "role": "kicker",
+              "tag": "p",
+              "text": "Come for the safari. Stay for everything else.",
+              "words": 8,
+              "chars": 46,
+              "fontPx": 19,
+              "lineHeightPx": 31.7,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(36, 43, 48)",
+              "transform": "none",
+              "maxWidth": "546px",
+              "inkWidth": 412,
+              "lines": 1,
+              "measureCh": 32,
+              "ink": {
+                "top": 2353,
+                "bottom": 2376,
+                "left": 350,
+                "right": 762,
+                "lines": 1
+              }
+            }
+          ],
+          "copyInk": {
+            "left": 350,
+            "right": 1230
+          },
+          "copyInkWidth": 880,
+          "copyContainer": {
+            "box": {
+              "x": 260,
+              "y": 1000,
+              "w": 1280,
+              "h": 407
+            },
+            "contentWidth": 1100,
+            "contentLeft": 350,
+            "contentRight": 1450,
+            "maxWidth": "1280px",
+            "padding": "90px 90px"
+          },
+          "words": 41,
+          "images": [
+            {
+              "src": "/assets/flamingos-at-lake-natron.jpg",
+              "file": "flamingos-at-lake-natron.jpg",
+              "alt": "A dense flock of flamingos on the shallows of Lake Natron, grey juveniles among the adults and one bird in flight",
+              "natural": {
+                "w": 2048,
+                "h": 1366
+              },
+              "rendered": {
+                "w": 1600,
+                "h": 800
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 100%",
+              "complete": true,
+              "figure": {
+                "box": {
+                  "x": 100,
+                  "y": 1407,
+                  "w": 1600,
+                  "h": 800
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": "6px",
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                },
+                "gapLeft": 100,
+                "gapRight": 100
+              },
+              "widthPctOfViewport": 88.9,
+              "heightPctOfSection": 54.5,
+              "cover": {
+                "scale": 0.7813,
+                "window": {
+                  "x": 0,
+                  "y": 342,
+                  "w": 2048,
+                  "h": 1024
+                },
+                "sharePct": 75
+              },
+              "subject": {
+                "flying": {
+                  "source": {
+                    "x": 627,
+                    "y": 354,
+                    "w": 159,
+                    "h": 59
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 46.1,
+                  "distanceToTopEdgePx": 12
+                },
+                "standing": {
+                  "source": {
+                    "x": 0,
+                    "y": 800,
+                    "w": 2048,
+                    "h": 140
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 109.4,
+                  "distanceToTopEdgePx": 458
+                },
+                "dense": {
+                  "source": {
+                    "x": 0,
+                    "y": 936,
+                    "w": 2048,
+                    "h": 190
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 148.4,
+                  "distanceToTopEdgePx": 594
+                },
+                "reflections": {
+                  "source": {
+                    "x": 0,
+                    "y": 1126,
+                    "w": 2048,
+                    "h": 134
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 104.7,
+                  "distanceToTopEdgePx": 784
+                },
+                "union": {
+                  "source": {
+                    "x": 0,
+                    "y": 800,
+                    "w": 2048,
+                    "h": 460
+                  },
+                  "visiblePct": 100,
+                  "renderedHeightPx": 359.4,
+                  "pctOfRenderedHeight": 44.9
+                }
+              }
+            }
+          ],
+          "actions": [],
+          "listProbe": {
+            "container": {
+              "background": "rgba(0, 0, 0, 0)",
+              "ownFill": false,
+              "border": null,
+              "radius": null,
+              "shadow": null,
+              "display": "block",
+              "gridTemplateColumns": null
+            },
+            "itemCount": 6,
+            "items": [
+              {
+                "text": "Kilimanjaro in snow",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 350,
+                  "y": 1258,
+                  "w": 191,
+                  "h": 23
+                }
+              },
+              {
+                "text": "Lake Natron pink with flamingos",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 541,
+                  "y": 1258,
+                  "w": 350,
+                  "h": 23
+                }
+              },
+              {
+                "text": "Mahale chimpanzees at the shore",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 350,
+                  "y": 1258,
+                  "w": 841,
+                  "h": 55
+                }
+              },
+              {
+                "text": "Ruaha wild and almost empty",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 403,
+                  "y": 1290,
+                  "w": 322,
+                  "h": 23
+                }
+              },
+              {
+                "text": "Udzungwa rainforest into cloud",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 725,
+                  "y": 1290,
+                  "w": 338,
+                  "h": 23
+                }
+              },
+              {
+                "text": "Mafia reef the mainland forgot",
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "inline",
+                  "gridTemplateColumns": null
+                },
+                "box": {
+                  "x": 350,
+                  "y": 1290,
+                  "w": 880,
+                  "h": 55
+                }
+              }
+            ],
+            "distinctItemTops": 2,
+            "distinctItemLefts": 4
+          },
+          "viewport": {
+            "w": 1800,
+            "h": 1000
+          },
+          "imageVsCopyWidth": 1.82,
+          "imageVsCopyContainer": 1.455
+        },
+        "beyond-iconic": {
+          "section": {
+            "name": "beyond-iconic",
+            "box": {
+              "x": 0,
+              "y": 1233,
+              "w": 1800,
+              "h": 893
+            },
+            "heightVh": 0.9,
+            "ground": "rgb(252, 246, 236)",
+            "padTop": 86.4,
+            "padBottom": 86.4,
+            "decoration": {
+              "background": "rgb(252, 246, 236)",
+              "ownFill": false,
+              "border": null,
+              "radius": null,
+              "shadow": null,
+              "display": "block",
+              "gridTemplateColumns": null
+            },
+            "pageGround": "rgb(252, 246, 236)",
+            "children": [
+              {
+                "tag": "div",
+                "box": {
+                  "x": 0,
+                  "y": 1320,
+                  "w": 1800,
+                  "h": 720
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "grid",
+                  "gridTemplateColumns": "1080px 720px"
+                }
+              }
+            ]
+          },
+          "runs": [
+            {
+              "role": "eyebrow",
+              "tag": "p",
+              "text": "BEYOND THE ICONIC",
+              "words": 3,
+              "chars": 17,
+              "fontPx": 13,
+              "lineHeightPx": 26,
+              "weight": "600",
+              "family": "bodySans",
+              "color": "rgb(36, 43, 48)",
+              "transform": "uppercase",
+              "maxWidth": "none",
+              "inkWidth": 145,
+              "lines": 1,
+              "measureCh": 16,
+              "ink": {
+                "top": 1464,
+                "bottom": 1480,
+                "left": 1147,
+                "right": 1292,
+                "lines": 1
+              }
+            },
+            {
+              "role": "heading",
+              "tag": "h2",
+              "text": "Two places, and then the rest of it",
+              "words": 8,
+              "chars": 35,
+              "fontPx": 62.4,
+              "lineHeightPx": 68.6,
+              "weight": "400",
+              "family": "displaySerif",
+              "color": "rgb(36, 43, 48)",
+              "transform": "none",
+              "maxWidth": "none",
+              "inkWidth": 488,
+              "lines": 2,
+              "measureCh": 11,
+              "ink": {
+                "top": 1496,
+                "bottom": 1639,
+                "left": 1147,
+                "right": 1635,
+                "lines": 2
+              }
+            },
+            {
+              "role": "body-1",
+              "tag": "p",
+              "text": "Most visitors see the Serengeti and Zanzibar. Both earn it. Neither is the whole country.",
+              "words": 15,
+              "chars": 89,
+              "fontPx": 19,
+              "lineHeightPx": 31.7,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "none",
+              "inkWidth": 544,
+              "lines": 2,
+              "measureCh": 42,
+              "ink": {
+                "top": 1670,
+                "bottom": 1724,
+                "left": 1147,
+                "right": 1691,
+                "lines": 2
+              }
+            },
+            {
+              "role": "body-2",
+              "tag": "p",
+              "text": "What lies further, quieter and harder to reach is what we were built for.",
+              "words": 14,
+              "chars": 73,
+              "fontPx": 19,
+              "lineHeightPx": 31.7,
+              "weight": "400",
+              "family": "bodySans",
+              "color": "rgb(22, 26, 29)",
+              "transform": "none",
+              "maxWidth": "none",
+              "inkWidth": 539,
+              "lines": 2,
+              "measureCh": 41,
+              "ink": {
+                "top": 1752,
+                "bottom": 1807,
+                "left": 1147,
+                "right": 1686,
+                "lines": 2
+              }
+            }
+          ],
+          "copyInk": {
+            "left": 1147,
+            "right": 1691
+          },
+          "copyInkWidth": 544,
+          "copyContainer": {
+            "box": {
+              "x": 1080,
+              "y": 1459,
+              "w": 720,
+              "h": 441
+            },
+            "contentWidth": 563,
+            "contentLeft": 1147,
+            "contentRight": 1710,
+            "maxWidth": "none",
+            "padding": "67.2px 90px"
+          },
+          "words": 40,
+          "images": [
+            {
+              "src": "/assets/udzungwa.jpg",
+              "file": "udzungwa.jpg",
+              "alt": "The forested escarpment of the Udzungwa Mountains falling away into cloud, a waterfall breaking through the canopy",
+              "natural": {
+                "w": 2333,
+                "h": 1360
+              },
+              "rendered": {
+                "w": 1080,
+                "h": 720
+              },
+              "objectFit": "cover",
+              "objectPosition": "50% 50%",
+              "complete": true,
+              "figure": {
+                "box": {
+                  "x": 0,
+                  "y": 1320,
+                  "w": 1080,
+                  "h": 720
+                },
+                "decoration": {
+                  "background": "rgba(0, 0, 0, 0)",
+                  "ownFill": false,
+                  "border": null,
+                  "radius": null,
+                  "shadow": null,
+                  "display": "block",
+                  "gridTemplateColumns": null
+                },
+                "gapLeft": 0,
+                "gapRight": 720
+              },
+              "widthPctOfViewport": 60,
+              "heightPctOfSection": 80.6,
+              "cover": {
+                "scale": 0.5294,
+                "window": {
+                  "x": 147,
+                  "y": 0,
+                  "w": 2040,
+                  "h": 1360
+                },
+                "sharePct": 87.4
+              },
+              "subject": {}
+            }
+          ],
+          "actions": [
+            {
+              "label": "Explore Tanzania",
+              "tag": "a",
+              "href": "#explore-tanzania",
+              "background": "rgba(0, 0, 0, 0)",
+              "filled": false,
+              "border": null,
+              "color": "rgb(22, 26, 29)",
+              "fontPx": 17.3,
+              "box": {
+                "x": 1147,
+                "y": 1845,
+                "w": 209,
+                "h": 41
+              },
+              "kind": "text-arrow"
+            }
+          ],
+          "listProbe": {
+            "copyColumn": {
+              "box": {
+                "x": 1080,
+                "y": 1459,
+                "w": 720,
+                "h": 441
+              },
+              "decoration": {
+                "background": "rgba(0, 0, 0, 0)",
+                "ownFill": false,
+                "border": null,
+                "radius": null,
+                "shadow": null,
+                "display": "block",
+                "gridTemplateColumns": null
+              },
+              "gapRight": 0
+            }
+          },
+          "viewport": {
+            "w": 1800,
+            "h": 1000
+          },
+          "imageVsCopyWidth": 1.99,
+          "imageVsCopyContainer": 1.918
+        }
+      }
+    }
+  }
+}

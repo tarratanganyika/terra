@@ -19,6 +19,410 @@
 
 ---
 
+## §6 — 100× editorial polish audit (2026-09-03)
+
+### Direction selected
+The brief rules out two tempting but wrong approaches—adding new sections and adding
+prestige effects. The selected approach is **editorial subtraction and recomposition**:
+retain the researched narrative and honest image ledger, then improve hierarchy through
+type, grid, space, photography and alignment. Components may remain modular in code but
+must stop announcing themselves in the rendered page.
+
+### Pre-change audit
+Fresh renders now exist at 1440 / 1280 / 1024 / 768 / 430 / 390 / 360, plus viewport
+frames at every top-level section entrance. No production code has changed.
+
+**1440 macro read:**
+- Works: the typographic/map hero is ownable without a logo; the river thesis carries into
+  the atlas; Udzungwa's full-bleed photograph is the one decisive interruption; Mikumi is
+  correctly lighter than Ruaha; ivory/charcoal/brown give the sequence a coherent house.
+- Generic/AI signals: ruled beige `ImageBrief` panels recur as visible components; the Ways
+  area becomes four near-equal mini cards; almost every chapter opens with uppercase label,
+  large serif heading, body, hairline, making the architecture visible; the bottom CTA is
+  conventional headline/paragraph/button/link even though its copy is good.
+- Rhythm: opening and Nyerere are paced well, but Ruaha is broken into several same-toned
+  modules rather than one commanding spatial event. Iringa → Ways → Atlas becomes a long
+  succession of container-bound information blocks with similar visual weight.
+- Density: the Nyerere text column and Iringa copy feel dense beside deliberately empty
+  commissioning panels; the atlas compresses map, two route lists and seasons into one
+  uniformly weighted frame.
+- Photography: Udzungwa owns the page. The lion and zebra are treated as narrow evidence,
+  but their shared portrait-at-right/left behaviour risks feeling like predefined slots.
+- Transitions: the hard hero-to-ivory edge is acceptable because the introduction starts
+  asymmetrically, while Ruaha-to-Udzungwa is the strongest cut. The full-bleed image ends in
+  a very dark caption slab, which makes the subsequent Mikumi ivory entrance feel abrupt.
+
+**Responsive geometry + 390 macro read:**
+- No horizontal overflow at any target width, but page length jumps from ~11,900px at
+  1280/1440 to 16,587px at 1024 and 18,133–18,492px on phones. This is a composition cliff,
+  not a gentle reflow.
+- At 1024 and 768, the Ruaha lion becomes 922×1152 / 691×864 and the Mikumi zebra becomes
+  922×1106 / 691×829. These near-full-container portrait fields consume entire viewports
+  and make tablet feel like desktop mechanically stacked.
+- At 360, the hero is six 52px lines (286px tall); at 390 it is five lines; at 430 four.
+  The narrowest breakpoint needs an authored scale/wrap, not the same display setting.
+- Mobile preserves hierarchy and avoids collisions, but almost every section becomes the
+  same sequence—label, 40px heading, paragraph, full-width module—so visual rhythm flattens.
+  Ways is four repeated stacks; Atlas becomes a very long map/list/list/seasons stack.
+- The phone crops protect the lioness, zebra and waterfall, but Ruaha and Mikumi images are
+  too tall to function as quiet evidence. The Udzungwa crop (50% 62%) keeps the waterfall
+  and forest boundary and remains the strongest mobile frame.
+- The closing statement at 360 reaches four large lines / 211px while at 390 it is three;
+  that narrow-mobile orphaning needs explicit treatment.
+
+**1440 frame audit — hero + Ruaha exit:**
+- The hero is distinctive and restrained, but its lower index is four equal bordered
+  columns and reads more like navigation components than editorial wayfinding. The header
+  CTA is also the page's largest pill, bringing a SaaS silhouette into an otherwise sharp,
+  ruled composition.
+- The hero line break itself is strong at 1440: three lines with “optional.” isolated as a
+  deliberate full stop. The map supports the copy without competing with it.
+- At the Ruaha convergence exit, the white header/logo remains in its transparent-hero
+  state over an almost-white section after an instant section jump, making navigation
+  unreadable. This needs a real scroll-state timing check, then a fix if it persists under
+  natural scrolling.
+- That same frame strands a compact species comparison high in a nearly empty viewport,
+  followed by a thin accidental strip of Udzungwa at the bottom. The Ruaha climax currently
+  dissolves into blank paper rather than ending with scale or tension.
+
+**Section-height and 1024 audit:**
+- Top-level section heights expose a hard responsive cliff: the hero is 704px at 1024 but
+  1,398px at 768; Ruaha grows from ~1,506px at 1280 to 2,466px at 1024; Ways grows from
+  1,496px at 1024 to 3,330px at 768. This confirms breakpoint-driven stacking rather than
+  a designed tablet tempo.
+- The 1024 Ruaha entrance places a 922×395-ish commissioning panel directly under the
+  headline. Its literal “PHOTOGRAPH TO COMMISSION” label and crop-corner marks are useful
+  internally but visually announce missing content to visitors. At this size it becomes the
+  chapter's dominant object, exactly where Ruaha should feel photographic and assured.
+- The opaque compact header at 1024 has good contrast, but the centred small logo plus
+  circular hamburger plus large pill CTA yields three unrelated silhouettes. The CTA's shape
+  and scale overpower the editorial heading below.
+- Ruaha can be fixed without new imagery: demote the commissioning direction to a marginal
+  production note or remove it from the public composition; spend the real lion frame as a
+  controlled landscape crop at tablet widths; let typography and whitespace carry scale.
+
+**768 frame audit — first viewport + Ways:**
+- The 768 hero is 1,398px tall. Its first 1,024px viewport ends midway through the river
+  drawing, before the four-chapter index and before any story content. The map is being
+  asked to fill space rather than orient the reader. Removing the redundant four-cell index
+  and tightening the map at this breakpoint will let the hero resolve in one authored beat.
+- The 768 hero heading is three large lines and works better than the 360 wrap, but the
+  header's three silhouettes remain UI-heavy: round menu, tiny centred logo, oversized pill.
+- Ways opens with another enormous beige commissioning rectangle, followed by BOAT / park
+  / rule / heading / copy. Repeating that anatomy four times is the clearest component-stack
+  and AI-template signal on the page.
+- Ways also reuses Mikumi and Udzungwa photographs shortly after their chapters. The image
+  ledger already warned against this “slideshow reading.” The stronger move is a compact,
+  asymmetric typographic movement score—four modes without cards or duplicate photographs.
+
+**430/390 frame audit — hero + Ruaha:**
+- The 430 first viewport has a confident four-line hero and a legible river drawing; the
+  composition itself is strong. It still withholds the next section because the redundant
+  index extends the hero to 1,216px.
+- At 390, the Ruaha commissioning panel fails outright: metadata wraps to a stranded
+  “WIDE”, the crop-corner ornament collides with text, and a production instruction occupies
+  more visual authority than the real lioness beneath it. This is both a pixel defect and an
+  AI/component signal. Public commissioning panels should be removed, not merely restyled.
+- The lioness focal point is protected at 390, but the current portrait crop begins another
+  near-full viewport after an already tall placeholder. Use the original landscape ratio on
+  phone/tablet and crop only enough to keep the gaze dominant.
+
+**390 frame audit — Ruaha convergence → Udzungwa:**
+- The convergence list is one of the few repeated-data treatments that earns its structure:
+  it reads as an editorial comparison, not a card. It could lose one of its three uppercase
+  labels, but the species hierarchy is clear in grayscale terms.
+- The white/transparent header again appears over ivory at this scroll state; the menu glyph
+  and wordmark effectively disappear while the yellow CTA remains. This is now confirmed at
+  desktop and mobile section entrances and requires diagnosis in the shared header logic.
+- The Udzungwa mobile crop is excellent: falls, escarpment, cloud and cultivated foreground
+  all survive. The tall image makes the palette shift immediate without a green surface
+  effect. Keep this focal point and vertical behaviour.
+- The Udzungwa dark copy slab has enough tonal contrast, but its top starts as a hard second
+  rectangle immediately after the full-height photograph. A tighter caption-like inset or
+  photographic overlap could keep image and text as one composition.
+
+**390 frame audit — Mikumi + Iringa:**
+- Mikumi is visually lighter in colour but not in reading load: the first phone viewport is
+  almost entirely three long 18px paragraphs. The three-line heading ends on “way.” and the
+  real zebra photograph is pushed below the fold. Shorten and reorder so photography enters
+  inside the first Mikumi frame and the role “threshold” arrives earlier.
+- Iringa opens with a 351×440 beige commissioning card nested inside a brown section before
+  the actual human-history headline. It is the clearest cards-inside-sections violation and
+  spends half a viewport explaining an absent photograph.
+- Remove the Iringa placeholder entirely. The existing research already justified a
+  typography-and-rule treatment when no respectful image exists; executing that choice will
+  make the section more assured and reduce mobile length without losing facts.
+- The transparent white header is again illegible at the ivory→brown boundary, strengthening
+  the case that the state switch is late or keyed to the wrong ground.
+
+**390 frame audit — Ways + Atlas:**
+- Ways repeats the Ruaha mobile failure exactly, including a second orphaned “WIDE”. It then
+  repeats label / park / rule / heading / paragraph. This section should be rebuilt from
+  rows of type and space; no public image briefs, no per-mode card anatomy.
+- Atlas has a sound editorial idea and direct copy, but the 390 map is constrained to the
+  text column: place labels become too small to function, while a long all-caps methodology
+  caption receives disproportionate emphasis. Let the map bleed to the phone edges and
+  reduce the caption to a quiet sentence.
+- “Understand the south” + “There is no single route” + introductory paragraph repeats the
+  same eyebrow/headline/paragraph opening used elsewhere. The route name can lead this
+  section, with the explanatory copy moved beside/below the map.
+- Header illegibility appears here again on white, so it is not specific to a single section
+  background.
+
+**360 frame audit — hero + close:**
+- The 360 hero headline breaks into five lines with “vehicle” and “becomes” each isolated;
+  the rhythm is accidental. A narrow-phone type step around 46px should let “vehicle
+  becomes” hold together while preserving display authority.
+- The 360 closing headline is strong, but the paragraph fills most of the remaining viewport
+  with itinerary instruction. Cut it roughly in half; one specific planning sentence is
+  enough after the atlas.
+- The closing button is another full pill and the secondary action is loud all-caps. Use one
+  compact, squared primary action and demote the other-regions link to quiet underlined text.
+- The close currently remains recognisable without photography or animation, which is a
+  strength worth preserving; the refinement is editing, not embellishment.
+
+**1280 frame audit — Nyerere + Iringa:**
+- Nyerere's dark ground and wide/quiet intent are right, but the actual frame is dense copy
+  beside an even larger empty commission panel. It tells the visitor what photography is
+  absent instead of making the Rufiji tangible. Remove the panel; edit the prose; use the
+  river's horizontal geometry and one factual line to create width.
+- The Nyerere headline's three-line wrap at 1280 is acceptable, though its body begins too
+  close and runs long. A larger gap followed by two shorter text measures will feel calmer.
+- Iringa at 1280 confirms the same issue at desktop: a beige card consumes roughly one-third
+  of the section while the actual story becomes a conventional heading plus three paragraphs
+  on the right. Removing the card creates room for a less symmetrical text-only composition.
+- The Nyerere entrance also catches the white transparent header over the preceding ivory
+  strip. Header ground detection should anticipate the next section at the sticky offset,
+  not wait until its top passes the viewport origin.
+
+### Pre-change audit summary (10 requested lenses)
+1. **Works:** ownable river-map hero, factual narrative spine, house typography/palette,
+   Ruaha species comparison, exceptional Udzungwa crop, lighter Mikumi role.
+2. **Generic:** pill CTAs, label/headline/paragraph repetition, conventional closing CTA.
+3. **AI-generated:** public commissioning cards, crop-corner ornaments, equal Ways modules,
+   four equal hero index cells, repeated chapter anatomy.
+4. **Rhythm breaks:** 769px cliff, Ruaha fragmented into modules, post-Udzungwa hard slab,
+   Iringa→Ways→Atlas same-weight run.
+5. **Typography:** 360 hero word-by-word wrap; dense Nyerere/Mikumi/Iringa prose; loud caps
+   captions; mobile close over-written.
+6. **Spacing:** giant empty commission fields; Ruaha convergence leaves an accidental image
+   strip; headings and body often use mechanically repeated gaps.
+7. **Crops:** Udzungwa is strong; lion/zebra become >800–1,100px tall at tablet widths; real
+   images are pushed after absent-image panels.
+8. **Transitions:** sticky header loses contrast on light grounds; Udzungwa image→dark slab
+   and convergence→image edges need authored handoffs.
+9. **Repetition:** ImageBrief, eyebrows, hairlines, chapter furniture and Ways card anatomy.
+10. **Density:** too high in long prose and atlas; too low inside placeholders and Ruaha's
+    convergence exit. The correction is subtraction plus unequal measures, not more content.
+
+### Source-level findings before implementation
+- `page.tsx` wraps every post-hero top-level section in the same `Reveal`; even with subtle
+  values this makes entry behaviour mechanically uniform. Keep reveals only where a
+  transition benefits from continuity; static composition must carry the page.
+- `SouthHero` explicitly implements the four-cell index and a phone-only stacked river map,
+  explaining the 768/phone height. The index is redundant and can be removed from both API
+  and render. The left-to-right gradient protects only a 12px eyebrow over a low-opacity line
+  drawing on a flat ground; the drawing is already positioned away from copy, so the gradient
+  does not earn its place and should be deleted.
+- `SouthOpening` is structurally sound but uses the same eyebrow→heading pattern; its thesis
+  already provides a different second beat, so the simplest polish is to reduce spacing and
+  let the opening copy lead without adding furniture.
+- `SouthChapter` confirms all four parks share `ChapterHead`, including identical park label,
+  line+river, margin and h2. The comments describe bespoke compositions, but the repeated
+  furniture is visible enough to flatten them. Variation should happen within these four
+  branches: Nyerere river-led; Ruaha headline-led; Udzungwa photograph/caption-led; Mikumi
+  compact image-led.
+- Ruaha and Mikumi force portrait aspect ratios below the `nav` breakpoint, producing the
+  measured 1024/768 giant images. Base and tablet must use landscape ratios; portrait crops
+  should exist only where the wide desktop grid can support them.
+- `SouthPeople`'s comments already state typography is preferable until an honest photograph
+  exists, but the render contradicts that judgement by making the commissioning brief the
+  first column. Remove the media prop/render and let the headline cross the grid before
+  shorter copy and facts settle underneath.
+- `SouthWays` knowingly stops its asymmetric treatment below 1241 and turns into equal
+  stacked modules; two modules are image briefs and two duplicate recent chapter images.
+  Rebuild as four typographic rows with unequal indentation/measure, preserving real `h3`
+  semantics and factual copy while deleting `ImageFrame`, aspect/offset arrays and imagery.
+- `SouthAtlas` is semantically strong. Polish should be surgical: remove the duplicate
+  eyebrow, enlarge/bleed the map on phones, rewrite the methodology caption in sentence case,
+  tighten route/seasons spacing, and preserve ordered lists/dl semantics.
+- `SouthClose` already has one primary and one secondary action, but the body and spacing
+  create a generic CTA band. Shorter copy plus an explicitly squared Southern-page button
+  and quieter text link will preserve the action hierarchy without changing site-wide verbs.
+- `ConvergenceFigure` earns its two-set `dl` and its single seam. Remove the extra eyebrow
+  and adjust spacing/ending crop; do not cardify or replace the semantic comparison.
+- `ImageFrame` was designed to expose asset gaps in production. That conflicts with this
+  refinement brief. Delete the brief branch and its union entirely; commissioning records
+  belong in this planning ledger, while published components accept real images only.
+- `RiverSystem` uses the same geometry in hero and atlas, with CSS stroke drawing driven by
+  `Reveal`. The animation is explanatory/first-view and can remain only if it is subtle,
+  transform-free and reduced-motion-safe; otherwise the static map is already sufficient.
+- `SiteChrome` owns no scroll/ground state itself; it forwards directly to `SiteHeader`.
+  The contrast defect must therefore be traced in `SiteHeader` rather than patched per
+  section with ad-hoc colours.
+- `SiteHeader` sets sticky synchronously from `window.scrollY > 20` on every passive scroll
+  event and transitions only background/box-shadow. The production logic is simple; the audit
+  harness omitted the existing gate's `html{scroll-behavior:auto!important}` safeguard, so a
+  harness timing artifact is the leading hypothesis for the apparent contrast failure.
+- `Button` accepts call-site classes through `cn`, so Southern-specific CTAs can remove
+  `rounded-pill` and adjust tracking/padding without changing the site's other buttons.
+
+### Header diagnosis
+- Deterministic repro: at 1440, initial `scrollY=0`/`bg-transparent`; after `scrollTo(4400)`
+  and 40ms or 800ms, class remains `bg-transparent`; a real wheel to `scrollY=500` also
+  remains transparent; forcing `html{scroll-behavior:auto}` makes no difference.
+- This falsifies the screenshot-harness timing hypothesis and confirms a real client-state
+  defect. The next boundary probe is whether any `SiteChrome` interaction hydrates; no header
+  production fix will be attempted until hydration versus listener logic is separated.
+- Boundary result: at 1024 the “Open menu” button is clickable in the DOM but no navigation
+  dialog appears and body overflow remains `visible`. Client chunks are fetched, yet both the
+  scroll effect and click state are inert. The defect is therefore broader than the header
+  listener: the `SiteChrome` boundary is present in HTML but not successfully interactive.
+- Dev log shows Next blocking a development resource requested from the audit's
+  `127.0.0.1` origin and recommends `allowedDevOrigins`; the server was launched as
+  `localhost`. `NavDrawer`'s state/effects confirm that a successful click would immediately
+  fix the body and remove inert state. The next minimal differential test changes only the
+  audit origin to `localhost`.
+- Differential result: `localhost` hydrates. At `scrollY=4400` the class switches to
+  `bg-slate`; the computed colour begins its existing 250ms transition, and after opening
+  the mobile drawer body overflow is `hidden`. The dialog wrapper has no own box, so its
+  Playwright `isVisible()` result is not a valid open-state signal; the body lock is.
+- Root cause is the audit origin, not production header code. Capture script now uses
+  `localhost` and forces root scroll behaviour to `auto` before section jumps. The sticky
+  logic stays untouched.
+
+### Copy and factual audit
+- The local source-of-record covers every printed figure and specific claim. The refinement
+  can safely shorten without introducing facts; no web research or new superlatives are
+  needed.
+- Nyerere repeats scale/river-system facts across a 3-paragraph block. Keep gazettement/area,
+  boat-level observations and the sourced wild-dog distinction, but cut connective marketing
+  phrasing and move figures to the existing fact line.
+- Ruaha's second paragraph is overloaded with scale, vegetation, altitude, dry-season
+  behaviour and metaphor. Keep the physical facts, split or cut the “day or two to register”
+  abstraction, and preserve the Great Ruaha payoff.
+- Udzungwa can lose discovery-year detail: the visual story is vertical forest, walking,
+  Sanje's 170m fall and two endemic primates. The dates add density without strengthening
+  that chapter.
+- Mikumi repeats accessibility and threshold claims. Lead with the Mkata floodplain/image,
+  then one compact paragraph on road access and the drainage exception.
+- Iringa should retain Wadsungwa, Mkwawa/Kalenga, Isimila and neighbouring village land, but
+  not make each one a full paragraph plus repeated fact list. The source record supports all.
+- Atlas/close repeat itinerary guidance. Let Atlas hold the practical specifics; reduce the
+  close to one sentence about giving the distances time.
+
+### Type/motion implications
+- Current content types require media for every chapter/mode/people section, which encoded
+  first-draft placeholder exposure as a content invariant. Refine the model: chapter media
+  may be absent when typography is the deliberate treatment; Ways and People no longer own
+  media. Commissioning requirements remain in the planning image ledger rather than public
+  page data.
+- `Reveal` renders settled server HTML and adds 600ms/12px travel after hydration. The motion
+  gate calls this “preventing a jarring change,” but applying it to ten consecutive editorial
+  bands is the exact uniform fade-up pattern the new brief rejects. Keep at most one reveal
+  for the explanatory atlas drawing; all other sections should be static.
+
+### Implementation check 1
+- First rebuilt gate: 26/28. All subtraction, media uniqueness, crop, page-length, motion,
+  gradient, copy and overflow assertions pass.
+- The header button HTML contains both `rounded-pill` and `rounded-[2px]`. The local `cn`
+  merger does not treat the custom theme radius as conflicting with an arbitrary radius, so
+  source order leaves the 40px token active. Fix must explicitly remove the base shape
+  (`rounded-none`) before applying the 2px radius or use a page-scoped CSS selector.
+- At 46px the 390 hero is four lines but 360 remains five. A 360-only type step is required;
+  the content does not need another wording change.
+
+### Audit baseline
+- Next 16.2.12 / React 19.2.4 / Tailwind 4; Playwright 1.62.1 is already available.
+- The route is one server page plus seven Southern-specific composition components and a
+  content module. The audit will judge the output as one scroll sequence, not component by
+  component.
+- Read the repo-pinned Next 16 image guide before implementation. Existing public-image
+  usage must preserve explicit intrinsic dimensions or a correctly positioned `fill`
+  parent so crop changes do not introduce CLS.
+- Read the repo-pinned Next 16 CSS and static-export guides. Route styling can remain in
+  the existing global Tailwind vocabulary; the final build must stay compatible with
+  `output: 'export'`, so the polish pass should not add request-time or browser-only data.
+
+## §7 — Final editorial audit (2026-09-04)
+
+### What changed
+- Removed all five public commissioning panels, the four-cell hero index, every decorative
+  gradient, duplicate chapter photography, and nine of ten generic section reveals.
+- Reduced the page to three honest Southern Circuit images. The Ruaha lioness and Mikumi
+  zebra stay landscape through 1024px and become portrait evidence only inside the wide
+  desktop grids; Udzungwa remains the sole full-bleed image with its waterfall, forest wall
+  and cultivated valley floor intact.
+- Re-authored the chapters by behaviour: Nyerere is a quiet horizontal text bank; Ruaha is
+  the largest type and widest pause; Udzungwa arrives as a tall photographic cut; Mikumi is
+  compact and orientation-led; Iringa is an asymmetric typographic reflection; travel modes
+  are ruled editorial rows rather than cards.
+- Shortened repetitive copy and the close without adding factual claims. All printed figures
+  still resolve to `docs/research/southern-circuit/SOURCES.md`.
+- Squared destination-page CTAs, reduced label noise, made the atlas bleed on phones, and
+  raised both compact header controls to 44px while preserving the shared sticky behaviour.
+- Removed the unused `ImageBriefContent` / `ImageSlot` model and simplified `ImageFrame` to
+  real `ImageAsset` values only. The implementation now matches the edited output.
+
+### Final frame-by-frame result
+
+| Width | Full height | Final judgement |
+|---:|---:|---|
+| 1440 | 10,456px | Hero, Nyerere, Mikumi and Iringa resolve without accidental next-section slivers; Ruaha remains the deepest spatial pause. |
+| 1280 | 10,236px | Desktop composition survives the tighter laptop frame; no headline/map collision and no stranded following heading. |
+| 1024 | 11,856px | Route drawing is confined east of the hero copy; lion/zebra remain 1.5:1 landscape rather than viewport-height portraits. |
+| 768 | 12,352px | Dedicated in-flow river drawing, full-width animal crops and wide atlas preserve a tablet composition rather than a desktop squeeze. |
+| 430 | 13,097px | Four-line hero, tall Udzungwa chapter, image-first Mikumi and readable edge-to-edge atlas; no desktop card stack. |
+| 390 | 13,337px | Four-line hero, protected subjects, controlled 5% text gutter and clear travel-mode hierarchy. |
+| 360 | 13,844px | Four-line hero after the narrow type step; 44px header controls fit without crowding or horizontal scroll. |
+
+All seven final captures report `overflowX: 0`. Macro hierarchy remains obvious when the
+full page is zoomed out: dark map hero → pale proposition → brown Nyerere → expansive
+Ruaha → green Udzungwa → light Mikumi → brown human chapter → practical white close.
+
+### Adversarial readings
+- **No animation / reduced motion:** the entire page is present; the only reveal is settled
+  at opacity 1 / transform none, and the finished atlas remains visible.
+- **No logo:** three logos hidden; the typography, river geometry, crop logic and brown/ivory
+  sequence remain recognisably this publication rather than a generic template.
+- **Grayscale:** scale, value, rules, alignment and image mass still carry every chapter.
+- **Blur:** the same eight major beats remain legible as blocks; no section depends on yellow
+  or micro-decoration to hold hierarchy.
+- **No animation as composition test:** the static production screenshot is unchanged in
+  structure; motion is explanatory only and never compensates for layout.
+
+### Interaction and accessibility evidence
+- First mobile tab stop is the menu button with a visible 2px solid outline.
+- Menu and header CTA measure 44×44px and 183×44px respectively at 390px.
+- Drawer announces a modal dialog, moves focus inside, traps 18 successive Tab presses,
+  locks body scroll, closes on Escape and restores focus to the opener.
+- Header changes from transparent to `rgb(36, 43, 48)` after scroll with a 250ms
+  background/box-shadow transition; it no longer snaps between hero and ivory content.
+- Heading outline, alt text, map label, scroll margins, reduced-motion behaviour and console
+  cleanliness are covered by the destination gate.
+
+### Scroll/performance evidence
+- The entire photographic payload is three lazy, async-decoded files totalling 1.0MB
+  (348KB Ruaha, 548KB Udzungwa, 128KB Mikumi), all with intrinsic dimensions in the static
+  HTML. There is no above-fold photographic decode and no image-driven layout shift.
+- The page adds no video, canvas, WebGL, backdrop filter, blur region or animation library.
+- Runtime observation is limited to the shared passive header scroll listener and one
+  `IntersectionObserver` for the atlas. Removing nine reveals also removed nine observed
+  section states from the first draft.
+- Motion uses opacity/stroke state only and settles with `transform: none`; the no-motion
+  branch renders the complete map.
+
+### Final evidence locations
+- Seven-width screenshots and section frames: `assets/polish-audit-final/`
+- Reduced-motion / no-logo / grayscale / blur: `assets/polish-mode-audit/`
+- Keyboard, drawer and sticky-header measurements: `assets/polish-interaction-audit/`
+- `verify-southern-circuit`: PASS 28/28 across 360, 390, 430, 768, 1024, 1280,
+  1440 and 1800px.
+- `verify-contrast`: PASS, 403 rendered runs across five routes at or above the measured
+  reference floors.
+
+---
+
 ## §1 — Codebase reconnaissance (2026-09-03)
 
 ### Framework & build
@@ -687,9 +1091,9 @@ licence** — open item **I1b** there, open item **I1** here. Cannot be resolved
 ### Rule being applied
 Per the brief §15 and repo decision K: **no Serengeti, Ngorongoro, Mara, Kruger or generic
 African wildlife standing in for the south, and no AI-generated wildlife as filler.**
-Where a slot cannot be filled honestly it gets a **clearly-labelled placeholder** carrying the
-exact commissioning brief, and the layout is designed so a missing photograph reads as a
-deliberate typographic panel rather than as a hole.
+Where a slot cannot be filled honestly, its brief stays in this ledger and the public layout
+becomes intentionally typographic. The page never substitutes a place or exposes production
+instructions to visitors.
 
 ---
 
@@ -735,8 +1139,9 @@ is what makes the Udzungwa escarpment's rise off it so abrupt.
 
 ### Component inventory
 
-**Reused unchanged:** `SiteChrome`, `SiteFooter`, `CopyrightBar`, `Reveal`, `Button`/`CtaButton`,
-`SplitHeadingRuns`, `cn`, `SECTION_PADDING`, `HOME_WIDE_CONTAINER`, `GROUND_CLASS`.
+**Reused:** `SiteChrome`, `SiteFooter`, `CopyrightBar`, `Reveal`, `SplitHeadingRuns`, `cn`,
+`SECTION_PADDING`, `HOME_WIDE_CONTAINER`, `GROUND_CLASS`. `Button`, `SiteHeader` and
+`ImageFrame` received small page-system refinements during Phase 9.
 
 **New, and why each earns its existence:**
 
@@ -744,9 +1149,8 @@ is what makes the Udzungwa escarpment's rise off it so abrupt.
 |---|---|
 | `RiverSystem` | The page's thesis as a drawing. Two registers off one geometry: `hero` (sparse, unlabelled, the form alone) and `atlas` (labelled with parks, towns and airstrips). Nothing like it exists. |
 | `SouthHero` | `PageBanner` is a title centred over a darkened photograph — the exact composition the brief rules out, and we have no scale photograph anyway. This one is typographic over the warm ground with the river behind it. |
-| `SouthChapter` | The shared chapter *voice* — park name, its river, a hairline, heading, body — with the **media treatment passed in as children**, so the four chapters share a furniture and differ in composition. This is what stops the page reading as one component repeated four times. |
+| `SouthChapter` | Shared park/river content feeds four named render branches. Nyerere, Ruaha, Udzungwa and Mikumi retain one voice without sharing visible geometry. |
 | `ConvergenceFigure` | Ruaha's "two Africas" as a typographic diagram rather than a claim in a paragraph. Species at their southern limit against the combination TANAPA says exists in no other park. |
-| `ImageBrief` | The labelled placeholder. Must read as a deliberate editorial panel, not a hole — a ruled frame carrying the commissioning brief in the site's own label type. |
 | `SouthWays` | Four modes, asymmetric, one line and one fact each. Not four cards. |
 | `SouthAtlas` | Orientation: the labelled map, the two honest approaches, and per-park seasons. |
 | `SouthClose` | `CtaBand` needs a photograph and we have none to spare. Brown ground, statement, one action. |
@@ -755,12 +1159,12 @@ is what makes the Udzungwa escarpment's rise off it so abrupt.
 
 | Chapter | Ground | Composition |
 |---|---|---|
-| 02 Nyerere | `brown-deep` | Full-width dark band. Copy left, a wide cinematic image field right that runs off the page edge. The river label set vertically. |
-| 03 Ruaha | `paper` | The widest, quietest moment. Heading alone on one screen, then the `ConvergenceFigure`, then the lioness as a **narrow cinematic crop** — the only place a portrait is cropped hard. Most whitespace on the page. |
-| 04 Udzungwa | full bleed | `udzungwa.jpg` edge to edge, no container, copy inset over the lower third. The page's only big photograph and its only hard visual cut. |
-| 05 Mikumi | `white` | Compact, two columns, small. Deliberately the least room — it is the doorway, not the destination. |
+| 02 Nyerere | `brown` | Full-width dark horizontal text bank. Two unequal copy measures carry the river story without a substitute photograph. |
+| 03 Ruaha | `paper` | The widest, quietest type moment; a real lioness detail becomes landscape through tablet and a narrow portrait only inside the desktop grid. |
+| 04 Udzungwa | full bleed + `slate` | `udzungwa.jpg` edge to edge, then a compact caption-like dark composition. The page's only big photograph and its decisive climate cut. |
+| 05 Mikumi | `paper` | Compact two-column threshold; image precedes body on smaller screens and stays subordinate to Ruaha. |
 
 ### Content and types
 All copy in `src/content/southern-tanzania.ts`. New types appended to `src/types/content.ts`:
-`RiverGeometry`, `MapPlace`, `SouthChapterContent`, `ConvergenceContent`, `ImageBriefContent`,
-`TravelMode`, `AtlasRoute`, `SouthernPageContent`. Chrome re-exported from `./site`.
+`RiverGeometry`, `MapPlace`, `SouthChapterContent`, `ConvergenceContent`, `TravelMode`,
+`AtlasRoute`, `SouthernPageContent`. Chrome re-exported from `./site`.

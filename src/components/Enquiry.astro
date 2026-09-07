@@ -1,0 +1,56 @@
+---
+import { site } from '../content/site';
+---
+<dialog id="enquiry" class="enquiry" aria-label="Make an enquiry">
+  <button type="button" class="close" aria-label="Close">✕</button>
+  <h2 class="h-md">Make your booking today <em>with us.</em></h2>
+  <p class="note">Tell us the shape of the trip and we will come back with a route, not a catalogue.</p>
+  <form data-email={site.email}>
+    <input name="name" placeholder="Name" aria-label="Name" autocomplete="name" required maxlength="100" />
+    <input name="email" type="email" placeholder="Email" aria-label="Email" autocomplete="email" required maxlength="160" />
+    <textarea name="message" placeholder="Message" aria-label="Message" rows="4" maxlength="3000"></textarea>
+    <button type="submit" class="pill">Send</button>
+    <p class="note draft-note">Sending opens a draft in your email app so you can review it first.</p>
+  </form>
+</dialog>
+
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>('#enquiry')!;
+  const form = dialog.querySelector<HTMLFormElement>('form')!;
+
+  document.addEventListener('click', event => {
+    const trigger = (event.target as HTMLElement).closest('[data-enquire]');
+    if (!trigger) return;
+    event.preventDefault();
+    document.querySelector<HTMLDialogElement>('#site-drawer')?.close();
+    dialog.showModal();
+  });
+
+  const close = () => dialog.close();
+  dialog.querySelector('.close')!.addEventListener('click', close);
+  dialog.addEventListener('click', event => { if (event.target === dialog) close(); });
+  dialog.addEventListener('close', () => document.body.classList.remove('no-scroll'));
+
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const data = new FormData(form);
+    const value = (key: string) => String(data.get(key) || '').trim();
+    const body = `Hello Terra Tanganyika,\n\n${value('message') || 'I would like to plan a journey to Tanzania.'}\n\n${value('name')}\n${value('email')}`;
+    location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent('Tanzania journey enquiry')}&body=${encodeURIComponent(body)}`;
+    close();
+  });
+</script>
+
+<style>
+  .enquiry{border:0;padding:clamp(24px,4vw,42px);padding-top:56px;background:var(--paper);color:var(--ink);border-radius:6px;max-width:520px;width:calc(100% - 48px);position:fixed;margin:auto}
+  .enquiry::backdrop{background:rgb(22 26 29 / .72)}
+  .close{position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;border:1px solid var(--rule);background:transparent;color:var(--slate)}
+  h2{max-width:16ch}
+  .note{margin:14px 0 22px}
+  form{display:flex;flex-direction:column;gap:12px}
+  input,textarea{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;font-size:var(--text-body);background:#fff;color:var(--ink);width:100%}
+  textarea{resize:vertical}
+  input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
+  form .pill{align-self:flex-start;border:0}
+  .draft-note{margin:0}
+</style>

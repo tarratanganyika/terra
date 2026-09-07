@@ -15,13 +15,10 @@ link to `/destinations/southern-tanzania/`. The page lands there.
 
 ## Next Step
 
-All phases complete. Two pre-existing gate failures are reported to the user and are
-**not** this work's to close: `verify-navigation` (4 checks) and `verify-phase9` (1 check)
-both assert the pre-redesign nav taxonomy (`DESTINATIONS`, `EXPERIENCES`, `Southern
-Tanzania`) against the menu `src/content/site.ts` actually ships (`SAFARIS`,
-`ITINERARIES`, `Southern Circuit`). Confirmed identical at commit `04f7133`, before any of
-this work. `verify-homepage-journey` fails 2 checks on the homepage CTA's focus ring, also
-confirmed identical with this branch's `globals.css` reverted.
+Phase 9 is complete. The published page has passed the seven-width visual audit, the
+reduced-motion / no-logo / grayscale / blur tests, the 28-check destination gate, the
+site-wide contrast gate and the direct keyboard/drawer audit. Future photography can deepen
+the story when provenance is settled, but no asset gap blocks this composition.
 
 ## Constraints (from the brief, and non-negotiable)
 
@@ -74,7 +71,8 @@ Match every planned image slot to a real, place-accurate, licence-clear file. Re
 exists (`lion-at-ruaha.jpg`, `udzungwa.jpg`, `zebra-at-mikumi.jpg`), what is blocked
 (`ruaha.png` — licence open), and what is missing (Nyerere/Rufiji, boat safari, Sanje
 Falls, baobab scale). Write an explicit image brief for every gap.
-**Output:** `findings.md` §4 image ledger; placeholders clearly labelled where needed.
+**Output:** `findings.md` §4 image ledger. Commissioning needs remain recorded there; the
+first-draft public placeholders were removed during Phase 9.
 
 ### Phase 4 — Page architecture
 **Status:** complete
@@ -103,13 +101,27 @@ Contrast audit, `verify-navigation`, `verify-phase9` pin lift, a new
 `verify-southern-circuit.mjs`. Screenshot every breakpoint, look for bad wraps, dead
 space, repeated compositions, weak hierarchy, CLS. Then the logo-removal test.
 
+### Phase 9 — 100× editorial polish / anti-AI-slop pass
+**Status:** complete
+1. Capture and inspect the current experience at 1440 / 1280 / 1024 / 768 / 430 / 390 /
+   360, including section boundaries and awkward half-states.
+2. Write a compact audit covering what works, generic/AI signals, rhythm, type, spacing,
+   crops, transitions, repetition and density before production edits.
+3. Recompose by subtraction: fewer labels/rules/frames, stronger image proportions,
+   chapter-specific tempo, authored wrapping, exact alignment and mobile-specific order.
+4. Keep motion only where it prevents a jarring transition or provides input feedback;
+   CSS only, existing easing tokens, transform/opacity, reduced-motion counterpart.
+5. Verify source claims against `docs/research/southern-circuit/SOURCES.md`; do not add facts.
+6. Re-run screenshots and gates; inspect normal, no-animation, grayscale, blur and no-logo
+   states; repeat until no obvious visual defect remains.
+
 ## Decisions Made
 | # | Decision | Why |
 |---|---|---|
 | A | Route is `/destinations/southern-tanzania/` | Already linked from the nav (`site.ts`) and the homepage chapter tile (`home.ts`). A new slug would orphan both. |
 | B | The thesis is **the south is a drainage, not a plain** | Sourced, not a mood: the Great Ruaha and the Kilombero become the Rufiji, which reaches the sea opposite Mafia. It connects the chapters instead of listing them, and it never mentions the north, so the page cannot read as diminishing it. Findings §3. |
 | C | Chapter order stays the brief's — Nyerere, Ruaha, Udzungwa, Mikumi | Two warm open chapters, then the green interruption, then the doorway. The river spine works better *with* it: meeting the Rufiji at full size first lets Ruaha land the connection as a discovery rather than an announcement. |
-| D | **Gaps get labelled placeholders and commissioning briefs. No CC-licensed sourcing, no substitutes, no AI wildlife.** | User decision, 2026-09-03. Share-alike attribution on a commercial operator's site is real legal weight and not worth taking on unasked. |
+| D | **Gaps stay in the internal commissioning ledger and disappear from the visitor experience. No CC-licensed sourcing, substitutes or AI wildlife.** | The 2026-09-03 decision protected provenance; the 2026-09-04 polish brief superseded the first-draft choice to expose those briefs publicly. Typography now carries the missing-image moments without pretending a photograph exists. |
 | E | **`ruaha.png` stays out** — provenance open | User decision, 2026-09-03, upholding decision K. The strongest available frame does not ship. Open item I1 stays open. |
 | F | **The hero is typographic, not photographic** — a drawn river system over the warm ground | Forced by D+E and *better* for it. No scale photograph exists, and another darkened-photo-plus-centred-button hero is the exact composition the brief rules out. Drawing the Rufiji basin puts the page's thesis on screen in the first viewport, and a map cannot be mistaken for a template. |
 | G | **`udzungwa.jpg` is the page's only full-bleed photograph** | It is the one large, place-perfect frame we own — escarpment, waterfall, cloud, and the Kilombero valley's farms in one image. Spending it as the *sole* big picture is what makes the brief's "deliberate interruption" actually land: after a typographic page, arriving at it is a shock. The constraint produces the effect rather than limiting it. |
@@ -118,8 +130,7 @@ space, repeated compositions, weak hierarchy, CLS. Then the logo-removal test.
 | # | Item | Blocks |
 |---|------|--------|
 | I1 | Licence/source for `ruaha.png` — **confirmed still blocked 2026-09-03**, stays out of the build | Nothing now. Recorded so the frame can be adopted the day provenance is settled. |
-| I2 | **Five photographs need commissioning** — the Rufiji, a boat on it, a Ruaha scale frame with baobabs, walkers with a ranger in Ruaha, and an Iringa/Isimila frame | Nothing — the page ships complete, and each gap renders its own commissioning brief with place and minimum width. Briefs live in `src/content/southern-tanzania.ts`. |
-| I3 | **Three gates fail on assertions older than this work** — `verify-navigation` (4), `verify-phase9` (1), `verify-homepage-journey` (2) | Nothing here. Each was verified failing identically before this branch. The first two need a decision about which nav taxonomy is correct; the third is a focus-ring expectation `Button` has never met. |
+| I2 | **Five photographs remain worth commissioning** — the Rufiji, a boat on it, a Ruaha scale frame with baobabs, walkers with a ranger in Ruaha, and an Iringa/Isimila frame | Nothing. These are future editorial opportunities in `findings.md` §4, not public placeholders or incomplete UI. |
 
 ## Errors Encountered
 | Error | Attempt | Resolution |

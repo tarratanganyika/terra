@@ -1,0 +1,4561 @@
+{
+  "measuredAt": "2026-09-01T12:27:38.664Z",
+  "widths": {
+    "390": {
+      "viewport": {
+        "w": 390,
+        "h": 900
+      },
+      "documentHeight": 10332,
+      "horizontalOverflow": 0,
+      "bodyGround": "#fcf6ec",
+      "sections": [
+        {
+          "name": "hero",
+          "y": 0,
+          "heightPx": 900,
+          "heightVh": 1,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 0,
+          "padBottom": 0,
+          "deadSpacePct": 0,
+          "headings": [
+            {
+              "tag": "h1",
+              "text": "Remarkable Safaris",
+              "fontPx": 52,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 57.2,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 2,
+              "w": 351,
+              "h": 138
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "TERRA TANGANYIKA",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/katavi.jpg",
+              "file": "katavi.jpg",
+              "alt": "Two giraffes standing tail to tail in long grass at Katavi, doum palms",
+              "natural": "1920x1080",
+              "rendered": "390x900",
+              "w": 390,
+              "h": 900,
+              "fit": "cover",
+              "position": "30% 50%",
+              "widthShare": 100,
+              "areaShare": 100
+            }
+          ],
+          "actions": [
+            {
+              "kind": "gold-filled",
+              "label": "Explore Tanzania",
+              "fill": "#d9a21a",
+              "fillToken": "gold-hover",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 14.4,
+              "href": "#explore-tanzania"
+            },
+            {
+              "kind": "text-arrow",
+              "label": "Plan my journey",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#ffffff",
+              "fontPx": 14.4,
+              "href": null
+            }
+          ],
+          "bodyParas": [],
+          "copyArea": 84240,
+          "biggestImageArea": 351000,
+          "imageVsCopy": 4.17
+        },
+        {
+          "name": "manifesto",
+          "y": 900,
+          "heightPx": 942,
+          "heightVh": 1.05,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 64,
+          "padBottom": 64,
+          "deadSpacePct": 13.6,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Tanzania is beyond.",
+              "fontPx": 48,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 52.8,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 2,
+              "w": 351,
+              "h": 106
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "SERENGETI AND ZANZIBAR ARE JUST THE BEGINNING",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/flamingos-at-lake-natron.jpg",
+              "file": "flamingos-at-lake-natron.jpg",
+              "alt": "A dense flock of flamingos on the shallows of Lake Natron, grey juveni",
+              "natural": "2048x1366",
+              "rendered": "390x195",
+              "w": 390,
+              "h": 195,
+              "fit": "cover",
+              "position": "50% 100%",
+              "widthShare": 100,
+              "areaShare": 20.7
+            }
+          ],
+          "actions": [],
+          "bodyParas": [],
+          "copyArea": 285714,
+          "biggestImageArea": 76050,
+          "imageVsCopy": 0.27
+        },
+        {
+          "name": "beyond-iconic",
+          "y": 1842,
+          "heightPx": 830,
+          "heightVh": 0.92,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 64,
+          "padBottom": 144,
+          "deadSpacePct": 25.1,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Two places, and then the rest of it",
+              "fontPx": 40,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 44,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#242b30",
+              "renderedLines": 3,
+              "w": 351,
+              "h": 112
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "BEYOND THE ICONIC",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/udzungwa.jpg",
+              "file": "udzungwa.jpg",
+              "alt": "The forested escarpment of the Udzungwa Mountains falling away into cl",
+              "natural": "2333x1360",
+              "rendered": "390x260",
+              "w": 390,
+              "h": 260,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 100,
+              "areaShare": 31.3
+            }
+          ],
+          "actions": [
+            {
+              "kind": "text-arrow",
+              "label": "Explore Tanzania",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 14.4,
+              "href": "#explore-tanzania"
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 351,
+              "approxCh": 39,
+              "text": "Most visitors see the Serengeti and Zanzibar."
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 351,
+              "approxCh": 39,
+              "text": "What lies further, quieter and harder to reac"
+            }
+          ],
+          "copyArea": 115830,
+          "biggestImageArea": 101400,
+          "imageVsCopy": 0.88
+        },
+        {
+          "name": "destinations",
+          "y": 2672,
+          "heightPx": 1070,
+          "heightVh": 1.19,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 64,
+          "padBottom": 64,
+          "deadSpacePct": 12,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Four Tanzanias, and they are not alike",
+              "fontPx": 40,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 44,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 3,
+              "w": 351,
+              "h": 132
+            },
+            {
+              "tag": "h3",
+              "text": "The North",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 311,
+              "h": 28
+            },
+            {
+              "tag": "h3",
+              "text": "The South",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 130,
+              "h": 28
+            },
+            {
+              "tag": "h3",
+              "text": "The West",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 130,
+              "h": 28
+            },
+            {
+              "tag": "h3",
+              "text": "The Coast",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 311,
+              "h": 28
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "DESTINATIONS",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "CHAPTER 01",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "CHAPTER 02",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "CHAPTER 03",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "CHAPTER 04",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/from-serengeti.jpg",
+              "file": "from-serengeti.jpg",
+              "alt": "A safari vehicle among a herd of buffalo on the open Serengeti plains,",
+              "natural": "1696x978",
+              "rendered": "351x301",
+              "w": 351,
+              "h": 301,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 90,
+              "areaShare": 25.3
+            },
+            {
+              "src": "/assets/zebra-at-mikumi.jpg",
+              "file": "zebra-at-mikumi.jpg",
+              "alt": "A zebra standing in golden grass in Mikumi National Park",
+              "natural": "1243x822",
+              "rendered": "170x212",
+              "w": 170,
+              "h": 212,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 43.6,
+              "areaShare": 8.6
+            },
+            {
+              "src": "/assets/lake-tanganyika.jpg",
+              "file": "lake-tanganyika.jpg",
+              "alt": "Forested escarpment falling to a sand shoreline on Lake Tanganyika, de",
+              "natural": "2048x1502",
+              "rendered": "170x212",
+              "w": 170,
+              "h": 212,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 43.6,
+              "areaShare": 8.6
+            },
+            {
+              "src": "/assets/zanzibar-3.jpg",
+              "file": "zanzibar-3.jpg",
+              "alt": "Aerial view of a Zanzibar beach: thatched parasols and palms above whi",
+              "natural": "1443x960",
+              "rendered": "351x197",
+              "w": 351,
+              "h": 197,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 90,
+              "areaShare": 16.6
+            }
+          ],
+          "actions": [
+            {
+              "kind": "filled",
+              "label": "CHAPTER 01The North",
+              "fill": "#161a1d",
+              "fillToken": "ink",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 18,
+              "href": "/destinations/northern-tanzania/"
+            },
+            {
+              "kind": "filled",
+              "label": "CHAPTER 02The South",
+              "fill": "#161a1d",
+              "fillToken": "ink",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 18,
+              "href": "/destinations/southern-tanzania/"
+            },
+            {
+              "kind": "filled",
+              "label": "CHAPTER 03The West",
+              "fill": "#161a1d",
+              "fillToken": "ink",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 18,
+              "href": "/destinations/western-tanzania/"
+            },
+            {
+              "kind": "filled",
+              "label": "CHAPTER 04The Coast",
+              "fill": "#161a1d",
+              "fillToken": "ink",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 18,
+              "href": "/destinations/coast-and-islands/"
+            }
+          ],
+          "bodyParas": [],
+          "copyArea": 330642,
+          "biggestImageArea": 105651,
+          "imageVsCopy": 0.32
+        },
+        {
+          "name": "experiences",
+          "y": 3742,
+          "heightPx": 1906,
+          "heightVh": 2.12,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 64,
+          "padBottom": 148,
+          "deadSpacePct": 11.1,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Three that ask more of you",
+              "fontPx": 40,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 44,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 2,
+              "w": 351,
+              "h": 108
+            },
+            {
+              "tag": "h3",
+              "text": "Chimpanzees, on foot",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 2,
+              "w": 351,
+              "h": 44
+            },
+            {
+              "tag": "h3",
+              "text": "Wild, and almost empty",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 2,
+              "w": 351,
+              "h": 44
+            },
+            {
+              "tag": "h3",
+              "text": "The reef the mainland forgot",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 2,
+              "w": 351,
+              "h": 44
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "EXPERIENCES",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Mahale Mountains",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Ruaha",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Mafia Island",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/chimpanzee-at-mahale.jpg",
+              "file": "chimpanzee-at-mahale.jpg",
+              "alt": "Two chimpanzees sitting together in green undergrowth in the forest at",
+              "natural": "1552x873",
+              "rendered": "351x234",
+              "w": 351,
+              "h": 234,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 90,
+              "areaShare": 11
+            },
+            {
+              "src": "/assets/lion-at-ruaha.jpg",
+              "file": "lion-at-ruaha.jpg",
+              "alt": "A lioness crouched at the edge of a waterhole in Ruaha, wet grass and ",
+              "natural": "1524x933",
+              "rendered": "351x234",
+              "w": 351,
+              "h": 234,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 90,
+              "areaShare": 11
+            },
+            {
+              "src": "/assets/mafia-8.jpg",
+              "file": "mafia-8.jpg",
+              "alt": "A canopied daybed and chairs on a Mafia beach at dusk, hurricane lante",
+              "natural": "2133x1423",
+              "rendered": "351x234",
+              "w": 351,
+              "h": 234,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 90,
+              "areaShare": 11
+            }
+          ],
+          "actions": [
+            {
+              "kind": "text-arrow",
+              "label": "Discover all experiences",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 14.4,
+              "href": "/experiences/"
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 351,
+              "approxCh": 39,
+              "text": "The Serengeti is the easy answer. These take "
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 351,
+              "approxCh": 39,
+              "text": "A forested shore on Lake Tanganyika, reached "
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 351,
+              "approxCh": 39,
+              "text": "Tanzania’s largest park takes a fraction of t"
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 351,
+              "approxCh": 39,
+              "text": "Whale sharks from October, a marine park all "
+            }
+          ],
+          "copyArea": 594594,
+          "biggestImageArea": 82134,
+          "imageVsCopy": 0.14
+        },
+        {
+          "name": "itineraries",
+          "y": 5648,
+          "heightPx": 1528,
+          "heightVh": 1.7,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 64,
+          "padBottom": 65,
+          "deadSpacePct": 8.4,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Three ways to start",
+              "fontPx": 40,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 44,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 339,
+              "h": 44
+            },
+            {
+              "tag": "h3",
+              "text": "The Great Migration",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 351,
+              "h": 32
+            },
+            {
+              "tag": "h3",
+              "text": "The long way up",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 351,
+              "h": 32
+            },
+            {
+              "tag": "h3",
+              "text": "Under canvas",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 351,
+              "h": 32
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "ITINERARIES",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Days",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "Serengeti · Mara River",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Days",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "Kilimanjaro · Lemosho Route",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Days",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "Tarangire · Serengeti · Lake Eyasi",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/image-65.jpg",
+              "file": "image-65.jpg",
+              "alt": "Wildebeest plunging into the river during a Great Migration crossing, ",
+              "natural": "1521x1012",
+              "rendered": "351x197",
+              "w": 351,
+              "h": 197,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 90,
+              "areaShare": 11.6
+            },
+            {
+              "src": "/assets/kilimanjaro-forest.jpg",
+              "file": "kilimanjaro-forest.jpg",
+              "alt": "The montane rainforest belt on the lower slopes of Kilimanjaro",
+              "natural": "1600x900",
+              "rendered": "351x197",
+              "w": 351,
+              "h": 197,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 90,
+              "areaShare": 11.6
+            },
+            {
+              "src": "/assets/elephants-at-tarangire.jpg",
+              "file": "elephants-at-tarangire.jpg",
+              "alt": "A family of elephants crossing the shallows in Tarangire National Park",
+              "natural": "1571x933",
+              "rendered": "351x197",
+              "w": 351,
+              "h": 197,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 90,
+              "areaShare": 11.6
+            }
+          ],
+          "actions": [
+            {
+              "kind": "text-arrow",
+              "label": "All itineraries",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 14.4,
+              "href": "/itineraries/"
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 351,
+              "approxCh": 39,
+              "text": "Timed to the river crossings between June and"
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 351,
+              "approxCh": 39,
+              "text": "The western approach, and the extra days on i"
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 351,
+              "approxCh": 39,
+              "text": "Camped in the northern parks rather than driv"
+            }
+          ],
+          "copyArea": 491400,
+          "biggestImageArea": 69147,
+          "imageVsCopy": 0.14
+        },
+        {
+          "name": "reasons",
+          "y": 7175,
+          "heightPx": 669,
+          "heightVh": 0.74,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 65,
+          "padBottom": 40,
+          "deadSpacePct": 15.7,
+          "headings": [
+            {
+              "tag": "h3",
+              "text": "Three reasons, and none of them is the price",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#242b30",
+              "renderedLines": 2,
+              "w": 351,
+              "h": 56
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "WHY TERRA TANGANYIKA",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "01",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "02",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "03",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [],
+          "actions": [],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 351,
+              "approxCh": 39,
+              "text": "Arusha, not a European sales office. The peop"
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 351,
+              "approxCh": 39,
+              "text": "The northern parks are where we start. Half o"
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 351,
+              "approxCh": 39,
+              "text": "No catalogue to pick from. The itinerary star"
+            }
+          ],
+          "copyArea": 197964,
+          "biggestImageArea": 0,
+          "imageVsCopy": null
+        },
+        {
+          "name": "travel-purpose",
+          "y": 7844,
+          "heightPx": 900,
+          "heightVh": 1,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 0,
+          "padBottom": 0,
+          "deadSpacePct": 0,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Save the Mountains.Preserve the Stories.",
+              "fontPx": 40,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 44,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 3,
+              "w": 351,
+              "h": 135
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "TRAVEL WITH PURPOSE",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/kilimanjaro-ascent.jpg",
+              "file": "kilimanjaro-ascent.jpg",
+              "alt": "",
+              "natural": "1920x1280",
+              "rendered": "390x900",
+              "w": 390,
+              "h": 900,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 100,
+              "areaShare": 100
+            }
+          ],
+          "actions": [
+            {
+              "kind": "text-arrow",
+              "label": "Discover Save the Mountains",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#ffffff",
+              "fontPx": 14.4,
+              "href": "/travel-with-purpose/save-the-mountains/"
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 351,
+              "approxCh": 39,
+              "text": "Our ambition is to tie travel to its future —"
+            }
+          ],
+          "copyArea": 136539,
+          "biggestImageArea": 351000,
+          "imageVsCopy": 2.57
+        },
+        {
+          "name": "trust",
+          "y": 8744,
+          "heightPx": 160,
+          "heightVh": 0.18,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 20,
+          "padBottom": 48,
+          "deadSpacePct": 42.5,
+          "headings": [],
+          "eyebrows": [],
+          "images": [
+            {
+              "src": "/assets/logo-tanapa.png",
+              "file": "logo-tanapa.png",
+              "alt": "Tanzania National Parks (TANAPA)",
+              "natural": "769x859",
+              "rendered": "47x52",
+              "w": 47,
+              "h": 52,
+              "fit": "contain",
+              "position": "50% 50%",
+              "widthShare": 12.1,
+              "areaShare": 3.9
+            },
+            {
+              "src": "/assets/logo-tato.png",
+              "file": "logo-tato.png",
+              "alt": "Tanzania Association of Tour Operators (TATO)",
+              "natural": "330x330",
+              "rendered": "52x52",
+              "w": 52,
+              "h": 52,
+              "fit": "contain",
+              "position": "50% 50%",
+              "widthShare": 13.3,
+              "areaShare": 4.3
+            },
+            {
+              "src": "/assets/logo-ttb.png",
+              "file": "logo-ttb.png",
+              "alt": "Tanzania Tourist Board",
+              "natural": "600x431",
+              "rendered": "72x52",
+              "w": 72,
+              "h": 52,
+              "fit": "contain",
+              "position": "50% 50%",
+              "widthShare": 18.5,
+              "areaShare": 6
+            }
+          ],
+          "actions": [],
+          "bodyParas": [],
+          "copyArea": 3200,
+          "biggestImageArea": 3744,
+          "imageVsCopy": 1.17
+        },
+        {
+          "name": "plan",
+          "y": 8904,
+          "heightPx": 480,
+          "heightVh": 0.53,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 64,
+          "padBottom": 72,
+          "deadSpacePct": 28.3,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Tell us where you want to wake up",
+              "fontPx": 40,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 44,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#242b30",
+              "renderedLines": 2,
+              "w": 351,
+              "h": 108
+            }
+          ],
+          "eyebrows": [],
+          "images": [],
+          "actions": [
+            {
+              "kind": "gold-filled",
+              "label": "PLAN MY JOURNEY",
+              "fill": "#d9a21a",
+              "fillToken": "gold-hover",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 14.4,
+              "href": null
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 351,
+              "approxCh": 39,
+              "text": "On the Serengeti plains? Beneath Kilimanjaro?"
+            }
+          ],
+          "copyArea": 96174,
+          "biggestImageArea": 0,
+          "imageVsCopy": null
+        }
+      ],
+      "undecodedImages": []
+    },
+    "768": {
+      "viewport": {
+        "w": 768,
+        "h": 900
+      },
+      "documentHeight": 10552,
+      "horizontalOverflow": 0,
+      "bodyGround": "#fcf6ec",
+      "sections": [
+        {
+          "name": "hero",
+          "y": 0,
+          "heightPx": 900,
+          "heightVh": 1,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 0,
+          "padBottom": 0,
+          "deadSpacePct": 0,
+          "headings": [
+            {
+              "tag": "h1",
+              "text": "Remarkable Safaris",
+              "fontPx": 60,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 66,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 538,
+              "h": 90
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "TERRA TANGANYIKA",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/katavi.jpg",
+              "file": "katavi.jpg",
+              "alt": "Two giraffes standing tail to tail in long grass at Katavi, doum palms",
+              "natural": "1920x1080",
+              "rendered": "768x900",
+              "w": 768,
+              "h": 900,
+              "fit": "cover",
+              "position": "30% 50%",
+              "widthShare": 100,
+              "areaShare": 100
+            }
+          ],
+          "actions": [
+            {
+              "kind": "gold-filled",
+              "label": "Explore Tanzania",
+              "fill": "#d9a21a",
+              "fillToken": "gold-hover",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 14.4,
+              "href": "#explore-tanzania"
+            },
+            {
+              "kind": "text-arrow",
+              "label": "Plan my journey",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#ffffff",
+              "fontPx": 14.4,
+              "href": null
+            }
+          ],
+          "bodyParas": [],
+          "copyArea": 103296,
+          "biggestImageArea": 691200,
+          "imageVsCopy": 6.69
+        },
+        {
+          "name": "manifesto",
+          "y": 900,
+          "heightPx": 912,
+          "heightVh": 1.01,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 64,
+          "padBottom": 64,
+          "deadSpacePct": 14,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Tanzania is beyond.",
+              "fontPx": 52,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 57.2,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 576,
+              "h": 57
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "SERENGETI AND ZANZIBAR ARE JUST THE BEGINNING",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/flamingos-at-lake-natron.jpg",
+              "file": "flamingos-at-lake-natron.jpg",
+              "alt": "A dense flock of flamingos on the shallows of Lake Natron, grey juveni",
+              "natural": "2048x1366",
+              "rendered": "768x384",
+              "w": 768,
+              "h": 384,
+              "fit": "cover",
+              "position": "50% 100%",
+              "widthShare": 100,
+              "areaShare": 42.1
+            }
+          ],
+          "actions": [],
+          "bodyParas": [],
+          "copyArea": 541744,
+          "biggestImageArea": 294912,
+          "imageVsCopy": 0.54
+        },
+        {
+          "name": "beyond-iconic",
+          "y": 1812,
+          "heightPx": 978,
+          "heightVh": 1.09,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 64,
+          "padBottom": 144,
+          "deadSpacePct": 21.3,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Two places, and then the rest of it",
+              "fontPx": 40,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 44,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#242b30",
+              "renderedLines": 2,
+              "w": 691,
+              "h": 68
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "BEYOND THE ICONIC",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/udzungwa.jpg",
+              "file": "udzungwa.jpg",
+              "alt": "The forested escarpment of the Udzungwa Mountains falling away into cl",
+              "natural": "2333x1360",
+              "rendered": "768x512",
+              "w": 768,
+              "h": 512,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 100,
+              "areaShare": 52.4
+            }
+          ],
+          "actions": [
+            {
+              "kind": "text-arrow",
+              "label": "Explore Tanzania",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 14.4,
+              "href": "#explore-tanzania"
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 691,
+              "approxCh": 77,
+              "text": "Most visitors see the Serengeti and Zanzibar."
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 691,
+              "approxCh": 77,
+              "text": "What lies further, quieter and harder to reac"
+            }
+          ],
+          "copyArea": 156166,
+          "biggestImageArea": 393216,
+          "imageVsCopy": 2.52
+        },
+        {
+          "name": "destinations",
+          "y": 2790,
+          "heightPx": 1678,
+          "heightVh": 1.86,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 64,
+          "padBottom": 64,
+          "deadSpacePct": 7.6,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Four Tanzanias, and they are not alike",
+              "fontPx": 40,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 44,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 691,
+              "h": 44
+            },
+            {
+              "tag": "h3",
+              "text": "The North",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 651,
+              "h": 28
+            },
+            {
+              "tag": "h3",
+              "text": "The South",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 300,
+              "h": 28
+            },
+            {
+              "tag": "h3",
+              "text": "The West",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 300,
+              "h": 28
+            },
+            {
+              "tag": "h3",
+              "text": "The Coast",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 651,
+              "h": 28
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "DESTINATIONS",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "CHAPTER 01",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "CHAPTER 02",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "CHAPTER 03",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "CHAPTER 04",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/from-serengeti.jpg",
+              "file": "from-serengeti.jpg",
+              "alt": "A safari vehicle among a herd of buffalo on the open Serengeti plains,",
+              "natural": "1696x978",
+              "rendered": "691x592",
+              "w": 691,
+              "h": 592,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 90,
+              "areaShare": 31.7
+            },
+            {
+              "src": "/assets/zebra-at-mikumi.jpg",
+              "file": "zebra-at-mikumi.jpg",
+              "alt": "A zebra standing in golden grass in Mikumi National Park",
+              "natural": "1243x822",
+              "rendered": "340x424",
+              "w": 340,
+              "h": 424,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 44.3,
+              "areaShare": 11.2
+            },
+            {
+              "src": "/assets/lake-tanganyika.jpg",
+              "file": "lake-tanganyika.jpg",
+              "alt": "Forested escarpment falling to a sand shoreline on Lake Tanganyika, de",
+              "natural": "2048x1502",
+              "rendered": "340x424",
+              "w": 340,
+              "h": 424,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 44.3,
+              "areaShare": 11.2
+            },
+            {
+              "src": "/assets/zanzibar-3.jpg",
+              "file": "zanzibar-3.jpg",
+              "alt": "Aerial view of a Zanzibar beach: thatched parasols and palms above whi",
+              "natural": "1443x960",
+              "rendered": "691x389",
+              "w": 691,
+              "h": 389,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 90,
+              "areaShare": 20.9
+            }
+          ],
+          "actions": [
+            {
+              "kind": "filled",
+              "label": "CHAPTER 01The North",
+              "fill": "#161a1d",
+              "fillToken": "ink",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 18,
+              "href": "/destinations/northern-tanzania/"
+            },
+            {
+              "kind": "filled",
+              "label": "CHAPTER 02The South",
+              "fill": "#161a1d",
+              "fillToken": "ink",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 18,
+              "href": "/destinations/southern-tanzania/"
+            },
+            {
+              "kind": "filled",
+              "label": "CHAPTER 03The West",
+              "fill": "#161a1d",
+              "fillToken": "ink",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 18,
+              "href": "/destinations/western-tanzania/"
+            },
+            {
+              "kind": "filled",
+              "label": "CHAPTER 04The Coast",
+              "fill": "#161a1d",
+              "fillToken": "ink",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 18,
+              "href": "/destinations/coast-and-islands/"
+            }
+          ],
+          "bodyParas": [],
+          "copyArea": 1072600,
+          "biggestImageArea": 409072,
+          "imageVsCopy": 0.38
+        },
+        {
+          "name": "experiences",
+          "y": 4467,
+          "heightPx": 2422,
+          "heightVh": 2.69,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 64,
+          "padBottom": 147,
+          "deadSpacePct": 8.7,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Three that ask more of you",
+              "fontPx": 40,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 44,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 691,
+              "h": 64
+            },
+            {
+              "tag": "h3",
+              "text": "Chimpanzees, on foot",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 2,
+              "w": 691,
+              "h": 44
+            },
+            {
+              "tag": "h3",
+              "text": "Wild, and almost empty",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 2,
+              "w": 691,
+              "h": 44
+            },
+            {
+              "tag": "h3",
+              "text": "The reef the mainland forgot",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 2,
+              "w": 691,
+              "h": 44
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "EXPERIENCES",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Mahale Mountains",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Ruaha",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Mafia Island",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/chimpanzee-at-mahale.jpg",
+              "file": "chimpanzee-at-mahale.jpg",
+              "alt": "Two chimpanzees sitting together in green undergrowth in the forest at",
+              "natural": "1552x873",
+              "rendered": "691x461",
+              "w": 691,
+              "h": 461,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 90,
+              "areaShare": 17.1
+            },
+            {
+              "src": "/assets/lion-at-ruaha.jpg",
+              "file": "lion-at-ruaha.jpg",
+              "alt": "A lioness crouched at the edge of a waterhole in Ruaha, wet grass and ",
+              "natural": "1524x933",
+              "rendered": "691x461",
+              "w": 691,
+              "h": 461,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 90,
+              "areaShare": 17.1
+            },
+            {
+              "src": "/assets/mafia-8.jpg",
+              "file": "mafia-8.jpg",
+              "alt": "A canopied daybed and chairs on a Mafia beach at dusk, hurricane lante",
+              "natural": "2133x1423",
+              "rendered": "691x461",
+              "w": 691,
+              "h": 461,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 90,
+              "areaShare": 17.1
+            }
+          ],
+          "actions": [
+            {
+              "kind": "text-arrow",
+              "label": "Discover all experiences",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 14.4,
+              "href": "/experiences/"
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 691,
+              "approxCh": 77,
+              "text": "The Serengeti is the easy answer. These take "
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 691,
+              "approxCh": 77,
+              "text": "A forested shore on Lake Tanganyika, reached "
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 691,
+              "approxCh": 77,
+              "text": "Tanzania’s largest park takes a fraction of t"
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 691,
+              "approxCh": 77,
+              "text": "Whale sharks from October, a marine park all "
+            }
+          ],
+          "copyArea": 1527801,
+          "biggestImageArea": 318551,
+          "imageVsCopy": 0.21
+        },
+        {
+          "name": "itineraries",
+          "y": 6890,
+          "heightPx": 1044,
+          "heightVh": 1.16,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 64,
+          "padBottom": 65,
+          "deadSpacePct": 12.4,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Three ways to start",
+              "fontPx": 40,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 44,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 339,
+              "h": 44
+            },
+            {
+              "tag": "h3",
+              "text": "The Great Migration",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 330,
+              "h": 32
+            },
+            {
+              "tag": "h3",
+              "text": "The long way up",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 330,
+              "h": 32
+            },
+            {
+              "tag": "h3",
+              "text": "Under canvas",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 330,
+              "h": 32
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "ITINERARIES",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Days",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "Serengeti · Mara River",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Days",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "Kilimanjaro · Lemosho Route",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Days",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "Tarangire · Serengeti · Lake Eyasi",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/image-65.jpg",
+              "file": "image-65.jpg",
+              "alt": "Wildebeest plunging into the river during a Great Migration crossing, ",
+              "natural": "1521x1012",
+              "rendered": "330x185",
+              "w": 330,
+              "h": 185,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 43,
+              "areaShare": 7.6
+            },
+            {
+              "src": "/assets/kilimanjaro-forest.jpg",
+              "file": "kilimanjaro-forest.jpg",
+              "alt": "The montane rainforest belt on the lower slopes of Kilimanjaro",
+              "natural": "1600x900",
+              "rendered": "330x185",
+              "w": 330,
+              "h": 185,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 43,
+              "areaShare": 7.6
+            },
+            {
+              "src": "/assets/elephants-at-tarangire.jpg",
+              "file": "elephants-at-tarangire.jpg",
+              "alt": "A family of elephants crossing the shallows in Tarangire National Park",
+              "natural": "1571x933",
+              "rendered": "330x185",
+              "w": 330,
+              "h": 185,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 43,
+              "areaShare": 7.6
+            }
+          ],
+          "actions": [
+            {
+              "kind": "text-arrow",
+              "label": "All itineraries",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 14.4,
+              "href": "/itineraries/"
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 330,
+              "approxCh": 37,
+              "text": "Timed to the river crossings between June and"
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 330,
+              "approxCh": 37,
+              "text": "The western approach, and the extra days on i"
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 330,
+              "approxCh": 37,
+              "text": "Camped in the northern parks rather than driv"
+            }
+          ],
+          "copyArea": 633872,
+          "biggestImageArea": 61050,
+          "imageVsCopy": 0.1
+        },
+        {
+          "name": "reasons",
+          "y": 7933,
+          "heightPx": 405,
+          "heightVh": 0.45,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 65,
+          "padBottom": 40,
+          "deadSpacePct": 25.9,
+          "headings": [
+            {
+              "tag": "h3",
+              "text": "Three reasons, and none of them is the price",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#242b30",
+              "renderedLines": 1,
+              "w": 691,
+              "h": 28
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "WHY TERRA TANGANYIKA",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "01",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "02",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "03",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [],
+          "actions": [],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 209,
+              "approxCh": 23,
+              "text": "Arusha, not a European sales office. The peop"
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 209,
+              "approxCh": 23,
+              "text": "The northern parks are where we start. Half o"
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 209,
+              "approxCh": 23,
+              "text": "No catalogue to pick from. The itinerary star"
+            }
+          ],
+          "copyArea": 207600,
+          "biggestImageArea": 0,
+          "imageVsCopy": null
+        },
+        {
+          "name": "travel-purpose",
+          "y": 8338,
+          "heightPx": 900,
+          "heightVh": 1,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 0,
+          "padBottom": 0,
+          "deadSpacePct": 0,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Save the Mountains.Preserve the Stories.",
+              "fontPx": 40,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 44,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 2,
+              "w": 691,
+              "h": 91
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "TRAVEL WITH PURPOSE",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/kilimanjaro-ascent.jpg",
+              "file": "kilimanjaro-ascent.jpg",
+              "alt": "",
+              "natural": "1920x1280",
+              "rendered": "768x900",
+              "w": 768,
+              "h": 900,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 100,
+              "areaShare": 100
+            }
+          ],
+          "actions": [
+            {
+              "kind": "text-arrow",
+              "label": "Discover Save the Mountains",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#ffffff",
+              "fontPx": 14.4,
+              "href": "/travel-with-purpose/save-the-mountains/"
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 552,
+              "approxCh": 61,
+              "text": "Our ambition is to tie travel to its future —"
+            }
+          ],
+          "copyArea": 196935,
+          "biggestImageArea": 691200,
+          "imageVsCopy": 3.51
+        },
+        {
+          "name": "trust",
+          "y": 9238,
+          "heightPx": 160,
+          "heightVh": 0.18,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 20,
+          "padBottom": 48,
+          "deadSpacePct": 42.5,
+          "headings": [],
+          "eyebrows": [],
+          "images": [
+            {
+              "src": "/assets/logo-tanapa.png",
+              "file": "logo-tanapa.png",
+              "alt": "Tanzania National Parks (TANAPA)",
+              "natural": "769x859",
+              "rendered": "47x52",
+              "w": 47,
+              "h": 52,
+              "fit": "contain",
+              "position": "50% 50%",
+              "widthShare": 6.1,
+              "areaShare": 2
+            },
+            {
+              "src": "/assets/logo-tato.png",
+              "file": "logo-tato.png",
+              "alt": "Tanzania Association of Tour Operators (TATO)",
+              "natural": "330x330",
+              "rendered": "52x52",
+              "w": 52,
+              "h": 52,
+              "fit": "contain",
+              "position": "50% 50%",
+              "widthShare": 6.8,
+              "areaShare": 2.2
+            },
+            {
+              "src": "/assets/logo-ttb.png",
+              "file": "logo-ttb.png",
+              "alt": "Tanzania Tourist Board",
+              "natural": "600x431",
+              "rendered": "72x52",
+              "w": 72,
+              "h": 52,
+              "fit": "contain",
+              "position": "50% 50%",
+              "widthShare": 9.4,
+              "areaShare": 3
+            }
+          ],
+          "actions": [],
+          "bodyParas": [],
+          "copyArea": 3200,
+          "biggestImageArea": 3744,
+          "imageVsCopy": 1.17
+        },
+        {
+          "name": "plan",
+          "y": 9398,
+          "heightPx": 346,
+          "heightVh": 0.38,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 64,
+          "padBottom": 72,
+          "deadSpacePct": 39.3,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Tell us where you want to wake up",
+              "fontPx": 40,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 44,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#242b30",
+              "renderedLines": 1,
+              "w": 691,
+              "h": 64
+            }
+          ],
+          "eyebrows": [],
+          "images": [],
+          "actions": [
+            {
+              "kind": "gold-filled",
+              "label": "PLAN MY JOURNEY",
+              "fill": "#d9a21a",
+              "fillToken": "gold-hover",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 14.4,
+              "href": null
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 691,
+              "approxCh": 77,
+              "text": "On the Serengeti plains? Beneath Kilimanjaro?"
+            }
+          ],
+          "copyArea": 96740,
+          "biggestImageArea": 0,
+          "imageVsCopy": null
+        }
+      ],
+      "undecodedImages": []
+    },
+    "1440": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "documentHeight": 8834,
+      "horizontalOverflow": 0,
+      "bodyGround": "#fcf6ec",
+      "sections": [
+        {
+          "name": "hero",
+          "y": 0,
+          "heightPx": 900,
+          "heightVh": 1,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 0,
+          "padBottom": 0,
+          "deadSpacePct": 0,
+          "headings": [
+            {
+              "tag": "h1",
+              "text": "Remarkable Safaris",
+              "fontPx": 72,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 79.2,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 639,
+              "h": 103
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "TERRA TANGANYIKA",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/katavi.jpg",
+              "file": "katavi.jpg",
+              "alt": "Two giraffes standing tail to tail in long grass at Katavi, doum palms",
+              "natural": "1920x1080",
+              "rendered": "1440x900",
+              "w": 1440,
+              "h": 900,
+              "fit": "cover",
+              "position": "30% 50%",
+              "widthShare": 100,
+              "areaShare": 100
+            }
+          ],
+          "actions": [
+            {
+              "kind": "gold-filled",
+              "label": "Explore Tanzania",
+              "fill": "#d9a21a",
+              "fillToken": "gold-hover",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 14.4,
+              "href": "#explore-tanzania"
+            },
+            {
+              "kind": "text-arrow",
+              "label": "Plan my journey",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#ffffff",
+              "fontPx": 14.4,
+              "href": null
+            }
+          ],
+          "bodyParas": [],
+          "copyArea": 130995,
+          "biggestImageArea": 1296000,
+          "imageVsCopy": 9.89
+        },
+        {
+          "name": "manifesto",
+          "y": 900,
+          "heightPx": 1221,
+          "heightVh": 1.36,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 72,
+          "padBottom": 72,
+          "deadSpacePct": 11.8,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Tanzania is beyond.",
+              "fontPx": 64,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 70.4,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 720,
+              "h": 70
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "SERENGETI AND ZANZIBAR ARE JUST THE BEGINNING",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/flamingos-at-lake-natron.jpg",
+              "file": "flamingos-at-lake-natron.jpg",
+              "alt": "A dense flock of flamingos on the shallows of Lake Natron, grey juveni",
+              "natural": "2048x1366",
+              "rendered": "1296x648",
+              "w": 1296,
+              "h": 648,
+              "fit": "cover",
+              "position": "50% 100%",
+              "widthShare": 90,
+              "areaShare": 47.8
+            }
+          ],
+          "actions": [],
+          "bodyParas": [],
+          "copyArea": 1223472,
+          "biggestImageArea": 839808,
+          "imageVsCopy": 0.69
+        },
+        {
+          "name": "beyond-iconic",
+          "y": 2121,
+          "heightPx": 720,
+          "heightVh": 0.8,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 72,
+          "padBottom": 72,
+          "deadSpacePct": 20,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Two places, and then the rest of it",
+              "fontPx": 52,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 57.2,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#242b30",
+              "renderedLines": 2,
+              "w": 484,
+              "h": 138
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "BEYOND THE ICONIC",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/udzungwa.jpg",
+              "file": "udzungwa.jpg",
+              "alt": "The forested escarpment of the Udzungwa Mountains falling away into cl",
+              "natural": "2333x1360",
+              "rendered": "864x576",
+              "w": 864,
+              "h": 576,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 60,
+              "areaShare": 48
+            }
+          ],
+          "actions": [
+            {
+              "kind": "text-arrow",
+              "label": "Explore Tanzania",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 14.4,
+              "href": "#explore-tanzania"
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 484,
+              "approxCh": 54,
+              "text": "Most visitors see the Serengeti and Zanzibar."
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 484,
+              "approxCh": 54,
+              "text": "What lies further, quieter and harder to reac"
+            }
+          ],
+          "copyArea": 157784,
+          "biggestImageArea": 497664,
+          "imageVsCopy": 3.15
+        },
+        {
+          "name": "destinations",
+          "y": 2841,
+          "heightPx": 1153,
+          "heightVh": 1.28,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 72,
+          "padBottom": 72,
+          "deadSpacePct": 12.5,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Four Tanzanias, and they are not alike",
+              "fontPx": 52,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 57.2,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 2,
+              "w": 760,
+              "h": 114
+            },
+            {
+              "tag": "h3",
+              "text": "The North",
+              "fontPx": 52,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 57.2,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 859,
+              "h": 57
+            },
+            {
+              "tag": "h3",
+              "text": "The South",
+              "fontPx": 52,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 57.2,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 397,
+              "h": 57
+            },
+            {
+              "tag": "h3",
+              "text": "The West",
+              "fontPx": 52,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 57.2,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 513,
+              "h": 57
+            },
+            {
+              "tag": "h3",
+              "text": "The Coast",
+              "fontPx": 52,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 57.2,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 743,
+              "h": 57
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "DESTINATIONS",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "CHAPTER 01",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "CHAPTER 02",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "CHAPTER 03",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "CHAPTER 04",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/from-serengeti.jpg",
+              "file": "from-serengeti.jpg",
+              "alt": "A safari vehicle among a herd of buffalo on the open Serengeti plains,",
+              "natural": "1696x978",
+              "rendered": "907x488",
+              "w": 907,
+              "h": 488,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 63,
+              "areaShare": 26.7
+            },
+            {
+              "src": "/assets/zebra-at-mikumi.jpg",
+              "file": "zebra-at-mikumi.jpg",
+              "alt": "A zebra standing in golden grass in Mikumi National Park",
+              "natural": "1243x822",
+              "rendered": "445x488",
+              "w": 445,
+              "h": 488,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 30.9,
+              "areaShare": 13.1
+            },
+            {
+              "src": "/assets/lake-tanganyika.jpg",
+              "file": "lake-tanganyika.jpg",
+              "alt": "Forested escarpment falling to a sand shoreline on Lake Tanganyika, de",
+              "natural": "2048x1502",
+              "rendered": "561x315",
+              "w": 561,
+              "h": 315,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 39,
+              "areaShare": 10.6
+            },
+            {
+              "src": "/assets/zanzibar-3.jpg",
+              "file": "zanzibar-3.jpg",
+              "alt": "Aerial view of a Zanzibar beach: thatched parasols and palms above whi",
+              "natural": "1443x960",
+              "rendered": "791x315",
+              "w": 791,
+              "h": 315,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 54.9,
+              "areaShare": 15
+            }
+          ],
+          "actions": [
+            {
+              "kind": "filled",
+              "label": "CHAPTER 01The North",
+              "fill": "#161a1d",
+              "fillToken": "ink",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 18,
+              "href": "/destinations/northern-tanzania/"
+            },
+            {
+              "kind": "filled",
+              "label": "CHAPTER 02The South",
+              "fill": "#161a1d",
+              "fillToken": "ink",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 18,
+              "href": "/destinations/southern-tanzania/"
+            },
+            {
+              "kind": "filled",
+              "label": "CHAPTER 03The West",
+              "fill": "#161a1d",
+              "fillToken": "ink",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 18,
+              "href": "/destinations/western-tanzania/"
+            },
+            {
+              "kind": "filled",
+              "label": "CHAPTER 04The Coast",
+              "fill": "#161a1d",
+              "fillToken": "ink",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 18,
+              "href": "/destinations/coast-and-islands/"
+            }
+          ],
+          "bodyParas": [],
+          "copyArea": 1380312,
+          "biggestImageArea": 442616,
+          "imageVsCopy": 0.32
+        },
+        {
+          "name": "experiences",
+          "y": 3994,
+          "heightPx": 1929,
+          "heightVh": 2.14,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 72,
+          "padBottom": 156,
+          "deadSpacePct": 11.8,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Three that ask more of you",
+              "fontPx": 52,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 57.2,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 1368,
+              "h": 77
+            },
+            {
+              "tag": "h3",
+              "text": "Chimpanzees, on foot",
+              "fontPx": 52,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 57.2,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 547,
+              "h": 73
+            },
+            {
+              "tag": "h3",
+              "text": "Wild, and almost empty",
+              "fontPx": 52,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 57.2,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 2,
+              "w": 547,
+              "h": 130
+            },
+            {
+              "tag": "h3",
+              "text": "The reef the mainland forgot",
+              "fontPx": 52,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 57.2,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 2,
+              "w": 664,
+              "h": 130
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "EXPERIENCES",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Mahale Mountains",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Ruaha",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Mafia Island",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/chimpanzee-at-mahale.jpg",
+              "file": "chimpanzee-at-mahale.jpg",
+              "alt": "Two chimpanzees sitting together in green undergrowth in the forest at",
+              "natural": "1552x873",
+              "rendered": "781x521",
+              "w": 781,
+              "h": 521,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 54.2,
+              "areaShare": 14.6
+            },
+            {
+              "src": "/assets/lion-at-ruaha.jpg",
+              "file": "lion-at-ruaha.jpg",
+              "alt": "A lioness crouched at the edge of a waterhole in Ruaha, wet grass and ",
+              "natural": "1524x933",
+              "rendered": "664x443",
+              "w": 664,
+              "h": 443,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 46.1,
+              "areaShare": 10.6
+            },
+            {
+              "src": "/assets/mafia-8.jpg",
+              "file": "mafia-8.jpg",
+              "alt": "A canopied daybed and chairs on a Mafia beach at dusk, hurricane lante",
+              "natural": "2133x1423",
+              "rendered": "547x364",
+              "w": 547,
+              "h": 364,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 38,
+              "areaShare": 7.2
+            }
+          ],
+          "actions": [
+            {
+              "kind": "text-arrow",
+              "label": "Discover all experiences",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 14.4,
+              "href": "/experiences/"
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 760,
+              "approxCh": 84,
+              "text": "The Serengeti is the easy answer. These take "
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 547,
+              "approxCh": 61,
+              "text": "A forested shore on Lake Tanganyika, reached "
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 547,
+              "approxCh": 61,
+              "text": "Tanzania’s largest park takes a fraction of t"
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 664,
+              "approxCh": 74,
+              "text": "Whale sharks from October, a marine park all "
+            }
+          ],
+          "copyArea": 2326968,
+          "biggestImageArea": 406901,
+          "imageVsCopy": 0.17
+        },
+        {
+          "name": "itineraries",
+          "y": 5923,
+          "heightPx": 684,
+          "heightVh": 0.76,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 72,
+          "padBottom": 72,
+          "deadSpacePct": 21.1,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Three ways to start",
+              "fontPx": 52,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 57.2,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 445,
+              "h": 57
+            },
+            {
+              "tag": "h3",
+              "text": "The Great Migration",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 435,
+              "h": 32
+            },
+            {
+              "tag": "h3",
+              "text": "The long way up",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 435,
+              "h": 32
+            },
+            {
+              "tag": "h3",
+              "text": "Under canvas",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 435,
+              "h": 32
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "ITINERARIES",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Days",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "Serengeti · Mara River",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Days",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "Kilimanjaro · Lemosho Route",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Days",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "Tarangire · Serengeti · Lake Eyasi",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/image-65.jpg",
+              "file": "image-65.jpg",
+              "alt": "Wildebeest plunging into the river during a Great Migration crossing, ",
+              "natural": "1521x1012",
+              "rendered": "435x244",
+              "w": 435,
+              "h": 244,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 30.2,
+              "areaShare": 10.8
+            },
+            {
+              "src": "/assets/kilimanjaro-forest.jpg",
+              "file": "kilimanjaro-forest.jpg",
+              "alt": "The montane rainforest belt on the lower slopes of Kilimanjaro",
+              "natural": "1600x900",
+              "rendered": "435x245",
+              "w": 435,
+              "h": 245,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 30.2,
+              "areaShare": 10.8
+            },
+            {
+              "src": "/assets/elephants-at-tarangire.jpg",
+              "file": "elephants-at-tarangire.jpg",
+              "alt": "A family of elephants crossing the shallows in Tarangire National Park",
+              "natural": "1571x933",
+              "rendered": "435x244",
+              "w": 435,
+              "h": 244,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 30.2,
+              "areaShare": 10.8
+            }
+          ],
+          "actions": [
+            {
+              "kind": "text-arrow",
+              "label": "All itineraries",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 14.4,
+              "href": "/itineraries/"
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 435,
+              "approxCh": 48,
+              "text": "Timed to the river crossings between June and"
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 435,
+              "approxCh": 48,
+              "text": "The western approach, and the extra days on i"
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 435,
+              "approxCh": 48,
+              "text": "Camped in the northern parks rather than driv"
+            }
+          ],
+          "copyArea": 740088,
+          "biggestImageArea": 106575,
+          "imageVsCopy": 0.14
+        },
+        {
+          "name": "reasons",
+          "y": 6607,
+          "heightPx": 305,
+          "heightVh": 0.34,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 73,
+          "padBottom": 48,
+          "deadSpacePct": 39.7,
+          "headings": [
+            {
+              "tag": "h3",
+              "text": "Three reasons, and none of them is the price",
+              "fontPx": 24,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 28,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#242b30",
+              "renderedLines": 1,
+              "w": 760,
+              "h": 28
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "WHY TERRA TANGANYIKA",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "01",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "02",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "03",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [],
+          "actions": [],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 424,
+              "approxCh": 47,
+              "text": "Arusha, not a European sales office. The peop"
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 424,
+              "approxCh": 47,
+              "text": "The northern parks are where we start. Half o"
+            },
+            {
+              "fontPx": 18,
+              "widthPx": 424,
+              "approxCh": 47,
+              "text": "No catalogue to pick from. The itinerary star"
+            }
+          ],
+          "copyArea": 251712,
+          "biggestImageArea": 0,
+          "imageVsCopy": null
+        },
+        {
+          "name": "travel-purpose",
+          "y": 6912,
+          "heightPx": 900,
+          "heightVh": 1,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 0,
+          "padBottom": 0,
+          "deadSpacePct": 0,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Save the Mountains.Preserve the Stories.",
+              "fontPx": 52,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 57.2,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 2,
+              "w": 623,
+              "h": 118
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "TRAVEL WITH PURPOSE",
+              "fontPx": 12,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/kilimanjaro-ascent.jpg",
+              "file": "kilimanjaro-ascent.jpg",
+              "alt": "",
+              "natural": "1920x1280",
+              "rendered": "1440x900",
+              "w": 1440,
+              "h": 900,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 100,
+              "areaShare": 100
+            }
+          ],
+          "actions": [
+            {
+              "kind": "text-arrow",
+              "label": "Discover Save the Mountains",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#ffffff",
+              "fontPx": 14.4,
+              "href": "/travel-with-purpose/save-the-mountains/"
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 552,
+              "approxCh": 61,
+              "text": "Our ambition is to tie travel to its future —"
+            }
+          ],
+          "copyArea": 225498,
+          "biggestImageArea": 1296000,
+          "imageVsCopy": 5.75
+        },
+        {
+          "name": "trust",
+          "y": 7812,
+          "heightPx": 140,
+          "heightVh": 0.16,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 24,
+          "padBottom": 64,
+          "deadSpacePct": 62.9,
+          "headings": [],
+          "eyebrows": [],
+          "images": [
+            {
+              "src": "/assets/logo-tanapa.png",
+              "file": "logo-tanapa.png",
+              "alt": "Tanzania National Parks (TANAPA)",
+              "natural": "769x859",
+              "rendered": "47x52",
+              "w": 47,
+              "h": 52,
+              "fit": "contain",
+              "position": "50% 50%",
+              "widthShare": 3.3,
+              "areaShare": 1.2
+            },
+            {
+              "src": "/assets/logo-tato.png",
+              "file": "logo-tato.png",
+              "alt": "Tanzania Association of Tour Operators (TATO)",
+              "natural": "330x330",
+              "rendered": "52x52",
+              "w": 52,
+              "h": 52,
+              "fit": "contain",
+              "position": "50% 50%",
+              "widthShare": 3.6,
+              "areaShare": 1.3
+            },
+            {
+              "src": "/assets/logo-ttb.png",
+              "file": "logo-ttb.png",
+              "alt": "Tanzania Tourist Board",
+              "natural": "600x431",
+              "rendered": "72x52",
+              "w": 72,
+              "h": 52,
+              "fit": "contain",
+              "position": "50% 50%",
+              "widthShare": 5,
+              "areaShare": 1.9
+            }
+          ],
+          "actions": [],
+          "bodyParas": [],
+          "copyArea": 3200,
+          "biggestImageArea": 3744,
+          "imageVsCopy": 1.17
+        },
+        {
+          "name": "plan",
+          "y": 7952,
+          "heightPx": 360,
+          "heightVh": 0.4,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 72,
+          "padBottom": 72,
+          "deadSpacePct": 40,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Tell us where you want to wake up",
+              "fontPx": 52,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 57.2,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#242b30",
+              "renderedLines": 1,
+              "w": 936,
+              "h": 77
+            }
+          ],
+          "eyebrows": [],
+          "images": [],
+          "actions": [
+            {
+              "kind": "gold-filled",
+              "label": "PLAN MY JOURNEY",
+              "fill": "#d9a21a",
+              "fillToken": "gold-hover",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 14.4,
+              "href": null
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 18,
+              "widthPx": 744,
+              "approxCh": 83,
+              "text": "On the Serengeti plains? Beneath Kilimanjaro?"
+            }
+          ],
+          "copyArea": 144144,
+          "biggestImageArea": 0,
+          "imageVsCopy": null
+        }
+      ],
+      "undecodedImages": []
+    },
+    "1800": {
+      "viewport": {
+        "w": 1800,
+        "h": 900
+      },
+      "documentHeight": 10285,
+      "horizontalOverflow": 0,
+      "bodyGround": "#fcf6ec",
+      "sections": [
+        {
+          "name": "hero",
+          "y": 0,
+          "heightPx": 900,
+          "heightVh": 1,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 0,
+          "padBottom": 0,
+          "deadSpacePct": 0,
+          "headings": [
+            {
+              "tag": "h1",
+              "text": "Remarkable Safaris",
+              "fontPx": 86.4,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 95,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 771,
+              "h": 124
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "TERRA TANGANYIKA",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/katavi.jpg",
+              "file": "katavi.jpg",
+              "alt": "Two giraffes standing tail to tail in long grass at Katavi, doum palms",
+              "natural": "1920x1080",
+              "rendered": "1800x900",
+              "w": 1800,
+              "h": 900,
+              "fit": "cover",
+              "position": "30% 50%",
+              "widthShare": 100,
+              "areaShare": 100
+            }
+          ],
+          "actions": [
+            {
+              "kind": "gold-filled",
+              "label": "Explore Tanzania",
+              "fill": "#d9a21a",
+              "fillToken": "gold-hover",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 17.3,
+              "href": "#explore-tanzania"
+            },
+            {
+              "kind": "text-arrow",
+              "label": "Plan my journey",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#ffffff",
+              "fontPx": 17.3,
+              "href": null
+            }
+          ],
+          "bodyParas": [],
+          "copyArea": 184269,
+          "biggestImageArea": 1620000,
+          "imageVsCopy": 8.79
+        },
+        {
+          "name": "manifesto",
+          "y": 900,
+          "heightPx": 1467,
+          "heightVh": 1.63,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 86,
+          "padBottom": 86,
+          "deadSpacePct": 11.7,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Tanzania is beyond.",
+              "fontPx": 76.8,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 84.5,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 864,
+              "h": 84
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "SERENGETI AND ZANZIBAR ARE JUST THE BEGINNING",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/flamingos-at-lake-natron.jpg",
+              "file": "flamingos-at-lake-natron.jpg",
+              "alt": "A dense flock of flamingos on the shallows of Lake Natron, grey juveni",
+              "natural": "2048x1366",
+              "rendered": "1600x800",
+              "w": 1600,
+              "h": 800,
+              "fit": "cover",
+              "position": "50% 100%",
+              "widthShare": 88.9,
+              "areaShare": 48.5
+            }
+          ],
+          "actions": [],
+          "bodyParas": [],
+          "copyArea": 1424500,
+          "biggestImageArea": 1280000,
+          "imageVsCopy": 0.9
+        },
+        {
+          "name": "beyond-iconic",
+          "y": 2367,
+          "heightPx": 893,
+          "heightVh": 0.99,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 87,
+          "padBottom": 86,
+          "deadSpacePct": 19.4,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Two places, and then the rest of it",
+              "fontPx": 62.4,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 68.6,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#242b30",
+              "renderedLines": 2,
+              "w": 608,
+              "h": 166
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "BEYOND THE ICONIC",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/udzungwa.jpg",
+              "file": "udzungwa.jpg",
+              "alt": "The forested escarpment of the Udzungwa Mountains falling away into cl",
+              "natural": "2333x1360",
+              "rendered": "1080x720",
+              "w": 1080,
+              "h": 720,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 60,
+              "areaShare": 48.4
+            }
+          ],
+          "actions": [
+            {
+              "kind": "text-arrow",
+              "label": "Explore Tanzania",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 17.3,
+              "href": "#explore-tanzania"
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 19,
+              "widthPx": 608,
+              "approxCh": 64,
+              "text": "Most visitors see the Serengeti and Zanzibar."
+            },
+            {
+              "fontPx": 19,
+              "widthPx": 608,
+              "approxCh": 64,
+              "text": "What lies further, quieter and harder to reac"
+            }
+          ],
+          "copyArea": 226176,
+          "biggestImageArea": 777600,
+          "imageVsCopy": 3.44
+        },
+        {
+          "name": "destinations",
+          "y": 3260,
+          "heightPx": 1422,
+          "heightVh": 1.58,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 87,
+          "padBottom": 86,
+          "deadSpacePct": 12.2,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Four Tanzanias, and they are not alike",
+              "fontPx": 62.4,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 68.6,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 2,
+              "w": 760,
+              "h": 137
+            },
+            {
+              "tag": "h3",
+              "text": "The North",
+              "fontPx": 62.4,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 68.6,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 1076,
+              "h": 69
+            },
+            {
+              "tag": "h3",
+              "text": "The South",
+              "fontPx": 62.4,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 68.6,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 500,
+              "h": 69
+            },
+            {
+              "tag": "h3",
+              "text": "The West",
+              "fontPx": 62.4,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 68.6,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 644,
+              "h": 69
+            },
+            {
+              "tag": "h3",
+              "text": "The Coast",
+              "fontPx": 62.4,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 68.6,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 1,
+              "w": 932,
+              "h": 69
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "DESTINATIONS",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "CHAPTER 01",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "CHAPTER 02",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "CHAPTER 03",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "CHAPTER 04",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/from-serengeti.jpg",
+              "file": "from-serengeti.jpg",
+              "alt": "A safari vehicle among a herd of buffalo on the open Serengeti plains,",
+              "natural": "1696x978",
+              "rendered": "1134x611",
+              "w": 1134,
+              "h": 611,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 63,
+              "areaShare": 27.1
+            },
+            {
+              "src": "/assets/zebra-at-mikumi.jpg",
+              "file": "zebra-at-mikumi.jpg",
+              "alt": "A zebra standing in golden grass in Mikumi National Park",
+              "natural": "1243x822",
+              "rendered": "557x611",
+              "w": 557,
+              "h": 611,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 30.9,
+              "areaShare": 13.3
+            },
+            {
+              "src": "/assets/lake-tanganyika.jpg",
+              "file": "lake-tanganyika.jpg",
+              "alt": "Forested escarpment falling to a sand shoreline on Lake Tanganyika, de",
+              "natural": "2048x1502",
+              "rendered": "701x394",
+              "w": 701,
+              "h": 394,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 38.9,
+              "areaShare": 10.8
+            },
+            {
+              "src": "/assets/zanzibar-3.jpg",
+              "file": "zanzibar-3.jpg",
+              "alt": "Aerial view of a Zanzibar beach: thatched parasols and palms above whi",
+              "natural": "1443x960",
+              "rendered": "990x394",
+              "w": 990,
+              "h": 394,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 55,
+              "areaShare": 15.2
+            }
+          ],
+          "actions": [
+            {
+              "kind": "filled",
+              "label": "CHAPTER 01The North",
+              "fill": "#161a1d",
+              "fillToken": "ink",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 19,
+              "href": "/destinations/northern-tanzania/"
+            },
+            {
+              "kind": "filled",
+              "label": "CHAPTER 02The South",
+              "fill": "#161a1d",
+              "fillToken": "ink",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 19,
+              "href": "/destinations/southern-tanzania/"
+            },
+            {
+              "kind": "filled",
+              "label": "CHAPTER 03The West",
+              "fill": "#161a1d",
+              "fillToken": "ink",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 19,
+              "href": "/destinations/western-tanzania/"
+            },
+            {
+              "kind": "filled",
+              "label": "CHAPTER 04The Coast",
+              "fill": "#161a1d",
+              "fillToken": "ink",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 19,
+              "href": "/destinations/coast-and-islands/"
+            }
+          ],
+          "bodyParas": [],
+          "copyArea": 2135790,
+          "biggestImageArea": 692874,
+          "imageVsCopy": 0.32
+        },
+        {
+          "name": "experiences",
+          "y": 4682,
+          "heightPx": 2370,
+          "heightVh": 2.63,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 87,
+          "padBottom": 185,
+          "deadSpacePct": 11.5,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Three that ask more of you",
+              "fontPx": 62.4,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 68.6,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 1710,
+              "h": 93
+            },
+            {
+              "tag": "h3",
+              "text": "Chimpanzees, on foot",
+              "fontPx": 62.4,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 68.6,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 685,
+              "h": 88
+            },
+            {
+              "tag": "h3",
+              "text": "Wild, and almost empty",
+              "fontPx": 62.4,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 68.6,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 685,
+              "h": 88
+            },
+            {
+              "tag": "h3",
+              "text": "The reef the mainland forgot",
+              "fontPx": 62.4,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 68.6,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 831,
+              "h": 88
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "EXPERIENCES",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Mahale Mountains",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Ruaha",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Mafia Island",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/chimpanzee-at-mahale.jpg",
+              "file": "chimpanzee-at-mahale.jpg",
+              "alt": "Two chimpanzees sitting together in green undergrowth in the forest at",
+              "natural": "1552x873",
+              "rendered": "978x652",
+              "w": 978,
+              "h": 652,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 54.3,
+              "areaShare": 14.9
+            },
+            {
+              "src": "/assets/lion-at-ruaha.jpg",
+              "file": "lion-at-ruaha.jpg",
+              "alt": "A lioness crouched at the edge of a waterhole in Ruaha, wet grass and ",
+              "natural": "1524x933",
+              "rendered": "831x554",
+              "w": 831,
+              "h": 554,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 46.2,
+              "areaShare": 10.8
+            },
+            {
+              "src": "/assets/mafia-8.jpg",
+              "file": "mafia-8.jpg",
+              "alt": "A canopied daybed and chairs on a Mafia beach at dusk, hurricane lante",
+              "natural": "2133x1423",
+              "rendered": "685x456",
+              "w": 685,
+              "h": 456,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 38.1,
+              "areaShare": 7.3
+            }
+          ],
+          "actions": [
+            {
+              "kind": "text-arrow",
+              "label": "Discover all experiences",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 17.3,
+              "href": "/experiences/"
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 19,
+              "widthPx": 760,
+              "approxCh": 80,
+              "text": "The Serengeti is the easy answer. These take "
+            },
+            {
+              "fontPx": 19,
+              "widthPx": 685,
+              "approxCh": 72,
+              "text": "A forested shore on Lake Tanganyika, reached "
+            },
+            {
+              "fontPx": 19,
+              "widthPx": 685,
+              "approxCh": 72,
+              "text": "Tanzania’s largest park takes a fraction of t"
+            },
+            {
+              "fontPx": 19,
+              "widthPx": 831,
+              "approxCh": 87,
+              "text": "Whale sharks from October, a marine park all "
+            }
+          ],
+          "copyArea": 3589678,
+          "biggestImageArea": 637656,
+          "imageVsCopy": 0.18
+        },
+        {
+          "name": "itineraries",
+          "y": 7052,
+          "heightPx": 819,
+          "heightVh": 0.91,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 87,
+          "padBottom": 86,
+          "deadSpacePct": 21.1,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Three ways to start",
+              "fontPx": 62.4,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 68.6,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 536,
+              "h": 69
+            },
+            {
+              "tag": "h3",
+              "text": "The Great Migration",
+              "fontPx": 28.8,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 33.6,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 544,
+              "h": 38
+            },
+            {
+              "tag": "h3",
+              "text": "The long way up",
+              "fontPx": 28.8,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 33.6,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 544,
+              "h": 38
+            },
+            {
+              "tag": "h3",
+              "text": "Under canvas",
+              "fontPx": 28.8,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 33.6,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#161a1d",
+              "renderedLines": 1,
+              "w": 544,
+              "h": 38
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "ITINERARIES",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Days",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "Serengeti · Mara River",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Days",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "Kilimanjaro · Lemosho Route",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "Days",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            },
+            {
+              "text": "Tarangire · Serengeti · Lake Eyasi",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/image-65.jpg",
+              "file": "image-65.jpg",
+              "alt": "Wildebeest plunging into the river during a Great Migration crossing, ",
+              "natural": "1521x1012",
+              "rendered": "544x306",
+              "w": 544,
+              "h": 306,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 30.2,
+              "areaShare": 11.3
+            },
+            {
+              "src": "/assets/kilimanjaro-forest.jpg",
+              "file": "kilimanjaro-forest.jpg",
+              "alt": "The montane rainforest belt on the lower slopes of Kilimanjaro",
+              "natural": "1600x900",
+              "rendered": "544x306",
+              "w": 544,
+              "h": 306,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 30.2,
+              "areaShare": 11.3
+            },
+            {
+              "src": "/assets/elephants-at-tarangire.jpg",
+              "file": "elephants-at-tarangire.jpg",
+              "alt": "A family of elephants crossing the shallows in Tarangire National Park",
+              "natural": "1571x933",
+              "rendered": "544x306",
+              "w": 544,
+              "h": 306,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 30.2,
+              "areaShare": 11.3
+            }
+          ],
+          "actions": [
+            {
+              "kind": "text-arrow",
+              "label": "All itineraries",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 17.3,
+              "href": "/itineraries/"
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 19,
+              "widthPx": 544,
+              "approxCh": 57,
+              "text": "Timed to the river crossings between June and"
+            },
+            {
+              "fontPx": 19,
+              "widthPx": 544,
+              "approxCh": 57,
+              "text": "The western approach, and the extra days on i"
+            },
+            {
+              "fontPx": 19,
+              "widthPx": 544,
+              "approxCh": 57,
+              "text": "Camped in the northern parks rather than driv"
+            }
+          ],
+          "copyArea": 1104660,
+          "biggestImageArea": 166464,
+          "imageVsCopy": 0.15
+        },
+        {
+          "name": "reasons",
+          "y": 7872,
+          "heightPx": 354,
+          "heightVh": 0.39,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 87,
+          "padBottom": 58,
+          "deadSpacePct": 41,
+          "headings": [
+            {
+              "tag": "h3",
+              "text": "Three reasons, and none of them is the price",
+              "fontPx": 28.8,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 33.6,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#242b30",
+              "renderedLines": 1,
+              "w": 760,
+              "h": 34
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "WHY TERRA TANGANYIKA",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "01",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "02",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            },
+            {
+              "text": "03",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#242b30"
+            }
+          ],
+          "images": [],
+          "actions": [],
+          "bodyParas": [
+            {
+              "fontPx": 19,
+              "widthPx": 532,
+              "approxCh": 56,
+              "text": "Arusha, not a European sales office. The peop"
+            },
+            {
+              "fontPx": 19,
+              "widthPx": 532,
+              "approxCh": 56,
+              "text": "The northern parks are where we start. Half o"
+            },
+            {
+              "fontPx": 19,
+              "widthPx": 532,
+              "approxCh": 56,
+              "text": "No catalogue to pick from. The itinerary star"
+            }
+          ],
+          "copyArea": 357390,
+          "biggestImageArea": 0,
+          "imageVsCopy": null
+        },
+        {
+          "name": "travel-purpose",
+          "y": 8226,
+          "heightPx": 900,
+          "heightVh": 1,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 0,
+          "padBottom": 0,
+          "deadSpacePct": 0,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Save the Mountains.Preserve the Stories.",
+              "fontPx": 62.4,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 68.6,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#ffffff",
+              "renderedLines": 2,
+              "w": 616,
+              "h": 142
+            }
+          ],
+          "eyebrows": [
+            {
+              "text": "TRAVEL WITH PURPOSE",
+              "fontPx": 13,
+              "tracking": "normal",
+              "weight": "600",
+              "color": "#ffffff"
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/kilimanjaro-ascent.jpg",
+              "file": "kilimanjaro-ascent.jpg",
+              "alt": "",
+              "natural": "1920x1280",
+              "rendered": "1800x900",
+              "w": 1800,
+              "h": 900,
+              "fit": "cover",
+              "position": "50% 50%",
+              "widthShare": 100,
+              "areaShare": 100
+            }
+          ],
+          "actions": [
+            {
+              "kind": "text-arrow",
+              "label": "Discover Save the Mountains",
+              "fill": null,
+              "fillToken": null,
+              "border": null,
+              "color": "#ffffff",
+              "fontPx": 17.3,
+              "href": "/travel-with-purpose/save-the-mountains/"
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 19,
+              "widthPx": 587,
+              "approxCh": 62,
+              "text": "Our ambition is to tie travel to its future —"
+            }
+          ],
+          "copyArea": 259840,
+          "biggestImageArea": 1620000,
+          "imageVsCopy": 6.23
+        },
+        {
+          "name": "trust",
+          "y": 9126,
+          "heightPx": 158,
+          "heightVh": 0.18,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 29,
+          "padBottom": 77,
+          "deadSpacePct": 67.1,
+          "headings": [],
+          "eyebrows": [],
+          "images": [
+            {
+              "src": "/assets/logo-tanapa.png",
+              "file": "logo-tanapa.png",
+              "alt": "Tanzania National Parks (TANAPA)",
+              "natural": "769x859",
+              "rendered": "47x52",
+              "w": 47,
+              "h": 52,
+              "fit": "contain",
+              "position": "50% 50%",
+              "widthShare": 2.6,
+              "areaShare": 0.9
+            },
+            {
+              "src": "/assets/logo-tato.png",
+              "file": "logo-tato.png",
+              "alt": "Tanzania Association of Tour Operators (TATO)",
+              "natural": "330x330",
+              "rendered": "52x52",
+              "w": 52,
+              "h": 52,
+              "fit": "contain",
+              "position": "50% 50%",
+              "widthShare": 2.9,
+              "areaShare": 1
+            },
+            {
+              "src": "/assets/logo-ttb.png",
+              "file": "logo-ttb.png",
+              "alt": "Tanzania Tourist Board",
+              "natural": "600x431",
+              "rendered": "72x52",
+              "w": 72,
+              "h": 52,
+              "fit": "contain",
+              "position": "50% 50%",
+              "widthShare": 4,
+              "areaShare": 1.3
+            }
+          ],
+          "actions": [],
+          "bodyParas": [],
+          "copyArea": 3507,
+          "biggestImageArea": 3744,
+          "imageVsCopy": 1.07
+        },
+        {
+          "name": "plan",
+          "y": 9283,
+          "heightPx": 423,
+          "heightVh": 0.47,
+          "ground": "#fcf6ec",
+          "groundToken": "paper",
+          "groundLab": {
+            "L": 97.1,
+            "a": 0.31,
+            "b": 5.5
+          },
+          "padTop": 87,
+          "padBottom": 87,
+          "deadSpacePct": 41.1,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Tell us where you want to wake up",
+              "fontPx": 62.4,
+              "weight": "400",
+              "family": "displaySerif",
+              "lineHeightPx": 68.6,
+              "tracking": "normal",
+              "transform": "none",
+              "color": "#242b30",
+              "renderedLines": 1,
+              "w": 1170,
+              "h": 93
+            }
+          ],
+          "eyebrows": [],
+          "images": [],
+          "actions": [
+            {
+              "kind": "gold-filled",
+              "label": "PLAN MY JOURNEY",
+              "fill": "#d9a21a",
+              "fillToken": "gold-hover",
+              "border": null,
+              "color": "#161a1d",
+              "fontPx": 17.3,
+              "href": null
+            }
+          ],
+          "bodyParas": [
+            {
+              "fontPx": 19,
+              "widthPx": 806,
+              "approxCh": 85,
+              "text": "On the Serengeti plains? Beneath Kilimanjaro?"
+            }
+          ],
+          "copyArea": 204750,
+          "biggestImageArea": 0,
+          "imageVsCopy": null
+        }
+      ],
+      "undecodedImages": []
+    }
+  }
+}

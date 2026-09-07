@@ -1,0 +1,83 @@
+# Findings
+
+## Project state
+
+- The worktree already contains substantial user edits and deletions. This audit is read-only and will preserve them.
+- The prior root `task_plan.md`, `findings.md`, and `progress.md` are deleted in the current worktree; audit notes are isolated in this directory.
+- `package.json` identifies Next.js 16.2.12, React 19.2.4, Tailwind CSS 4, and no motion library.
+
+## Evidence log
+
+- Review rubric loaded in full:
+  - Typography: root font smoothing, balanced short headings, pretty short/medium body copy, tabular numerals only for dynamic/aligned values.
+  - Surfaces: concentric radii for closely nested surfaces, optical icon alignment, shadows for elevation and borders for structure, neutral inset image outlines, 44px touch targets (40px dense desktop).
+  - Animations: CSS transitions for interruptible state changes, restrained high-frequency motion, softer exits, reduced-motion support, exact contextual-icon values, press scale `0.96`.
+  - Icons: consistent stroke weight matched to text, `currentColor`, outline default/fill active, accessible icon-only controls, native SVG grid sizing and RTL handling where relevant.
+  - Performance: never `transition: all`; only add `will-change` to transform/opacity/filter and only for observed first-frame stutter.
+- No `motion` or `framer-motion` dependency is installed, so any icon-state proposal must use the existing CSS system rather than add a motion package.
+- Active UI inventory: App Router pages at `/`, `/cultural`, `/destinations/southern-tanzania`, `/faqs`, and `/terra-tanganyika`; 30+ shared/page components; one global stylesheet (`src/app/globals.css`, ~35 KB); custom local fonts; SVG icon system in `src/components/icons.tsx`.
+- Relevant bundled Next.js 16 docs are available for CSS, images, fonts, linking/navigation, accessibility, and production checks.
+- `.planning/.active_plan` points to the user's existing `2026-09-03-southern-circuit-destination-page` work. The review will not replace that pointer.
+- Next.js 16 guidance checked:
+  - Global Tailwind/base CSS belongs in the root layout; component-specific styles should prefer utilities or scoped CSS to avoid App Router stylesheet conflicts.
+  - `next/image` provides responsive optimization and visual stability; local path strings still require dimensions or `fill`, while static imports infer dimensions.
+  - `next/font/local` is the supported self-hosted font path and should be applied at the root when global.
+  - Each page should expose a unique descriptive title because the route announcer prioritizes `document.title`; reduced motion and contrast remain explicit accessibility checks.
+- Static pattern sweep (provisional):
+  - No `transition-all`/`transition: all` or broad `will-change` usage surfaced.
+  - Animation code generally names exact properties and includes `motion-reduce`/`prefers-reduced-motion` handling.
+  - The shared icon set consistently uses `currentColor` and marks decorative SVGs `aria-hidden`.
+  - FAQ numerals already use `tabular-nums`; the animated counter needs direct inspection because it contains dual visual/assistive values.
+  - Several mobile icon controls are explicitly `40×40` (`SiteHeader`, `EnquiryModal`, footer social controls), below the skill's preferred 44×44 touch target; runtime spacing/collision evidence is needed before severity is assigned.
+- Typography details:
+  - Root font smoothing is already applied through `antialiased` on `html` (`src/app/layout.tsx:29`).
+  - Headings and short-to-medium body text have no global or local `text-wrap: balance` / `text-wrap: pretty` treatment.
+  - Custom variable fonts use `next/font/local` and root CSS variables correctly.
+- Surface/motion details:
+  - Bounded editorial/card images do not currently receive the requested neutral inset image outline; full-bleed photographic grounds are a separate visual case and should not be blanket-treated without runtime inspection.
+  - Shared `.btn-motion` uses `transform: scale(0.97)` on press (`src/app/globals.css:494-496`), while the requested polish recipe mandates `0.96`; reduced motion removes the transform.
+  - Card presses use a deliberately gentler `0.98` to account for large surface size; this is a candidate to reject rather than automatically normalize.
+  - Dialog motion uses explicit interruptible transitions, `@starting-style`, `allow-discrete`, a `0.96 → 1` entrance, and removes scale under reduced motion.
+- Interactive sizing (provisional until runtime measurement):
+  - Mobile header menu is exactly 40×40 (`src/components/SiteHeader.tsx:41-43`, `:291-305`) even though it is the primary touch control.
+  - Enquiry dialog close is exactly 40×40 (`src/components/EnquiryModal.tsx:71-78`).
+  - Desktop header navigation controls put vertical padding on their parent `<li>` while the actual button/link only receives `5.6px` each side (`src/components/SiteHeader.tsx:138-184`, `:222-259`); the clickable box is likely ~23px high, below the 40px dense-desktop floor.
+  - Drawer primary items and close controls are 50–55px high, but the level-two “Back to main menu” text button and bottom contact links may be smaller than 44px; measure rather than infer.
+  - Footer social controls are 40×40, but current production content has no social entries, so this is not yet an active-path finding.
+- Interactive semantics are otherwise strong: native buttons for disclosures, `aria-expanded`/`aria-controls`, visible static color/state cues, focus restoration, focus trapping/inert drawer panels, and labelled icon-only controls.
+- All five routes define unique, descriptive metadata titles, satisfying Next.js route-announcement guidance.
+- The icon system is deliberately unified: all state color comes from `currentColor`; decorative icons are hidden; directional chevrons use a single SVG/transform; arrow stroke (`2`) matches the semibold text-arrow CTA. No mixed icon library is present.
+- Potential optical issue to verify: `PlayIcon` is a geometrically centered triangle with no optical right shift in the SVG or caller. Find its active call sites before reporting.
+- Static press and focus treatment is centralized in `Button`, while disclosure states also change color; motion is not the only feedback channel.
+- `PlayIcon`/`PauseIcon` are now dormant: the homepage explicitly has no slideshow, and no active source caller imports them. The optical-centering candidate is therefore rejected for the current UI.
+- Existing Southern Circuit audit tooling/captures cover seven widths and eleven section frames, but they target only that route and are prior artifacts; current cross-route runtime evidence is still required.
+- Fresh runtime baseline completed across all five routes at 390×844 and 1440×900, plus five 390×844 reduced-motion contexts:
+  - No horizontal overflow and no console/page errors were observed.
+  - Every visible heading computes to default `text-wrap: wrap`; no `balance` or `pretty` treatment is present.
+  - Every bounded content photograph inspected has `outline-style: none`; representative photos include homepage editorial/mosaic/journey images, Cultural/About split media, and Ruaha/Mikumi chapter images.
+  - No computed transition watches `all`, and no element carries persistent `will-change`.
+  - Mobile menu is 40×40; header CTA is ~41.6px high; ordinary CTA buttons commonly render 34.4–36px high; modal close rests at 40×40 and the submit CTA ~34.4px; drawer contact links are 18px high. Desktop top-level nav controls measure only ~23–24px high.
+- First visual-inspection batch failed because the audit's FAQ-open selector generated no screenshot; other screenshots remain available and the report itself is complete.
+- Corrected visual state sweep:
+  - Homepage hero composition remains legible and balanced at 390×844 and 1440×900; the mobile `Remarkable Safaris` break is strong despite default wrapping.
+  - Southern Circuit desktop hero has deliberate editorial line breaks and balanced copy/map weight; a global `text-balance` rule could disturb this authored composition.
+  - FAQ disclosure at 0.1× shows a smooth, interruptible partial-height state with the chevron rotation and persistent expanded copy; no snap or overlapping app content was observed.
+  - The black “N” bubble visible in dev screenshots is Next.js development tooling, not product UI, and is excluded from findings.
+- Heading wrapping should not be reported as a blanket defect: representative hero/page-heading breaks are visually intentional. Continue checking lower-page headings/body copy for isolated orphans before either rejecting or narrowing the candidate.
+- Full-page screenshots captured while CSS transitions were deliberately slowed show partially faded reveal sections; this is an audit timing artifact, not low contrast in the product. The harness now separates slow interaction captures from fully settled route captures.
+- Settled full-page composition observed before correcting the capture boundary remains coherent on the homepage and Cultural/About pages: alternating grounds are clear, imagery carries the editorial sequence, and nested radii do not show a visible concentricity defect.
+- The state-probe ambiguity maps to the app's intentional shared-chrome topology: `SiteChrome` renders `SiteHeader`, the inert-but-mounted `NavDrawer`, and `EnquiryModal`, so repeated accessible names are legitimate. Audit interactions must therefore be scoped to those named surfaces; this is not a product defect.
+- Homepage architecture review confirmed the stable audit boundaries are the existing `data-home-section` attributes, not generic descendant ordering; the hero is wrapped by `[data-home-section="hero"]` before its `<section>`.
+- The corrected state probe completed successfully and captured rest, hover, focus-visible, active, expanded, reduced-motion, dynamic-number, and image-failure states.
+- Image-failure captures reveal a real fallback defect in the homepage hero: both viewports expose broken-image glyphs for the logo and hero media, and the transparent hero ground collapses to a large gray/white gradient band. The copy remains readable, but the page no longer looks intentional while critical images fail or are unavailable. A stable existing dark ground on the hero/banner media wrappers would preserve the composition.
+- A single tool call that attempted to display six original-resolution screenshots exceeded the useful visual context window; subsequent inspection is intentionally limited to one or two frames per call.
+- At 10% playback, the shared primary button visibly loses its label during the foreground/background role swap: the mid-transition frame is dark ochre text on a nearly identical dark ochre fill. This is not a screenshot artifact; computed colors at the captured frame are `rgb(111 88 28)` on `rgb(128 100 27)`.
+- The desktop navigation keyboard-focus frame shows a visible white browser outline around the focused link, reinforced by the persistent gold underline; it is not currently a finding.
+- Exact contrast for the captured mid-transition primary button is `1.216:1`, confirming the visual contrast collapse.
+- The attempted mobile-menu focus inspection referenced a screenshot the probe never emits; the available mobile focus capture is the open drawer's close control.
+- Drawer-close focus is strongly visible as a high-contrast white ring; the focused destination card likewise has a clear ink outline and retains readable overlay copy. Focus treatment is not a systemic defect.
+- The drawer frame reinforces the hit-area measurement: the two contact links are visually only a single 18px text line with no padded target, while the main menu rows and 50px close control are comfortably touchable.
+- Production-server verification cannot use `next start` because the project is configured with `output: export`; verification must use the already-established dev server or a separate static-file server over `out/`.
+- Fresh final verification reproduced the primary-button midpoint at `rgb(108 86 28)` on `rgb(131 102 27)`, a `1.300:1` contrast ratio. The tiny timing variation from the earlier `1.216:1` sample does not affect the conclusion.
+- Final candidate set, sorted by severity: HIGH transient primary-CTA contrast collapse; MEDIUM systemic undersized interactive targets; MEDIUM unstyled critical-image failure state; LOW animated counters without tabular figures; LOW shared button press scale `0.97` rather than the requested `0.96`; LOW bounded editorial images without neutral inset outlines.
+- Rejected after evidence: blanket heading balancing; global body `text-pretty`; replacing the visible focus system; flagging zero-duration UA `transition-property: all`; normalizing large-card press feedback from `0.98` to the button recipe; rendering absent social placeholders; reporting scripted-scroll LCP warnings as above-fold image defects.

@@ -88,3 +88,9 @@ CLAUDE.md
 # what they cost. Losing that turns deliberate choices into arbitrary ones for
 # the next person to read the code.
 #   findings.md · progress.md · task_plan.md
+
+# Astro build artifacts and original staging workspace
+/dist/
+/.astro/
+/rebuild/
+/.wrangler/

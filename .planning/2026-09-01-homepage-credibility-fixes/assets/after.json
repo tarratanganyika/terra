@@ -1,0 +1,1113 @@
+{
+  "measuredAt": "2026-09-02T19:21:25.938Z",
+  "widths": {
+    "390": {
+      "label": "phone",
+      "documentHeight": 10276,
+      "chapters": {
+        "readingOrder": [
+          {
+            "id": "north",
+            "number": "01",
+            "name": "The North",
+            "x": 20,
+            "y": 2918,
+            "w": 351,
+            "h": 301
+          },
+          {
+            "id": "south",
+            "number": "02",
+            "name": "The South",
+            "x": 20,
+            "y": 3231,
+            "w": 170,
+            "h": 212
+          },
+          {
+            "id": "west",
+            "number": "03",
+            "name": "The West",
+            "x": 201,
+            "y": 3231,
+            "w": 170,
+            "h": 212
+          },
+          {
+            "id": "coast",
+            "number": "04",
+            "name": "The Coast",
+            "x": 20,
+            "y": 3455,
+            "w": 351,
+            "h": 197
+          }
+        ],
+        "printedInReadingOrder": [
+          "01",
+          "02",
+          "03",
+          "04"
+        ],
+        "printedInDomOrder": [
+          "01",
+          "02",
+          "03",
+          "04"
+        ],
+        "ascendingInReadingOrder": true,
+        "readingOrderMatchesDom": true
+      },
+      "mosaic": {
+        "gallery": {
+          "x": 20,
+          "y": 2918,
+          "w": 351,
+          "h": 734,
+          "columns": "169.5px 169.5px",
+          "rows": "300.844px 211.875px 197.438px"
+        },
+        "tiles": [
+          {
+            "domIndex": 0,
+            "id": "north",
+            "printedLabel": "CHAPTER 01",
+            "printedNumber": "01",
+            "name": "The North",
+            "href": "/destinations/northern-tanzania/",
+            "rect": {
+              "x": 20,
+              "y": 2918,
+              "w": 351,
+              "h": 301
+            }
+          },
+          {
+            "domIndex": 1,
+            "id": "south",
+            "printedLabel": "CHAPTER 02",
+            "printedNumber": "02",
+            "name": "The South",
+            "href": "/destinations/southern-tanzania/",
+            "rect": {
+              "x": 20,
+              "y": 3231,
+              "w": 170,
+              "h": 212
+            }
+          },
+          {
+            "domIndex": 2,
+            "id": "west",
+            "printedLabel": "CHAPTER 03",
+            "printedNumber": "03",
+            "name": "The West",
+            "href": "/destinations/western-tanzania/",
+            "rect": {
+              "x": 201,
+              "y": 3231,
+              "w": 170,
+              "h": 212
+            }
+          },
+          {
+            "domIndex": 3,
+            "id": "coast",
+            "printedLabel": "CHAPTER 04",
+            "printedNumber": "04",
+            "name": "The Coast",
+            "href": "/destinations/coast-and-islands/",
+            "rect": {
+              "x": 20,
+              "y": 3455,
+              "w": 351,
+              "h": 197
+            }
+          }
+        ]
+      },
+      "journeys": {
+        "cards": [
+          {
+            "domIndex": 0,
+            "id": "great-migration",
+            "duration": "10Days",
+            "regions": "Serengeti · Mara River",
+            "body": "Timed to the river crossings between June and September, not to the calendar.",
+            "href": "/great-migration-safari-serengeti-mara-river-crossings/",
+            "image": {
+              "file": "image-65.jpg",
+              "alt": "Wildebeest plunging into the river during a Great Migration crossing, the herd massed on the far bank"
+            },
+            "rect": {
+              "x": 20,
+              "y": 5888,
+              "w": 351,
+              "h": 398
+            }
+          },
+          {
+            "domIndex": 1,
+            "id": "kilimanjaro-lemosho",
+            "duration": "9Days",
+            "regions": "Kilimanjaro · Lemosho Route",
+            "body": "The western approach, and the extra days on it are what get most people to the summit.",
+            "href": "/mt-trekking/",
+            "image": {
+              "file": "kilimanjaro-forest.jpg",
+              "alt": "The montane rainforest belt on the lower slopes of Kilimanjaro"
+            },
+            "rect": {
+              "x": 20,
+              "y": 6318,
+              "w": 351,
+              "h": 398
+            }
+          },
+          {
+            "domIndex": 2,
+            "id": "northern-camping",
+            "duration": "7Days",
+            "regions": "Tarangire · Serengeti · Lake Eyasi",
+            "body": "Camped in the northern parks rather than driven out of them each evening.",
+            "href": "/wildlife/",
+            "image": {
+              "file": "elephants-at-tarangire.jpg",
+              "alt": "A family of elephants crossing the shallows in Tarangire National Park"
+            },
+            "rect": {
+              "x": 20,
+              "y": 6748,
+              "w": 351,
+              "h": 368
+            }
+          }
+        ]
+      },
+      "beyondTheIconic": {
+        "heading": "Two places, and then the rest of it",
+        "paragraphs": [
+          "BEYOND THE ICONIC",
+          "Most visitors see the Serengeti and Zanzibar. Both earn it. Neither is the whole country.",
+          "What lies further, quieter and harder to reach is what we were built for."
+        ]
+      },
+      "moments": [
+        {
+          "name": "hero",
+          "y": 0,
+          "h": 844
+        },
+        {
+          "name": "manifesto",
+          "y": 844,
+          "h": 972
+        },
+        {
+          "name": "beyond-iconic",
+          "y": 1816,
+          "h": 830
+        },
+        {
+          "name": "destinations",
+          "y": 2646,
+          "h": 1070
+        },
+        {
+          "name": "experiences",
+          "y": 3716,
+          "h": 1936
+        },
+        {
+          "name": "itineraries",
+          "y": 5652,
+          "h": 1528
+        },
+        {
+          "name": "reasons",
+          "y": 7179,
+          "h": 665
+        },
+        {
+          "name": "travel-purpose",
+          "y": 7844,
+          "h": 844
+        },
+        {
+          "name": "trust",
+          "y": 8688,
+          "h": 160
+        },
+        {
+          "name": "plan",
+          "y": 8848,
+          "h": 480
+        }
+      ],
+      "overflow": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "overflows": false,
+        "worst": [
+          {
+            "tag": "div",
+            "cls": "fixed top-0 left-0 h-full w-[390px] bg-brown px-6 pt-[104px] transition-all nav:",
+            "overhang": 390
+          },
+          {
+            "tag": "div",
+            "cls": "absolute inset-x-0 top-0 flex h-20 items-center justify-between border-b border-",
+            "overhang": 390
+          },
+          {
+            "tag": "div",
+            "cls": "fixed top-0 left-0 h-full w-[390px] bg-brown px-6 pt-[104px] transition-all nav:",
+            "overhang": 390
+          },
+          {
+            "tag": "div",
+            "cls": "absolute inset-x-0 top-0 flex h-20 items-center justify-between border-b border-",
+            "overhang": 390
+          },
+          {
+            "tag": "div",
+            "cls": "fixed top-0 left-0 h-full w-[390px] bg-brown px-6 pt-[104px] transition-all nav:",
+            "overhang": 390
+          }
+        ]
+      },
+      "failedRequests": []
+    },
+    "768": {
+      "label": "tablet",
+      "documentHeight": 10826,
+      "chapters": {
+        "readingOrder": [
+          {
+            "id": "north",
+            "number": "01",
+            "name": "The North",
+            "x": 38,
+            "y": 3128,
+            "w": 691,
+            "h": 592
+          },
+          {
+            "id": "south",
+            "number": "02",
+            "name": "The South",
+            "x": 38,
+            "y": 3732,
+            "w": 340,
+            "h": 424
+          },
+          {
+            "id": "west",
+            "number": "03",
+            "name": "The West",
+            "x": 390,
+            "y": 3732,
+            "w": 340,
+            "h": 424
+          },
+          {
+            "id": "coast",
+            "number": "04",
+            "name": "The Coast",
+            "x": 38,
+            "y": 4169,
+            "w": 691,
+            "h": 389
+          }
+        ],
+        "printedInReadingOrder": [
+          "01",
+          "02",
+          "03",
+          "04"
+        ],
+        "printedInDomOrder": [
+          "01",
+          "02",
+          "03",
+          "04"
+        ],
+        "ascendingInReadingOrder": true,
+        "readingOrderMatchesDom": true
+      },
+      "mosaic": {
+        "gallery": {
+          "x": 38,
+          "y": 3128,
+          "w": 691,
+          "h": 1430,
+          "columns": "339.594px 339.594px",
+          "rows": "592.438px 424.484px 388.781px"
+        },
+        "tiles": [
+          {
+            "domIndex": 0,
+            "id": "north",
+            "printedLabel": "CHAPTER 01",
+            "printedNumber": "01",
+            "name": "The North",
+            "href": "/destinations/northern-tanzania/",
+            "rect": {
+              "x": 38,
+              "y": 3128,
+              "w": 691,
+              "h": 592
+            }
+          },
+          {
+            "domIndex": 1,
+            "id": "south",
+            "printedLabel": "CHAPTER 02",
+            "printedNumber": "02",
+            "name": "The South",
+            "href": "/destinations/southern-tanzania/",
+            "rect": {
+              "x": 38,
+              "y": 3732,
+              "w": 340,
+              "h": 424
+            }
+          },
+          {
+            "domIndex": 2,
+            "id": "west",
+            "printedLabel": "CHAPTER 03",
+            "printedNumber": "03",
+            "name": "The West",
+            "href": "/destinations/western-tanzania/",
+            "rect": {
+              "x": 390,
+              "y": 3732,
+              "w": 340,
+              "h": 424
+            }
+          },
+          {
+            "domIndex": 3,
+            "id": "coast",
+            "printedLabel": "CHAPTER 04",
+            "printedNumber": "04",
+            "name": "The Coast",
+            "href": "/destinations/coast-and-islands/",
+            "rect": {
+              "x": 38,
+              "y": 4169,
+              "w": 691,
+              "h": 389
+            }
+          }
+        ]
+      },
+      "journeys": {
+        "cards": [
+          {
+            "domIndex": 0,
+            "id": "great-migration",
+            "duration": "10Days",
+            "regions": "Serengeti · Mara River",
+            "body": "Timed to the river crossings between June and September, not to the calendar.",
+            "href": "/great-migration-safari-serengeti-mara-river-crossings/",
+            "image": {
+              "file": "image-65.jpg",
+              "alt": "Wildebeest plunging into the river during a Great Migration crossing, the herd massed on the far bank"
+            },
+            "rect": {
+              "x": 38,
+              "y": 7220,
+              "w": 330,
+              "h": 386
+            }
+          },
+          {
+            "domIndex": 1,
+            "id": "kilimanjaro-lemosho",
+            "duration": "9Days",
+            "regions": "Kilimanjaro · Lemosho Route",
+            "body": "The western approach, and the extra days on it are what get most people to the summit.",
+            "href": "/mt-trekking/",
+            "image": {
+              "file": "kilimanjaro-forest.jpg",
+              "alt": "The montane rainforest belt on the lower slopes of Kilimanjaro"
+            },
+            "rect": {
+              "x": 400,
+              "y": 7220,
+              "w": 330,
+              "h": 386
+            }
+          },
+          {
+            "domIndex": 2,
+            "id": "northern-camping",
+            "duration": "7Days",
+            "regions": "Tarangire · Serengeti · Lake Eyasi",
+            "body": "Camped in the northern parks rather than driven out of them each evening.",
+            "href": "/wildlife/",
+            "image": {
+              "file": "elephants-at-tarangire.jpg",
+              "alt": "A family of elephants crossing the shallows in Tarangire National Park"
+            },
+            "rect": {
+              "x": 38,
+              "y": 7638,
+              "w": 330,
+              "h": 386
+            }
+          }
+        ]
+      },
+      "beyondTheIconic": {
+        "heading": "Two places, and then the rest of it",
+        "paragraphs": [
+          "BEYOND THE ICONIC",
+          "Most visitors see the Serengeti and Zanzibar. Both earn it. Neither is the whole country.",
+          "What lies further, quieter and harder to reach is what we were built for."
+        ]
+      },
+      "moments": [
+        {
+          "name": "hero",
+          "y": 0,
+          "h": 1024
+        },
+        {
+          "name": "manifesto",
+          "y": 1024,
+          "h": 942
+        },
+        {
+          "name": "beyond-iconic",
+          "y": 1966,
+          "h": 978
+        },
+        {
+          "name": "destinations",
+          "y": 2944,
+          "h": 1678
+        },
+        {
+          "name": "experiences",
+          "y": 4621,
+          "h": 2422
+        },
+        {
+          "name": "itineraries",
+          "y": 7044,
+          "h": 1044
+        },
+        {
+          "name": "reasons",
+          "y": 8087,
+          "h": 401
+        },
+        {
+          "name": "travel-purpose",
+          "y": 8488,
+          "h": 1024
+        },
+        {
+          "name": "trust",
+          "y": 9512,
+          "h": 160
+        },
+        {
+          "name": "plan",
+          "y": 9672,
+          "h": 346
+        }
+      ],
+      "overflow": {
+        "scrollWidth": 768,
+        "clientWidth": 768,
+        "overflows": false,
+        "worst": [
+          {
+            "tag": "div",
+            "cls": "fixed top-0 left-0 h-full w-[390px] bg-brown px-6 pt-[104px] transition-all nav:",
+            "overhang": 390
+          },
+          {
+            "tag": "div",
+            "cls": "absolute inset-x-0 top-0 flex h-20 items-center justify-between border-b border-",
+            "overhang": 390
+          },
+          {
+            "tag": "div",
+            "cls": "fixed top-0 left-0 h-full w-[390px] bg-brown px-6 pt-[104px] transition-all nav:",
+            "overhang": 390
+          },
+          {
+            "tag": "div",
+            "cls": "absolute inset-x-0 top-0 flex h-20 items-center justify-between border-b border-",
+            "overhang": 390
+          },
+          {
+            "tag": "div",
+            "cls": "fixed top-0 left-0 h-full w-[390px] bg-brown px-6 pt-[104px] transition-all nav:",
+            "overhang": 390
+          }
+        ]
+      },
+      "failedRequests": []
+    },
+    "1440": {
+      "label": "laptop",
+      "documentHeight": 8625,
+      "chapters": {
+        "readingOrder": [
+          {
+            "id": "north",
+            "number": "01",
+            "name": "The North",
+            "x": 72,
+            "y": 3016,
+            "w": 859,
+            "h": 462
+          },
+          {
+            "id": "south",
+            "number": "02",
+            "name": "The South",
+            "x": 947,
+            "y": 3016,
+            "w": 421,
+            "h": 462
+          },
+          {
+            "id": "west",
+            "number": "03",
+            "name": "The West",
+            "x": 72,
+            "y": 3494,
+            "w": 531,
+            "h": 298
+          },
+          {
+            "id": "coast",
+            "number": "04",
+            "name": "The Coast",
+            "x": 619,
+            "y": 3494,
+            "w": 749,
+            "h": 298
+          }
+        ],
+        "printedInReadingOrder": [
+          "01",
+          "02",
+          "03",
+          "04"
+        ],
+        "printedInDomOrder": [
+          "01",
+          "02",
+          "03",
+          "04"
+        ],
+        "ascendingInReadingOrder": true,
+        "readingOrderMatchesDom": true
+      },
+      "mosaic": {
+        "gallery": {
+          "x": 72,
+          "y": 3016,
+          "w": 1296,
+          "h": 776,
+          "columns": "93.3281px 93.3281px 93.3281px 93.3281px 93.3281px 93.3281px 93.3281px 93.3281px 93.3281px 93.3281px 93.3281px 93.3281px",
+          "rows": "461.812px 297.938px"
+        },
+        "tiles": [
+          {
+            "domIndex": 0,
+            "id": "north",
+            "printedLabel": "CHAPTER 01",
+            "printedNumber": "01",
+            "name": "The North",
+            "href": "/destinations/northern-tanzania/",
+            "rect": {
+              "x": 72,
+              "y": 3016,
+              "w": 859,
+              "h": 462
+            }
+          },
+          {
+            "domIndex": 1,
+            "id": "south",
+            "printedLabel": "CHAPTER 02",
+            "printedNumber": "02",
+            "name": "The South",
+            "href": "/destinations/southern-tanzania/",
+            "rect": {
+              "x": 947,
+              "y": 3016,
+              "w": 421,
+              "h": 462
+            }
+          },
+          {
+            "domIndex": 2,
+            "id": "west",
+            "printedLabel": "CHAPTER 03",
+            "printedNumber": "03",
+            "name": "The West",
+            "href": "/destinations/western-tanzania/",
+            "rect": {
+              "x": 72,
+              "y": 3494,
+              "w": 531,
+              "h": 298
+            }
+          },
+          {
+            "domIndex": 3,
+            "id": "coast",
+            "printedLabel": "CHAPTER 04",
+            "printedNumber": "04",
+            "name": "The Coast",
+            "href": "/destinations/coast-and-islands/",
+            "rect": {
+              "x": 619,
+              "y": 3494,
+              "w": 749,
+              "h": 298
+            }
+          }
+        ]
+      },
+      "journeys": {
+        "cards": [
+          {
+            "domIndex": 0,
+            "id": "great-migration",
+            "duration": "10Days",
+            "regions": "Serengeti · Mara River",
+            "body": "Timed to the river crossings between June and September, not to the calendar.",
+            "href": "/great-migration-safari-serengeti-mara-river-crossings/",
+            "image": {
+              "file": "image-65.jpg",
+              "alt": "Wildebeest plunging into the river during a Great Migration crossing, the herd massed on the far bank"
+            },
+            "rect": {
+              "x": 72,
+              "y": 5918,
+              "w": 411,
+              "h": 401
+            }
+          },
+          {
+            "domIndex": 1,
+            "id": "kilimanjaro-lemosho",
+            "duration": "9Days",
+            "regions": "Kilimanjaro · Lemosho Route",
+            "body": "The western approach, and the extra days on it are what get most people to the summit.",
+            "href": "/mt-trekking/",
+            "image": {
+              "file": "kilimanjaro-forest.jpg",
+              "alt": "The montane rainforest belt on the lower slopes of Kilimanjaro"
+            },
+            "rect": {
+              "x": 515,
+              "y": 5918,
+              "w": 411,
+              "h": 401
+            }
+          },
+          {
+            "domIndex": 2,
+            "id": "northern-camping",
+            "duration": "7Days",
+            "regions": "Tarangire · Serengeti · Lake Eyasi",
+            "body": "Camped in the northern parks rather than driven out of them each evening.",
+            "href": "/wildlife/",
+            "image": {
+              "file": "elephants-at-tarangire.jpg",
+              "alt": "A family of elephants crossing the shallows in Tarangire National Park"
+            },
+            "rect": {
+              "x": 957,
+              "y": 5918,
+              "w": 411,
+              "h": 401
+            }
+          }
+        ]
+      },
+      "beyondTheIconic": {
+        "heading": "Two places, and then the rest of it",
+        "paragraphs": [
+          "BEYOND THE ICONIC",
+          "Most visitors see the Serengeti and Zanzibar. Both earn it. Neither is the whole country.",
+          "What lies further, quieter and harder to reach is what we were built for."
+        ]
+      },
+      "moments": [
+        {
+          "name": "hero",
+          "y": 0,
+          "h": 900
+        },
+        {
+          "name": "manifesto",
+          "y": 900,
+          "h": 1191
+        },
+        {
+          "name": "beyond-iconic",
+          "y": 2091,
+          "h": 662
+        },
+        {
+          "name": "destinations",
+          "y": 2753,
+          "h": 1110
+        },
+        {
+          "name": "experiences",
+          "y": 3864,
+          "h": 1857
+        },
+        {
+          "name": "itineraries",
+          "y": 5721,
+          "h": 671
+        },
+        {
+          "name": "reasons",
+          "y": 6391,
+          "h": 313
+        },
+        {
+          "name": "travel-purpose",
+          "y": 6704,
+          "h": 900
+        },
+        {
+          "name": "trust",
+          "y": 7604,
+          "h": 140
+        },
+        {
+          "name": "plan",
+          "y": 7744,
+          "h": 360
+        }
+      ],
+      "overflow": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "overflows": false,
+        "worst": [
+          {
+            "tag": "div",
+            "cls": "fixed top-0 left-0 h-full w-[390px] bg-brown px-6 pt-[104px] transition-all nav:",
+            "overhang": 400
+          },
+          {
+            "tag": "div",
+            "cls": "absolute inset-x-0 top-0 flex h-20 items-center justify-between border-b border-",
+            "overhang": 400
+          },
+          {
+            "tag": "div",
+            "cls": "fixed top-0 left-0 h-full w-[390px] bg-brown px-6 pt-[104px] transition-all nav:",
+            "overhang": 400
+          },
+          {
+            "tag": "div",
+            "cls": "absolute inset-x-0 top-0 flex h-20 items-center justify-between border-b border-",
+            "overhang": 400
+          },
+          {
+            "tag": "div",
+            "cls": "fixed top-0 left-0 h-full w-[390px] bg-brown px-6 pt-[104px] transition-all nav:",
+            "overhang": 400
+          }
+        ]
+      },
+      "failedRequests": []
+    },
+    "1800": {
+      "label": "desktop",
+      "documentHeight": 9757,
+      "chapters": {
+        "readingOrder": [
+          {
+            "id": "north",
+            "number": "01",
+            "name": "The North",
+            "x": 180,
+            "y": 3417,
+            "w": 954,
+            "h": 512
+          },
+          {
+            "id": "south",
+            "number": "02",
+            "name": "The South",
+            "x": 1153,
+            "y": 3417,
+            "w": 467,
+            "h": 512
+          },
+          {
+            "id": "west",
+            "number": "03",
+            "name": "The West",
+            "x": 180,
+            "y": 3948,
+            "w": 589,
+            "h": 331
+          },
+          {
+            "id": "coast",
+            "number": "04",
+            "name": "The Coast",
+            "x": 788,
+            "y": 3948,
+            "w": 832,
+            "h": 331
+          }
+        ],
+        "printedInReadingOrder": [
+          "01",
+          "02",
+          "03",
+          "04"
+        ],
+        "printedInDomOrder": [
+          "01",
+          "02",
+          "03",
+          "04"
+        ],
+        "ascendingInReadingOrder": true,
+        "readingOrderMatchesDom": true
+      },
+      "mosaic": {
+        "gallery": {
+          "x": 180,
+          "y": 3417,
+          "w": 1440,
+          "h": 862,
+          "columns": "102.406px 102.406px 102.406px 102.406px 102.406px 102.406px 102.406px 102.406px 102.406px 102.406px 102.406px 102.406px",
+          "rows": "512.266px 330.516px"
+        },
+        "tiles": [
+          {
+            "domIndex": 0,
+            "id": "north",
+            "printedLabel": "CHAPTER 01",
+            "printedNumber": "01",
+            "name": "The North",
+            "href": "/destinations/northern-tanzania/",
+            "rect": {
+              "x": 180,
+              "y": 3417,
+              "w": 954,
+              "h": 512
+            }
+          },
+          {
+            "domIndex": 1,
+            "id": "south",
+            "printedLabel": "CHAPTER 02",
+            "printedNumber": "02",
+            "name": "The South",
+            "href": "/destinations/southern-tanzania/",
+            "rect": {
+              "x": 1153,
+              "y": 3417,
+              "w": 467,
+              "h": 512
+            }
+          },
+          {
+            "domIndex": 2,
+            "id": "west",
+            "printedLabel": "CHAPTER 03",
+            "printedNumber": "03",
+            "name": "The West",
+            "href": "/destinations/western-tanzania/",
+            "rect": {
+              "x": 180,
+              "y": 3948,
+              "w": 589,
+              "h": 331
+            }
+          },
+          {
+            "domIndex": 3,
+            "id": "coast",
+            "printedLabel": "CHAPTER 04",
+            "printedNumber": "04",
+            "name": "The Coast",
+            "href": "/destinations/coast-and-islands/",
+            "rect": {
+              "x": 788,
+              "y": 3948,
+              "w": 832,
+              "h": 331
+            }
+          }
+        ]
+      },
+      "journeys": {
+        "cards": [
+          {
+            "domIndex": 0,
+            "id": "great-migration",
+            "duration": "10Days",
+            "regions": "Serengeti · Mara River",
+            "body": "Timed to the river crossings between June and September, not to the calendar.",
+            "href": "/great-migration-safari-serengeti-mara-river-crossings/",
+            "image": {
+              "file": "image-65.jpg",
+              "alt": "Wildebeest plunging into the river during a Great Migration crossing, the herd massed on the far bank"
+            },
+            "rect": {
+              "x": 180,
+              "y": 6699,
+              "w": 454,
+              "h": 449
+            }
+          },
+          {
+            "domIndex": 1,
+            "id": "kilimanjaro-lemosho",
+            "duration": "9Days",
+            "regions": "Kilimanjaro · Lemosho Route",
+            "body": "The western approach, and the extra days on it are what get most people to the summit.",
+            "href": "/mt-trekking/",
+            "image": {
+              "file": "kilimanjaro-forest.jpg",
+              "alt": "The montane rainforest belt on the lower slopes of Kilimanjaro"
+            },
+            "rect": {
+              "x": 673,
+              "y": 6699,
+              "w": 454,
+              "h": 449
+            }
+          },
+          {
+            "domIndex": 2,
+            "id": "northern-camping",
+            "duration": "7Days",
+            "regions": "Tarangire · Serengeti · Lake Eyasi",
+            "body": "Camped in the northern parks rather than driven out of them each evening.",
+            "href": "/wildlife/",
+            "image": {
+              "file": "elephants-at-tarangire.jpg",
+              "alt": "A family of elephants crossing the shallows in Tarangire National Park"
+            },
+            "rect": {
+              "x": 1166,
+              "y": 6699,
+              "w": 454,
+              "h": 449
+            }
+          }
+        ]
+      },
+      "beyondTheIconic": {
+        "heading": "Two places, and then the rest of it",
+        "paragraphs": [
+          "BEYOND THE ICONIC",
+          "Most visitors see the Serengeti and Zanzibar. Both earn it. Neither is the whole country.",
+          "What lies further, quieter and harder to reach is what we were built for."
+        ]
+      },
+      "moments": [
+        {
+          "name": "hero",
+          "y": 0,
+          "h": 1000
+        },
+        {
+          "name": "manifesto",
+          "y": 1000,
+          "h": 1356
+        },
+        {
+          "name": "beyond-iconic",
+          "y": 2356,
+          "h": 749
+        },
+        {
+          "name": "destinations",
+          "y": 3104,
+          "h": 1260
+        },
+        {
+          "name": "experiences",
+          "y": 4365,
+          "h": 2100
+        },
+        {
+          "name": "itineraries",
+          "y": 6465,
+          "h": 769
+        },
+        {
+          "name": "reasons",
+          "y": 7234,
+          "h": 364
+        },
+        {
+          "name": "travel-purpose",
+          "y": 7597,
+          "h": 1000
+        },
+        {
+          "name": "trust",
+          "y": 8597,
+          "h": 158
+        },
+        {
+          "name": "plan",
+          "y": 8755,
+          "h": 423
+        }
+      ],
+      "overflow": {
+        "scrollWidth": 1800,
+        "clientWidth": 1800,
+        "overflows": false,
+        "worst": [
+          {
+            "tag": "div",
+            "cls": "fixed top-0 left-0 h-full w-[390px] bg-brown px-6 pt-[104px] transition-all nav:",
+            "overhang": 400
+          },
+          {
+            "tag": "div",
+            "cls": "absolute inset-x-0 top-0 flex h-20 items-center justify-between border-b border-",
+            "overhang": 400
+          },
+          {
+            "tag": "div",
+            "cls": "fixed top-0 left-0 h-full w-[390px] bg-brown px-6 pt-[104px] transition-all nav:",
+            "overhang": 400
+          },
+          {
+            "tag": "div",
+            "cls": "absolute inset-x-0 top-0 flex h-20 items-center justify-between border-b border-",
+            "overhang": 400
+          },
+          {
+            "tag": "div",
+            "cls": "fixed top-0 left-0 h-full w-[390px] bg-brown px-6 pt-[104px] transition-all nav:",
+            "overhang": 400
+          }
+        ]
+      },
+      "failedRequests": []
+    }
+  }
+}

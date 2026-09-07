@@ -1,0 +1,137 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import Photo from '../../components/Photo.astro';
+
+const monsoon = [
+  { name: 'Kaskazi', note: 'Nov – Mar, wind from the north-east' },
+  { name: 'Kusi', note: 'Apr – Oct, wind from the south' },
+];
+
+const places = [
+  { name: 'Pangani', note: 'A river mouth and an old trade town, with mangrove channels behind the beach and very little built on it.' },
+  { name: 'Kilwa', note: 'Ruins of a medieval trading city on an island you reach by dhow. Almost nobody else there.' },
+  { name: 'Tides', note: 'The range here is large. Crossings, reef walks and boat departures are set by the tide table, not by the day’s plan.' },
+];
+---
+<SiteLayout hero title="The Coast" description="Zanzibar, Mafia, Kilwa and Pangani — Swahili coral-stone towns, a working marine park and a shoreline whose timetable the monsoon still sets.">
+  <main id="main">
+
+    <section class="hero coast-hero">
+      <Photo name="mafia-5.jpg" alt="Aerial view of a small forested island ringed by white sand and turquoise reef, with a long jetty and moored boats" class="cover" eager sizes="100vw" widths={[800, 1280, 1920]} />
+      <div class="hero-scrim coast-scrim"></div>
+      <div class="hero-copy">
+        <p class="kicker on-image">Chapter four — the coast</p>
+        <h1 style="max-width:24ch">Before the safari roads, there were ocean <em>routes</em></h1>
+      </div>
+    </section>
+
+    <section class="shell-narrow pt-md">
+      <p class="lede strong" style="max-width:54ch">The coast is not where the country stops. For centuries it is where the country connected outward — to Arabia, to India, to the Swahili towns up and down this shoreline. The monsoon set the timetable, and the architecture, the food and the language still carry it.</p>
+    </section>
+
+    <section class="shell pt-sm">
+      <div class="towns">
+        <div class="placeholder warm" style="aspect-ratio:3/4"><span>image needed · coral-stone doorway, Stone Town, tall crop</span></div>
+        <div style="padding-bottom:6px">
+          <p class="kicker">The Swahili towns</p>
+          <h2 class="h-md" style="max-width:20ch;margin-top:12px">Coral stone, lime plaster, <em>carved doors</em></h2>
+          <p class="prose" style="margin-top:20px;max-width:42ch">These towns were built out of the reef itself — coral rag cut, stacked and plastered. Stone Town is the one everyone knows; Kilwa Kisiwani, further south, was the wealthier place first and is now a UNESCO World Heritage site standing largely empty.</p>
+          <div class="monsoon">
+            {monsoon.map(wind => <div><p class="kicker" style="color:var(--slate)">{wind.name}</p><p class="note">{wind.note}</p></div>)}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-brown mt-lg">
+      <div class="shell pair on-dark">
+        <div>
+          <p class="kicker on-dark">Mafia</p>
+          <h2 class="h-md" style="max-width:20ch;margin-top:12px">A marine park, not a <em>resort strip</em></h2>
+          <p class="prose" style="margin-top:20px;max-width:44ch">Protected since 1995 and still worked by fishing villages. Whale sharks feed in the channel from roughly October to March, and the reef is in good enough condition that the diving is the reason to come rather than a diversion from the beach.</p>
+        </div>
+        <div class="placeholder brown" style="aspect-ratio:4/3"><span>image needed · whale shark in the Mafia channel, or reef from the water</span></div>
+      </div>
+    </section>
+
+    <section class="shell" style="padding-top:clamp(56px,7vw,96px)">
+      <div class="pair zanzibar">
+        <div>
+          <p class="kicker">Zanzibar — Unguja and Pemba</p>
+          <h2 class="h-md" style="max-width:20ch;margin-top:12px">The island everyone means, and the one <em>they don’t</em></h2>
+          <p class="prose" style="margin-top:20px;max-width:44ch">Zanzibar is an archipelago, not a beach. Unguja holds Stone Town, the spice farms behind it and Jozani forest, where the red colobus lives nowhere else. The east-coast reef is a lagoon at low tide and a swimming pool at high — the tide table runs the day.</p>
+          <p class="prose" style="max-width:44ch">Pemba, an hour further north, is hillier, greener and largely unvisited. If the point is quiet, that is the island to ask about.</p>
+        </div>
+        <figure>
+          <Photo name="zanzibar-3.jpg" alt="Aerial view of a Zanzibar beach: thatched parasols and palms above white sand, turquoise surf breaking along the shore" class="ratio-43 round" sizes="(max-width:900px) 100vw, 560px" />
+          <figcaption class="caption">The east coast at high water. Six hours later the reef is walkable and the dhows are sitting on sand.</figcaption>
+        </figure>
+      </div>
+      <div class="places">
+        {places.map(place => <div><p class="kicker gold" style="margin-bottom:10px">{place.name}</p><p class="prose">{place.note}</p></div>)}
+      </div>
+      <div class="placeholder warm" style="aspect-ratio:21/9;margin-top:34px"><span>image needed · dhow under sail on open water, horizon low, wide crop</span></div>
+    </section>
+
+    <section class="shell" style="padding-top:clamp(56px,7vw,96px)">
+      <p class="kicker">What we offer</p>
+      <h2 class="h-md" style="max-width:24ch;margin-top:16px">Three ways to take the <em>coast</em></h2>
+      <p class="prose" style="margin:16px 0 32px;max-width:52ch">Tailored to the budget and the days you have, as everything here is.</p>
+      <div class="offer-grid">
+        <a class="card" href="/contacts/" data-enquire>
+          <Photo name="mafia-5.jpg" alt="Aerial view of a small forested island ringed by white sand and turquoise reef" class="ratio-1610" sizes="(max-width:700px) 100vw, 400px" widths={[400, 800]} />
+          <span class="card-body">
+            <span class="kicker plain" style="display:block">Islands only</span>
+            <span class="card-name">Island Holidays</span>
+            <span class="note" style="display:block;margin-top:12px">Stone Town, a reef, and as little else on the itinerary as you want. Honeymoons and families both end up here for the same reason.</span>
+            <span class="kicker gold" style="display:block;margin-top:14px">Enquire →</span>
+          </span>
+        </a>
+        <a class="card" href="/contacts/" data-enquire>
+          <Photo name="girrafe-at-tarangire.jpg" alt="A group of giraffes standing in dry grass among acacia" class="ratio-1610" sizes="(max-width:700px) 100vw, 400px" widths={[400, 800]} />
+          <span class="card-body">
+            <span class="kicker plain" style="display:block">Bush and beach</span>
+            <span class="card-name">Bush to Beach</span>
+            <span class="note" style="display:block;margin-top:12px">A northern circuit run — Manyara, Serengeti, the crater — flown straight to the coast at the end. The most-asked-for shape of trip we build.</span>
+            <span class="kicker gold" style="display:block;margin-top:14px">Enquire →</span>
+          </span>
+        </a>
+        <div class="card">
+          <span class="offer-media">
+            <span style="display:block;opacity:.75"><Photo name="from-serengeti.jpg" alt="A safari vehicle among a herd of buffalo on the open Serengeti plains" class="ratio-1610" sizes="(max-width:700px) 100vw, 400px" widths={[400, 800]} /></span>
+            <span class="card-tag">Coming soon</span>
+          </span>
+          <span class="card-body">
+            <span class="kicker plain" style="display:block">Nine days</span>
+            <span class="card-name">Serengeti and the Sea</span>
+            <span class="note" style="display:block;margin-top:12px">Serengeti and the Ngorongoro Crater, then the reef. Being costed now — ask and we will send it when it is finished.</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Finish here, or <em>start here</em></h2>
+      <p class="lede" style="max-width:46ch">Most people put the coast at the end of a safari. It also works the other way round.</p>
+      <div class="cta-row">
+        <button type="button" class="pill" data-enquire>Plan the coast</button>
+        <a class="pill-ghost" href="/">Back to the start</a>
+      </div>
+    </section>
+
+  </main>
+</SiteLayout>
+
+<style>
+  .coast-hero{min-height:max(430px,min(68vh,620px))}
+  .coast-hero .hero-copy{padding-bottom:50px}
+  .coast-scrim{background:linear-gradient(to top,rgb(43 30 10 / .88) 0%,rgb(43 30 10 / .52) 55%,rgb(43 30 10 / .36) 100%)}
+  .towns{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(24px,4vw,48px);align-items:end}
+  .monsoon{display:grid;grid-template-columns:1fr 1fr;margin-top:26px;max-width:380px}
+  .monsoon>div{border-top:1px solid var(--rule);padding:10px 0}
+  .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(24px,4vw,56px);align-items:center}
+  .zanzibar{margin-bottom:clamp(48px,6vw,88px)}
+  .places{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+  .offer-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+  .offer-media{position:relative;display:block}
+</style>

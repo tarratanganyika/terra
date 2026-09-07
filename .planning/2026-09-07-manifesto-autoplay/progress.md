@@ -1,0 +1,15 @@
+# Progress
+
+Inspected the component and previous transition work. Selected a six-second interval and an 800ms opacity transition, with pause/play and interaction/visibility/reduced-motion safeguards. Preserved the current component in Manifesto.before.astro for a focused review because the source file is part of an untracked migration.
+
+The baseline browser check failed because the scene remained Natron after 6.8 seconds. Chromium initially required escalation because of its sandbox socket. Implemented a single rescheduled timeout, image-readiness and cancellation guards, an accessible pause/play control, and hover/keyboard/visibility/reduced-motion pauses. Touch pointer-down resets the timer so tapping the photograph cannot accidentally stop the sequence permanently.
+
+Browser verification passed at 1440px and 390px: complete automatic loops, intermediate crossfade opacity, synchronized captions/selection/accessibility, hover and tap selection, persistent pause/resume, Enter activation and keyboard pause, offscreen and hidden-document pause, runtime reduced-motion changes, late automatic image decoding cancelled by pause, rapid manual selection, unchanged frame height, no horizontal overflow, and no-JS fallback. Zero page errors. The expanded checks use Playwright's clock to advance six-second intervals; an initial real-time 6.8-second check passed before these accelerated scenarios.
+
+Corrected the test's initially broad pause-button selector to exclude the existing hero control. Fixed the keyboard focus-state regression reproduced by the browser test: pressing Enter after focus acquired in pointer modality now records keyboard interaction explicitly. Inspected desktop and mobile Kilimanjaro screenshots; summit and caption/control layout remain intact. Fresh Astro check after the fix passed all 24 files with zero diagnostics. Final production build exited 0: 13 pages and 117 optimized image variants. Implementation complete; no deployment or commit.
+
+## User-reported autoplay failure follow-up
+
+User confirmed localhost:3000. A real-time browser reproduction showed Natron staying unchanged with the mouse over the image, then advancing to Mahale when the mouse moved away. Removed the section-wide hover pause and updated the existing browser checks to require continued autoplay while hovering scene text and after clicking Play without moving the pointer away. The immediate first retest still exhibited the prior behavior; after the fresh build and a new page load, the exact reproduction passed: Natron → Mahale with the pointer on the photograph → Ruaha after leaving it. Script URLs confirm port 3000 serves the Astro development app.
+
+Final checks after this fix: real-time pointer regression passed; full 1440px/390px browser coverage passed including animation, synchronized state, pause/resume, keyboard, offscreen/hidden document, reduced motion, delayed-image cancellation, rapid selection, no-JS fallback and zero errors. Fresh Astro check passed all 24 files with zero diagnostics; production build passed 13 pages. No source edits followed verification.

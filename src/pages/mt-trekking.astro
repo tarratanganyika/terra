@@ -1,0 +1,127 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import Photo from '../components/Photo.astro';
+
+const routes = [
+  { name: 'Machame', days: 7, side: 'South-west approach', sleep: 'Tents', body: 'Known on the mountain as the Whiskey route. It climbs through rainforest onto the Shira plateau, traverses beneath the southern ice fields and drops off the Mweka side, so you never walk the same ground twice. Popular, and busy in the middle sections for that reason.', who: 'Some hiking behind you. Seven days gives the acclimatisation the six-day version does not.', img: 'trekking/umbwe-route.jpg', alt: 'Trekkers on a moorland path with the snow-capped Kibo massif ahead' },
+  { name: 'Marangu', days: 6, side: 'South-east approach', sleep: 'Huts', body: 'The only route with permanent huts rather than tents, and the only one that comes down the way it went up. Shorter, drier underfoot, and the least scenic variety of the six — the trade is comfort and a fixed roof at every stage.', who: 'Anyone who would rather sleep in a bunkhouse than a tent. Add the extra acclimatisation day.', img: 'trekking/rongai-route.jpg', alt: 'Porters and trekkers crossing the rocky alpine desert of Kilimanjaro' },
+  { name: 'Rongai', days: 7, side: 'Northern approach', sleep: 'Tents', body: 'The only route that starts on the north side, near the Kenyan border. Drier country, fewer people, and a long approach across the saddle before it joins Marangu at Kibo for the summit night.', who: 'The rainy months, when the southern routes are wettest, and anyone wanting quiet on the way up.', img: 'trekking/rongai-route.jpg', alt: 'Porters and trekkers crossing the rocky alpine desert of Kilimanjaro' },
+  { name: 'Umbwe', days: 6, side: 'South approach', sleep: 'Tents', body: 'The steepest and most direct line on the mountain. Very little traffic, ridge walking above the forest almost immediately, and a fast gain in altitude that leaves no margin for a slow acclimatiser.', who: 'Experienced trekkers who already know how their body handles height. Not a first ascent.', img: 'trekking/kilimanjaro.jpg', alt: 'The snow-capped peak of Kilimanjaro rising above forested slopes' },
+  { name: 'Lemosho', days: 8, side: 'Western approach', sleep: 'Tents', body: 'The long way in, from the west across the Shira plateau. Two days of walking before the mountain proper, which is exactly why the summit rate on it is the best of the six. Remote at the start, and joins the southern circuit later.', who: 'Anyone whose priority is standing on the top rather than getting there quickly.', img: 'trekking/umbwe-route.jpg', alt: 'Trekkers on a moorland path with the snow-capped Kibo massif ahead' },
+  { name: 'Mount Meru', days: 4, side: 'Momella gate, Arusha NP', sleep: 'Huts', body: 'A different mountain: 4,562 m inside Arusha National Park, walked with an armed ranger because the lower slopes hold buffalo and elephant. The final ridge is narrow and the summit looks straight across at Kilimanjaro at dawn.', who: 'A serious climb in its own right, and the best acclimatisation there is before Kilimanjaro.', img: 'trekking/kilimanjaro.jpg', alt: 'A high peak rising above forested slopes' },
+];
+
+const advice = [
+  { head: 'Days, not fitness', body: 'An extra night below 4,000 m does more for your chances than months in a gym. We will always argue for the longer version.' },
+  { head: 'Meru first', body: 'Four days on Meru before Kilimanjaro is the single most useful thing you can add to the trip.' },
+  { head: 'Season', body: 'January to March and June to October are the driest windows. Rongai holds up best in the wetter months.' },
+  { head: 'The crew', body: 'Guides, cooks and porters are paid to KPAP-aligned rates and carry legal loads. It is in the price, not an add-on.' },
+];
+---
+<SiteLayout hero title="Trekking" description="Six routes up Kilimanjaro and Mount Meru compared — approach, nights, where you sleep, and which one the days you have will actually buy.">
+  <main id="main">
+
+    <section class="hero trek-hero">
+      <Photo name="trekking/rongai-route.jpg" alt="Porters and trekkers crossing the rocky alpine desert of Kilimanjaro with the summit ahead" class="cover" position="50% 45%" eager sizes="100vw" widths={[800, 1280, 1920]} />
+      <div class="hero-scrim"></div>
+      <div class="hero-copy">
+        <p class="kicker on-image">Kilimanjaro and Meru</p>
+        <h1 style="max-width:20ch">Six ways up, and they are <em>not equal</em></h1>
+        <p class="lede" style="max-width:44ch">The route decides how well you acclimatise, how much company you have and whether you sleep in a tent or a hut.</p>
+      </div>
+    </section>
+
+    <section class="shell-narrow pt-md">
+      <p class="lede strong" style="max-width:54ch">Uhuru Peak is 5,895 m and the walking is not technical. Altitude is what turns people back, and altitude is a function of days. Almost everything else on this page follows from that one sentence.</p>
+    </section>
+
+    <section class="shell pt-sm">
+      <p class="kicker">Choose a route</p>
+      <div class="chooser" style="margin-top:16px">
+        <div class="route-list">
+          {routes.map((route, index) => (
+            <button type="button" class="route" data-route={index} aria-pressed={index === 0 ? 'true' : 'false'}>
+              <span class="route-name">{route.name}</span>
+              <span class="route-days">{route.days} days</span>
+              <span class="route-meta">{route.side}</span>
+              <span class="route-meta">{route.sleep}</span>
+            </button>
+          ))}
+        </div>
+        <div>
+          {routes.map((route, index) => (
+            <div class="route-detail" data-detail={index} hidden={index > 0}>
+              <Photo name={route.img} alt={route.alt} class="ratio-1610 round" sizes="(max-width:900px) 100vw, 640px" />
+              <div class="route-tags">
+                <span class="kicker gold">{route.days} days</span>
+                <span class="kicker plain">{route.side}</span>
+                <span class="kicker plain">{route.sleep}</span>
+              </div>
+              <h2 class="h-md" style="margin-top:10px">{route.name}</h2>
+              <p class="prose" style="margin-top:18px;max-width:48ch">{route.body}</p>
+              <p class="route-who">{route.who}</p>
+              <button type="button" class="pill" data-enquire style="margin-top:26px">Enquire</button>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="band mt-lg">
+      <div class="shell">
+        <h2 class="h-md" style="max-width:24ch">What actually gets people <em>to the top</em></h2>
+        <div class="facts" style="margin-top:34px">
+          {advice.map(item => <div class="fact"><p class="kicker gold">{item.head}</p><p class="prose">{item.body}</p></div>)}
+        </div>
+      </div>
+    </section>
+
+    <section class="shell meru pt-half">
+      <div class="placeholder" style="aspect-ratio:4/5"><span>image needed · Meru summit ridge at dawn, Kilimanjaro on the horizon, tall crop</span></div>
+      <div>
+        <p class="kicker">Arusha National Park</p>
+        <h2 class="h-md" style="max-width:20ch;margin-top:12px">The mountain most people <em>walk past</em></h2>
+        <p class="prose" style="margin-top:20px;max-width:44ch">Meru sits an hour from our office and is climbed by a fraction of the people who fly in for Kilimanjaro. It starts at Momella gate, goes up through giraffe and buffalo country with a ranger, and finishes along a crater rim narrow enough to concentrate the mind.</p>
+        <a class="rule-link" href="/destinations/northern-tanzania/" style="margin-top:24px">The north, on the ground →</a>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Tell us how many days you <em>actually have</em></h2>
+      <p class="lede" style="max-width:46ch">We will tell you which of the six that buys, and whether to spend two of them on Meru first.</p>
+      <div class="cta-row">
+        <button type="button" class="pill" data-enquire>Plan the climb</button>
+        <a class="pill-ghost" href="/">Back to the start</a>
+      </div>
+    </section>
+
+  </main>
+</SiteLayout>
+
+<script>
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-route]')];
+  const details = [...document.querySelectorAll<HTMLElement>('[data-detail]')];
+  buttons.forEach(button => button.addEventListener('click', () => {
+    const wanted = Number(button.dataset.route);
+    buttons.forEach(other => other.setAttribute('aria-pressed', String(other === button)));
+    details.forEach((detail, index) => { detail.hidden = index !== wanted; });
+  }));
+</script>
+
+<style>
+  .trek-hero{min-height:var(--hero-page)}
+  .trek-hero .hero-copy{padding-bottom:50px}
+  .chooser{display:grid;grid-template-columns:minmax(280px,0.9fr) minmax(300px,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+  @media(max-width:760px){.chooser{grid-template-columns:1fr}}
+  .route-list{border-top:1px solid var(--rule)}
+  .route{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:4px 16px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--rule);padding:16px;background:transparent;color:var(--ink);transition:background-color 250ms,color 250ms}
+  .route-name{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:1.75rem;line-height:1.1667}
+  .route-days{font-size:var(--text-label);line-height:2;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
+  .route-meta{font-size:var(--text-small);line-height:1.3889;color:var(--muted)}
+  .route[aria-pressed="true"]{background:var(--slate);color:#fff}
+  .route[aria-pressed="true"] .route-days{color:var(--tt-gold-hover)}
+  .route[aria-pressed="true"] .route-meta{color:rgb(255 255 255 / .7)}
+  .route-tags{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:20px}
+  .route-who{font-size:var(--text-body);line-height:1.75;color:var(--ink);margin-top:16px;max-width:48ch;border-left:2px solid var(--tt-gold);padding-left:16px}
+  .meru{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(24px,4vw,56px);align-items:center}
+</style>

@@ -1,0 +1,402 @@
+[
+  {
+    "from": "src/assets/from-serengeti.jpg",
+    "to": "src/assets/images/destinations/north/serengeti-safari.jpg",
+    "sha256": "85a609394bfcd945882b057c8c623db3e2497de68469c8de4d044b50acf9b2cf"
+  },
+  {
+    "from": "src/assets/wildbeest-serengeti.jpg",
+    "to": "src/assets/images/destinations/north/wildebeest-serengeti.jpg",
+    "sha256": "eae678eb8f265fbec9d5f2951a24858f8e22c7c2bca6b759c3af15b9bb17a0b0"
+  },
+  {
+    "from": "src/assets/elephants-at-tarangire.jpg",
+    "to": "src/assets/images/destinations/north/elephants-tarangire.jpg",
+    "sha256": "5ff29003c4cc42fcd52e2117df93d3ece8d27375384fc9390fb1bae1fc0a2187"
+  },
+  {
+    "from": "src/assets/girrafe-at-tarangire.jpg",
+    "to": "src/assets/images/destinations/north/giraffes-tarangire.jpg",
+    "sha256": "7f77c867f89957a26c10983c00185e1d4920b65335c4e1648c75fef247cdc9dd"
+  },
+  {
+    "from": "src/assets/mkomazi-rhino-2.jpg",
+    "to": "src/assets/images/destinations/north/mkomazi-rhino.jpg",
+    "sha256": "66c35071f75255c1bf05d6992b4dff535295e825aa2a143c121ada306089cef3"
+  },
+  {
+    "from": "src/assets/image-65.jpg",
+    "to": "src/assets/images/destinations/north/serengeti-river-crossing.jpg",
+    "sha256": "6a8240c44f2dba9a732d176ccedee1ac62ad88dcfef12f8a86ee8d6fba0516ab"
+  },
+  {
+    "from": "src/assets/image-30.jpg",
+    "to": "src/assets/images/destinations/north/serengeti-elephants.jpg",
+    "sha256": "a17a9e3ee654cc8d63700fd8182ac798abbb0b097a5f204b28d2787a6e3039db"
+  },
+  {
+    "from": "src/assets/cheetar-from-serengeti.jpg",
+    "to": "src/assets/images/destinations/north/cheetahs-serengeti.jpg",
+    "sha256": "863022268329be470faf123f7312fd6885bd42fc1bd54b05baf933d3db004e64"
+  },
+  {
+    "from": "src/assets/flamingos-at-lake-natron.jpg",
+    "to": "src/assets/images/destinations/north/flamingos-lake-natron.jpg",
+    "sha256": "c30fabd38df958ae68dec8fa320d53cfe013d88b9883025f7bad9b205b966bc1"
+  },
+  {
+    "from": "src/assets/zebra-at-mikumi.jpg",
+    "to": "src/assets/images/destinations/south/zebra-mikumi.jpg",
+    "sha256": "532914e18a3ea68ea78889ee8f37c388785d1d7057c686320cf55b7a3de4d926"
+  },
+  {
+    "from": "src/assets/lion-at-ruaha.jpg",
+    "to": "src/assets/images/destinations/south/lion-ruaha.jpg",
+    "sha256": "d029c7ad436dd105c71131d487c1f61266f1f1ac0ec6340a2ba02e16e58489e5"
+  },
+  {
+    "from": "src/assets/udzungwa.jpg",
+    "to": "src/assets/images/destinations/south/udzungwa.jpg",
+    "sha256": "e677cd0843585f29e65dd8640413b3859c48abc4272d7517aa232101175321fb"
+  },
+  {
+    "from": "src/assets/chimpanzee-at-mahale.jpg",
+    "to": "src/assets/images/destinations/west/chimpanzee-mahale.jpg",
+    "sha256": "3eedcb5f28e7785c83def74dd2995d03bf384f2529e758fd76fc14ac83a71598"
+  },
+  {
+    "from": "src/assets/hipo-at-mahale.jpg",
+    "to": "src/assets/images/destinations/west/hippo-mahale.jpg",
+    "sha256": "fdcedb18aea3eee6f1f984f006d9e79e92d340bc90a72fecc163d75b823bec40"
+  },
+  {
+    "from": "src/assets/lake-tanganyika.jpg",
+    "to": "src/assets/images/destinations/west/lake-tanganyika.jpg",
+    "sha256": "5aae1ffe8d07bb711b95b90d29d262e40e0601c0603d0853ad4ca03a759a791a"
+  },
+  {
+    "from": "src/assets/katavi.jpg",
+    "to": "src/assets/images/destinations/west/katavi.jpg",
+    "sha256": "38f5b2998003f285ebd41f5f45b351f28a78ab9d4d9ef476a09609c15862128d"
+  },
+  {
+    "from": "src/assets/mafia-5.jpg",
+    "to": "src/assets/images/destinations/coast/mafia-island-aerial.jpg",
+    "sha256": "6f660e783808c8c080a16abb47c7906871c2dc9f8ed343aa4663061d8b066339"
+  },
+  {
+    "from": "src/assets/mafia-8.jpg",
+    "to": "src/assets/images/destinations/coast/mafia-beach.jpg",
+    "sha256": "c15090e75e47e519aa0109fd7d5eca283f0db4d6dbca5324f8bc6b399ddd9ad2"
+  },
+  {
+    "from": "src/assets/zanzibar-3.jpg",
+    "to": "src/assets/images/destinations/coast/zanzibar-beach.jpg",
+    "sha256": "344f49d903f6ec4ea4833f98d865bfa5f2c0df0e90fe5b2e2afa36f023222eb0"
+  },
+  {
+    "from": "src/assets/kilimanjaro.jpg",
+    "to": "src/assets/images/trekking/kilimanjaro.jpg",
+    "sha256": "a9286d5bbda28d703ba0425ca13368daee67e27d1c5d57cd8de93ed5a9929f5a"
+  },
+  {
+    "from": "src/assets/kilimanjaro-ascent.jpg",
+    "to": "src/assets/images/trekking/kilimanjaro-ascent.jpg",
+    "sha256": "459785eaf90d3c4f5ba7b51e79b044592e8093da9de765f10d64dc0ec37971ad"
+  },
+  {
+    "from": "src/assets/kilimanjaro-forest.jpg",
+    "to": "src/assets/images/trekking/kilimanjaro-forest.jpg",
+    "sha256": "87400ebb026b07c5792fe2d5af5ef6437a3b71b68ab605f0df7e392c47cf15b0"
+  },
+  {
+    "from": "src/assets/rongai-1.jpg",
+    "to": "src/assets/images/trekking/rongai-route.jpg",
+    "sha256": "b76ee878d91ba1d589d31c27efe0676c22f556e8ccbe17be6ec64c09f626d4c0"
+  },
+  {
+    "from": "src/assets/umbwe-1.jpg",
+    "to": "src/assets/images/trekking/umbwe-route.jpg",
+    "sha256": "a2f5c58e03a7e0fd603761363ca91e88aa27bd837ef7c1a1b6d01c3cf4da200c"
+  },
+  {
+    "from": "src/assets/maasai-at-ngorongoro.jpg",
+    "to": "src/assets/images/culture/maasai-ngorongoro.jpg",
+    "sha256": "c59d2cf9224fe2993ce6c4481e0fb08db73003a921e704fbe53b345d1844f87b"
+  },
+  {
+    "from": "src/assets/maasai-2-at-ngorongoro.jpg",
+    "to": "src/assets/images/culture/maasai-guided-walk.jpg",
+    "sha256": "dc793a79e80e82a7a380d121fded30c1715d965a72d55d479e4486a2c58704fb"
+  },
+  {
+    "from": "src/assets/hadzabe.jpg",
+    "to": "src/assets/images/culture/hadzabe.jpg",
+    "sha256": "9e3cd8c7728a3759401aa9d75b694a84eaa4c0c0c39b490d65d4ae394ab3d6f4"
+  },
+  {
+    "from": "src/assets/image-69.jpg",
+    "to": "src/assets/images/culture/maasai-dance.jpg",
+    "sha256": "506f5de2da033fb898553761cef937089551a9f26da11148b5d35dc1887021d0"
+  },
+  {
+    "from": "src/assets/chair.jpg",
+    "to": "src/assets/images/safari/safari-chair.jpg",
+    "sha256": "ff85b73429ed7994554973bf3005eaa35a9638b0ea2365f2839993a9c9f402a3"
+  },
+  {
+    "from": "src/assets/plane.jpg",
+    "to": "src/assets/images/safari/safari-aircraft.jpg",
+    "sha256": "df2d3c03fe77282e822157b0369c0001d94a299efcbb19e75b4d0450fcc745a4"
+  },
+  {
+    "from": "src/assets/open-vehicle-safari.jpg",
+    "to": "src/assets/images/safari/open-vehicle-safari.jpg",
+    "sha256": "c9deff45cd8a36169c59e5b84b5b97e97253a2c4959a277c65431433b333623e"
+  },
+  {
+    "from": "src/assets/vehicle-with-elephants.jpg",
+    "to": "src/assets/images/safari/vehicle-with-elephants.jpg",
+    "sha256": "cc8245c043c6b8e3ae457024a97fa273ea7c3ad6e2e19a05ed32015805b88832"
+  },
+  {
+    "from": "src/assets/magazine.jpg",
+    "to": "src/assets/images/editorial/kilimanjaro-newspaper.jpg",
+    "sha256": "fb6025934ba22b48839476c45b73a9d2806e192c99989e1ef024899eb5589a91"
+  },
+  {
+    "from": "src/assets/6.jpg",
+    "to": "src/assets/images/backgrounds/dark-gradient.jpg",
+    "sha256": "44ec83b404804edcff51e755e5b84d9e9aa56376a3cb5780afa196db995116de"
+  },
+  {
+    "from": "src/assets/lake-natron.png",
+    "to": "src/assets/images/manifesto/lake-natron.png",
+    "sha256": "ffe2195934ca011f84e7fbd265f5ab425d6b967f111c2078050725b88e03736b"
+  },
+  {
+    "from": "assets/snow on Kilimanjaro.png",
+    "to": "src/assets/images/manifesto/snow-on-kilimanjaro.png",
+    "sha256": "0763326c334f99dcf69e43fa82a82e4071d11a6c774f47eb18049eb3066fc0c6"
+  },
+  {
+    "from": "assets/chimpanzee in mahale.png",
+    "to": "src/assets/images/manifesto/chimpanzees-in-mahale.png",
+    "sha256": "ba9eef103a85c59a1932949e60cc4286148ab5bc3e4d3339e46f5563dbef6214"
+  },
+  {
+    "from": "assets/wild in ruaha.png",
+    "to": "src/assets/images/manifesto/wild-ruaha.png",
+    "sha256": "f2b7b354e68bac3cbc274eea51fa786b59d2857b59d8c9e29cd735795e20264f"
+  },
+  {
+    "from": "public/assets/terra-logo-web.png",
+    "to": "public/assets/brand/terra-tanganyika.png",
+    "sha256": "23928bbbaccdffa90559633fe5fa0ed89fc253eb69953bf1d856bb369a116686"
+  },
+  {
+    "from": "public/assets/logo-tanapa.png",
+    "to": "public/assets/partners/tanapa.png",
+    "sha256": "050b1faaebc38d7d631d6fd5e9e4e3ea79366de36ad419c5be6d7b367d5e3fe4"
+  },
+  {
+    "from": "public/assets/logo-tato.png",
+    "to": "public/assets/partners/tato.png",
+    "sha256": "c3f6c7808c84077e0701f93b25b0c6d52a0bcae629940d7baf6110164d14e4b8"
+  },
+  {
+    "from": "public/assets/logo-ttb.png",
+    "to": "public/assets/partners/ttb.png",
+    "sha256": "83d2f2021a10504e25fcd94c518fd22a3c94a6afe9462598c2ef0ab1e41a2771"
+  },
+  {
+    "from": "public/assets/from-serengeti.jpg",
+    "to": "public/assets/social/terra-tanganyika.jpg",
+    "sha256": "85a609394bfcd945882b057c8c623db3e2497de68469c8de4d044b50acf9b2cf"
+  },
+  {
+    "from": "public/fonts/BodoniModa-Variable.woff2",
+    "to": "public/assets/fonts/bodoni-moda-variable.woff2",
+    "sha256": "c032219ef636f7b4932f7d1dc91bdab602c970f090770b546bea4effaab3463c"
+  },
+  {
+    "from": "public/fonts/OpenSans-Variable.woff2",
+    "to": "public/assets/fonts/open-sans-variable.woff2",
+    "sha256": "d8e4fe0452aa2076429a9bb5d8757d00a994dd95986cf950e9a1a371b9a072a0"
+  },
+  {
+    "from": "public/fonts/Sacramento-Regular.woff2",
+    "to": "public/assets/fonts/sacramento-regular.woff2",
+    "sha256": "2fcd867d2812578d001b0eca921848e24de91d01986f26e038be374ec7c5cfd2"
+  },
+  {
+    "from": "public/assets/cheetar-from-serengeti.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/cheetar-from-serengeti.jpg",
+    "sha256": "863022268329be470faf123f7312fd6885bd42fc1bd54b05baf933d3db004e64"
+  },
+  {
+    "from": "public/assets/6.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/6.jpg",
+    "sha256": "44ec83b404804edcff51e755e5b84d9e9aa56376a3cb5780afa196db995116de"
+  },
+  {
+    "from": "public/assets/image-69.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/image-69.jpg",
+    "sha256": "506f5de2da033fb898553761cef937089551a9f26da11148b5d35dc1887021d0"
+  },
+  {
+    "from": "public/assets/maasai-at-ngorongoro.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/maasai-at-ngorongoro.jpg",
+    "sha256": "c59d2cf9224fe2993ce6c4481e0fb08db73003a921e704fbe53b345d1844f87b"
+  },
+  {
+    "from": "public/assets/zanzibar-3.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/zanzibar-3.jpg",
+    "sha256": "344f49d903f6ec4ea4833f98d865bfa5f2c0df0e90fe5b2e2afa36f023222eb0"
+  },
+  {
+    "from": "public/assets/magazine.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/magazine.jpg",
+    "sha256": "fb6025934ba22b48839476c45b73a9d2806e192c99989e1ef024899eb5589a91"
+  },
+  {
+    "from": "public/assets/hipo-at-mahale.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/hipo-at-mahale.jpg",
+    "sha256": "fdcedb18aea3eee6f1f984f006d9e79e92d340bc90a72fecc163d75b823bec40"
+  },
+  {
+    "from": "public/assets/mafia-5.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/mafia-5.jpg",
+    "sha256": "6f660e783808c8c080a16abb47c7906871c2dc9f8ed343aa4663061d8b066339"
+  },
+  {
+    "from": "public/assets/flamingos-at-lake-natron.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/flamingos-at-lake-natron.jpg",
+    "sha256": "c30fabd38df958ae68dec8fa320d53cfe013d88b9883025f7bad9b205b966bc1"
+  },
+  {
+    "from": "public/assets/open-vehicle-safari.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/open-vehicle-safari.jpg",
+    "sha256": "c9deff45cd8a36169c59e5b84b5b97e97253a2c4959a277c65431433b333623e"
+  },
+  {
+    "from": "public/assets/kilimanjaro-forest.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/kilimanjaro-forest.jpg",
+    "sha256": "87400ebb026b07c5792fe2d5af5ef6437a3b71b68ab605f0df7e392c47cf15b0"
+  },
+  {
+    "from": "public/assets/mkomazi-rhino-2.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/mkomazi-rhino-2.jpg",
+    "sha256": "66c35071f75255c1bf05d6992b4dff535295e825aa2a143c121ada306089cef3"
+  },
+  {
+    "from": "public/assets/elephants-at-tarangire.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/elephants-at-tarangire.jpg",
+    "sha256": "5ff29003c4cc42fcd52e2117df93d3ece8d27375384fc9390fb1bae1fc0a2187"
+  },
+  {
+    "from": "public/assets/hadzabe.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/hadzabe.jpg",
+    "sha256": "9e3cd8c7728a3759401aa9d75b694a84eaa4c0c0c39b490d65d4ae394ab3d6f4"
+  },
+  {
+    "from": "public/assets/katavi.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/katavi.jpg",
+    "sha256": "38f5b2998003f285ebd41f5f45b351f28a78ab9d4d9ef476a09609c15862128d"
+  },
+  {
+    "from": "public/assets/umbwe-1.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/umbwe-1.jpg",
+    "sha256": "a2f5c58e03a7e0fd603761363ca91e88aa27bd837ef7c1a1b6d01c3cf4da200c"
+  },
+  {
+    "from": "public/assets/maasai-2-at-ngorongoro.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/maasai-2-at-ngorongoro.jpg",
+    "sha256": "dc793a79e80e82a7a380d121fded30c1715d965a72d55d479e4486a2c58704fb"
+  },
+  {
+    "from": "public/assets/vehicle-with-elephants.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/vehicle-with-elephants.jpg",
+    "sha256": "cc8245c043c6b8e3ae457024a97fa273ea7c3ad6e2e19a05ed32015805b88832"
+  },
+  {
+    "from": "public/assets/kilimanjaro-ascent.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/kilimanjaro-ascent.jpg",
+    "sha256": "459785eaf90d3c4f5ba7b51e79b044592e8093da9de765f10d64dc0ec37971ad"
+  },
+  {
+    "from": "public/assets/udzungwa.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/udzungwa.jpg",
+    "sha256": "e677cd0843585f29e65dd8640413b3859c48abc4272d7517aa232101175321fb"
+  },
+  {
+    "from": "public/assets/mafia-8.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/mafia-8.jpg",
+    "sha256": "c15090e75e47e519aa0109fd7d5eca283f0db4d6dbca5324f8bc6b399ddd9ad2"
+  },
+  {
+    "from": "public/assets/chair.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/chair.jpg",
+    "sha256": "ff85b73429ed7994554973bf3005eaa35a9638b0ea2365f2839993a9c9f402a3"
+  },
+  {
+    "from": "public/assets/image-30.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/image-30.jpg",
+    "sha256": "a17a9e3ee654cc8d63700fd8182ac798abbb0b097a5f204b28d2787a6e3039db"
+  },
+  {
+    "from": "public/assets/lake-tanganyika.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/lake-tanganyika.jpg",
+    "sha256": "5aae1ffe8d07bb711b95b90d29d262e40e0601c0603d0853ad4ca03a759a791a"
+  },
+  {
+    "from": "public/assets/lion-at-ruaha.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/lion-at-ruaha.jpg",
+    "sha256": "d029c7ad436dd105c71131d487c1f61266f1f1ac0ec6340a2ba02e16e58489e5"
+  },
+  {
+    "from": "public/assets/zebra-at-mikumi.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/zebra-at-mikumi.jpg",
+    "sha256": "532914e18a3ea68ea78889ee8f37c388785d1d7057c686320cf55b7a3de4d926"
+  },
+  {
+    "from": "public/assets/image-65.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/image-65.jpg",
+    "sha256": "6a8240c44f2dba9a732d176ccedee1ac62ad88dcfef12f8a86ee8d6fba0516ab"
+  },
+  {
+    "from": "public/assets/wildbeest-serengeti.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/wildbeest-serengeti.jpg",
+    "sha256": "eae678eb8f265fbec9d5f2951a24858f8e22c7c2bca6b759c3af15b9bb17a0b0"
+  },
+  {
+    "from": "public/assets/plane.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/plane.jpg",
+    "sha256": "df2d3c03fe77282e822157b0369c0001d94a299efcbb19e75b4d0450fcc745a4"
+  },
+  {
+    "from": "public/assets/girrafe-at-tarangire.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/girrafe-at-tarangire.jpg",
+    "sha256": "7f77c867f89957a26c10983c00185e1d4920b65335c4e1648c75fef247cdc9dd"
+  },
+  {
+    "from": "public/assets/kilimanjaro.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/kilimanjaro.jpg",
+    "sha256": "a9286d5bbda28d703ba0425ca13368daee67e27d1c5d57cd8de93ed5a9929f5a"
+  },
+  {
+    "from": "public/assets/rongai-1.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/rongai-1.jpg",
+    "sha256": "b76ee878d91ba1d589d31c27efe0676c22f556e8ccbe17be6ec64c09f626d4c0"
+  },
+  {
+    "from": "public/assets/chimpanzee-at-mahale.jpg",
+    "to": "old/assets-before-organization-2026-09-07/public-assets/chimpanzee-at-mahale.jpg",
+    "sha256": "3eedcb5f28e7785c83def74dd2995d03bf384f2529e758fd76fc14ac83a71598"
+  },
+  {
+    "from": "scripts/copy-assets.mjs",
+    "to": "old/assets-before-organization-2026-09-07/scripts/copy-assets.mjs",
+    "sha256": "74ea24c2af939ab77cea7c46966ce6dc581de0f6bd37d04fd1c317016087951d"
+  }
+]
