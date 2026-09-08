@@ -17,23 +17,23 @@ User decisions (2026-09-07):
 
 ## Next Step
 
-Phase 1 — write and run the extraction script over the 93 source entries.
+Nothing outstanding. Uncommitted — the user commits when they are ready.
 
 ## Current Phase
 
-Phase 1 — Extract
+All phases complete
 
 ## Phases
 
 ### Phase 1 — Extract the 93 records
-**Status:** in_progress
+**Status:** complete
 
 Throwaway parser reads `kanuth-adventures-itineraries.md` into structured JSON: number, source title,
 duration, url, price tiers, overview, day entries, included, excluded, inline notes, source circuit.
 Output is inspected for parse gaps, then becomes the seed for the committed data files.
 
 ### Phase 2 — Classify and correct
-**Status:** pending
+**Status:** complete
 
 Apply the blueprint's taxonomy and correction lists to every record:
 - `primary_region` — one catalogue home each; Zanzibar-only → Coast & Islands; Zanzibar-start safaris →
@@ -46,7 +46,7 @@ Apply the blueprint's taxonomy and correction lists to every record:
 - Presentation families for the near-identical variants (Meru, Ngorongoro Highlands, Saadani, Nyerere, Ruaha).
 
 ### Phase 3 — Write the data files
-**Status:** pending
+**Status:** complete
 
 `src/content/itineraries/{northern,southern,western,coast,across}.ts` plus `index.ts` (types, merged
 array, filter vocabulary, helpers). Hand-written in Terra's voice: titles, `card_summary` (one unique
@@ -54,7 +54,7 @@ array, filter vocabulary, helpers). Hand-written in Terra's voice: titles, `card
 Each record maps to a photograph from `src/assets/images`; honest `.placeholder` where nothing fits.
 
 ### Phase 4 — Catalogue page
-**Status:** pending
+**Status:** complete
 
 Rebuild `src/pages/itineraries.astro` per blueprint §Recommended catalogue page. Twelve cards rendered
 initially with the remainder in a `<template>` (blueprint: do not render all 93 at once), sticky filter
@@ -62,14 +62,14 @@ bar, six experience shortcuts, result count, clear filters, recommended/duration
 Vanilla JS only — the site ships no framework.
 
 ### Phase 5 — Detail pages
-**Status:** pending
+**Status:** complete
 
 `src/pages/itineraries/[slug].astro` with `getStaticPaths`, nine sections per blueprint §Recommended
 individual itinerary page. Print stylesheet behind "Download itinerary". Related journeys: shorter,
 longer, and a similar style elsewhere — never the current trip.
 
 ### Phase 6 — Wire up and verify
-**Status:** pending
+**Status:** complete
 
 Repoint header nav, retire/redirect the old journeys content, `npm run check`, `npm run build`,
 `npm run verify` where it applies, and a browser pass at phone/tablet/desktop.
@@ -82,6 +82,8 @@ Repoint header nav, retire/redirect the old journeys content, `npm run check`, `
 | Twelve cards in the DOM, rest in a `<template>` | Follows the blueprint's "do not render all 93 at once" while keeping one card template and a no-JS baseline |
 | Deep rewrite of titles/summaries/overviews/highlights; day text cleaned only | That is what a visitor reads while deciding; ~600 day entries of logistics prose is a separate pass |
 | "Download itinerary" is print-to-PDF | Keeps the blueprint's action without building a PDF pipeline |
+| Cards past the twelfth carry `hidden` rather than living in a `<template>` | Twelve render, the rest cost nothing (lazy images inside `display:none` are never fetched) and every detail page keeps a crawlable inbound link. A `<template>` would have met the letter of the rule and left 78 pages unlinked. |
+| Mobile filters open as a fixed bottom sheet, and the body is never scroll-locked | Inside the sticky bar they ate a third of the screen; locking the body lost the reader's scroll position |
 
 ## Errors Encountered
 

@@ -11,6 +11,7 @@
     "check": "astro check",
     "lint": "astro check",
     "verify": "node scripts/verify-rebuild.mjs",
+    "itineraries:data": "node scripts/build-itineraries.mjs",
     "deploy:check": "wrangler deploy --dry-run",
     "deploy": "npm run check && npm run build && wrangler deploy"
   },

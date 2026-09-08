@@ -1,0 +1,29 @@
+{
+  "reports": [
+    {
+      "width": 1440,
+      "homeCards": 8,
+      "regions": 5,
+      "shortcuts": "mountains verified",
+      "navigation": "detail links, region links, reload and back passed",
+      "layout": "passed"
+    },
+    {
+      "width": 768,
+      "homeCards": 8,
+      "regions": 5,
+      "shortcuts": "mountains verified",
+      "navigation": "detail links, region links, reload and back passed",
+      "layout": "passed"
+    },
+    {
+      "width": 390,
+      "homeCards": 8,
+      "regions": 5,
+      "shortcuts": "mountains verified",
+      "navigation": "detail links, region links, reload and back passed",
+      "layout": "passed"
+    }
+  ],
+  "failures": []
+}

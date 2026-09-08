@@ -26,6 +26,6 @@ export const primaryNav = [
   { name: 'The West', href: '/destinations/western-tanzania/' },
   { name: 'The Coast', href: '/destinations/coast-and-islands/' },
   { name: 'Trekking', href: '/mt-trekking/' },
-  { name: 'Itineraries', href: '/#journeys' },
+  { name: 'Itineraries', href: '/itineraries/' },
   { name: 'Purpose', href: '/#purpose' },
 ];

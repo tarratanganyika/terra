@@ -1,0 +1,69 @@
+---
+import Photo from './Photo.astro';
+import { shortLabels, priceLabel, comfortLabels, type Journey } from '../content/itineraries';
+
+interface Props { journey: Journey; index: number; hidden?: boolean }
+const { journey, index, hidden = false } = Astro.props;
+
+// Blueprint: never more than two tags on a card.
+const tags = journey.experience.slice(0, 2).map(tag => shortLabels[tag]).join(' & ');
+const meta = [
+  `Starts ${journey.startLabel}`,
+  comfortLabels[journey.comfort],
+].join(' · ');
+---
+<article
+  class="jcard"
+  hidden={hidden}
+  data-journey
+  data-region={journey.region}
+  data-experience={journey.experience.join(' ')}
+  data-duration={journey.durationBand}
+  data-start={journey.start}
+  data-comfort={journey.comfort}
+  data-transport={journey.transport.join(' ')}
+  data-days={journey.days}
+>
+  <a href={`/itineraries/${journey.slug}/`}>
+    <div class="jcard-media">
+    {journey.image
+      ? <Photo name={journey.image} alt={journey.alt ?? journey.title} class="jcard-image" eager={index < 3} sizes="(max-width:700px) 92vw, (max-width:1100px) 46vw, 31vw" widths={[400, 640, 900]} />
+      : <div class="jcard-placeholder jcard-image" aria-hidden="true"><span class="jcard-placeholder-name">{journey.destinations[0]}</span><span class="kicker">{journey.regionLabel}</span></div>}
+      <span class="jcard-duration">{journey.days === 1 ? '1 day' : `${journey.days} days`}</span>
+    </div>
+    <div class="jcard-body">
+    <p class="kicker jcard-tags">{journey.regionLabel}</p>
+    <h3 class="card-name">{journey.title}</h3>
+    <p class="jcard-meta">{meta}</p>
+    <p class="jcard-summary">{journey.summary}</p>
+    <p class="jcard-experience">{tags}</p>
+    <div class="jcard-footer"><p class="jcard-price">{priceLabel(journey)}</p>
+    <span class="jcard-action">View itinerary <span aria-hidden="true">→</span></span></div>
+    </div>
+  </a>
+</article>
+
+<style>
+  .jcard{min-width:0;background:var(--card);border-radius:6px;box-shadow:0 0 0 1px rgb(0 0 0 / .08),0 2px 4px rgb(0 0 0 / .025)}
+  .jcard a{display:flex;flex-direction:column;height:100%;color:inherit;border-radius:6px}
+  .jcard a:hover{color:inherit}
+  .jcard-media{position:relative;border-radius:6px 6px 0 0;overflow:hidden;outline:1px solid rgb(0 0 0 / .08);outline-offset:-1px}
+  .jcard :global(.jcard-image){width:100%;aspect-ratio:3/2;object-fit:cover;transition:opacity 180ms}
+  .jcard a:hover :global(.jcard-image){opacity:.9}
+  .jcard-duration{position:absolute;top:14px;left:14px;padding:6px 11px;border-radius:3px;background:var(--paper);color:var(--slate);font-size:var(--text-label);line-height:1.5;font-weight:600;font-variant-numeric:tabular-nums}
+  .jcard-body{display:flex;flex:1;flex-direction:column;padding:22px 24px 20px}
+  .jcard-tags{font-size:.75rem;color:var(--brown)}
+  .jcard .card-name{margin-top:7px;font-size:clamp(1.5rem,1.3rem + .3vw,1.75rem);line-height:1.2}
+  .jcard a:hover .card-name{color:var(--brown)}
+  .jcard-meta{margin-top:12px;font-size:var(--text-label);line-height:1.6;color:var(--muted)}
+  .jcard-summary{margin-top:14px;font-size:var(--text-small);line-height:1.65;color:var(--muted)}
+  .jcard-experience{margin-top:16px;margin-bottom:22px;font-size:var(--text-label);color:var(--muted)}
+  .jcard-footer{margin-top:auto;padding-top:16px;border-top:1px solid rgb(0 0 0 / .12)}
+  .jcard-price{font-size:var(--text-label);color:var(--muted)}
+  .jcard-action{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;font-size:var(--text-label);font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
+  .jcard-action>span{font-size:1.25rem;font-weight:400}
+  .jcard-placeholder{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:50px 24px 24px;text-align:center;background:repeating-linear-gradient(135deg,transparent,transparent 20px,rgb(82 58 20 / .035) 20px,rgb(82 58 20 / .035) 21px),#e9e4da;color:var(--brown)}
+  .jcard-placeholder-name{font-family:var(--font-display);font-size:1.75rem;line-height:1.2;text-wrap:balance}
+  .jcard-placeholder .kicker{font-size:.6875rem;color:var(--brown)}
+  @media(max-width:700px){.jcard-body{padding:20px}.jcard .card-name{font-size:1.625rem}}
+</style>

@@ -1,6 +1,6 @@
 # Terra Tanganyika Safaris
 
-A static Astro website with 12 main pages, a custom 404 page, locally hosted fonts and responsive WebP photographs. Page content is rendered at build time; small browser scripts handle navigation and email drafts.
+A static Astro website with 12 main pages, a journey catalogue with 90 individual itinerary pages, a custom 404 page, locally hosted fonts and responsive WebP photographs. Page content is rendered at build time; small browser scripts handle navigation, catalogue filtering and email drafts.
 
 ## Develop
 
@@ -47,6 +47,27 @@ Use lowercase, descriptive filenames separated by hyphens. Keep each photograph 
 The manifesto imports its four images directly from `src/assets/images/manifesto/`. Replace an image at its existing path to retain all references; if renaming or moving it, update its imports or `Photo` names. `npm run build` catches missing source photographs. Do not create another root `assets/` folder or copy source photographs into `public`; the social preview is the deliberate exception because it needs a stable public URL. Generated files in `dist/_astro/` are build output and should not be edited.
 
 Original website downloads, design screenshots and documents outside `src` and `public` are reference material, not build inputs. Duplicate public photographs and the retired WordPress `copy-assets.mjs` script are preserved locally under `old/assets-before-organization-2026-09-07/` (git-ignored). That script belongs to the archived migration workflow and should not be used to populate the current site.
+
+## Itineraries
+
+The catalogue at `/itineraries/` and every `/itineraries/<slug>/` page are built from `src/content/itineraries`:
+
+```text
+src/content/itineraries/
+├── index.ts        # Types, filter vocabulary, shared inclusions, derived helpers
+├── programmes.ts   # GENERATED — day-by-day, inclusions and price tiers, keyed by source slug
+├── northern.ts     # Editorial records: title, summary, overview, highlights, tags, image
+├── southern.ts
+├── western.ts
+├── coast.ts
+└── across.ts
+```
+
+The region files are hand-written and are where copy changes belong. `programmes.ts` is rebuilt from
+the sourced catalogue by `npm run itineraries:data` (`scripts/build-itineraries.mjs`), which also holds
+the copy-correction rewrite table; edit the script rather than the generated file. A record carrying
+`status: 'draft'` is deliberately withheld — it appears in neither the catalogue nor the routes — and
+its `hold` field records why.
 
 ## Verify
 

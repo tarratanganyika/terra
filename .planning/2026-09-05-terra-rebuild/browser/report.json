@@ -10,23 +10,23 @@
       "overflowElements": [
         {
           "tag": "A",
-          "class": "camp"
+          "class": "card journey"
+        },
+        {
+          "tag": "SPAN",
+          "class": "journey-media"
         },
         {
           "tag": "IMG",
-          "class": "ratio-45 round"
+          "class": "cover"
         },
         {
           "tag": "SPAN",
-          "class": "kicker plain"
+          "class": "journey-scrim"
         },
         {
           "tag": "SPAN",
-          "class": "card-name"
-        },
-        {
-          "tag": "SPAN",
-          "class": "note"
+          "class": "card-body"
         }
       ],
       "images": [],
@@ -75,10 +75,31 @@
     {
       "width": 390,
       "route": "/itineraries/",
-      "title": "Journeys shaped around you | Terra Tanganyika Safaris",
+      "title": "Itineraries | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
-      "overflowElements": [],
+      "overflowElements": [
+        {
+          "tag": "BUTTON",
+          "class": "shortcut"
+        },
+        {
+          "tag": "IMG",
+          "class": "shortcut-image"
+        },
+        {
+          "tag": "SPAN",
+          "class": "shortcut-label"
+        },
+        {
+          "tag": "SPAN",
+          "class": "shortcut-line"
+        },
+        {
+          "tag": "BUTTON",
+          "class": "shortcut"
+        }
+      ],
       "images": [],
       "horizontalWidth": 390
     },
@@ -151,23 +172,23 @@
       "overflowElements": [
         {
           "tag": "A",
-          "class": "camp"
+          "class": "card journey"
+        },
+        {
+          "tag": "SPAN",
+          "class": "journey-media"
         },
         {
           "tag": "IMG",
-          "class": "ratio-45 round"
+          "class": "cover"
         },
         {
           "tag": "SPAN",
-          "class": "kicker plain"
+          "class": "journey-scrim"
         },
         {
           "tag": "SPAN",
-          "class": "card-name"
-        },
-        {
-          "tag": "SPAN",
-          "class": "note"
+          "class": "card-body"
         }
       ],
       "images": [],
@@ -216,7 +237,7 @@
     {
       "width": 768,
       "route": "/itineraries/",
-      "title": "Journeys shaped around you | Terra Tanganyika Safaris",
+      "title": "Itineraries | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
       "overflowElements": [],
@@ -292,23 +313,23 @@
       "overflowElements": [
         {
           "tag": "A",
-          "class": "camp"
+          "class": "card journey"
+        },
+        {
+          "tag": "SPAN",
+          "class": "journey-media"
         },
         {
           "tag": "IMG",
-          "class": "ratio-45 round"
+          "class": "cover"
         },
         {
           "tag": "SPAN",
-          "class": "kicker plain"
+          "class": "journey-scrim"
         },
         {
           "tag": "SPAN",
-          "class": "card-name"
-        },
-        {
-          "tag": "SPAN",
-          "class": "note"
+          "class": "card-body"
         }
       ],
       "images": [],
@@ -357,7 +378,7 @@
     {
       "width": 1440,
       "route": "/itineraries/",
-      "title": "Journeys shaped around you | Terra Tanganyika Safaris",
+      "title": "Itineraries | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
       "overflowElements": [],
@@ -425,6 +446,7 @@
       "horizontalWidth": 1440
     }
   ],
-  "linksChecked": 36,
+  "linksChecked": 118,
+  "staticAssetsChecked": 5,
   "failures": []
 }

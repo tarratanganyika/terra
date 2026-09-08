@@ -639,7 +639,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 6 — Mto wa Mbu culture tourism",
-        "text": "A morning walk with a local guide visiting rice fields, banana plantations, markets, a primary school and an orphanage, with a meal prepared by a local family at their home. An afternoon visit to a Maasai boma where spontaneous Maasai dance and chanting provide an authentic tribal, cultural experience. Return to the agreed drop-off point in Arusha.",
+        "text": "A morning walk with a local guide visiting rice fields, banana plantations, markets, a primary school and an orphanage, with a meal prepared by a local family at their home. An afternoon visit to a Maasai boma hosted by the community, with dance and chanting. Return to the agreed drop-off point in Arusha.",
         "meals": "Breakfast & Lunch"
       }
     ],
@@ -797,7 +797,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 2 — Lake Natron sunrise & Maasai visit",
-        "text": "Wake up early to experience a sunrise over Lake Natron. Afterwards, take a guided tour to observe the flamingos and other wildlife at the lake. Following breakfast, visit a local Maasai family to learn about their culture and traditions. Engage in activities such as traditional dance or crafts, sharing stories with the family to gain deeper insights into their way of life. In the afternoon, depart from Lake Natron and begin your drive back to Arusha, with the opportunity to make scenic stops along the way for photos or exploration. Finally, arrive in Arusha to close the trip.",
+        "text": "Wake up early to experience a sunrise over Lake Natron. Afterwards, take a guided tour to observe the flamingos and other wildlife at the lake. Following breakfast, visit a local Maasai family to learn about their culture and traditions. Engage in activities such as traditional dance or crafts, sharing stories with the family who host you. In the afternoon, depart from Lake Natron and begin your drive back to Arusha, with the opportunity to make scenic stops along the way for photos or exploration. Finally, arrive in Arusha to close the trip.",
         "meals": "Breakfast & Lunch"
       }
     ],
@@ -1038,7 +1038,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 2 — Mwanza Town, Bujora Museum, Lamadi Village",
-        "text": "After breakfast, travel to the Bujora Sukuma tribal museum for anthropologist-led presentations on Sukuma history and culture, including traditional drama and snake dancing. Continue to Speke Bay for check-in and evening birdwatching along the lodge and lakeshore.",
+        "text": "After breakfast, travel to the Bujora Sukuma museum for anthropologist-led presentations on Sukuma history and culture, including traditional drama and snake dancing. Continue to Speke Bay for check-in and evening birdwatching along the lodge and lakeshore.",
         "stay": "Speke Bay Lodge / Speke Bay Campsite",
         "meals": "Breakfast, lunch, dinner"
       },
@@ -1442,7 +1442,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 5 — Culture tour and leisure break to Tarangire",
-        "text": "A morning walk with a local guide in Mto wa Mbu visiting rice fields, banana plantations, the local market, a primary school and an orphanage, with a meal prepared by a local family at their home. After lunch, a visit to a Maasai boma for spontaneous Maasai dance and chanting providing an authentic tribal cultural experience.",
+        "text": "A morning walk with a local guide in Mto wa Mbu visiting rice fields, banana plantations, the local market, a primary school and an orphanage, with a meal prepared by a local family at their home. After lunch, a visit to a Maasai boma hosted by the community, with dance and chanting.",
         "stay": "Lake Manyara Kilimamoja Lodge",
         "meals": "Breakfast, lunch, dinner"
       },
@@ -1700,13 +1700,13 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 6 — Cultural experiences and sunset at Lake Eyasi",
-        "text": "Join the Hadzabe Hadzabe community early in the morning for traditional activities including authentic hunting or gathering walks. Visit Datoga and blacksmith villages to learn metal-crafting techniques and cultural traditions, then relax along the Lake Eyasi shores for sunset.",
+        "text": "Join the Hadzabe community early in the morning for traditional activities including traditional hunting and gathering walks. Visit Datoga and blacksmith villages to learn metal-crafting techniques and cultural traditions, then relax along the Lake Eyasi shores for sunset.",
         "stay": "Chem Chem Campsite",
         "meals": "Breakfast, lunch, dinner"
       },
       {
         "label": "Day 7 — Lake Eyasi to Arusha via Mto wa Mbu",
-        "text": "Transit from the Lake Eyasi basin through the Mto wa Mbu multicultural hub, stopping for the local tribal market and community-led cultural tourism activities, then the overland drive back to Arusha in the late afternoon or evening.",
+        "text": "Transit from the Lake Eyasi basin through the Mto wa Mbu multicultural hub, stopping for the local market and community-led cultural tourism activities, then the overland drive back to Arusha in the late afternoon or evening.",
         "meals": "Breakfast & Lunch"
       }
     ],
@@ -1928,7 +1928,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 3 — Full day beach and Songo Mnara",
-        "text": "After breakfast, you visit the ruins and the village, where you will freely interact with local people, then on to observe hippos and birds. Use a Canoe down the Indian Ocean to experience beautiful views of Kilwa Island decorated with mangroves, coconut, palm trees, and ruins. Participants learn fishing techniques and can catch fish for meals. End your day by enjoying coffee with local people under the fig tree during the evening whilst listening to traditional stories.",
+        "text": "After breakfast, you visit the ruins and the village, and meet the people who live there, then on to observe hippos and birds. Use a Canoe down the Indian Ocean to experience beautiful views of Kilwa Island decorated with mangroves, coconut, palm trees, and ruins. Participants learn fishing techniques and can catch fish for meals. End your day by enjoying coffee under the fig tree with your hosts during the evening whilst listening to traditional stories.",
         "stay": "Kilwa Beach Lodge",
         "meals": "Breakfast, lunch, dinner"
       },
@@ -2072,7 +2072,7 @@ export const programmes: Record<string, Programme> = {
     "entries": [
       {
         "label": "Day 1 — Dar es Salaam to Maasai culture boma",
-        "text": "Early morning pickup from a Dar es Salaam hotel to Mikumi National Park, arriving by lunch. After rest at the bandas, a visit to a Maasai village to experience traditional customs and the nomadic lifestyle of this colourful Tanzanian tribe.",
+        "text": "Early morning pickup from a Dar es Salaam hotel to Mikumi National Park, arriving by lunch. After rest at the bandas, a visit to a Maasai village to experience traditional customs and the pastoralist life of the Maasai community here.",
         "stay": "Camp Bastian",
         "meals": "Lunch & Dinner"
       },
@@ -2232,7 +2232,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 12 — Tarangire to Mto wa Mbu culture tour",
-        "text": "An early morning game drive in Tarangire, then a late breakfast. Afternoon departure to Mto wa Mbu Village where a local guide walks you through an African farming village, a school, church, market and banana brewery. The 2-hour activity provides insight in the daily life of local people.",
+        "text": "An early morning game drive in Tarangire, then a late breakfast. Afternoon departure to Mto wa Mbu Village where a local guide walks you through an African farming village, a school, church, market and banana brewery. The 2-hour activity shows how the town works day to day.",
         "stay": "Ngorongoro Farm House Lodge",
         "meals": "Breakfast, lunch, dinner"
       },
@@ -2274,7 +2274,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 19 — Lake Natron to Arusha town via a Maasai family",
-        "text": "After breakfast, departure to Arusha via bumpy paths through remote Maasai areas with views of Ol Doinyo Lengai, the mountain of God, possibly seeing zebra and giraffe. A stop at a Maasai village for cultural learning about one of the most prominent tribes in Africa.",
+        "text": "After breakfast, departure to Arusha via bumpy paths through remote Maasai areas with views of Ol Doinyo Lengai, the mountain of God, possibly seeing zebra and giraffe. A stop at a Maasai village for cultural learning about one of the best-known pastoralist communities in East Africa.",
         "stay": "Kibo Palace Hotel",
         "meals": "Breakfast, lunch, dinner"
       },
@@ -2366,7 +2366,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 6 — Full day exploring Mikindani historical town",
-        "text": "A full day with a local guide in Mikindani, the beautiful and quiet Swahili stone town, which offers a rare and authentic glimpse into coastal life, with its narrow streets, coral stone houses, and rich blend of African, Arab, and European influences. Key sites include the German Boma and Old Fort, the Makumbusho Museum showcasing Swahili and Makonde culture, as well as important locations connected to the East African slave trade. Walking through town covers traditional Swahili architecture, mosques and the old harbour. Optional boat trips or guided village walks may be arranged.",
+        "text": "A full day with a local guide in Mikindani, the beautiful and quiet Swahili stone town, which offers a clear view of coastal life, with its narrow streets, coral stone houses, and rich blend of African, Arab, and European influences. Key sites include the German Boma and Old Fort, the Makumbusho Museum showcasing Swahili and Makonde culture, as well as important locations connected to the East African slave trade. Walking through town covers traditional Swahili architecture, mosques and the old harbour. Optional boat trips or guided village walks may be arranged.",
         "stay": "The Old Boma Hotel",
         "meals": "Breakfast, lunch, dinner"
       },
@@ -2574,7 +2574,7 @@ export const programmes: Record<string, Programme> = {
     "entries": [
       {
         "label": "Day 1 — Dar es Salaam to Mikumi and a Maasai village visit",
-        "text": "Early morning pickup in Dar es Salaam, transfer to the train station for the 09:00 SGR train to Morogoro, arriving 11:40. A driver-guide meets you for the 2-hour drive to Mikumi. After lodge check-in, visit a local Maasai community to learn about timeless customs, distinctive dress, and daily rituals.",
+        "text": "Early morning pickup in Dar es Salaam, transfer to the train station for the 09:00 SGR train to Morogoro, arriving 11:40. A driver-guide meets you for the 2-hour drive to Mikumi. After lodge check-in, visit a local Maasai community to learn about their history, their livestock and how the community lives now.",
         "stay": "Vuma Hill Tented Camp",
         "meals": "Lunch & Dinner"
       },
@@ -2711,7 +2711,7 @@ export const programmes: Record<string, Programme> = {
     "entries": [
       {
         "label": "Day 1 — Zanzibar to Dar es Salaam to Mikumi, with a Maasai visit",
-        "text": "Early morning pick up from your hotel in Zanzibar and transfer to the Stone Town ferry station for your boat to Dar es Salaam which leave at 6:30 am. On arrival at Dar es slaam you will be picked up and transfer to the Train station form your fast train (SGR) to Morogoro Town. After meeting your driver-guide, depart to Mikumi National Park, arriving in time for lunch. After a rest, visit a Maasai village, where you can learn about the customs and traditions of the Maasai, described as a colourful tribe from Tanzania with a nomadic, traditional lifestyle.",
+        "text": "Early morning pick up from your hotel in Zanzibar and transfer to the Stone Town ferry station for your boat to Dar es Salaam which leave at 6:30 am. On arrival at Dar es slaam you will be picked up and transfer to the Train station form your fast train (SGR) to Morogoro Town. After meeting your driver-guide, depart to Mikumi National Park, arriving in time for lunch. After a rest, visit a Maasai village, where you can learn about the customs and traditions of the Maasai, a pastoralist community whose herding still shapes this landscape.",
         "stay": "Camp Bastian",
         "meals": "Lunch & Dinner"
       },
@@ -2924,7 +2924,7 @@ export const programmes: Record<string, Programme> = {
     "entries": [
       {
         "label": "Day 1 — Dar es Salaam to Mikumi National Park, Maasai visit",
-        "text": "Early morning pickup from your Dar es Salaam hotel and departure to Mikumi, arriving in time for lunch. After lunch and a short break at camp, a visit to a Maasai village to learn about customs and traditions. The Maasai are a colourful tribe from Tanzania with a nomadic, traditional lifestyle.",
+        "text": "Early morning pickup from your Dar es Salaam hotel and departure to Mikumi, arriving in time for lunch. After lunch and a short break at camp, a visit to a Maasai village to learn about customs and traditions. The Maasai are a pastoralist community whose herding still shapes this landscape.",
         "stay": "Camp Bastian",
         "meals": "Lunch & Dinner"
       },
@@ -3022,7 +3022,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 3 — Nyerere to Mikumi National Park",
-        "text": "After breakfast, a 7–9 hour journey to Mikumi. After check-in, the evening includes an authentic opportunity to learn about Maasai traditions, music, and daily customs directly from the community.",
+        "text": "After breakfast, a 7–9 hour journey to Mikumi. After check-in, the evening includes an evening hosted by a Maasai family, with music and conversation directly from the community.",
         "stay": "Vuma Hill Tented Camp",
         "meals": "Breakfast, lunch, dinner"
       },
@@ -3669,7 +3669,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 2 — Full-day game drives and Maasai village visit",
-        "text": "The day begins before sunrise with a morning game drive during peak wildlife activity. A midday return allows brunch and optional pool relaxation or guided walks. An afternoon game drive explores further habitats and photo opportunities. Late afternoon brings an authentic cultural experience visiting a nearby Maasai community.",
+        "text": "The day begins before sunrise with a morning game drive during peak wildlife activity. A midday return allows brunch and optional pool relaxation or guided walks. An afternoon game drive explores further habitats and photo opportunities. Late afternoon brings a community-hosted visit to a nearby Maasai boma.",
         "stay": "Mikumi Wildlife Lodge",
         "meals": "Breakfast, lunch, dinner"
       },
@@ -3773,7 +3773,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "11:00 — Traditional Swahili lunch",
-        "text": "A delicious, authentic lunch at a local restaurant, featuring traditional Tanzanian cuisine and coastal Swahili flavors."
+        "text": "Lunch at a local restaurant, featuring traditional Tanzanian cuisine and coastal Swahili flavors."
       },
       {
         "label": "12:15 — TaSUBa (College of Arts)",
@@ -4573,7 +4573,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 3 — Gombe Stream National Park",
-        "text": "Post-breakfast chimp tracking in the forest; most groups return at lunchtime unless carrying packed meals. Afternoon options include more chimp tracking, beach walks, swimming or visits to local fishing villages for authentic African village experiences.",
+        "text": "Post-breakfast chimp tracking in the forest; most groups return at lunchtime unless carrying packed meals. Afternoon options include more chimp tracking, beach walks, swimming or visits to local fishing villages for village life on the lake shore.",
         "stay": "budget Tanapa Bandas / luxury Grey Stone Luxury Camp",
         "meals": "Breakfast, lunch, dinner"
       },
@@ -4741,7 +4741,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 14 — Hadzabe and Tarangire",
-        "text": "Before dawn you will be woken by your local guide to get ready for a bushman hunting safari. Participants join the hadzabe as they track primates and squirrels etc using their traditional bow and arrow, in the open and sparsley forested bush, not within a national park. Returning to the lodgings enables breakfast and barbecue preparation: You will share the meal with the Hadzabe who inhabit the region. The Hadzabe are among the few tribes in the world which continue to practice a semi nomadic life in the bush. A walk along Lake Eyasi reveals a long list of birds. After lunch, drive to Tarangire.",
+        "text": "Before dawn you will be woken by your local guide to get ready for a bushman hunting safari. Participants join the hadzabe as they track primates and squirrels etc using their traditional bow and arrow, in the open and sparsley forested bush, not within a national park. Returning to the lodgings enables breakfast and barbecue preparation: You will share the meal with the Hadzabe who inhabit the region. The Hadzabe are among the few communities in the world still living substantially by hunting and gathering. A walk along Lake Eyasi reveals a long list of birds. After lunch, drive to Tarangire.",
         "stay": "budget Tarangire Campsite / midrange Burunge Tented Camp / luxury Lemala Mpingo Ridge",
         "meals": "Breakfast, lunch, dinner"
       },

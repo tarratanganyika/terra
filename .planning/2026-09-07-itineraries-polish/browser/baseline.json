@@ -1,0 +1,34 @@
+[
+  {
+    "width": 1440,
+    "regionalLink": "false"
+  },
+  {
+    "width": 1440,
+    "cards": 6,
+    "links": [
+      "#plan",
+      "#plan",
+      "#plan",
+      "#plan",
+      "#plan",
+      "#plan"
+    ]
+  },
+  {
+    "width": 390,
+    "regionalLink": "false"
+  },
+  {
+    "width": 390,
+    "cards": 6,
+    "links": [
+      "#plan",
+      "#plan",
+      "#plan",
+      "#plan",
+      "#plan",
+      "#plan"
+    ]
+  }
+]

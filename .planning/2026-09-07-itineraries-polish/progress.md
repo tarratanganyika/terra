@@ -1,0 +1,8 @@
+# Progress
+- Inspected homepage, catalogue, shared JourneyCard, itinerary data, detail breadcrumbs and verification script.
+- Applying brainstorming, interface polish, writing-plans, planning-with-files and verification-before-completion skills within the user's authorized edit scope.
+- Homepage: eight canonical published journeys, correct titles/durations, individual detail links and regional collection browse links; mobile search now fills the row.
+- Catalogue: compact experience shortcuts; region counts; consistent image ratios; lighter destination placeholders; aligned card footers; larger filter targets; native mobile filter dialog; shareable/restorable filter URLs; repaired mountains shortcut; region breadcrumb links.
+- Astro check passed (0 errors/warnings/hints); production build passed (103 pages). Targeted Playwright check passed at 1440, 768 and 390px, with no exceptions, overflow or broken images. Verified eight distinct detail links, all region links, pagination, mountains shortcut, empty state, reload/back navigation, mobile focus restoration and no-JS baseline.
+- Independent requesting-code-review review found no blocking issues and one small mobile selected-tab visibility issue, now fixed. Running final verification after that change.
+- Final verification passed after the review fix: Astro check 0 errors/warnings/hints; production build 103 pages; targeted browser report 0 failures across 1440/768/390px; all five URL-selected region controls confirmed visible in their scrolling strip. `git diff --check` passed. No dependencies added, no commit or deployment.
