@@ -1,16 +1,241 @@
 ---
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import Photo from '../../components/Photo.astro';
+
+// Source: KINAPA's presentation to CAI Corsico–Milano ("Kinapa report – Italian Embassy"), translated from Italian.
+const facts = [
+  { head: '5,895 m', body: 'Africa’s highest point and the largest free-standing mountain in the world, built from three volcanic cones: Shira, Mawenzi and Kibo.' },
+  { head: '1,712 km²', body: 'Of national park since 2005, when the boundary came down the slopes to take in the whole montane forest reserve.' },
+  { head: '2,500+ plants', body: 'Alongside some 140 mammal species and 179 highland birds. A UNESCO World Heritage Site.' },
+];
+
+const gives = [
+  { head: 'Water', body: 'For homes, hydroelectric power and irrigation across the land below.' },
+  { head: 'Coffee', body: 'A real economic opportunity on the lower slopes, especially for young people and women.' },
+  { head: 'Work', body: 'Direct and indirect jobs, and TZS 84 billion in park revenue in 2023/24.' },
+  { head: 'Knowledge', body: 'Support for the communities around it, and a field site for local and international research.' },
+];
+
+const zones = [
+  { height: '5,690–5,895 m', name: 'Crater and ice', note: 'The summit and its ice cap, which is shrinking.' },
+  { height: '4,100 m +', name: 'Alpine desert' },
+  { height: '4,000 m', name: 'Alpine cushions', note: 'Low Helichrysum cushion plants.' },
+  { height: '3,500 m', name: 'Subalpine heath', note: 'Erica bush and the giant lobelia, Lobelia deckenii.' },
+  { height: '1,700–3,200 m', name: 'Montane rainforest', note: 'Ocotea forest thick with epiphytes around 2,400 m, Podocarpus near 2,700 m. The national park begins here.' },
+  { height: '1,100–1,700 m', name: 'Coffee and banana', note: 'Agroforestry farms, watered by the forest above.' },
+  { height: '700–1,100 m', name: 'Savanna and farmland' },
+];
+
+const pressures = [
+  'Climate change, and a summit ice cap retreating with it.',
+  'Land use on the park edge, invasive species and fire.',
+  'Illegal harvesting, encroachment on the boundary, and blocked migration routes and dispersal areas.',
+  'Conflict between people and wildlife.',
+  'The high cost of building infrastructure at altitude.',
+];
+
+const practices = [
+  'Raising the montane forest from forest reserve to national park, to keep it whole.',
+  'Restoring the lower montane forest: invasive exotic species out, indigenous trees in.',
+  'Trash In, Trash Out: everything carried up the mountain is carried back down.',
+  'Managed disposal of plastic bags and water bottles inside the park.',
+];
+
+const objectives = [
+  'Mountain education and sustainability that move people toward a zero footprint.',
+  'A culture of sustainability, and a circular economy that regenerates itself.',
+  'Formative mountain experiences for young people, in learning and in life.',
+  'Responsibility toward future generations, love for the environment, and health in everyday life.',
+  'Recognition for the volunteer organisations committed to the mountains.',
+  'The promotion of mountaineering.',
+  'Physical activity, healthy lifestyles and wellbeing for everyone.',
+];
+
+const story = [
+  {
+    when: '2024 · Ponte San Pietro, Bergamo',
+    title: 'A handshake over two flags',
+    body: 'CAI Bergamo meets Hon. Mahmoud Thabit Kombo, then Tanzania’s Ambassador to Italy and now its Minister for Foreign Affairs, with the Mayor of Ponte San Pietro, Matteo Macoli.',
+    image: 'purpose/ponte-san-pietro-2024.jpg',
+    alt: 'A handshake over the Italian and Tanzanian flags at CAI Ponte San Pietro, with the town’s mayor in his sash',
+    position: '36% 50%',
+  },
+  {
+    when: '2024 · Kilimanjaro',
+    title: 'The first expedition',
+    body: 'The first Save the Mountains climb on Kilimanjaro, and the first meetings with TANAPA to share the project.',
+    image: 'purpose/first-expedition-2024.jpg',
+    alt: 'Climbers holding the Save the Mountains banner beneath the Kilimanjaro National Park gate sign',
+    position: '44% 50%',
+  },
+  {
+    when: 'Moshi · Dar es Salaam · Bergamo',
+    title: 'Building the partnership',
+    body: 'A meeting at Moshi Co-operative University. An evening in Dar es Salaam with Italy’s Ambassador, Giuseppe Coppola, celebrating Italian sport. Then Tanzania’s new ambassador, Hon. Mbarouk Nassor Mbarouk, at the University of Bergamo and CAI Bergamo’s Palamonti.',
+    image: 'purpose/palamonti-bergamo.jpg',
+    alt: 'The project team and guests holding the Save the Mountains banner in front of a climbing wall in Bergamo',
+    position: '50% 100%',
+  },
+  {
+    when: '2025 · Kilimanjaro and Tarangire',
+    title: 'The official expedition',
+    body: 'Kilimanjaro Expedition 2025 climbs by the Umbwe route, visits the Materuni waterfalls and Tarangire National Park, and meets TANAPA, KINAPA and Ambassador Coppola officially.',
+    team: 'The team: Dario Nisoli, President of CAI Bergamo; Paolo Valoti, expedition leader; Damiano Carrara, CNSAS alpine rescue delegate for the IV Orobica zone; Benigno Carrara, President of the CAI Bergamo medical commission; with Elisabetta Valoti, Francesca Masper, Laura Ruberti, Lorenzo Cuni and Monica Brembilla.',
+    image: 'purpose/marangu-gate-2025.jpg',
+    alt: 'The 2025 expedition and park rangers holding the Save the Mountains banner at the Marangu route starting point',
+    position: '50% 90%',
+  },
+];
 ---
-<SiteLayout title="Save the Mountains" description="Discover Terra Tanganyika’s Save the Mountains and Their Cultural Heritages project, supporting Kilimanjaro’s watersheds, landscapes and living cultures.">
+<SiteLayout hero title="Save the Mountains" description="Save the Mountains and Their Cultural Heritage: Terra Tanganyika’s partnership with CAI Bergamo, TANAPA and KINAPA for Kilimanjaro’s forest, water, farms and living culture.">
   <main id="main">
-    <section class="purpose-opening"><div class="wrap"><span class="eyebrow">Travel with purpose</span><h1>Save the mountains.<br /><em>Preserve the stories.</em></h1><p>Kilimanjaro is more than a summit.<br />It is water, forest, livelihood, and home.</p></div><Photo name="trekking/kilimanjaro.jpg" alt="The snow-capped summit of Kilimanjaro above its green slopes" eager sizes="100vw" /></section>
-    <section class="wrap section-space project"><span class="eyebrow">Our commitment</span><div><h2>What happens on<br />the mountain reaches<br />far beyond it.</h2><p>Kilimanjaro’s forests feed rivers that sustain farms and communities below. Its landscapes are inseparable from the lives and traditions of the people on its slopes.</p><p>Save the Mountains and Their Cultural Heritages is Terra Tanganyika’s project with CAI Bergamo and TANAPA/KINAPA, connecting care for the watershed with support for coffee-farming communities and the mountain’s cultural heritage.</p><p>A portion of every booking supports this work. Ask our team about the project when you plan your journey.</p></div></section>
-    <section class="landscape"><figure><Photo name="trekking/kilimanjaro-ascent.jpg" alt="Porters and trekkers crossing Kilimanjaro’s high moorland with Kibo ahead" sizes="(max-width: 700px) 100vw, 55vw" /></figure><div><span class="eyebrow">One mountain, many connections</span><h2>The landscape<br />and its people.</h2><dl><div><dt>Water & forest</dt><dd>Care for the watershed that links the mountain’s upper slopes to the land below.</dd></div><div><dt>Farms & livelihoods</dt><dd>Support the coffee-farming communities whose daily lives are connected to this landscape.</dd></div><div><dt>Living heritage</dt><dd>Help keep the mountain’s stories, knowledge, and cultural traditions part of its future.</dd></div></dl></div></section>
-    <section class="wrap section-space section-end invitation"><span class="eyebrow">A conversation worth having</span><h2>Know the place<br />you’re travelling to.</h2><p>We welcome questions about the project, our partners, and how your journey connects to the work. Speak to us as you plan your time in Tanzania.</p><a class="text-link" href="/contacts/?region=Kilimanjaro">Ask us about the project <span aria-hidden="true">↗</span></a></section>
+
+    <section class="hero purpose-hero">
+      <Photo name="trekking/kilimanjaro.jpg" alt="The snow-capped summit of Kilimanjaro above its green slopes" class="cover" eager sizes="100vw" widths={[800, 1280, 1920]} />
+      <div class="hero-scrim"></div>
+      <div class="hero-copy">
+        <p class="kicker on-image">Travel with purpose</p>
+        <h1 style="max-width:18ch">Save the mountains. Preserve <em>the stories</em>.</h1>
+        <p class="lede" style="max-width:44ch">Kilimanjaro is more than a summit. It is water, forest, livelihood and home.</p>
+      </div>
+    </section>
+
+    <section class="shell-narrow pt-md">
+      <p class="lede strong" style="max-width:56ch">Save the Mountains and Their Cultural Heritage is a partnership between Terra Tanganyika, CAI Bergamo — the Bergamo section of the Club Alpino Italiano — and Tanzania National Parks, through Kilimanjaro National Park (KINAPA). Its premise is simple: care for the mountain is care for everyone who lives below it.</p>
+    </section>
+
+    <section class="shell pt-md">
+      <div class="split">
+        <h2 class="h-md" style="max-width:20ch">What happens on the mountain <em>reaches far beyond it</em></h2>
+        <p class="prose" style="max-width:46ch">Kilimanjaro’s forests feed the rivers that sustain farms and communities below, and its landscapes are inseparable from the lives and traditions of the people on its slopes.</p>
+      </div>
+      <div class="facts" style="margin-top:34px">
+        {facts.map(item => <div class="fact"><p class="fact-head">{item.head}</p><p class="prose">{item.body}</p></div>)}
+      </div>
+    </section>
+
+    <section class="band mt-lg">
+      <div class="shell">
+        <p class="kicker">Why it matters</p>
+        <h2 class="h-md" style="max-width:24ch;margin-top:12px">What the mountain <em>gives back</em></h2>
+        <div class="facts" style="margin-top:34px">
+          {gives.map(item => <div class="fact"><p class="fact-head">{item.head}</p><p class="prose">{item.body}</p></div>)}
+        </div>
+      </div>
+    </section>
+
+    <section class="shell pt-md pair flip">
+      <div class="shot sticky"><Photo name="trekking/kilimanjaro-montane-forest.jpg" alt="Closed montane forest on Kilimanjaro, moss along a wet trail" sizes="(max-width: 900px) 100vw, 45vw" /></div>
+      <div>
+        <p class="kicker">From the plains to Uhuru Peak</p>
+        <h2 class="h-md" style="max-width:18ch;margin-top:12px">Seven climates on <em>one mountain</em></h2>
+        <p class="prose" style="margin-top:20px;max-width:52ch">KINAPA looks after everything above about 1,700 m. The farms below that line depend on the forest it protects.</p>
+        <ul class="zones">
+          {zones.map(zone => (
+            <li>
+              <span class="zone-height">{zone.height}</span>
+              <span class="zone-name">{zone.name}</span>
+              {zone.note && <span class="zone-note">{zone.note}</span>}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <section class="shell pt-md pair">
+      <div class="shot sticky"><Photo name="trekking/kilimanjaro-glacier.jpg" alt="A glacier wall on the Kilimanjaro crater rim at first light" sizes="(max-width: 900px) 100vw, 45vw" /></div>
+      <div>
+        <p class="kicker">Under pressure</p>
+        <h2 class="h-md" style="max-width:20ch;margin-top:12px">Well protected, and <em>still fragile</em></h2>
+        <p class="prose" style="margin-top:20px;max-width:52ch">KINAPA works under Tanzania’s national parks, forest, wildlife and environmental laws, the TANAPA Strategic Plan 2020–2025 and its own General Management Plan 2016–2026, with teams for resource protection, ecological monitoring, community outreach and tourism. The pressures are real all the same.</p>
+        <ul class="ticks">{pressures.map(item => <li>{item}</li>)}</ul>
+        <h3 class="h-card" style="margin-top:40px">What the park is doing</h3>
+        <ul class="ticks">{practices.map(item => <li>{item}</li>)}</ul>
+      </div>
+    </section>
+
+    <section class="band-slate on-dark mt-lg">
+      <div class="shell">
+        <p class="kicker on-dark">From Italy to the world</p>
+        <h2 class="h-md" style="max-width:22ch;margin-top:12px">Objectives <em>we share</em></h2>
+        <ol class="objectives">{objectives.map(item => <li>{item}</li>)}</ol>
+      </div>
+    </section>
+
+    <section class="shell pt-md">
+      <div class="split">
+        <div>
+          <p class="kicker">The story so far</p>
+          <h2 class="h-md" style="max-width:20ch;margin-top:12px">From Bergamo <em>to the Marangu gate</em></h2>
+        </div>
+        <p class="prose" style="max-width:46ch">Two expeditions, and the meetings in Italy and Tanzania that built the partnership around them.</p>
+      </div>
+      <ol class="story">
+        {story.map(entry => (
+          <li>
+            <div class="shot"><Photo name={entry.image} alt={entry.alt} position={entry.position} sizes="(max-width: 900px) 100vw, 45vw" /></div>
+            <div>
+              <p class="kicker">{entry.when}</p>
+              <h3 class="h-card" style="margin-top:6px">{entry.title}</h3>
+              <p class="prose" style="margin-top:14px;max-width:52ch">{entry.body}</p>
+              {entry.team && <p class="team">{entry.team}</p>}
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="band mt-lg">
+      <div class="shell pair centred">
+        <div class="shot" style="aspect-ratio:4/3;max-width:560px"><Photo name="purpose/tarangire-2025.jpg" alt="Travellers beside Terra Tanganyika safari vehicles carrying Save the Mountains wheel covers in Tarangire" sizes="(max-width: 600px) 100vw, 560px" /></div>
+        <div>
+          <p class="kicker">In KINAPA’s words</p>
+          <blockquote class="quote">“The conservation of Kilimanjaro National Park is a vital livelihood for the community and for the country’s economy. We hope you will be good ambassadors for our beautiful park.”</blockquote>
+          <p class="prose" style="margin-top:24px;max-width:48ch">A portion of every booking with us supports this work.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Know the place <em>you’re travelling to</em></h2>
+      <p class="lede">Ask us about the project, our partners and how your journey connects to the work.</p>
+      <div class="cta-row">
+        <button type="button" class="pill" data-enquire>Ask about the project</button>
+        <a class="pill-ghost" href="/mt-trekking/">Compare the routes</a>
+      </div>
+    </section>
+
   </main>
 </SiteLayout>
+
 <style>
-  em{color:var(--gold)}.purpose-opening{padding-top:var(--space-section-lg);background:#e9e5d9}.purpose-opening h1{font-size:clamp(50px,6.5vw,92px);max-width:1050px}.purpose-opening p{margin-top:30px;color:var(--muted);font-size:var(--text-body)}.purpose-opening>:global(img){width:100%;height:510px;object-fit:cover;margin-top:60px}.project{display:grid;grid-template-columns:.7fr 1.3fr;gap:10%}.project h2{margin-bottom:30px}.project p{font-size:var(--text-body);color:var(--muted);max-width:650px}.landscape{display:grid;grid-template-columns:1.1fr 1fr;background:#e7eadf}.landscape figure{min-height:600px}.landscape figure :global(img){width:100%;height:100%;object-fit:cover}.landscape>div{padding:70px clamp(35px,6vw,90px);align-self:center}.landscape h2{font-size:var(--text-h2)}dl{margin:30px 0 0}dl>div{border-top:1px solid #c6cbbf;padding:18px 0}dt{font-family:var(--serif);font-size:var(--text-h3);line-height:1.3}dd{margin:10px 0 0;font-size:var(--text-body);color:var(--muted)}.invitation{max-width:780px;text-align:center}.invitation p{font-size:var(--text-body);color:var(--muted);margin:28px auto;max-width:550px}
-  @media(max-width:700px){.purpose-opening h1{font-size:49px}.purpose-opening>:global(img){height:350px;margin-top:40px}.project{grid-template-columns:1fr;gap:10px}.project h2{font-size:var(--text-h2)}.project p{font-size:var(--text-body)}.landscape{grid-template-columns:1fr}.landscape figure{min-height:0;height:360px}.landscape>div{padding:48px var(--gutter) var(--space-section-half)}.landscape dl>div:last-child{padding-bottom:0}.invitation{padding-top:var(--space-section-half)}.invitation{text-align:left}.invitation p{font-size:var(--text-body)}}
+  .purpose-hero{min-height:var(--hero-page)}
+  .split{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 40px}
+  .fact-head,.h-card{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-card);line-height:1.1667;color:var(--slate)}
+  .pair{display:grid;gap:clamp(24px,4vw,56px);align-items:start}
+  .sticky{aspect-ratio:4/3}
+  .zones,.ticks,.objectives,.story{list-style:none;margin:0;padding:0}
+  .zones{margin-top:28px;border-top:1px solid var(--rule)}
+  .zones li{display:grid;grid-template-columns:minmax(0,10rem) minmax(0,1fr);gap:2px 24px;padding:14px 0;border-bottom:1px solid var(--rule)}
+  .zone-height{font-size:var(--text-label);line-height:2;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--slate)}
+  .zone-name{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-card);line-height:1.1667;color:var(--slate)}
+  .zone-note{grid-column:2;font-size:var(--text-small);line-height:1.6;color:var(--muted)}
+  @media(max-width:560px){.zones li{grid-template-columns:1fr}.zone-note{grid-column:1}}
+  .ticks{margin-top:22px}
+  .ticks li{position:relative;padding:12px 0 12px 22px;border-top:1px solid var(--rule);font-size:var(--text-body);line-height:1.6;color:var(--muted)}
+  .ticks li::before{content:'';position:absolute;left:0;top:1.4em;width:10px;height:2px;background:var(--tt-gold)}
+  .objectives{margin-top:34px;counter-reset:objective;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 40px}
+  .objectives li{counter-increment:objective;display:grid;grid-template-columns:2.5rem 1fr;gap:12px;padding:16px 0;border-top:1px solid rgb(241 241 241 / .2);font-size:var(--text-body);line-height:1.6;color:#dedede}
+  .objectives li::before{content:counter(objective,decimal-leading-zero);font-size:var(--text-label);font-weight:600;line-height:2.6;color:var(--tt-gold-hover)}
+  .story{margin-top:34px}
+  .story>li{display:grid;gap:20px clamp(24px,4vw,56px);align-items:center;padding-block:clamp(28px,3vw,40px);border-top:1px solid var(--rule)}
+  .story .shot{aspect-ratio:16/10}
+  .team{margin-top:18px;max-width:52ch;border-left:2px solid var(--tt-gold);padding-left:16px;font-size:var(--text-small);line-height:1.6;color:var(--muted)}
+  .quote{margin-top:14px;font-size:var(--text-h3);line-height:1.25}
+  @media(min-width:900px){
+    .pair,.story>li{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+    .pair.centred{align-items:center}
+    .sticky{position:sticky;top:calc(var(--header-h) + 24px);aspect-ratio:4/5}
+    .flip>.shot{order:2}
+  }
 </style>

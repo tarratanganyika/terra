@@ -19,7 +19,7 @@ export const navigation = [
   { name: 'Our story', href: '/terra-tanganyika/' },
 ];
 
-// Primary navigation as designed: four regions, trekking, then two home anchors.
+// Primary navigation as designed: four regions, trekking, itineraries, then travel with purpose.
 export const primaryNav = [
   { name: 'The North', href: '/destinations/northern-tanzania/' },
   { name: 'The South', href: '/destinations/southern-tanzania/' },
@@ -27,5 +27,5 @@ export const primaryNav = [
   { name: 'The Coast', href: '/destinations/coast-and-islands/' },
   { name: 'Trekking', href: '/mt-trekking/' },
   { name: 'Itineraries', href: '/itineraries/' },
-  { name: 'Why Trevel With Us', href: '/#purpose' },
+  { name: 'Why Travel With Us', href: '/travel-with-purpose/save-the-mountains/' },
 ];
