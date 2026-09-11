@@ -20,6 +20,7 @@
   --shell:clamp(1280px,88vw,1600px);--pad:24px;--header-h:60px;
   /* Hero heights: lead page and interior pages. Keep growing on tall screens. */
   --hero-lead:max(560px,min(86vh,900px));--hero-page:max(470px,min(74vh,780px));
+  --image-fade-duration:1500ms;--image-fade-easing:linear;
   /* Content-to-content section gaps. Split the large gap across adjoining surfaces. */
   --space-section-lg:clamp(48px,5.56vw,80px);
   --space-section-md:clamp(44px,5vw,72px);

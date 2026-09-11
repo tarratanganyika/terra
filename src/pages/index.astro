@@ -106,7 +106,7 @@ const filters = ['All', ...Object.values(regionNames)];
         <div class="panel">
           <div class="panel-media">
             {panels.map((panel, index) => (
-              <div data-panel={index} data-off={index > 0 ? "" : undefined}>
+              <div data-panel={index} data-off={index > 0 ? "" : undefined} aria-hidden={index > 0 ? 'true' : 'false'}>
                 <Photo name={panel.img} alt={panel.alt} class="ratio-43 round" sizes="(max-width:900px) 100vw, 560px" />
               </div>
             ))}
@@ -238,7 +238,11 @@ const filters = ['All', ...Object.values(regionNames)];
 
   const showPanel = (next: number) => {
     panel = next;
-    panelParts.forEach(part => part.toggleAttribute('data-off', Number(part.dataset.panel) !== panel));
+    panelParts.forEach(part => {
+      const inactive = Number(part.dataset.panel) !== panel;
+      part.toggleAttribute('data-off', inactive);
+      part.setAttribute('aria-hidden', String(inactive));
+    });
     panelDots.forEach((dot, i) => dot.setAttribute('aria-current', String(i === panel)));
     armPanel();
   };
@@ -308,7 +312,7 @@ const filters = ['All', ...Object.values(regionNames)];
 
 <style>
   .home-hero{min-height:var(--hero-lead)}
-  .slide{position:absolute;inset:0;transition:opacity 1500ms linear}
+  .slide{position:absolute;inset:0;transition:opacity var(--image-fade-duration) var(--image-fade-easing)}
   .slide:not([data-slide="0"]){opacity:0}
   .slide :global(.drift){animation:tt-drift 20s ease-in-out infinite alternate}
   .hero-controls{position:absolute;bottom:26px;right:5%;z-index:2;display:flex;align-items:center;gap:12px}
@@ -352,6 +356,10 @@ const filters = ['All', ...Object.values(regionNames)];
   .panel-media>[data-panel],.panel-copy>[data-panel],.panel-links>[data-panel]{grid-area:1/1;width:100%;transition:opacity 800ms cubic-bezier(.4,0,.2,1),transform 800ms cubic-bezier(.4,0,.2,1),visibility 0s}
   .panel-links>[data-panel]{width:auto}
   .experiences [data-panel][data-off]{opacity:0;visibility:hidden;transition-delay:0s,0s,800ms}
+  .panel-media{isolation:isolate}
+  .panel-media>[data-panel]{z-index:1;transition:opacity var(--image-fade-duration) var(--image-fade-easing)}
+  .panel-media>[data-panel][data-off]{visibility:visible;pointer-events:none;transition-delay:0s}
+  .experiences .panel-media>[data-panel="0"]{z-index:0;opacity:1}
   .panel-copy>[data-panel][data-off]{transform:translateY(10px)}
   .panel-dots{display:flex;gap:9px}
   .panel-dots button{width:10px;height:10px;padding:0;border-radius:50%;border:1px solid #7a7a7a;background:transparent}

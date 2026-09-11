@@ -35,7 +35,7 @@ const initialScene = 'natron';
   <figure class="manifesto-figure" id="manifesto-photograph">
     <div class="manifesto-frame round">
       {scenes.map(scene => (
-        <div class="manifesto-image" data-manifesto-image={scene.id} data-active={scene.id === initialScene ? 'true' : 'false'} aria-hidden={scene.id !== initialScene ? 'true' : undefined}>
+        <div class="manifesto-image" data-manifesto-image={scene.id} data-base={scene.id === initialScene ? '' : undefined} data-active={scene.id === initialScene ? 'true' : 'false'} aria-hidden={scene.id !== initialScene ? 'true' : undefined}>
           <Image src={scene.image} alt={scene.alt} width={Math.min(scene.image.width, 1800)} widths={[480, 800, 1200, 1800].filter(width => width <= scene.image.width)} sizes="(max-width:1328px) calc(100vw - 48px), (max-width:1818px) calc(88vw - 48px), 1552px" format="webp" quality={80} loading="lazy" decoding="async" style={`object-position:${scene.position}`} />
         </div>
       ))}
@@ -184,7 +184,6 @@ const initialScene = 'natron';
 </script>
 
 <style>
-  .manifesto{--ease-out:cubic-bezier(.23,1,.32,1)}
   .intro{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(24px,4vw,64px);align-items:start}
   .intro h2{max-width:16ch}
   .intro .lede{max-width:48ch}
@@ -195,7 +194,9 @@ const initialScene = 'natron';
   .manifesto-line:focus-visible{border-radius:2px}
   .manifesto-figure{margin-top:clamp(32px,4vw,56px)}
   .manifesto-frame{position:relative;aspect-ratio:21/9;overflow:hidden;background:var(--band);isolation:isolate}
-  .manifesto-image{position:absolute;inset:0;opacity:0;transition:opacity 800ms var(--ease-out);pointer-events:none}
+  .manifesto-image{position:absolute;inset:0;z-index:1;opacity:0;transition:opacity var(--image-fade-duration) var(--image-fade-easing);pointer-events:none}
+  /* Like the hero, retain an opaque base beneath the fading photographs. */
+  .manifesto-image[data-base]{z-index:0;opacity:1}
   .manifesto-image[data-active="true"]{opacity:1}
   .manifesto-image img{width:100%;height:100%;object-fit:cover}
   .manifesto[data-instant="true"] .manifesto-image{transition:none}
