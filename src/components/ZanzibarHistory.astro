@@ -15,7 +15,7 @@ const stops = [
 ];
 ---
 <div class="shell town-opening">
-  <div class="town-copy">
+  <div class="town-copy" data-reveal>
     <p class="kicker place-mark"><span>01</span>Zanzibar — begin in Stone Town</p>
     <h2>A history you can <em>walk through</em></h2>
     <p class="lede">Give the town its own days. The beach can wait.</p>
@@ -24,7 +24,7 @@ const stops = [
     <a class="rule-link town-link" href="#stone-town-walk">Explore the historic sights <span aria-hidden="true">↓</span></a>
   </div>
   <figure class="doorway">
-    <div class="shot"><Photo name="destinations/coast/stone-town-door.jpg" alt="A carved Stone Town doorway set into a coral-stone wall" /></div>
+    <div class="shot" data-reveal="photo"><Photo name="destinations/coast/stone-town-door.jpg" alt="A carved Stone Town doorway set into a coral-stone wall" /></div>
     <figcaption class="caption">Start with the street, then look closely at the door.</figcaption>
   </figure>
 </div>
@@ -35,7 +35,7 @@ const stops = [
       <p class="kicker">The history behind the visit</p>
       <h3>More than the <em>sultans’ story</em></h3>
       <p class="prose">African seafaring communities built the foundations. Later rulers, merchants and colonial powers changed the island, often violently. A good visit holds the craftsmanship and the difficult history together.</p>
-      <div class="shot history-detail"><Photo name="destinations/coast/stone-town-lane.jpg" alt="A Stone Town lane in deep afternoon shade, inhabited upper floors above" /></div>
+      <div class="shot history-detail" data-reveal="photo"><Photo name="destinations/coast/stone-town-lane.jpg" alt="A Stone Town lane in deep afternoon shade, inhabited upper floors above" /></div>
     </div>
     <ol class="history-timeline" aria-label="A brief history of Zanzibar">
       {eras.map(era => <li><p class="era-date">{era.date}</p><h4>{era.title}</h4><p class="note">{era.text}</p></li>)}
@@ -85,10 +85,19 @@ const stops = [
   .history-intro h3{max-width:19ch;margin-top:14px}
   .history-intro .prose{margin-top:22px;max-width:40ch}
   .history-detail{aspect-ratio:1;margin-top:32px;max-width:360px}
-  .history-timeline{margin:0;padding:0;list-style:none}
-  .history-timeline li{position:relative;border-left:1px solid #a49c94;padding:0 0 28px 28px}
+  .history-timeline{position:relative;margin:0;padding:0;list-style:none}
+  .history-timeline::before{content:'';position:absolute;inset:0 auto 0 0;width:1px;background:#a49c94;transform-origin:top}
+  .history-timeline li{position:relative;padding:0 0 28px 28px}
   .history-timeline li:last-child{padding-bottom:0}
-  .history-timeline li::before{content:'';position:absolute;left:-4px;top:9px;width:7px;height:7px;background:var(--brown);border-radius:50%}
+  .history-timeline li::before{content:'';position:absolute;left:-3px;top:9px;width:7px;height:7px;background:var(--brown);border-radius:50%}
+  /* The spine follows the reader down the eras, its tip on a line 65% down the screen. */
+  @keyframes spine-draw{from{transform:scaleY(0)}}
+  @supports (animation-timeline:view()){
+    @media screen and (prefers-reduced-motion:no-preference){
+      .history-timeline{view-timeline:--eras block;view-timeline-inset:0% 35%}
+      .history-timeline::before{animation:spine-draw linear both;animation-timeline:--eras;animation-range:entry-crossing 0% entry-crossing 100%}
+    }
+  }
   .era-date{font-size:var(--text-label);font-weight:600;letter-spacing:.05em;color:var(--brown);font-variant-numeric:tabular-nums}
   .history-timeline h4{font-size:1.625rem;margin-top:5px}
   .history-timeline .note{margin-top:10px}
@@ -97,15 +106,22 @@ const stops = [
   .walk-heading h3{margin-top:14px;max-width:24ch}
   .walk-heading .prose{max-width:48ch}
   .walk-stops{padding:0;margin:32px 0 0;list-style:none}
-  .walk-stops li{display:grid;grid-template-columns:44px minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(16px,3vw,44px);padding:24px 0;border-top:1px solid var(--rule)}
+  .walk-stops li{display:grid;grid-template-columns:44px minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(16px,3vw,44px);padding:24px 0}
   .walk-number{font-family:var(--font-display);font-size:1.75rem;line-height:1.3;color:var(--brown);font-variant-numeric:tabular-nums}
   .walk-stops h4{font-size:var(--text-h3);margin-top:8px;max-width:22ch}
   .walk-stops .kicker{font-size:var(--text-label)}
   .walk-stops .prose{font-size:var(--text-small)}
-  .town-planning{border-block:1px solid var(--rule);padding-block:22px;display:grid;grid-template-columns:1fr 2fr;gap:14px 32px}
+  .town-planning{padding-block:22px;display:grid;grid-template-columns:1fr 2fr;gap:14px 32px}
   .town-planning .rule-link{grid-column:2;justify-self:start}
-  .history-sources{margin-top:18px;color:var(--muted);font-size:var(--text-label)}
-  .history-sources summary{cursor:pointer;min-height:44px;padding-block:10px;color:var(--slate)}
+  .history-sources{margin-top:18px;color:var(--muted);font-size:var(--text-label);interpolate-size:allow-keywords}
+  .history-sources summary{display:flex;align-items:center;gap:12px;list-style:none;cursor:pointer;min-height:44px;padding-block:10px;color:var(--slate)}
+  .history-sources summary::-webkit-details-marker{display:none}
+  .history-sources summary::after{content:'+';content:'+' / '';font-size:1.25rem;line-height:1;color:var(--brown);transition:transform 200ms var(--ease-out)}
+  .history-sources[open] summary::after{transform:rotate(45deg)}
+  /* Sources open to their own height where the browser can size to auto; elsewhere they open at once. */
+  .history-sources::details-content{block-size:0;overflow:clip;transition:block-size 200ms var(--ease-out),content-visibility 200ms allow-discrete}
+  .history-sources[open]::details-content{block-size:auto}
+  @media(prefers-reduced-motion:reduce){.history-sources::details-content{transition:none}}
   .history-sources ul{padding:0 0 10px 20px}
   .history-sources a{display:inline-block;padding-block:8px;text-decoration:underline;text-underline-offset:3px}
   @media(max-width:950px){

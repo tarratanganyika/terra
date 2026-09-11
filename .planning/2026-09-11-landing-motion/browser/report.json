@@ -1,0 +1,45 @@
+{
+  "viewports": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "invisibleReveals": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "invisibleReveals": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "invisibleReveals": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "invisibleReveals": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1800,
+      "scrollWidth": 1800,
+      "invisibleReveals": 0,
+      "brokenImages": []
+    }
+  ],
+  "checks": [
+    "one-time reveals, 10% speed intermediate transform/opacity, revisit",
+    "keyboard focus and initial hash expose targets",
+    "time-based journey speed, pause/resume with focused control, background suspension",
+    "filtered carousel skips hidden cards and loops without a seam",
+    "offscreen autoplay suspension",
+    "initial and live reduced motion, autoplay off, native instant scrolling",
+    "print readability",
+    "no-JavaScript content and anchor navigation"
+  ],
+  "errors": []
+}

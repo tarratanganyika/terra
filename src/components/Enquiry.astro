@@ -24,6 +24,7 @@ import { site } from '../content/site';
     event.preventDefault();
     document.querySelector<HTMLDialogElement>('#site-drawer')?.close();
     dialog.showModal();
+    document.body.classList.add('no-scroll');
   });
 
   const close = () => dialog.close();

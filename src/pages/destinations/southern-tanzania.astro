@@ -3,6 +3,7 @@ import SiteLayout from '../../layouts/SiteLayout.astro';
 import Photo from '../../components/Photo.astro';
 import JourneyCard from '../../components/JourneyCard.astro';
 import { published, recommended } from '../../content/itineraries';
+import '../../styles/reveal.css';
 
 /** The rail order is the page order: water, drought, forest, ridge, floodplain, coast.
     Weight is deliberately unequal — Ruaha carries the largest type on the page. */
@@ -56,11 +57,11 @@ const journeyCount = published.filter(journey => journey.region === 'southern').
     <section class="shell pt-md">
       <div class="atlas">
         <figure class="atlas-plate">
-          <Photo name="destinations/south/southern-circuit-map.png" alt="Southern Tanzania: each park drawn as a circle holding its true area, set against the Great Ruaha and Rufiji river system and the Indian Ocean coast" class="atlas-map" sizes="(max-width:900px) 100vw, 1140px" widths={[800, 1200, 1536]} />
+          <div class="atlas-frame" data-reveal="photo"><Photo name="destinations/south/southern-circuit-map.png" alt="Southern Tanzania: each park drawn as a circle holding its true area, set against the Great Ruaha and Rufiji river system and the Indian Ocean coast" class="atlas-map" sizes="(max-width:900px) 100vw, 1140px" widths={[800, 1200, 1536]} /></div>
           <figcaption class="caption">Each circle holds the park's true area at this scale. They are areas, not outlines — nobody's boundary is that tidy.</figcaption>
         </figure>
 
-        <div class="atlas-copy">
+        <div class="atlas-copy" data-reveal>
           <p class="kicker">Why you fly</p>
           <h2 class="h-md" style="margin-top:14px">Two parks the size of <em>small countries</em></h2>
           <p class="prose" style="margin-top:20px">Nyerere and Ruaha together cover more than 50,000 km². Put the whole northern circuit inside either one and you would still have room. That is the fact the south is organised around: the parks are not far apart because Tanzania is badly connected, they are far apart because they are enormous.</p>
@@ -94,9 +95,9 @@ const journeyCount = published.filter(journey => journey.region === 'southern').
 
       <section id="nyerere" class="mt-md">
         <div class="delta">
-          <div class="shot"><Photo name="destinations/south/rufiji-aerial.jpg" alt="The Rufiji seen from the air, channels and sandbanks braiding across the frame" /></div>
+          <div class="shot" data-reveal="photo"><Photo name="destinations/south/rufiji-aerial.jpg" alt="The Rufiji seen from the air, channels and sandbanks braiding across the frame" /></div>
         </div>
-        <div class="shell" style="padding-top:34px">
+        <div class="shell" style="padding-top:34px" data-reveal>
           <p class="kicker place-mark"><span>{mark('nyerere')}</span>Nyerere — the river decides</p>
           <div class="split" style="margin-top:14px">
             <h2 style="max-width:24ch">You travel this one <em>by water</em></h2>
@@ -104,20 +105,22 @@ const journeyCount = published.filter(journey => journey.region === 'southern').
           </div>
         </div>
         <div class="waterline">
-          <Photo name="wildlife/hippos-wading-in-river.jpg" alt="Two hippos wading through shallow water beside a green riverbank" position="50% 55%" sizes="(max-width:800px) 50vw, 28vw" />
-          <Photo name="destinations/south/wild-dogs-nyerere.jpg" alt="A pack of African wild dogs standing at the edge of the bush in Nyerere" sizes="(max-width:800px) 50vw, 22vw" />
-          <div class="placeholder"><span>image needed · the bow of the boat and a channel opening ahead, nobody in shot</span></div>
-          <div class="placeholder"><span>image needed · borassus palms along the bank at last light, reflected, no animals</span></div>
+          <div class="shot" data-reveal="photo"><Photo name="wildlife/hippos-wading-in-river.jpg" alt="Two hippos wading through shallow water beside a green riverbank" position="50% 55%" sizes="(max-width:800px) 50vw, 28vw" /></div>
+          <div class="shot" data-reveal="photo"><Photo name="destinations/south/wild-dogs-nyerere.jpg" alt="A pack of African wild dogs standing at the edge of the bush in Nyerere" sizes="(max-width:800px) 50vw, 22vw" /></div>
+          <div class="placeholder" data-reveal="photo"><span>image needed · the bow of the boat and a channel opening ahead, nobody in shot</span></div>
+          <div class="placeholder" data-reveal="photo"><span>image needed · borassus palms along the bank at last light, reflected, no animals</span></div>
         </div>
         <div class="shell"><p class="caption" style="max-width:56ch">A boat sits about two metres lower than a vehicle. Everything on the bank is then at eye level, or above it.</p></div>
       </section>
 
       <section id="ruaha" class="shell ruaha-title">
-        <p class="kicker place-mark"><span>{mark('ruaha')}</span>Ruaha — the deep end</p>
-        <h2>Big, dry, and <em>almost nobody there</em></h2>
+        <div data-reveal>
+          <p class="kicker place-mark"><span>{mark('ruaha')}</span>Ruaha — the deep end</p>
+          <h2>Big, dry, and <em>almost nobody there</em></h2>
+        </div>
       </section>
       <div class="riverbed">
-        <div class="shot"><Photo name="destinations/south/great-ruaha-riverbed.jpg" alt="The Great Ruaha riverbed in the dry season, sand and standing pools" /></div>
+        <div class="shot" data-reveal="photo"><Photo name="destinations/south/great-ruaha-riverbed.jpg" alt="The Great Ruaha riverbed in the dry season, sand and standing pools" /></div>
       </div>
       <section class="shell ruaha-copy">
         <div>
@@ -132,20 +135,20 @@ const journeyCount = published.filter(journey => journey.region === 'southern').
       <section class="shell pt-half">
         <div class="pools">
           <figure>
-            <Photo name="wildlife/lion-pride-at-waterhole.jpg" alt="A pride of lions gathered at a waterhole, reflected in the still water" class="ratio-1610 round" position="50% 55%" sizes="(max-width:900px) 100vw, 52vw" />
+            <div class="shot" data-reveal="photo"><Photo name="wildlife/lion-pride-at-waterhole.jpg" alt="A pride of lions gathered at a waterhole, reflected in the still water" class="ratio-1610" position="50% 55%" sizes="(max-width:900px) 100vw, 52vw" /></div>
             <figcaption class="caption">By September the pools are the only water for a long way, and the whole park is arranged around them.</figcaption>
           </figure>
           <div class="pools-stack">
-            <Photo name="destinations/south/giraffe-sunset-ruaha.jpg" alt="A giraffe standing against the sun setting over Ruaha, acacia in silhouette" class="ratio-43 round" sizes="(max-width:800px) 50vw, 24vw" />
-            <Photo name="wildlife/lioness-resting-on-rock.jpg" alt="A lioness resting on a rounded rock and looking across the grassland" class="ratio-43 round" position="50% 45%" sizes="(max-width:800px) 50vw, 24vw" />
+            <div class="shot" data-reveal="photo"><Photo name="destinations/south/giraffe-sunset-ruaha.jpg" alt="A giraffe standing against the sun setting over Ruaha, acacia in silhouette" class="ratio-43" sizes="(max-width:800px) 50vw, 24vw" /></div>
+            <div class="shot" data-reveal="photo"><Photo name="wildlife/lioness-resting-on-rock.jpg" alt="A lioness resting on a rounded rock and looking across the grassland" class="ratio-43" position="50% 45%" sizes="(max-width:800px) 50vw, 24vw" /></div>
           </div>
         </div>
       </section>
 
       <section id="udzungwa" class="band mt-lg">
         <div class="shell pair">
-          <div class="shot falls"><Photo name="destinations/south/sanje-falls.jpg" alt="Sanje Falls dropping through close forest in the Udzungwa Mountains" /></div>
-          <div>
+          <div class="shot falls" data-reveal="photo"><Photo name="destinations/south/sanje-falls.jpg" alt="Sanje Falls dropping through close forest in the Udzungwa Mountains" /></div>
+          <div data-reveal>
             <p class="kicker place-mark"><span>{mark('udzungwa')}</span>Udzungwa — the page turns green</p>
             <h2 class="h-md" style="max-width:20ch;margin-top:14px">No roads through it, <em>only paths</em></h2>
             <p class="prose" style="margin-top:20px;max-width:44ch">The Eastern Arc mountains have been forested long enough to evolve their own species. Two primates here — the Udzungwa red colobus and the Sanje mangabey — live nowhere else on earth. Sanje Falls drops around 170 m in three stages, and the only way to any of it is on foot.</p>
@@ -154,15 +157,15 @@ const journeyCount = published.filter(journey => journey.region === 'southern').
         </div>
         <div class="shell">
           <div class="canopy">
-            <div class="shot"><Photo name="destinations/south/udzungwa-canopy.jpg" alt="Closed forest canopy seen from below, looking straight up" /></div>
-            <div class="shot"><Photo name="destinations/south/udzungwa-red-colobus.jpg" alt="An Udzungwa red colobus high in the forest canopy" /></div>
-            <div class="shot"><Photo name="destinations/south/udzungwa-forest-path.jpg" alt="A forest path climbing over roots and wet stone in the Udzungwa Mountains" /></div>
+            <div class="shot" data-reveal="photo"><Photo name="destinations/south/udzungwa-canopy.jpg" alt="Closed forest canopy seen from below, looking straight up" /></div>
+            <div class="shot" data-reveal="photo"><Photo name="destinations/south/udzungwa-red-colobus.jpg" alt="An Udzungwa red colobus high in the forest canopy" /></div>
+            <div class="shot" data-reveal="photo"><Photo name="destinations/south/udzungwa-forest-path.jpg" alt="A forest path climbing over roots and wet stone in the Udzungwa Mountains" /></div>
           </div>
         </div>
       </section>
 
       <section id="uluguru" class="shell pt-md">
-        <div class="uluguru">
+        <div class="uluguru" data-reveal>
           <div>
             <p class="kicker place-mark"><span>{mark('uluguru')}</span>Uluguru — the other Eastern Arc</p>
             <p class="uluguru-quote">Three hours from Dar es Salaam there is a ridge with its own birds, farmed to the treeline and forested above it.</p>
@@ -170,61 +173,61 @@ const journeyCount = published.filter(journey => journey.region === 'southern').
           <p class="prose" style="max-width:44ch">The Uluguru rise straight out of Morogoro to over two thousand metres. The lower slopes are terraced and worked hard; the forest that survives above them is old enough to hold species found on this massif and no other, including the Uluguru bush-shrike. Bondwa is the usual day's walk, and Choma waterfall the usual reason to keep going.</p>
         </div>
         <div class="ridge-pair">
-          <div class="shot"><Photo name="destinations/south/uluguru-ridge.jpg" alt="The Uluguru ridge rising above Morogoro, the town small at its foot" /></div>
-          <div class="shot"><Photo name="destinations/south/uluguru-terraces.jpg" alt="Terraced hillside cultivation with the forest edge above it" /></div>
+          <div class="shot" data-reveal="photo"><Photo name="destinations/south/uluguru-ridge.jpg" alt="The Uluguru ridge rising above Morogoro, the town small at its foot" /></div>
+          <div class="shot" data-reveal="photo"><Photo name="destinations/south/uluguru-terraces.jpg" alt="Terraced hillside cultivation with the forest edge above it" /></div>
         </div>
         <p class="caption" style="max-width:62ch">The line where the farming stops and the forest starts is the whole story of the Eastern Arc, and it is visible from the road.</p>
       </section>
 
       <section id="mikumi" class="shell mikumi pt-md">
-        <div>
+        <div data-reveal>
           <p class="kicker place-mark"><span>{mark('mikumi')}</span>Mikumi — the one you can drive to</p>
           <h2 class="h-sm" style="max-width:22ch;margin-top:14px">Open country, <em>five hours from the city</em></h2>
           <p class="prose" style="margin-top:18px;max-width:44ch">Closest of the southern parks to Dar es Salaam and reachable by road or on the train. The Mkata floodplain gives it open, easy game viewing, which makes it a sensible first or last stop rather than the centre of a trip. Its southern boundary runs into Nyerere, so the animals treat the two as one place even though the map does not.</p>
           <p class="note" style="margin-top:18px;max-width:44ch">The highway to Zambia runs straight through the park. There are speed limits through it, and they exist for a reason.</p>
         </div>
         <div class="mkata">
-          <Photo name="destinations/south/giraffe-mikumi.jpg" alt="Giraffes on the open Mkata floodplain in Mikumi, acacia scattered across the grass and the escarpment behind" class="ratio-1610 round" sizes="(max-width:640px) 100vw, 50vw" />
-          <Photo name="wildlife/zebra-herd-in-tall-grass.jpg" alt="A herd of zebras standing close together in tall green grass" class="ratio-43 round" position="50% 50%" sizes="(max-width:900px) 100vw, 30vw" />
+          <div class="shot" data-reveal="photo"><Photo name="destinations/south/giraffe-mikumi.jpg" alt="Giraffes on the open Mkata floodplain in Mikumi, acacia scattered across the grass and the escarpment behind" class="ratio-1610" sizes="(max-width:640px) 100vw, (max-width:1000px) 60vw, 32vw" /></div>
+          <div class="shot" data-reveal="photo"><Photo name="wildlife/zebra-herd-in-tall-grass.jpg" alt="A herd of zebras standing close together in tall green grass" class="ratio-43" position="50% 50%" sizes="(max-width:640px) 100vw, (max-width:1000px) 40vw, 20vw" /></div>
         </div>
       </section>
 
       <section id="saadani" class="band-slate mt-lg">
         <div class="shell saadani on-dark">
-          <div>
+          <div data-reveal>
             <p class="kicker place-mark on-dark"><span>{mark('saadani')}</span>Saadani — where it stops being land</p>
             <h2 class="h-md" style="margin-top:14px">The only park with <em>a beach</em></h2>
             <p class="prose" style="margin-top:20px;max-width:44ch">Saadani is the one Tanzanian national park that runs to the Indian Ocean. Buffalo and elephant use the beach; green turtles nest on it. The Wami River comes out through mangroves at the southern end and is travelled by boat, hippo and crocodile included.</p>
             <p class="prose" style="max-width:44ch">The village it is named for was a working port in the nineteenth century, on the inland caravan routes and the trade in people that used them. That history is not decoration, and it is why the place has a name older than the park.</p>
           </div>
-          <Photo name="destinations/south/elephants-saadani.jpg" alt="Elephants walking the sand at Saadani where the bush runs right down to the beach" class="ratio-1610 round" sizes="(max-width:900px) 100vw, 45vw" />
+          <div class="shot" data-reveal="photo"><Photo name="destinations/south/elephants-saadani.jpg" alt="Elephants walking the sand at Saadani where the bush runs right down to the beach" class="ratio-1610" sizes="(max-width:800px) 100vw, 45vw" /></div>
         </div>
         <div class="shell">
           <div class="wami">
-            <div class="shot"><Photo name="destinations/south/wami-river-boat.jpg" alt="The mouth of the Wami River at Saadani, wooded banks on both sides" /></div>
-            <div class="placeholder night"><span>image needed · hoofprints or elephant tracks across wet sand, tide line in frame, no animal</span></div>
+            <div class="shot" data-reveal="photo"><Photo name="destinations/south/wami-river-boat.jpg" alt="The mouth of the Wami River at Saadani, wooded banks on both sides" /></div>
+            <div class="placeholder night" data-reveal="photo"><span>image needed · hoofprints or elephant tracks across wet sand, tide line in frame, no animal</span></div>
           </div>
         </div>
       </section>
     </div>
 
     <section class="shell pt-md">
-      <div class="split">
+      <div class="split" data-reveal>
         <h2 class="h-md" style="max-width:20ch">Journeys through <em>the south</em></h2>
         <p class="prose" style="max-width:46ch">Routes that already run between these places, by air, by road and on the train. Any of them can be lengthened, shortened or rebuilt around the week you can travel.</p>
       </div>
       <div class="journeys">
         {journeys.map((journey, index) => <JourneyCard journey={journey} index={index} />)}
       </div>
-      <a class="rule-link" href="/itineraries/?region=southern" style="margin-top:34px">All {journeyCount} southern journeys →</a>
+      <a class="rule-link" href="/itineraries/?region=southern" style="margin-top:34px">All {journeyCount} southern journeys <span aria-hidden="true">→</span></a>
     </section>
 
-    <section class="cta">
+    <section class="cta" data-reveal>
       <h2 style="max-width:20ch">Quiet is the <em>whole point</em></h2>
       <p class="lede">Tell us how long you have, and we will work out which two of these it is worth flying between.</p>
       <div class="cta-row">
         <button type="button" class="pill" data-enquire>Plan the south</button>
-        <a class="pill-ghost" href="/destinations/western-tanzania/">Next: the west →</a>
+        <a class="pill-ghost" href="/destinations/western-tanzania/">Next: the west <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
@@ -232,6 +235,10 @@ const journeyCount = published.filter(journey => journey.region === 'southern').
 </SiteLayout>
 
 <script>
+  import { initReveals } from '../../scripts/reveal';
+
+  initReveals(document.querySelector<HTMLElement>('#main')!);
+
   const links = new Map(
     [...document.querySelectorAll<HTMLAnchorElement>('[data-place-link]')].map(link => [link.dataset.placeLink!, link]),
   );
@@ -261,6 +268,18 @@ const journeyCount = published.filter(journey => journey.region === 'southern').
   .place-mark span{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:1.375rem;font-weight:400;letter-spacing:0;color:var(--tt-gold)}
   .place-mark.on-dark span{color:var(--tt-gold-hover)}
 
+  /* Motion: the south is organised around water, so photographs unmask the way it moves.
+     East with the river: the atlas and Nyerere open left to right. The atlas never settles, so its labels don't zoom. */
+  .atlas-frame[data-reveal-state="pending"],
+  .delta .shot[data-reveal-state="pending"],
+  .waterline>[data-reveal-state="pending"]{clip-path:inset(0 100% 0 0)}
+  .atlas-plate .atlas-frame :global(img){animation:none;transform:none}
+  /* Sanje Falls drops. */
+  .falls[data-reveal-state="pending"]{clip-path:inset(0 0 100% 0)}
+
+  a>span[aria-hidden]{display:inline-block;transition:transform 200ms var(--ease-out)}
+  @media(hover:hover) and (pointer:fine){a:hover>span[aria-hidden]{transform:translateX(4px)}}
+
   /* ponytail: rail duplicated from the north page rather than lifted into global.css —
      that component is being reworked on the north right now. Consolidate once it settles. */
   .places{position:relative}
@@ -280,8 +299,8 @@ const journeyCount = published.filter(journey => journey.region === 'southern').
   .facts-scroll{margin-top:var(--space-section-half);overflow-x:auto}
   .facts-table{width:100%;min-width:660px;border-collapse:collapse;text-align:left}
   .facts-table caption{caption-side:bottom;margin-top:14px;text-align:left}
-  .facts-table th,.facts-table td{border-top:1px solid var(--rule);padding:14px 20px 14px 0;vertical-align:top;font-size:var(--text-small);line-height:1.6;font-weight:400;color:var(--muted)}
-  .facts-table thead th{border-top:0;border-bottom:1px solid var(--slate);padding-top:0;font-size:var(--text-label);line-height:2;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
+  .facts-table th,.facts-table td{padding:14px 20px 14px 0;vertical-align:top;font-size:var(--text-small);line-height:1.6;font-weight:400;color:var(--muted)}
+  .facts-table thead th{padding-top:0;font-size:var(--text-label);line-height:2;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
   .facts-table tbody th{width:14%;font-weight:600;color:var(--slate)}
   .facts-table .num{width:10%;white-space:nowrap;font-variant-numeric:tabular-nums}
 
@@ -303,10 +322,9 @@ const journeyCount = published.filter(journey => journey.region === 'southern').
   .pools-stack{display:grid;gap:clamp(10px,1.6vw,16px)}
 
   dl{margin-top:26px;display:grid;grid-template-columns:auto 1fr;font-size:var(--text-small)}
-  dt,dd{border-top:1px solid var(--rule);padding:10px 0;margin:0}
+  dt,dd{padding:10px 0;margin:0}
   dt{font-size:var(--text-label);line-height:2;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
   dd{text-align:right;color:var(--muted)}
-  dt:last-of-type,dd:last-of-type{border-bottom:1px solid var(--rule)}
 
   /* Udzungwa stands up: everything in this chapter is taller than it is wide. */
   .pair{display:grid;grid-template-columns:minmax(220px,.72fr) 1fr;gap:clamp(28px,5vw,64px);align-items:center}
@@ -315,16 +333,17 @@ const journeyCount = published.filter(journey => journey.region === 'southern').
   .canopy>*{aspect-ratio:2/3}
   .canopy>*:nth-child(2){margin-top:clamp(14px,3vw,44px)}
 
-  .uluguru{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(24px,5vw,72px);align-items:center}
+  .uluguru{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,72px);align-items:center}
   .uluguru-quote{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-h3);line-height:1.2;color:var(--slate);max-width:30ch;margin-top:16px}
   .ridge-pair{display:grid;grid-template-columns:1.45fr 1fr;gap:clamp(12px,2vw,24px);margin-top:clamp(26px,4vw,52px)}
   .ridge-pair>*{aspect-ratio:16/10}
   .ridge-pair+.caption{margin-top:16px}
 
-  .mikumi{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(24px,4vw,56px);align-items:center}
-  .mkata{display:grid;grid-template-columns:1.55fr 1fr;gap:12px;align-items:start}
+  .mikumi{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+  /* Both frames share one height: the floodplain wide, the herd close. */
+  .mkata{display:grid;grid-template-columns:1.55fr 1fr;gap:12px}
 
-  .saadani{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(28px,5vw,64px);align-items:center}
+  .saadani{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,64px);align-items:center}
   .wami{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(12px,2vw,20px);margin-top:var(--space-section-half)}
   .wami>*{aspect-ratio:16/9}
 
@@ -332,6 +351,7 @@ const journeyCount = published.filter(journey => journey.region === 'southern').
 
   @media(max-width:1000px){
     .ruaha-copy{grid-template-columns:1fr;gap:clamp(24px,5vw,40px)}
+    .mikumi{grid-template-columns:1fr}
     .journeys{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
   @media(max-width:760px){
@@ -339,14 +359,14 @@ const journeyCount = published.filter(journey => journey.region === 'southern').
     .facts-table,.facts-table tbody{display:block;min-width:0}
     .facts-table caption{display:block;margin:0 0 16px}
     .facts-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-    .facts-table tr{display:grid;gap:4px;border-top:1px solid var(--rule);padding:16px 0}
+    .facts-table tr{display:grid;gap:4px;padding:16px 0}
     .facts-table th,.facts-table td{border:0;padding:0;width:auto}
     .facts-table tbody th{font-size:var(--text-body);color:var(--slate)}
     .facts-table .num::before{content:'Nights: '}
   }
   @media(max-width:800px){
     .waterline{grid-template-columns:repeat(2,1fr);height:auto;grid-auto-rows:38vw}
-    .pair{grid-template-columns:1fr}
+    .pair,.uluguru,.saadani{grid-template-columns:1fr}
     .falls{aspect-ratio:3/4;max-width:420px}
     .pools{grid-template-columns:1fr}
     .pools-stack{grid-template-columns:1fr 1fr}

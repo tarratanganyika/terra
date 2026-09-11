@@ -4,6 +4,7 @@ import Photo from '../../components/Photo.astro';
 import JourneyCard from '../../components/JourneyCard.astro';
 import CoastAtlas from '../../components/CoastAtlas.astro';
 import ZanzibarHistory from '../../components/ZanzibarHistory.astro';
+import '../../styles/reveal.css';
 import { published } from '../../content/itineraries';
 
 const chapters = [
@@ -34,9 +35,9 @@ const journeys = selectedSlugs.flatMap(slug => coastJourneys.filter(journey => j
 <SiteLayout title="Islands & the Coast" description="Explore Tanzania’s Indian Ocean coast: Stone Town and Zanzibar, Pemba, Mafia Island, Kilwa and the mainland. Swahili history, marine habitats and private journeys.">
   <main id="main" class="coast-page">
     <section class="coast-hero shell" aria-labelledby="coast-title">
-      <div class="hero-heading">
+      <div class="hero-heading" data-enter>
         <div><p class="kicker">Tanzania / The Indian Ocean</p><h1 id="coast-title">Islands &amp; the coast</h1></div>
-        <p class="hero-deck">A country connected<br />by the ocean.</p>
+        <p class="hero-deck">A country connected <br />by the ocean.</p>
       </div>
       <figure class="harbour-frame">
         <div class="shot harbour-image"><Photo name="destinations/coast/stone-town-from-sea.jpg" alt="Stone Town's waterfront seen from the sea, working boats and coral-stone buildings" sizes="100vw" /></div>
@@ -46,7 +47,7 @@ const journeys = selectedSlugs.flatMap(slug => coastJourneys.filter(journey => j
     </section>
 
     <section id="coast-atlas" class="shell orientation" aria-labelledby="orientation-title">
-      <div class="orientation-copy">
+      <div class="orientation-copy" data-reveal>
         <p class="kicker">Before choosing an island</p>
         <h2 id="orientation-title">Follow the shore.<br />Notice the differences.</h2>
         <p class="prose">Zanzibar’s two main islands are Unguja and Pemba. Stone Town stands on Unguja’s western shore. Pemba lies to the north; Mafia is farther south, off mainland Tanzania.</p>
@@ -58,9 +59,9 @@ const journeys = selectedSlugs.flatMap(slug => coastJourneys.filter(journey => j
     </section>
 
     <section id="coast-choices" class="shell coast-choices" aria-labelledby="choices-title">
-      <div class="small-heading"><h2 id="choices-title">What brings you to the coast?</h2><p class="note">A starting point for choosing where to spend your days.</p></div>
+      <div class="small-heading" data-reveal><h2 id="choices-title">What brings you to the coast?</h2><p class="note">A starting point for choosing where to spend your days.</p></div>
       <dl class="choice-list">
-        {choices.map(choice => <div><dt><a href={`#${choice.id}`}>{choice.place}<span aria-hidden="true">↗</span></a></dt><dd>{choice.reason}<small>{choice.time}</small></dd></div>)}
+        {choices.map(choice => <div><dt><a href={`#${choice.id}`}>{choice.place}<span aria-hidden="true">↓</span></a></dt><dd>{choice.reason}<small>{choice.time}</small></dd></div>)}
       </dl>
     </section>
 
@@ -73,16 +74,16 @@ const journeys = selectedSlugs.flatMap(slug => coastJourneys.filter(journey => j
     <section id="zanzibar" data-coast-chapter aria-label="Zanzibar and Stone Town">
       <ZanzibarHistory />
       <div class="shell town-to-sea">
-        <figure class="market-frame"><div class="shot market-image"><Photo name="destinations/coast/darajani-market.jpg" alt="A vendor's working counter at Darajani market" /></div><figcaption class="caption">Darajani: a market for the town, with a working day of its own.</figcaption></figure>
+        <figure class="market-frame"><div class="shot market-image" data-reveal="photo"><Photo name="destinations/coast/darajani-market.jpg" alt="A vendor's working counter at Darajani market" /></div><figcaption class="caption">Darajani: a market for the town, with a working day of its own.</figcaption></figure>
         <div class="shore-copy"><p class="kicker">From the market to the shore</p><h3>Follow what passes<br />through the port.</h3><p class="prose">The market belongs in the same walk as the waterfront. Fish arrives from the sea; the town buys its meals. Farther inland, a visit to a working spice farm puts cloves and nutmeg back into the landscape where they grow.</p><p class="prose">Then make time for the coast. Leave a day open for a boat trip and the reef, with the site and departure chosen for the tide and conditions. Town, cultivated land and water make more sense together.</p></div>
       </div>
-      <figure class="shore-wide"><Photo name="destinations/coast/zanzibar-beach.jpg" alt="Zanzibar’s sandy shoreline curving beside shallow sea and deeper water offshore" class="shore-photo" sizes="100vw" widths={[640, 1000, 1600, 2000]} /><figcaption class="caption shell">The shore opens out after Stone Town’s close streets. Plan time on the water around the tide.</figcaption></figure>
+      <figure class="shore-wide"><div data-reveal="photo"><Photo name="destinations/coast/zanzibar-beach.jpg" alt="Zanzibar’s sandy shoreline curving beside shallow sea and deeper water offshore" class="shore-photo" sizes="100vw" widths={[640, 1000, 1600, 2000]} /></div><figcaption class="caption shell">The shore opens out after Stone Town’s close streets. Plan time on the water around the tide.</figcaption></figure>
     </section>
 
     <section id="pemba" class="pemba-chapter chapter-space" data-coast-chapter aria-labelledby="pemba-title">
-      <div class="shell pemba-heading"><p class="kicker place-mark"><span>02</span>Pemba</p><h2 id="pemba-title">Hills above the channel.<br />Forest behind the shore.</h2><p class="lede">An island whose interior deserves as much attention as its reefs.</p></div>
+      <div class="shell pemba-heading" data-reveal><p class="kicker place-mark"><span>02</span>Pemba</p><h2 id="pemba-title">Hills above the channel.<br />Forest behind the shore.</h2><p class="lede">An island whose interior deserves as much attention as its reefs.</p></div>
       <div class="shell pemba-spread">
-        <figure class="pemba-landscape"><div class="placeholder pemba-image"><span>image needed · verified Pemba landscape, cultivated hills meeting a mangrove inlet, working boat for scale · wide crop</span></div><figcaption class="caption">Pemba’s cultivated hills and sheltered inlets give the island its own geography.</figcaption></figure>
+        <figure class="pemba-landscape"><div class="placeholder pemba-image" data-reveal="photo"><span>image needed · verified Pemba landscape, cultivated hills meeting a mangrove inlet, working boat for scale · wide crop</span></div><figcaption class="caption">Pemba’s cultivated hills and sheltered inlets give the island its own geography.</figcaption></figure>
         <div class="pemba-copy"><p class="prose">Clove-growing country rises inland. At the northwestern tip, Ngezi preserves indigenous forest: a reason to put walking shoes beside the mask and fins. Take a guided walk and allow the forest its own morning.</p><p class="prose">Off western Pemba, the protected area around Misali and the channel reefs brings another kind of landscape. Reef conditions vary, and the deep Pemba Channel is only one part of the picture. Choose dive sites with an operator who knows both the water and your experience.</p><a class="source-link" href="https://maliasilismz.go.tz/ngeziForest.php">About Ngezi Forest <span aria-hidden="true">↗</span></a></div>
       </div>
       <div class="shell pemba-foot"><p class="kicker">Make a stay of it</p><p class="note">We would give Pemba several nights, with time divided between the interior and the sea. Confirm island connections before fixing the rest of the journey; a map cannot tell you how a transfer fits your day.</p></div>
@@ -90,8 +91,8 @@ const journeys = selectedSlugs.flatMap(slug => coastJourneys.filter(journey => j
 
     <section id="mafia" class="mafia-chapter chapter-space" data-coast-chapter aria-labelledby="mafia-title">
       <div class="shell">
-        <div class="marine-heading"><div><p class="kicker place-mark"><span>03</span>Mafia Island</p><h2 id="mafia-title">The wildlife story<br />continues underwater.</h2></div><p class="lede">In Chole Bay, reefs, seagrass and mangroves belong to one connected coastal habitat.</p></div>
-        <figure class="reef-frame"><div class="shot reef-image"><Photo name="destinations/coast/mafia-reef.jpg" alt="Reef and fish in the Mafia Island Marine Park, natural colour, seabed visible" /></div><figcaption class="caption">Chole Bay, on Mafia’s southeastern side. Let the tide and the guide determine the day’s route.</figcaption></figure>
+        <div class="marine-heading" data-reveal><div><p class="kicker place-mark"><span>03</span>Mafia Island</p><h2 id="mafia-title">The wildlife story<br />continues underwater.</h2></div><p class="lede">In Chole Bay, reefs, seagrass and mangroves belong to one connected coastal habitat.</p></div>
+        <figure class="reef-frame"><div class="shot reef-image" data-reveal="photo"><Photo name="destinations/coast/mafia-reef.jpg" alt="Reef and fish in the Mafia Island Marine Park, natural colour, seabed visible" /></div><figcaption class="caption">Chole Bay, on Mafia’s southeastern side. Let the tide and the guide determine the day’s route.</figcaption></figure>
         <div class="marine-copy"><div><p class="kicker">Look beyond the coral</p><h3>A bay with several habitats.</h3></div><div><p class="prose">The marine park includes coral reefs, seagrass beds and mangroves. Around Chole and sheltered parts of Juani, mangrove roots line the water; beyond them, the bay opens toward reef habitat. A boat day can reveal the connections between these places.</p><p class="prose">Snorkelling and diving offer different ways to see the bay. Tell the operator your swimming confidence and dive experience so they can choose an appropriate site. Give a second day to the sea when you can: visibility and conditions change.</p></div></div>
         <aside class="whale-note" aria-labelledby="whale-title"><p class="kicker">Kilindoni / Mafia’s western side</p><div><h3 id="whale-title">Whale sharks, on their own terms.</h3><p class="prose">Surface sightings are seasonal, usually concentrated from October to February, although timing varies. Tracking research shows that whale sharks can remain around Mafia throughout the year; a quiet day at the surface does not mean they have all gone.</p><p class="prose">These trips off Kilindoni are separate from a day in Chole Bay. Encounters are never guaranteed. Choose a responsible operator, follow the wildlife briefing and encounter code, and give the animals space.</p><a class="source-link" href="https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2020.00423/full">Read the Mafia whale-shark research <span aria-hidden="true">↗</span></a></div></aside>
       </div>
@@ -99,8 +100,8 @@ const journeys = selectedSlugs.flatMap(slug => coastJourneys.filter(journey => j
 
     <section id="kilwa" class="kilwa-chapter chapter-space" data-coast-chapter aria-labelledby="kilwa-title">
       <div class="shell">
-        <div class="kilwa-heading"><p class="kicker place-mark"><span>04</span>Kilwa Kisiwani &amp; Songo Mnara</p><h2 id="kilwa-title">A city built from coral.<br />Connected to an ocean.</h2><p class="lede">Mosques, courtyards and palace walls change the scale of the coastal story.</p></div>
-        <figure class="kilwa-frame"><div class="shot kilwa-image"><Photo name="destinations/coast/kilwa-great-mosque.jpg" alt="The coral-stone vaults of the Great Mosque at Kilwa Kisiwani under open sky" /></div><figcaption class="caption">The Great Mosque at Kilwa Kisiwani. Read its spaces with a guide who knows the site.</figcaption></figure>
+        <div class="kilwa-heading" data-reveal><p class="kicker place-mark"><span>04</span>Kilwa Kisiwani &amp; Songo Mnara</p><h2 id="kilwa-title">A city built from coral.<br />Connected to an ocean.</h2><p class="lede">Mosques, courtyards and palace walls change the scale of the coastal story.</p></div>
+        <figure class="kilwa-frame"><div class="shot kilwa-image" data-reveal="photo"><Photo name="destinations/coast/kilwa-great-mosque.jpg" alt="The coral-stone vaults of the Great Mosque at Kilwa Kisiwani under open sky" /></div><figcaption class="caption">The Great Mosque at Kilwa Kisiwani. Read its spaces with a guide who knows the site.</figcaption></figure>
         <div class="kilwa-reading"><div><p class="kicker">Swahili cities, Indian Ocean trade</p><p class="prose">Kilwa’s merchants connected goods from the African hinterland with markets in Arabia, India and China. The city prospered especially in the thirteenth and fourteenth centuries. Its architecture makes that reach tangible.</p><p class="prose">The Great Mosque began in the eleventh century and grew through later additions. Husuni Kubwa, the fourteenth-century palace, speaks to the wealth of the port. Coral and lime mortar were the materials of a city built here.</p></div><div class="kilwa-side"><h3>Two islands.<br />One World Heritage property.</h3><p class="prose">UNESCO’s inscription includes Kilwa Kisiwani and nearby Songo Mnara. They are separate visits, with Kilwa Masoko on the mainland as the base. Make room for both, and let local boat arrangements and tides shape the order.</p><a class="source-link" href="https://whc.unesco.org/en/list/144/">UNESCO’s account of Kilwa &amp; Songo Mnara <span aria-hidden="true">↗</span></a></div></div>
         <div class="kilwa-stay"><p class="kicker">Stay with the history</p><p class="note">Our four-day Kilwa journey combines the two island sites with Kilwa Kivinje and time on the mainland shore.</p><a class="rule-link" href="/itineraries/kilwa-swahili-coast-4-day/">Explore the Kilwa journey <span aria-hidden="true">→</span></a></div>
       </div>
@@ -108,26 +109,26 @@ const journeys = selectedSlugs.flatMap(slug => coastJourneys.filter(journey => j
 
     <section id="mainland" class="mainland-chapter chapter-space" data-coast-chapter aria-labelledby="mainland-title">
       <div class="shell">
-        <div class="mainland-heading"><div><p class="kicker place-mark"><span>05</span>The mainland coast</p><h2 id="mainland-title">River mouths.<br />Caravan towns.<br />A shore still at work.</h2></div><p class="lede">Stay on the mainland and the connections inland become easier to see.</p></div>
-        <article class="mainland-row"><figure><div class="shot mainland-image"><Photo name="destinations/coast/bagamoyo-street.jpg" alt="A Bagamoyo street, historic trading architecture and contemporary daily life" /></div><figcaption class="caption">Bagamoyo, north of Dar es Salaam.</figcaption></figure><div><p class="kicker">Bagamoyo / the caravan terminus</p><h3>Where inland routes met the sea.</h3><p class="prose">Caravans from the interior ended here. The Caravan Serai, customs house and mission museum help explain a history of commerce and enslavement: people brought to this coast were shipped onward to Zanzibar. Give that history time and careful interpretation.</p><a class="rule-link" href="/itineraries/bagamoyo-kaole-day-trip/">Bagamoyo &amp; Kaole day trip <span aria-hidden="true">→</span></a></div></article>
-        <article class="mainland-row pangani-row"><div><p class="kicker">Pangani / river to ocean</p><h3>Follow the riverfront.</h3><p class="prose">At Pangani, the estuary is the starting point. Old riverfront buildings, mangrove waterways and the working shore put architecture and water in the same day. Plan a heritage walk, then a river outing if local conditions allow.</p><p class="note">Choose Pangani for time in a coastal town and its surrounding landscape. It can anchor a mainland stay instead of being a stop passed through on the way to an island.</p></div><figure><div class="shot pangani-image"><Photo name="destinations/coast/pangani-river-mouth.jpg" alt="The Pangani river mouth, boats and riverfront with mangroves behind" /></div><figcaption class="caption">A river journey and a town walk tell different parts of Pangani’s story.</figcaption></figure></article>
+        <div class="mainland-heading" data-reveal><div><p class="kicker place-mark"><span>05</span>The mainland coast</p><h2 id="mainland-title">River mouths.<br />Caravan towns.<br />A shore still at work.</h2></div><p class="lede">Stay on the mainland and the connections inland become easier to see.</p></div>
+        <article class="mainland-row"><figure><div class="shot mainland-image" data-reveal="photo"><Photo name="destinations/coast/bagamoyo-street.jpg" alt="A Bagamoyo street, historic trading architecture and contemporary daily life" /></div><figcaption class="caption">Bagamoyo, north of Dar es Salaam.</figcaption></figure><div><p class="kicker">Bagamoyo / the caravan terminus</p><h3>Where inland routes met the sea.</h3><p class="prose">Caravans from the interior ended here. The Caravan Serai, customs house and mission museum help explain a history of commerce and enslavement: people brought to this coast were shipped onward to Zanzibar. Give that history time and careful interpretation.</p><a class="rule-link" href="/itineraries/bagamoyo-kaole-day-trip/">Bagamoyo &amp; Kaole day trip <span aria-hidden="true">→</span></a></div></article>
+        <article class="mainland-row pangani-row"><div><p class="kicker">Pangani / river to ocean</p><h3>Follow the riverfront.</h3><p class="prose">At Pangani, the estuary is the starting point. Old riverfront buildings, mangrove waterways and the working shore put architecture and water in the same day. Plan a heritage walk, then a river outing if local conditions allow.</p><p class="note">Choose Pangani for time in a coastal town and its surrounding landscape. It can anchor a mainland stay instead of being a stop passed through on the way to an island.</p></div><figure><div class="shot pangani-image" data-reveal="photo"><Photo name="destinations/coast/pangani-river-mouth.jpg" alt="The Pangani river mouth, boats and riverfront with mangroves behind" /></div><figcaption class="caption">A river journey and a town walk tell different parts of Pangani’s story.</figcaption></figure></article>
         <aside class="saadani-note"><p class="kicker">A wildlife connection / Saadani</p><div><h3>The Wami reaches the ocean.</h3><p class="prose">Saadani brings mainland wildlife, mangroves and the Wami River into the coastal journey. Boat safaris offer opportunities to see hippos, crocodiles and waterbirds; game drives explore the land. Plan for these habitats and the day’s conditions, with wildlife sightings left to chance.</p><a class="rule-link" href="/destinations/southern-tanzania/#saadani">Meet Saadani on the southern circuit <span aria-hidden="true">→</span></a></div></aside>
       </div>
     </section>
 
     <section id="seasons" class="shell seasons chapter-space" aria-labelledby="seasons-title">
-      <div class="season-heading"><div><p class="kicker">Planning for weather and water</p><h2 id="seasons-title">Two calendars:<br />rain and tide.</h2></div><p class="prose">The northern and southern coast have different rainfall patterns. A dry month does not guarantee a calm crossing, and a tide table matters more than a season label for many boat days.</p></div>
+      <div class="season-heading" data-reveal><div><p class="kicker">Planning for weather and water</p><h2 id="seasons-title">Two calendars:<br />rain and tide.</h2></div><p class="prose">The northern and southern coast have different rainfall patterns. A dry month does not guarantee a calm crossing, and a tide table matters more than a season label for many boat days.</p></div>
       <table class="season-table" role="table"><caption>Typical seasonal patterns, not a forecast</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">When</th><th scope="col" role="columnheader">Unguja, Pemba &amp; the northern coast</th><th scope="col" role="columnheader">Mafia, Kilwa &amp; the southern coast</th></tr></thead><tbody role="rowgroup">{seasons.map(season => <tr role="row"><th scope="row" role="rowheader">{season.months}</th><td role="cell"><span class="season-mobile-label" aria-hidden="true">Unguja, Pemba &amp; the northern coast</span>{season.north}</td><td role="cell"><span class="season-mobile-label" aria-hidden="true">Mafia, Kilwa &amp; the southern coast</span>{season.south}</td></tr>)}</tbody></table>
       <div class="season-foot"><p class="note">Before confirming a journey, check the destination’s current forecast, boat arrangements and site access. We plan time on the water around local advice, with room to change the day.</p><a class="source-link" href="https://www.meteo.go.tz/uploads/documents/sw-1758112908-Climate_statement_2019.pdf">Tanzania Meteorological Authority: climate reference <span aria-hidden="true">↗</span></a></div>
     </section>
 
     <section class="shell journeys-section chapter-space" aria-labelledby="journeys-title">
-      <div class="journeys-heading"><div><p class="kicker">Start with a published route</p><h2 id="journeys-title">Journeys along the coast.</h2></div><p class="prose">A short Zanzibar stay, several days with Kilwa’s history, or a longer route through the ports. Use these journeys as a starting point, then shape the pace around your interests.</p></div>
+      <div class="journeys-heading" data-reveal><div><p class="kicker">Start with a published route</p><h2 id="journeys-title">Journeys along the coast.</h2></div><p class="prose">A short Zanzibar stay, several days with Kilwa’s history, or a longer route through the ports. Use these journeys as a starting point, then shape the pace around your interests.</p></div>
       <div class="coast-journeys">{journeys.map((journey, index) => <JourneyCard journey={journey} index={index + 3} />)}</div>
       <a class="rule-link catalogue-link" href="/itineraries/?region=coast">All {coastJourneys.length} coast journeys <span aria-hidden="true">→</span></a>
     </section>
 
-    <section class="cta coast-cta"><p class="kicker">From the interior to the ocean</p><h2>Make room for the shore’s own story.</h2><p class="lede">Tell us which places draw you here and how many days you have. We’ll bring the towns, islands and time on the water into one journey.</p><a class="pill" href="/contacts/" data-enquire>Plan the coast</a></section>
+    <section class="cta coast-cta" data-reveal><p class="kicker">From the interior to the ocean</p><h2>Make room for the shore’s own story.</h2><p class="lede">Tell us which places draw you here and how many days you have. We’ll bring the towns, islands and time on the water into one journey.</p><a class="pill" href="/contacts/" data-enquire>Plan the coast</a></section>
   </main>
 </SiteLayout>
 
@@ -146,6 +147,13 @@ const journeys = selectedSlugs.flatMap(slug => coastJourneys.filter(journey => j
   .hero-foot{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-top:28px}
   .hero-foot .lede{max-width:58ch;color:var(--slate)}
   .rule-link{display:inline-flex;align-items:center;justify-content:space-between;gap:24px;min-height:44px}
+  /* Link arrows lean the way they lead: down the page, onward, or out. */
+  .coast-page :global(a>span[aria-hidden]){display:inline-block;transition:transform 200ms var(--ease-out)}
+  @media(hover:hover) and (pointer:fine){
+    .coast-page :global(a:hover>span[aria-hidden]){transform:translateX(4px)}
+    .coast-page :global(a[href^="#"]:hover>span[aria-hidden]){transform:translateY(3px)}
+    .coast-page :global(a[href^="http"]:hover>span[aria-hidden]){transform:translate(2px,-2px)}
+  }
   .hero-foot .rule-link{flex-shrink:0}
   .orientation{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:clamp(32px,6vw,96px);padding-top:var(--space-section-lg)}
   .orientation-copy h2{margin-top:14px;max-width:18ch}
@@ -155,21 +163,24 @@ const journeys = selectedSlugs.flatMap(slug => coastJourneys.filter(journey => j
   .coast-choices{padding-block:var(--space-section-md)}
   .small-heading{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:32px;margin-bottom:28px}
   .small-heading h2{font-size:var(--text-h3);max-width:22ch}
-  .choice-list>div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px;border-top:1px solid var(--rule);padding-block:18px}
-  .choice-list>div:last-child{border-bottom:1px solid var(--rule)}
+  .choice-list>div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px;padding-block:18px}
   .choice-list dt{font-family:var(--font-display);font-size:1.75rem;line-height:1.3}
-  .choice-list dt a{display:flex;gap:16px;align-items:center;justify-content:space-between;max-width:340px;min-height:44px}
+  .choice-list dt a{display:flex;gap:16px;align-items:center;justify-content:space-between;max-width:340px;min-height:44px;transition:color 150ms ease}
+  .choice-list dt a:hover{color:var(--brown)}
   .choice-list dt span{font:1.25rem var(--font-sans)}
   .choice-list dd{font-size:var(--text-small);color:var(--slate);line-height:1.6}
   .choice-list small{display:block;color:var(--muted);font-size:var(--text-label);margin-top:5px}
-  .coast-rail{position:sticky;top:var(--header-h);z-index:20;background:var(--paper);border-block:1px solid var(--rule)}
+  .coast-rail{position:sticky;top:var(--header-h);z-index:20;background:var(--paper)}
   .rail-shell{display:flex;align-items:center;gap:clamp(20px,4vw,64px);height:62px}
   .rail-label{font-size:var(--text-label);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);white-space:nowrap}
   .rail-links{display:flex;align-items:center;gap:clamp(12px,2.5vw,40px);overflow-x:auto;scrollbar-width:thin;min-width:0;height:100%;overscroll-behavior-x:contain}
-  .rail-links a{display:flex;flex-shrink:0;align-items:center;gap:8px;min-height:48px;padding:4px 3px;border-bottom:2px solid transparent;font-size:var(--text-ui);line-height:1.4;color:var(--slate)}
+  .rail-links a{position:relative;display:flex;flex-shrink:0;align-items:center;gap:8px;min-height:48px;padding:4px 3px;font-size:var(--text-ui);line-height:1.4;color:var(--slate);transition:color 150ms ease}
   .rail-links a>span{font-size:var(--text-label);color:var(--muted);font-variant-numeric:tabular-nums}
-  .rail-links a[aria-current="location"]{border-bottom-color:var(--brown);font-weight:600}
-  .rail-links a:hover{color:var(--brown);border-bottom-color:var(--rule)}
+  /* The chapter rule draws in under the chapter being read. */
+  .rail-links a::after{content:'';position:absolute;inset:auto 0 0;height:2px;background:var(--brown);transform:scaleX(0);transform-origin:left;transition:transform 250ms var(--ease-out)}
+  .rail-links a[aria-current="location"]{font-weight:600}
+  .rail-links a[aria-current="location"]::after{transform:none}
+  .rail-links a:hover{color:var(--brown)}
   .rail-links a:focus-visible{outline-offset:-2px}
   .chapter-space{padding-top:var(--space-section-lg)}
   .place-mark{display:flex;align-items:baseline;gap:12px}
@@ -187,9 +198,7 @@ const journeys = selectedSlugs.flatMap(slug => coastJourneys.filter(journey => j
   .pemba-copy{padding-top:36px}
   .source-link{display:inline-block;font-size:var(--text-label);line-height:1.6;text-decoration:underline;text-underline-offset:4px;padding-block:10px;margin-top:12px;color:var(--muted)}
   .source-link:hover{color:var(--brown)}
-  .pemba-foot{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);gap:clamp(24px,5vw,80px);padding-top:26px;margin-top:28px;position:relative}
-  .pemba-foot::before{content:'';position:absolute;top:0;left:var(--pad);right:var(--pad);border-top:1px solid var(--rule)}
-  .pemba-foot>.note{max-width:55ch}
+  .pemba-foot{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);gap:clamp(24px,5vw,80px);padding-top:26px;margin-top:28px;position:relative}  .pemba-foot>.note{max-width:55ch}
   .mafia-chapter{margin-top:var(--space-section-lg);padding-bottom:var(--space-section-lg);background:var(--slate);color:var(--paper)}
   .mafia-chapter :is(h2,h3){color:var(--paper)}
   .mafia-chapter :is(.prose,.lede,.caption){color:#dedede}
@@ -202,7 +211,7 @@ const journeys = selectedSlugs.flatMap(slug => coastJourneys.filter(journey => j
   .mafia-chapter .reef-image span{background:var(--slate);color:#dedede}
   .marine-copy{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,8vw,128px);padding-top:36px}
   .marine-copy h3{margin-top:14px;max-width:18ch}
-  .whale-note{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,8vw,128px);border-top:1px solid #707579;margin-top:36px;padding-top:30px}
+  .whale-note{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,8vw,128px);margin-top:36px;padding-top:30px}
   .whale-note h3{font-size:var(--text-h3)}
   .whale-note .prose{margin-top:20px}
   .mafia-chapter .source-link{color:#dedede}
@@ -214,8 +223,8 @@ const journeys = selectedSlugs.flatMap(slug => coastJourneys.filter(journey => j
   .kilwa-image{aspect-ratio:2/1}
   .kilwa-reading{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.8fr);gap:clamp(32px,10vw,160px);padding-top:36px}
   .kilwa-reading .prose{margin-top:20px}
-  .kilwa-side{border-left:1px solid var(--rule);padding-left:32px}
-  .kilwa-stay{display:grid;grid-template-columns:.65fr 1.35fr;gap:16px 40px;border-block:1px solid var(--rule);margin-top:36px;padding-block:24px}
+  .kilwa-side{padding-left:32px}
+  .kilwa-stay{display:grid;grid-template-columns:.65fr 1.35fr;gap:16px 40px;margin-top:36px;padding-block:24px}
   .kilwa-stay .rule-link{grid-column:2;justify-self:start}
   .mainland-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(32px,8vw,128px);align-items:end}
   .mainland-heading h2{margin-top:14px}
@@ -225,10 +234,10 @@ const journeys = selectedSlugs.flatMap(slug => coastJourneys.filter(journey => j
   .mainland-row h3{margin-top:12px;max-width:20ch}
   .mainland-row .prose{margin-top:20px;max-width:48ch}
   .mainland-row .rule-link{margin-top:20px}
-  .pangani-row{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);margin-top:var(--space-section-md);padding-top:var(--space-section-md);border-top:1px solid var(--rule)}
+  .pangani-row{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);margin-top:var(--space-section-md);padding-top:var(--space-section-md)}
   .pangani-image{aspect-ratio:16/10}
   .pangani-row .note{margin-top:20px}
-  .saadani-note{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,6vw,96px);border-block:1px solid var(--rule);padding-block:28px;margin-top:36px}
+  .saadani-note{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,6vw,96px);padding-block:28px;margin-top:36px}
   .saadani-note .prose{margin-top:18px}
   .saadani-note .rule-link{margin-top:20px}
   .season-heading,.journeys-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:end}
@@ -236,14 +245,12 @@ const journeys = selectedSlugs.flatMap(slug => coastJourneys.filter(journey => j
   .season-heading .prose,.journeys-heading .prose{max-width:46ch}
   .season-table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:32px;font-size:var(--text-small);line-height:1.65;text-align:left}
   .season-table caption{text-align:left;font-size:var(--text-label);color:var(--muted);padding-bottom:16px}
-  .season-table th,.season-table td{padding:20px 24px 20px 0;vertical-align:top;border-top:1px solid var(--rule)}
+  .season-table th,.season-table td{padding:20px 24px 20px 0;vertical-align:top}
   .season-table th:last-child,.season-table td:last-child{padding-right:0}
   .season-table thead th{font-size:var(--text-label);font-weight:600;color:var(--slate)}
   .season-table thead th:first-child{width:24%}
   .season-table tbody th{font-weight:600;color:var(--slate)}
-  .season-table td{color:var(--muted)}
-  .season-table tr:last-child{border-bottom:1px solid var(--rule)}
-  .season-mobile-label{display:none}
+  .season-table td{color:var(--muted)}  .season-mobile-label{display:none}
   .season-foot{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;margin-top:22px;align-items:start}
   .season-foot .source-link{margin-top:0;padding-top:0}
   .coast-journeys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:32px}
@@ -294,15 +301,16 @@ const journeys = selectedSlugs.flatMap(slug => coastJourneys.filter(journey => j
     .reef-frame .caption{padding-inline:var(--pad)}
     .whale-note{gap:16px}
     .kilwa-image{aspect-ratio:5/4}
-    .kilwa-side{border-left:0;border-top:1px solid var(--rule);padding:24px 0 0}
+    .kilwa-side{padding:24px 0 0}
     .kilwa-stay .rule-link{grid-column:auto}
     .pangani-row{gap:28px}
+    .pangani-row figure{order:-1}
     .pangani-image{aspect-ratio:16/9}
     .season-table{display:block;font-size:var(--text-small);line-height:1.6}
     .season-table caption{display:block}
     .season-table thead{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
     .season-table tbody{display:block}
-    .season-table tbody tr{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;border-top:1px solid var(--rule);padding-block:24px}
+    .season-table tbody tr{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;padding-block:24px}
     .season-table tbody th,.season-table tbody td{display:block;border:0;padding:0}
     .season-table tbody th{font-family:var(--font-display);font-size:1.75rem;font-weight:400}
     .season-mobile-label{display:block;font-size:var(--text-label);font-weight:600;color:var(--slate);margin-bottom:6px}
@@ -312,6 +320,10 @@ const journeys = selectedSlugs.flatMap(slug => coastJourneys.filter(journey => j
 </style>
 
 <script>
+  import { initReveals } from '../../scripts/reveal';
+
+  initReveals(document.querySelector<HTMLElement>('#main')!);
+
   const rail = document.querySelector<HTMLElement>('.coast-rail');
   const track = rail?.querySelector<HTMLElement>('.rail-links');
   const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-coast-link]'));
@@ -320,11 +332,14 @@ const journeys = selectedSlugs.flatMap(slug => coastJourneys.filter(journey => j
   if (rail && track && links.length && sections.length) {
     let current = '';
     let pending = false;
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
     const keepVisible = (link: HTMLAnchorElement) => {
       const item = link.getBoundingClientRect();
       const viewport = track.getBoundingClientRect();
-      if (item.left < viewport.left + 12) track.scrollBy({ left: item.left - viewport.left - 12, behavior: 'instant' });
-      else if (item.right > viewport.right - 12) track.scrollBy({ left: item.right - viewport.right + 12, behavior: 'instant' });
+      // The strip glides to the chapter being read; reduced motion jumps.
+      const behavior = reduced.matches ? 'instant' : 'smooth';
+      if (item.left < viewport.left + 12) track.scrollBy({ left: item.left - viewport.left - 12, behavior });
+      else if (item.right > viewport.right - 12) track.scrollBy({ left: item.right - viewport.right + 12, behavior });
     };
     const update = () => {
       pending = false;

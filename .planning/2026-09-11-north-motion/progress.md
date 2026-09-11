@@ -1,0 +1,41 @@
+# Progress
+
+## 2026-09-11
+- Read the animate skill and recipes, the shared reveal system, the North page, Photo and JourneyCard, the coast/trek and itineraries motion plans and verify scripts, and the 2026-09-08 north-polish verify.
+- Started a dedicated dev server on 3240 (ports 3000–3002 and 3210/3230 belong to other sessions).
+- Baseline (reduced motion, 320–1920px): no horizontal overflow. Section screenshots at 390/768/1440 (browser/sections).
+- Found:
+  - Kilimanjaro's Cultivation placeholder collapses to its brief (~80px) at every width: the 2:3 ratio sat on images only.
+  - Mkomazi's panorama collapses the same way: `.nyika .shot` set the height, the element is a `.placeholder`.
+  - Summit alone on its own row at ≤560px; 3+2 at 561–800px.
+  - Third journey card stranded on its own row at 641–1000px.
+  - Facts table links to places on the page use ↗, which the site uses for external links.
+  - Caldera caption is 155–198px wide at 320–390px. Left as is: the rim/floor offset is the design.
+- Shared files, coordinated with the West session (terra-64) by message:
+  - Reused West's `wide` variant for the Serengeti horizon and Mkomazi panorama.
+  - reveal.css: `[data-frame]` photographs inside a `drawn` diagram unmask and settle in the diagram's `--order`.
+  - reveal.ts: a diagram waits for its frame images to load (eager, then decode), like photos.
+  - global.css: `--ease-in-out` token.
+  - Flagged West's observer `threshold` missing .75; West fixed it.
+- Implemented the page per task_plan.md.
+- `npm run check`: 40 files, 0 errors, 0 warnings, 0 hints (before and after the reveal.ts change).
+- verify-motion run 1:
+  - Passed at 1440 and 390: hero order, restraint (10 rises, 0 fragments), atlas, cross-section, ascent, settle, frame images loaded before unmasking, rail rule and glide, `wide` frames, arrow leans.
+  - Atlas: waits while barely in view, then draws, then places join in order.
+  - Cross-section: opens west to east. Ascent: climbs in order.
+  - Crashed on a review screenshot (horizon-slow-1440-3, "Unable to capture screenshot") while `npm run check` ran alongside. Rerunning alone.
+- verify-motion run 2 (alone): all checks passed.
+  - Also covered: review frames at one-fifth speed, reduced motion and no-JS fallbacks.
+  - Home, coast, trekking, itineraries and Save the Mountains still settle.
+  - Layout at 320–1920px (12 widths): no overflow; every ascent frame has height and sits level in a full row; Mkomazi panorama ≥160px; journeys stack on phones, share one row from 641px (strip with a ≥40px peek where it scrolls), and sit in the grid above 1000px; place bar height unchanged.
+- Regression, 2026-09-08 north-polish verify (copy pointed at 3240: regression-north-polish.mjs/.log): passed at 320/390/768/1024/1440.
+  - Checks: no overflow, map fits, no broken images, one h1, no missing anchors.
+  - Place bar keyboard navigation clears the bar and keeps the current place in view; phone map key and desktop pins; enquiry dialog focus return; no-JS map key.
+- The 390 Kilimanjaro layout screenshot showed empty frames. The shot was taken straight after scrolling; a separate check found all five photographs loaded at 390 with and without reduced motion.
+- `npm run build`: 104 pages.
+- Slowed screenshots reviewed:
+  - Atlas (1440, 390): line draws, then places join.
+  - Serengeti row unmasks left to right; horizon opens from the column to the edges.
+  - Cross-section sweeps west to east.
+  - Ascent climbs at 1440, 768 and 390; at 768 the summit shares the last row, level with alpine desert.
+  - At 390 the rail strip glides to keep Tarangire in view.

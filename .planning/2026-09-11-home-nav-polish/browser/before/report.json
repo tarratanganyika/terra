@@ -1,0 +1,222 @@
+[
+  {
+    "width": 320,
+    "overflow": 0,
+    "brand": {
+      "x": 72,
+      "y": 10,
+      "width": 113,
+      "height": 40,
+      "right": 185,
+      "bottom": 50
+    },
+    "nav": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "actions": {
+      "x": 201,
+      "y": 7.59375,
+      "width": 103,
+      "height": 44.796875,
+      "right": 304,
+      "bottom": 52.390625
+    },
+    "menu": {
+      "linksHeight": 353,
+      "ctaBottom": 676,
+      "menuScroll": 700,
+      "toggleSize": 40
+    }
+  },
+  {
+    "width": 390,
+    "overflow": 0,
+    "brand": {
+      "x": 89.5,
+      "y": 10,
+      "width": 148,
+      "height": 40,
+      "right": 237.5,
+      "bottom": 50
+    },
+    "nav": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "actions": {
+      "x": 267.5,
+      "y": 7.59375,
+      "width": 103,
+      "height": 44.796875,
+      "right": 370.5,
+      "bottom": 52.390625
+    },
+    "menu": {
+      "linksHeight": 526,
+      "ctaBottom": 820,
+      "menuScroll": 844,
+      "toggleSize": 40
+    }
+  },
+  {
+    "width": 844,
+    "overflow": 0,
+    "brand": {
+      "x": 316.5,
+      "y": 10,
+      "width": 148,
+      "height": 40,
+      "right": 464.5,
+      "bottom": 50
+    },
+    "nav": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "actions": {
+      "x": 698.8125,
+      "y": 7.59375,
+      "width": 103,
+      "height": 44.796875,
+      "right": 801.8125,
+      "bottom": 52.390625
+    },
+    "menu": {
+      "linksHeight": 72,
+      "ctaBottom": 366,
+      "menuScroll": 390,
+      "toggleSize": 40
+    }
+  },
+  {
+    "width": 768,
+    "overflow": 0,
+    "brand": {
+      "x": 278.5,
+      "y": 10,
+      "width": 148,
+      "height": 40,
+      "right": 426.5,
+      "bottom": 50
+    },
+    "nav": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "actions": {
+      "x": 626.609375,
+      "y": 7.59375,
+      "width": 103,
+      "height": 44.796875,
+      "right": 729.609375,
+      "bottom": 52.390625
+    },
+    "menu": {
+      "linksHeight": 706,
+      "ctaBottom": 1000,
+      "menuScroll": 1024,
+      "toggleSize": 40
+    }
+  },
+  {
+    "width": 1241,
+    "overflow": 0,
+    "brand": {
+      "x": 37.21875,
+      "y": 10,
+      "width": 210.890625,
+      "height": 57,
+      "right": 248.109375,
+      "bottom": 67
+    },
+    "nav": {
+      "x": 268.21875,
+      "y": 16.90625,
+      "width": 816.5625,
+      "height": 43.1875,
+      "right": 1084.78125,
+      "bottom": 60.09375
+    },
+    "actions": {
+      "x": 1100.78125,
+      "y": 16.09375,
+      "width": 103,
+      "height": 44.796875,
+      "right": 1203.78125,
+      "bottom": 60.890625
+    }
+  },
+  {
+    "width": 1440,
+    "overflow": 0,
+    "brand": {
+      "x": 43.1875,
+      "y": 10,
+      "width": 210.890625,
+      "height": 57,
+      "right": 254.078125,
+      "bottom": 67
+    },
+    "nav": {
+      "x": 274.1875,
+      "y": 16.90625,
+      "width": 1003.625,
+      "height": 43.1875,
+      "right": 1277.8125,
+      "bottom": 60.09375
+    },
+    "actions": {
+      "x": 1293.8125,
+      "y": 16.09375,
+      "width": 103,
+      "height": 44.796875,
+      "right": 1396.8125,
+      "bottom": 60.890625
+    }
+  },
+  {
+    "width": 1920,
+    "overflow": 0,
+    "brand": {
+      "x": 217.59375,
+      "y": 10,
+      "width": 210.890625,
+      "height": 57,
+      "right": 428.484375,
+      "bottom": 67
+    },
+    "nav": {
+      "x": 448.59375,
+      "y": 16.90625,
+      "width": 981.8125,
+      "height": 43.1875,
+      "right": 1430.40625,
+      "bottom": 60.09375
+    },
+    "actions": {
+      "x": 1446.40625,
+      "y": 16.09375,
+      "width": 256,
+      "height": 44.796875,
+      "right": 1702.40625,
+      "bottom": 60.890625
+    }
+  }
+]

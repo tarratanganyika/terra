@@ -11,7 +11,7 @@ const places = [
 const x = (longitude: number) => (longitude - 37.4) * 137;
 const y = (latitude: number) => (-4.5 - latitude) * 137;
 ---
-<figure class="coast-atlas">
+<figure class="coast-atlas" data-reveal="drawn">
   <div class="atlas-label"><p class="kicker">An Indian Ocean atlas</p><span>04 / Tanzania</span></div>
   <svg class="atlas-map" viewBox="0 0 624 652" role="group" aria-labelledby="coast-map-title coast-map-desc">
     <title id="coast-map-title">Tanzania’s coast and islands</title>
@@ -26,9 +26,9 @@ const y = (latitude: number) => (-4.5 - latitude) * 137;
       <g class="scale"><path d="M32 594 V604 M32 599 H155 M155 594 V604"/><text x="32" y="584">100 km</text></g>
       <g class="north"><path d="M568 42 V14 M563 20 L568 14 L573 20"/><text x="568" y="62" text-anchor="middle">N</text></g>
     </g>
-    {places.map(place => (
-      <a class="atlas-pin" href={`#${place.id}`} aria-label={`${place.number} — ${place.name}: ${place.sub}`}>
-        <path class="leader" d={`M${x(place.lon)},${y(place.lat)} L${place.lx === 32 ? 182 : 374},${place.ly} H${place.lx === 32 ? 32 : 386}`} aria-hidden="true" />
+    {places.map((place, index) => (
+      <a class="atlas-pin" href={`#${place.id}`} aria-label={`${place.number} — ${place.name}: ${place.sub}`} style={`--order:${index}`}>
+        <path class="leader" d={`M${x(place.lon)},${y(place.lat)} L${place.lx === 32 ? 182 : 374},${place.ly} H${place.lx === 32 ? 32 : 386}`} pathLength="1" aria-hidden="true" />
         <rect class="atlas-hit" x={place.lx - 8} y={place.ly - 24} width={place.lx === 32 ? 154 : 220} height="58" rx="3" />
         <circle class="pin-hit" cx={x(place.lon)} cy={y(place.lat)} r="51" aria-hidden="true" />
         <circle class="pin" cx={x(place.lon)} cy={y(place.lat)} r="12" />
@@ -46,7 +46,7 @@ const y = (latitude: number) => (-4.5 - latitude) * 137;
 
 <style>
   .coast-atlas{min-width:0}
-  .atlas-label{display:flex;align-items:center;justify-content:space-between;gap:16px;border-block:1px solid var(--rule);padding-block:12px}
+  .atlas-label{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
   .atlas-label>span{font-size:var(--text-label);font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}
   .atlas-map{width:100%;height:auto;display:block;margin-block:16px}
   .graticule{stroke:var(--rule);stroke-width:.5;opacity:.5}
@@ -60,7 +60,11 @@ const y = (latitude: number) => (-4.5 - latitude) * 137;
   .town text{font-size:14px;fill:var(--slate)}
   .town .town-note{font-size:11px;fill:var(--muted)}
   .scale text,.north text{font-size:12px;fill:var(--muted)}
-  .leader{fill:none;stroke:var(--muted);stroke-width:.8}
+  .leader{fill:none;stroke:var(--muted);stroke-width:.8;stroke-dasharray:1}
+  /* Markers join in chapter order, each leader drawing out from its pin, once the map is well in view. */
+  .coast-atlas[data-reveal-state="pending"] .atlas-pin{opacity:0}
+  .coast-atlas[data-reveal-state="pending"] .leader{stroke-dashoffset:1}
+  .coast-atlas[data-reveal-state="visible"] :is(.atlas-pin,.leader){transition:opacity 400ms var(--ease-out),stroke-dashoffset 600ms var(--ease-out);transition-delay:calc(var(--reveal-delay,0ms) + 200ms + var(--order) * 90ms)}
   .atlas-hit{fill:transparent;stroke:transparent;transition:fill 150ms,stroke 150ms}
   .atlas-pin:hover .atlas-hit,.atlas-pin:focus-visible .atlas-hit{fill:rgb(0 0 0 / .04);stroke:var(--slate)}
   .atlas-pin:focus-visible{outline:none}
@@ -82,7 +86,7 @@ const y = (latitude: number) => (-4.5 - latitude) * 137;
     .ocean-label{font-size:32px}
     .town text{font-size:20px}
     .scale text,.north text{font-size:18px}
-    .atlas-key{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px;padding:16px 0 0;margin:0;list-style:none;border-top:1px solid var(--rule)}
+    .atlas-key{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px;padding:16px 0 0;margin:0;list-style:none}
     .atlas-key a{display:flex;align-items:baseline;gap:10px;min-height:56px;padding-block:8px;font-size:var(--text-small);font-weight:600;line-height:1.5;color:var(--slate)}
     .atlas-key a:hover{text-decoration:underline;text-underline-offset:3px}
     .atlas-key a>span:first-child{font-size:var(--text-label);font-weight:400;color:var(--muted);font-variant-numeric:tabular-nums}

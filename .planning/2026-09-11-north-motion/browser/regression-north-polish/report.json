@@ -1,0 +1,138 @@
+{
+  "results": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "height": 23723,
+      "atlasWidth": 272,
+      "atlasContainer": 272,
+      "brokenImages": 0,
+      "placeholders": 5,
+      "headings": 1,
+      "missingAnchors": [],
+      "overflowElements": []
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "height": 22374,
+      "atlasWidth": 342,
+      "atlasContainer": 342,
+      "brokenImages": 0,
+      "placeholders": 5,
+      "headings": 1,
+      "missingAnchors": [],
+      "overflowElements": []
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "height": 15347,
+      "atlasWidth": 720,
+      "atlasContainer": 720,
+      "brokenImages": 0,
+      "placeholders": 5,
+      "headings": 1,
+      "missingAnchors": [],
+      "overflowElements": [
+        {
+          "tag": "ARTICLE",
+          "class": "jcard",
+          "right": 912,
+          "width": 280
+        },
+        {
+          "tag": "A",
+          "class": null,
+          "right": 912,
+          "width": 280
+        },
+        {
+          "tag": "DIV",
+          "class": "jcard-media",
+          "right": 912,
+          "width": 280
+        },
+        {
+          "tag": "IMG",
+          "class": "jcard-image",
+          "right": 912,
+          "width": 280
+        },
+        {
+          "tag": "DIV",
+          "class": "jcard-body",
+          "right": 912,
+          "width": 280
+        },
+        {
+          "tag": "P",
+          "class": "kicker jcard-tags",
+          "right": 888,
+          "width": 232
+        },
+        {
+          "tag": "H3",
+          "class": "card-name",
+          "right": 888,
+          "width": 232
+        },
+        {
+          "tag": "P",
+          "class": "jcard-meta",
+          "right": 888,
+          "width": 232
+        },
+        {
+          "tag": "P",
+          "class": "jcard-summary",
+          "right": 888,
+          "width": 232
+        },
+        {
+          "tag": "P",
+          "class": "jcard-experience",
+          "right": 888,
+          "width": 232
+        },
+        {
+          "tag": "DIV",
+          "class": "jcard-footer",
+          "right": 888,
+          "width": 232
+        },
+        {
+          "tag": "P",
+          "class": "jcard-price",
+          "right": 888,
+          "width": 232
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "height": 14161,
+      "atlasWidth": 820,
+      "atlasContainer": 820,
+      "brokenImages": 0,
+      "placeholders": 5,
+      "headings": 1,
+      "missingAnchors": [],
+      "overflowElements": []
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "height": 15087,
+      "atlasWidth": 667,
+      "atlasContainer": 667,
+      "brokenImages": 0,
+      "placeholders": 5,
+      "headings": 1,
+      "missingAnchors": [],
+      "overflowElements": []
+    }
+  ],
+  "failures": []
+}

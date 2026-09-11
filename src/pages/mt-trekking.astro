@@ -2,6 +2,7 @@
 import SiteLayout from '../layouts/SiteLayout.astro';
 import Photo from '../components/Photo.astro';
 import JourneyCard from '../components/JourneyCard.astro';
+import '../styles/reveal.css';
 import { published } from '../content/itineraries';
 
 const routes = [
@@ -59,10 +60,10 @@ const mountainCount = published.filter(entry => entry.experience.some(tag => tag
             </button>
           ))}
         </div>
-        <div>
+        <div class="route-details">
           {routes.map((route, index) => (
-            <div class="route-detail" data-detail={index} hidden={index > 0}>
-              <Photo name={route.img} alt={route.alt} class="ratio-1610 round" sizes="(max-width:900px) 100vw, 640px" />
+            <div class="route-detail" data-detail={index} data-off={index > 0 ? '' : undefined}>
+              <div class="shot ratio-1610" data-reveal="photo"><Photo name={route.img} alt={route.alt} sizes="(max-width:900px) 100vw, 640px" /></div>
               <div class="route-tags">
                 <span class="kicker gold">{route.days} days on the mountain</span>
                 <span class="kicker plain">{route.side}</span>
@@ -83,7 +84,7 @@ const mountainCount = published.filter(entry => entry.experience.some(tag => tag
 
     <section class="band mt-lg">
       <div class="shell">
-        <h2 class="h-md" style="max-width:24ch">What actually gets people <em>to the top</em></h2>
+        <h2 class="h-md" data-reveal style="max-width:24ch">What actually gets people <em>to the top</em></h2>
         <div class="facts" style="margin-top:34px">
           {advice.map(item => <div class="fact"><p class="kicker gold">{item.head}</p><p class="prose">{item.body}</p></div>)}
         </div>
@@ -91,8 +92,8 @@ const mountainCount = published.filter(entry => entry.experience.some(tag => tag
     </section>
 
     <section class="shell meru pt-half">
-      <div class="shot" style="aspect-ratio:4/5"><Photo name="destinations/north/meru-summit-ridge.jpg" alt="The summit ridge of Mount Meru at dawn with Kilimanjaro on the horizon" /></div>
-      <div>
+      <div class="shot" data-reveal="photo" style="aspect-ratio:4/5"><Photo name="destinations/north/meru-summit-ridge.jpg" alt="The summit ridge of Mount Meru at dawn with Kilimanjaro on the horizon" /></div>
+      <div data-reveal>
         <p class="kicker">Arusha National Park</p>
         <h2 class="h-md" style="max-width:20ch;margin-top:12px">The mountain most people <em>walk past</em></h2>
         <p class="prose" style="margin-top:20px;max-width:44ch">Meru sits an hour from our office and is climbed by a fraction of the people who fly in for Kilimanjaro. It starts at Momella gate, goes up through giraffe and buffalo country with a ranger, and finishes along a crater rim narrow enough to concentrate the mind.</p>
@@ -101,7 +102,7 @@ const mountainCount = published.filter(entry => entry.experience.some(tag => tag
     </section>
 
     <section class="shell pt-md">
-      <div class="split">
+      <div class="split" data-reveal>
         <h2 class="h-md" style="max-width:20ch">Climbs we <em>already run</em></h2>
         <p class="prose" style="max-width:46ch">Day-by-day, what is included and what it costs. Every one of them can be lengthened, or bolted onto a safari.</p>
       </div>
@@ -111,7 +112,7 @@ const mountainCount = published.filter(entry => entry.experience.some(tag => tag
       <a class="rule-link" href="/itineraries/?experience=mountains" style="margin-top:34px">All {mountainCount} mountain and highland journeys →</a>
     </section>
 
-    <section class="cta">
+    <section class="cta" data-reveal>
       <h2>Tell us how many days you <em>actually have</em></h2>
       <p class="lede" style="max-width:46ch">We will tell you which of the six that buys, and whether to spend two of them on Meru first.</p>
       <div class="cta-row">
@@ -124,12 +125,16 @@ const mountainCount = published.filter(entry => entry.experience.some(tag => tag
 </SiteLayout>
 
 <script>
+  import { initReveals } from '../scripts/reveal';
+
+  initReveals(document.querySelector<HTMLElement>('#main')!);
+
   const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-route]')];
   const details = [...document.querySelectorAll<HTMLElement>('[data-detail]')];
   buttons.forEach(button => button.addEventListener('click', () => {
     const wanted = Number(button.dataset.route);
     buttons.forEach(other => other.setAttribute('aria-pressed', String(other === button)));
-    details.forEach((detail, index) => { detail.hidden = index !== wanted; });
+    details.forEach((detail, index) => detail.toggleAttribute('data-off', index !== wanted));
   }));
 </script>
 
@@ -137,15 +142,18 @@ const mountainCount = published.filter(entry => entry.experience.some(tag => tag
   .trek-hero{min-height:var(--hero-page)}
   .trek-hero .hero-copy{padding-bottom:50px}
   .chooser{display:grid;grid-template-columns:minmax(280px,0.9fr) minmax(300px,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
-  @media(max-width:760px){.chooser{grid-template-columns:1fr}}
-  .route-list{border-top:1px solid var(--rule)}
-  .route{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:4px 16px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--rule);padding:16px;background:transparent;color:var(--ink);transition:background-color 250ms,color 250ms}
+  .route{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:4px 16px;width:100%;text-align:left;border:0;padding:16px;background:transparent;color:var(--ink);transition:background-color 200ms ease,color 200ms ease}
   .route-name{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-card);line-height:1.1667}
   .route-days{font-size:var(--text-label);line-height:2;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
   .route-meta{font-size:var(--text-small);line-height:1.3889;color:var(--muted)}
   .route[aria-pressed="true"]{background:var(--slate);color:#fff}
   .route[aria-pressed="true"] .route-days{color:var(--tt-gold-hover)}
   .route[aria-pressed="true"] .route-meta{color:rgb(255 255 255 / .7)}
+  @media(hover:hover) and (pointer:fine){.route[aria-pressed="false"]:hover{background:var(--band)}}
+  /* All routes share one cell, so choosing another never shifts the page; the chosen one fades in. */
+  .route-details{display:grid}
+  .route-detail{grid-area:1/1;transition:opacity 200ms var(--ease-out)}
+  .route-detail[data-off]{opacity:0;visibility:hidden}
   .route-tags{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:20px}
   .route-who{font-size:var(--text-body);line-height:1.75;color:var(--ink);margin-top:16px;max-width:48ch;border-left:2px solid var(--tt-gold);padding-left:16px}
   .split{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 40px}
@@ -154,4 +162,14 @@ const mountainCount = published.filter(entry => entry.experience.some(tag => tag
   @media(max-width:1000px){.journeys{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:700px){.journeys{grid-template-columns:1fr;gap:24px}}
   .meru{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(24px,4vw,56px);align-items:center}
+  /* Two by two where a row of three would strand the fourth fact. */
+  @media(min-width:764px) and (max-width:1011px){.facts{grid-template-columns:1fr 1fr}}
+  /* Phones: routes tile two across, so the chosen route's detail sits in view just below. */
+  @media(max-width:760px){
+    .chooser{grid-template-columns:minmax(0,1fr)}
+    .route-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+    .route{padding:12px 14px;background:var(--band)}
+    .route-name{grid-column:1/-1;font-size:1.5rem}
+    .route-meta:nth-child(3){display:none}
+  }
 </style>

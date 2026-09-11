@@ -16,11 +16,11 @@ const initialScene = 'natron';
 
 <section class="shell pt-lg manifesto" aria-labelledby="manifesto-heading" data-manifesto>
   <div class="intro">
-    <div>
+    <div data-reveal>
       <p class="kicker">TANZANIA · THE WHOLE BOOK</p>
       <h2 id="manifesto-heading">Tanzania is <em>beyond</em>.</h2>
     </div>
-    <div class="intro-copy lede">
+    <div class="intro-copy lede" data-reveal>
       <p>Tanzania is not only Serengeti and Zanzibar.</p>
       <div class="manifesto-lines" role="group" aria-label="Explore the manifesto photographs">
         {scenes.map(scene => (
@@ -33,7 +33,7 @@ const initialScene = 'natron';
   </div>
 
   <figure class="manifesto-figure" id="manifesto-photograph">
-    <div class="manifesto-frame round">
+    <div class="manifesto-frame round" data-reveal="photo">
       {scenes.map(scene => (
         <div class="manifesto-image" data-manifesto-image={scene.id} data-base={scene.id === initialScene ? '' : undefined} data-active={scene.id === initialScene ? 'true' : 'false'} aria-hidden={scene.id !== initialScene ? 'true' : undefined}>
           <Image src={scene.image} alt={scene.alt} width={Math.min(scene.image.width, 1800)} widths={[480, 800, 1200, 1800].filter(width => width <= scene.image.width)} sizes="(max-width:1328px) calc(100vw - 48px), (max-width:1818px) calc(88vw - 48px), 1552px" format="webp" quality={80} loading="lazy" decoding="async" style={`object-position:${scene.position}`} />
@@ -52,7 +52,7 @@ const initialScene = 'natron';
     </figcaption>
   </figure>
 
-  <div class="intro-close">
+  <div class="intro-close" data-reveal>
     <p class="lede">947,300 km² of stories.</p>
     <p class="lede">Serengeti and Zanzibar are just the beginning.</p>
   </div>

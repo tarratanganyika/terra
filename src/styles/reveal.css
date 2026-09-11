@@ -1,0 +1,60 @@
+/* State exists only after the observer is ready; no script means visible content.
+   Transitions belong to "visible" only, so concealing pending content is instant. */
+[data-reveal-state="pending"] { opacity: 0; transform: translateY(20px); }
+[data-reveal-state="visible"] {
+  opacity: 1; transform: none;
+  transition: opacity 600ms var(--ease-out), transform 600ms var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+/* Photographs unmask upward and settle, instead of sliding as a block.
+   The settle is an animation, so it never displaces a component's own hover transition. */
+[data-reveal="photo"][data-reveal-state] { opacity: 1; transform: none; }
+[data-reveal="photo"][data-reveal-state="pending"] { clip-path: inset(100% 0 0 0); }
+[data-reveal="photo"][data-reveal-state="pending"] img { transform: scale(1.08); }
+[data-reveal="photo"][data-reveal-state="visible"] { clip-path: inset(0); transition: clip-path 900ms var(--ease-out) var(--reveal-delay, 0ms); }
+[data-reveal="photo"][data-reveal-state="visible"] img { animation: photo-settle 1200ms var(--ease-out) var(--reveal-delay, 0ms) backwards; }
+@keyframes photo-settle { from { transform: scale(1.08); } }
+
+/* Drawn plates (an illustrated section or map delivered as one image) unmask downward, and never scale: the drawing is measured.
+   --reveal-from is how much of the plate already shows from the top while pending.
+   The mask sits on the plate's child: a clip on the observed element caps its intersection ratio at what the clip shows. */
+[data-reveal="plate"][data-reveal-state] { opacity: 1; transform: none; }
+[data-reveal="plate"][data-reveal-state="pending"] > * { clip-path: inset(0 0 calc(100% - var(--reveal-from, 0%)) 0); }
+[data-reveal="plate"][data-reveal-state="visible"] > * { clip-path: inset(0); transition: clip-path 1200ms var(--ease-out) var(--reveal-delay, 0ms); }
+
+/* Full-bleed photographs wait framed inside the content column, then open out to the page edges. The picture holds still. */
+[data-reveal="wide"][data-reveal-state] { opacity: 1; transform: none; }
+[data-reveal="wide"][data-reveal-state="pending"] { clip-path: inset(0 max(var(--pad), (100% - var(--shell)) / 2 + var(--pad)) round 6px); }
+[data-reveal="wide"][data-reveal-state="visible"] { clip-path: inset(0 round 0); transition: clip-path 1200ms var(--ease-out) var(--reveal-delay, 0ms); }
+
+/* Diagrams hold still and draw their own parts (map markers, leader lines) from the shared state. */
+[data-reveal="drawn"][data-reveal-state] { opacity: 1; transform: none; }
+/* Photographs set in a diagram (a strip, a cross-section) unmask and settle in the diagram's own --order, not the order they scroll in. */
+[data-reveal="drawn"][data-reveal-state="pending"] [data-frame] { clip-path: inset(100% 0 0 0); }
+[data-reveal="drawn"][data-reveal-state="pending"] [data-frame] img { transform: scale(1.08); }
+[data-reveal="drawn"][data-reveal-state="visible"] [data-frame] { --frame-delay: calc(var(--reveal-delay, 0ms) + var(--order, 0) * 120ms); clip-path: inset(0); transition: clip-path 900ms var(--ease-out) var(--frame-delay); }
+[data-reveal="drawn"][data-reveal-state="visible"] [data-frame] img { animation: photo-settle 1200ms var(--ease-out) var(--frame-delay) backwards; }
+
+/* Opening copy (hero or [data-enter]) enters in CSS on load, so it never waits for scripts. */
+@keyframes hero-enter { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: no-preference) {
+  :is(.hero-copy, [data-enter]) > * { animation: hero-enter 600ms var(--ease-out) backwards; }
+  :is(.hero-copy, [data-enter]) > :nth-child(2) { animation-delay: 60ms; }
+  :is(.hero-copy, [data-enter]) > :nth-child(3) { animation-delay: 120ms; }
+  :is(.hero-copy, [data-enter]) > :nth-child(4) { animation-delay: 180ms; }
+  :is(.hero-copy, [data-enter]):focus-within > * { animation: none; }
+}
+
+@media (max-width: 700px) {
+  [data-reveal-state="pending"] { transform: translateY(12px); }
+  [data-reveal-state="visible"] { transition-duration: 450ms; }
+  :is(.hero-copy, [data-enter]) > * { animation-duration: 450ms; }
+  @keyframes hero-enter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+}
+@media (prefers-reduced-motion: reduce), print {
+  [data-reveal][data-reveal-state],
+  [data-reveal="plate"][data-reveal-state] > *,
+  [data-reveal="photo"][data-reveal-state] img { opacity: 1; transform: none; clip-path: none; transition: none; animation: none; }
+  :is(.hero-copy, [data-enter]) > * { animation: none; }
+}

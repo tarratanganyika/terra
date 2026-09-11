@@ -25,7 +25,7 @@ const meta = [
   data-days={journey.days}
 >
   <a href={`/itineraries/${journey.slug}/`}>
-    <div class="jcard-media">
+    <div class="jcard-media" data-reveal="photo">
     {journey.image
       ? <Photo name={journey.image} alt={journey.alt ?? journey.title} position={journey.imagePosition} class="jcard-image" eager={index < 3} sizes="(max-width:700px) 92vw, (max-width:1100px) 46vw, 31vw" widths={[400, 640, 900]} />
       : <div class="jcard-placeholder jcard-image" aria-hidden="true"><span class="jcard-placeholder-name">{journey.destinations[0]}</span><span class="kicker">{journey.regionLabel}</span></div>}
@@ -58,10 +58,11 @@ const meta = [
   .jcard-meta{margin-top:12px;font-size:var(--text-label);line-height:1.6;color:var(--muted)}
   .jcard-summary{margin-top:14px;font-size:var(--text-small);line-height:1.65;color:var(--muted)}
   .jcard-experience{margin-top:16px;margin-bottom:22px;font-size:var(--text-label);color:var(--muted)}
-  .jcard-footer{margin-top:auto;padding-top:16px;border-top:1px solid rgb(0 0 0 / .12)}
+  .jcard-footer{margin-top:auto;padding-top:16px}
   .jcard-price{font-size:var(--text-label);color:var(--muted)}
   .jcard-action{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;font-size:var(--text-label);font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
-  .jcard-action>span{font-size:1.25rem;font-weight:400}
+  .jcard-action>span{font-size:1.25rem;font-weight:400;transition:transform 200ms var(--ease-out)}
+  @media(hover:hover) and (pointer:fine){.jcard a:hover .jcard-action>span{transform:translateX(4px)}}
   .jcard-placeholder{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:50px 24px 24px;text-align:center;background:repeating-linear-gradient(135deg,transparent,transparent 20px,rgb(82 58 20 / .035) 20px,rgb(82 58 20 / .035) 21px),#e9e4da;color:var(--brown)}
   .jcard-placeholder-name{font-family:var(--font-display);font-size:var(--text-card);line-height:1.2;text-wrap:balance}
   .jcard-placeholder .kicker{font-size:var(--text-label);color:var(--brown)}
