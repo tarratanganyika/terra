@@ -1,0 +1,418 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import Photo from '../../components/Photo.astro';
+import JourneyCard from '../../components/JourneyCard.astro';
+import { published, recommended } from '../../content/itineraries';
+
+/** The rail order is the page order: water, drought, forest, ridge, floodplain, coast.
+    Weight is deliberately unequal — Ruaha carries the largest type on the page. */
+const places = [
+  { id: 'nyerere', name: 'Nyerere' },
+  { id: 'ruaha', name: 'Ruaha' },
+  { id: 'udzungwa', name: 'Udzungwa' },
+  { id: 'uluguru', name: 'Uluguru' },
+  { id: 'mikumi', name: 'Mikumi' },
+  { id: 'saadani', name: 'Saadani' },
+];
+const mark = (id: string) => String(places.findIndex(place => place.id === id) + 1).padStart(2, '0');
+
+/** Map coordinates: longitude and latitude at 130px per degree, origin 34.0°E / 5.7°S.
+    Park circles hold each park's true area at that scale — they are not park outlines,
+    and the caption says so. Radius in px = sqrt(area / π) / 111 * 130. */
+const atlas = [
+  { id: 'ruaha', name: 'Ruaha', x: 117, y: 263, r: 94, area: '20,200 km²', lx: 117, ly: 258, anchor: 'middle' },
+  { id: 'nyerere', name: 'Nyerere', x: 520, y: 299, r: 116, area: '30,900 km²', lx: 520, ly: 294, anchor: 'middle' },
+  { id: 'mikumi', name: 'Mikumi', x: 390, y: 221, r: 38, area: '3,230 km²', lx: 346, ly: 216, anchor: 'end' },
+  { id: 'udzungwa', name: 'Udzungwa', x: 376, y: 278, r: 29, area: '1,990 km²', lx: 366, ly: 322, anchor: 'middle' },
+  { id: 'saadani', name: 'Saadani', x: 618, y: 46, r: 22, area: '1,100 km²', lx: 592, ly: 44, anchor: 'end' },
+  { id: 'uluguru', name: 'Uluguru', x: 476, y: 146, r: 0, area: 'Eastern Arc forest', lx: 488, ly: 144, anchor: 'start' },
+];
+
+const practical = [
+  ['Nyerere', 'June to October on the river. The green season is quieter, and better for birds.', '3', 'Fly from Dar es Salaam, about an hour. The road in is slow and seasonal.'],
+  ['Ruaha', 'June to October, when the river is sand and everything comes to the pools.', '3–4', 'Fly from Dar es Salaam or Arusha, or drive up from Iringa.'],
+  ['Udzungwa', 'June to February. The trails are hard going through the long rains.', '2', 'Drive from Mikumi or Dar es Salaam. Everything inside the park is on foot.'],
+  ['Uluguru', 'June to October, and January to February.', '1–2', 'Drive to Morogoro, about three hours from Dar es Salaam, then walk.'],
+  ['Mikumi', 'All year. The floodplain stays open and readable in any season.', '1–2', 'Drive or take the train from Dar es Salaam. Around five hours by road.'],
+  ['Saadani', 'June to February. The tracks are difficult in the long rains.', '2', 'Drive or fly from Dar es Salaam. Boat trips run on the Wami.'],
+];
+
+const ruaha = [
+  ['Area', '≈20,200 km²'],
+  ['Two woodlands', 'Miombo meets acacia'],
+  ['Both kudu', 'Greater and lesser'],
+  ['Dry season', 'The river becomes sand'],
+];
+
+const journeys = recommended.filter(journey => journey.region === 'southern').slice(0, 3);
+const journeyCount = published.filter(journey => journey.region === 'southern').length;
+---
+<SiteLayout hero title="The South" description="Nyerere, Ruaha, Udzungwa, Uluguru, Mikumi and Saadani — one river system, two of the largest parks in Africa, Eastern Arc rainforest, and a park where the bush reaches the Indian Ocean.">
+  <main id="main">
+
+    <section class="hero south-hero">
+      <Photo name="destinations/south/udzungwa.jpg" alt="A waterfall dropping through forested mountains in the Udzungwa range, cloud caught along the escarpment above green farmland" class="cover" position="50% 42%" eager sizes="100vw" widths={[800, 1280, 1920]} />
+      <div class="hero-scrim"></div>
+      <div class="hero-copy">
+        <p class="kicker on-image">Chapter two — the south</p>
+        <h1 style="max-width:20ch">The quiet <em>half</em></h1>
+        <p class="lede" style="max-width:34ch">Nine in ten visitors go north. This is the other nine tenths of the country.</p>
+      </div>
+    </section>
+
+    <section class="shell-narrow pt-md">
+      <p class="lede strong" style="max-width:52ch">The south holds two of the largest parks in Africa, a rainforest with primates found nowhere else, and river systems you travel by boat. It is not a compromise on the north; it is a different kind of trip, and the distances are covered by air.</p>
+    </section>
+
+    <section class="shell pt-md">
+      <div class="atlas">
+        <figure class="atlas-plate">
+          <svg class="atlas-map" viewBox="0 0 800 470" role="img" aria-labelledby="atlas-title">
+            <title id="atlas-title">Southern Tanzania: each park drawn as a circle holding its true area, set against the Great Ruaha and Rufiji river system and the Indian Ocean coast</title>
+
+            <polyline class="coast" points="631,0 631,46 637,91 689,142 689,208 696,286 715,364 726,470" />
+            <text class="atlas-note" x="700" y="392">Indian Ocean</text>
+
+            {atlas.filter(park => park.r > 0).map(park => <circle class="park" cx={park.x} cy={park.y} r={park.r} />)}
+
+            <polyline class="river" points="100,258 190,278 300,292 400,292 470,282 545,276 610,282 692,288" />
+            <text class="atlas-note" x="300" y="372" text-anchor="middle">Great Ruaha into the Rufiji</text>
+
+            {atlas.map(park => (
+              <a class="atlas-pin" href={`#${park.id}`}>
+                {park.r === 0 && <path class="ridge" d={`M${park.x - 15},${park.y + 6} l7,-9 l6,7 l8,-11 l9,13 z`} />}
+                <text class="atlas-name" x={park.lx} y={park.ly} text-anchor={park.anchor}>{park.name}</text>
+                <text class="atlas-area" x={park.lx} y={park.ly + 16} text-anchor={park.anchor}>{park.area}</text>
+              </a>
+            ))}
+
+            <circle class="atlas-town" cx="220" cy="269" r="4" />
+            <text class="atlas-name muted" x="232" y="267">Iringa</text>
+            <text class="atlas-area" x="232" y="283">the road gateway</text>
+
+            <circle class="atlas-town" cx="686" cy="142" r="4" />
+            <text class="atlas-name muted" x="686" y="170" text-anchor="middle">Dar es Salaam</text>
+            <text class="atlas-area" x="686" y="186" text-anchor="middle">every flight starts here</text>
+
+            <g class="atlas-scale">
+              <line x1="40" y1="440" x2="157" y2="440" />
+              <line x1="40" y1="434" x2="40" y2="446" />
+              <line x1="157" y1="434" x2="157" y2="446" />
+              <text x="98" y="428" text-anchor="middle">100 km</text>
+            </g>
+          </svg>
+          <figcaption class="caption">Each circle holds the park's true area at this scale. They are areas, not outlines — nobody's boundary is that tidy.</figcaption>
+        </figure>
+
+        <div class="atlas-copy">
+          <p class="kicker">Why you fly</p>
+          <h2 class="h-md" style="margin-top:14px">Two parks the size of <em>small countries</em></h2>
+          <p class="prose" style="margin-top:20px">Nyerere and Ruaha together cover more than 50,000 km². Put the whole northern circuit inside either one and you would still have room. That is the fact the south is organised around: the parks are not far apart because Tanzania is badly connected, they are far apart because they are enormous.</p>
+          <p class="prose">One river system ties the western half of it together. The Great Ruaha runs east out of Ruaha, joins the Rufiji, and reaches the Indian Ocean through the delta below Nyerere. Two parks, one watershed, four hundred kilometres apart.</p>
+        </div>
+      </div>
+
+      <div class="facts-scroll">
+        <table class="facts-table">
+          <caption class="caption">Six places, and what each one asks of you.</caption>
+          <thead>
+            <tr><th scope="col">Place</th><th scope="col">When it works</th><th scope="col">Nights</th><th scope="col">Getting there</th></tr>
+          </thead>
+          <tbody>
+            {practical.map(([place, when, nights, reach]) => (
+              <tr><th scope="row">{place}</th><td>{when}</td><td class="num">{nights}</td><td>{reach}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="places">
+      <nav class="place-rail" aria-label="Places in the south">
+        <ol>
+          {places.map(place => (
+            <li><a href={`#${place.id}`} data-place-link={place.id}>{place.name}</a></li>
+          ))}
+        </ol>
+      </nav>
+
+      <section id="nyerere" class="mt-md">
+        <div class="delta">
+          <div class="placeholder"><span>image needed · the Rufiji from the air, channels and sandbanks braiding across the frame, no horizon, panoramic crop</span></div>
+        </div>
+        <div class="shell" style="padding-top:34px">
+          <p class="kicker place-mark"><span>{mark('nyerere')}</span>Nyerere — the river decides</p>
+          <div class="split" style="margin-top:14px">
+            <h2 style="max-width:24ch">You travel this one <em>by water</em></h2>
+            <p class="prose" style="max-width:50ch">Gazetted in 2019 out of the northern part of the Selous, Nyerere covers roughly 30,000 km² and is organised around the Rufiji. Channels, sandbanks and lakes mean a lot of the day is spent on a boat rather than in a vehicle, which changes the angle you see everything from — water level, not roof level.</p>
+          </div>
+        </div>
+        <div class="waterline">
+          <Photo name="destinations/south/hippo-nyerere.jpg" alt="A hippo at the surface of the Rufiji, only its eyes and ears above the water" position="50% 100%" sizes="(max-width:800px) 50vw, 28vw" />
+          <Photo name="destinations/south/wild-dogs-nyerere.jpg" alt="A pack of African wild dogs standing at the edge of the bush in Nyerere" sizes="(max-width:800px) 50vw, 22vw" />
+          <div class="placeholder"><span>image needed · the bow of the boat and a channel opening ahead, nobody in shot</span></div>
+          <div class="placeholder"><span>image needed · borassus palms along the bank at last light, reflected, no animals</span></div>
+        </div>
+        <div class="shell"><p class="caption" style="max-width:56ch">A boat sits about two metres lower than a vehicle. Everything on the bank is then at eye level, or above it.</p></div>
+      </section>
+
+      <section id="ruaha" class="shell ruaha-title">
+        <p class="kicker place-mark"><span>{mark('ruaha')}</span>Ruaha — the deep end</p>
+        <h2>Big, dry, and <em>almost nobody there</em></h2>
+      </section>
+      <div class="riverbed">
+        <div class="placeholder warm"><span>image needed · the Great Ruaha riverbed in the dry season, sand and standing pools, elephants small in the distance, panoramic crop</span></div>
+      </div>
+      <section class="shell ruaha-copy">
+        <div>
+          <p class="prose">More than 20,000 km² where the miombo woodland of southern Africa runs into the acacia country of the east. That overlap is why both greater and lesser kudu live here, and why the bird list runs long.</p>
+          <p class="prose">The Great Ruaha shrinks to sand through the dry season and the animals come to what pools are left. Upstream in the Usangu wetlands the river is drawn off for irrigation, which is why the flow now stops altogether in some years — the pools are not only a season, they are a water argument.</p>
+          <p class="prose">Vehicle traffic is thin enough that a sighting is usually yours alone.</p>
+        </div>
+        <dl>
+          {ruaha.map(([term, value]) => <><dt>{term}</dt><dd>{value}</dd></>)}
+        </dl>
+      </section>
+      <section class="shell pt-half">
+        <div class="pools">
+          <figure>
+            <Photo name="destinations/south/lion-ruaha.jpg" alt="A lioness crouched at the edge of a shallow pool in dry grass, looking out across the water" class="ratio-1610 round" position="50% 45%" sizes="(max-width:900px) 100vw, 52vw" />
+            <figcaption class="caption">By September the pools are the only water for a long way, and the whole park is arranged around them.</figcaption>
+          </figure>
+          <div class="pools-stack">
+            <Photo name="destinations/south/giraffe-sunset-ruaha.jpg" alt="A giraffe standing against the sun setting over Ruaha, acacia in silhouette" class="ratio-43 round" sizes="(max-width:800px) 50vw, 24vw" />
+            <Photo name="destinations/south/lion-rock-ruaha.jpg" alt="A male lion lying on a rock outcrop in Ruaha" class="ratio-43 round" sizes="(max-width:800px) 50vw, 24vw" />
+          </div>
+        </div>
+      </section>
+
+      <section id="udzungwa" class="band mt-lg">
+        <div class="shell pair">
+          <div class="placeholder sage falls"><span>image needed · Sanje Falls, the full drop in frame, tall crop, forest close on both sides</span></div>
+          <div>
+            <p class="kicker place-mark"><span>{mark('udzungwa')}</span>Udzungwa — the page turns green</p>
+            <h2 class="h-md" style="max-width:20ch;margin-top:14px">No roads through it, <em>only paths</em></h2>
+            <p class="prose" style="margin-top:20px;max-width:44ch">The Eastern Arc mountains have been forested long enough to evolve their own species. Two primates here — the Udzungwa red colobus and the Sanje mangabey — live nowhere else on earth. Sanje Falls drops around 170 m in three stages, and the only way to any of it is on foot.</p>
+            <p class="prose" style="max-width:44ch">There is no road through the park. Every hour you spend inside it is walked, which is a different proposition from the two parks before it and the reason people either love it or should skip it.</p>
+          </div>
+        </div>
+        <div class="shell">
+          <div class="canopy">
+            <div class="placeholder sage"><span>image needed · closed canopy from below, looking straight up, tall crop</span></div>
+            <div class="placeholder sage"><span>image needed · Udzungwa red colobus high in the canopy, whole animal, tall crop</span></div>
+            <div class="placeholder sage"><span>image needed · the forest path climbing, roots and wet stone, a walker small in frame</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="uluguru" class="shell pt-md">
+        <div class="uluguru">
+          <div>
+            <p class="kicker place-mark"><span>{mark('uluguru')}</span>Uluguru — the other Eastern Arc</p>
+            <p class="uluguru-quote">Three hours from Dar es Salaam there is a ridge with its own birds, farmed to the treeline and forested above it.</p>
+          </div>
+          <p class="prose" style="max-width:44ch">The Uluguru rise straight out of Morogoro to over two thousand metres. The lower slopes are terraced and worked hard; the forest that survives above them is old enough to hold species found on this massif and no other, including the Uluguru bush-shrike. Bondwa is the usual day's walk, and Choma waterfall the usual reason to keep going.</p>
+        </div>
+        <div class="ridge-pair">
+          <div class="placeholder sage"><span>image needed · the Uluguru ridge from Morogoro, whole massif in frame, town small at the foot</span></div>
+          <div class="placeholder sage"><span>image needed · terraced hillside cultivation with the forest edge above it, both in one frame</span></div>
+        </div>
+        <p class="caption" style="max-width:62ch">The line where the farming stops and the forest starts is the whole story of the Eastern Arc, and it is visible from the road.</p>
+      </section>
+
+      <section id="mikumi" class="shell mikumi pt-md">
+        <div>
+          <p class="kicker place-mark"><span>{mark('mikumi')}</span>Mikumi — the one you can drive to</p>
+          <h2 class="h-sm" style="max-width:22ch;margin-top:14px">Open country, <em>five hours from the city</em></h2>
+          <p class="prose" style="margin-top:18px;max-width:44ch">Closest of the southern parks to Dar es Salaam and reachable by road or on the train. The Mkata floodplain gives it open, easy game viewing, which makes it a sensible first or last stop rather than the centre of a trip. Its southern boundary runs into Nyerere, so the animals treat the two as one place even though the map does not.</p>
+          <p class="note" style="margin-top:18px;max-width:44ch">The highway to Zambia runs straight through the park. There are speed limits through it, and they exist for a reason.</p>
+        </div>
+        <div class="mkata">
+          <Photo name="destinations/south/giraffe-mikumi.jpg" alt="Giraffes on the open Mkata floodplain in Mikumi, acacia scattered across the grass and the escarpment behind" class="ratio-1610 round" sizes="(max-width:640px) 100vw, 50vw" />
+          <Photo name="destinations/south/zebra-mikumi.jpg" alt="A zebra standing in tall golden grass in Mikumi National Park, the background thrown out of focus" class="ratio-43 round" position="44% 50%" sizes="(max-width:900px) 100vw, 30vw" />
+        </div>
+      </section>
+
+      <section id="saadani" class="band-slate mt-lg">
+        <div class="shell saadani on-dark">
+          <div>
+            <p class="kicker place-mark on-dark"><span>{mark('saadani')}</span>Saadani — where it stops being land</p>
+            <h2 class="h-md" style="margin-top:14px">The only park with <em>a beach</em></h2>
+            <p class="prose" style="margin-top:20px;max-width:44ch">Saadani is the one Tanzanian national park that runs to the Indian Ocean. Buffalo and elephant use the beach; green turtles nest on it. The Wami River comes out through mangroves at the southern end and is travelled by boat, hippo and crocodile included.</p>
+            <p class="prose" style="max-width:44ch">The village it is named for was a working port in the nineteenth century, on the inland caravan routes and the trade in people that used them. That history is not decoration, and it is why the place has a name older than the park.</p>
+          </div>
+          <Photo name="destinations/south/elephants-saadani.jpg" alt="Elephants walking the sand at Saadani where the bush runs right down to the beach" class="ratio-1610 round" sizes="(max-width:900px) 100vw, 45vw" />
+        </div>
+        <div class="shell">
+          <div class="wami">
+            <div class="placeholder night"><span>image needed · the Wami River from a boat, mangrove on both banks, low light</span></div>
+            <div class="placeholder night"><span>image needed · hoofprints or elephant tracks across wet sand, tide line in frame, no animal</span></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="shell pt-md">
+      <div class="split">
+        <h2 class="h-md" style="max-width:20ch">Journeys through <em>the south</em></h2>
+        <p class="prose" style="max-width:46ch">Routes that already run between these places, by air, by road and on the train. Any of them can be lengthened, shortened or rebuilt around the week you can travel.</p>
+      </div>
+      <div class="journeys">
+        {journeys.map((journey, index) => <JourneyCard journey={journey} index={index} />)}
+      </div>
+      <a class="rule-link" href="/itineraries/?region=southern" style="margin-top:34px">All {journeyCount} southern journeys →</a>
+    </section>
+
+    <section class="cta">
+      <h2 style="max-width:20ch">Quiet is the <em>whole point</em></h2>
+      <p class="lede">Tell us how long you have, and we will work out which two of these it is worth flying between.</p>
+      <div class="cta-row">
+        <button type="button" class="pill" data-enquire>Plan the south</button>
+        <a class="pill-ghost" href="/destinations/western-tanzania/">Next: the west →</a>
+      </div>
+    </section>
+
+  </main>
+</SiteLayout>
+
+<script>
+  const links = new Map(
+    [...document.querySelectorAll<HTMLAnchorElement>('[data-place-link]')].map(link => [link.dataset.placeLink!, link]),
+  );
+  const sections = [...links.keys()].map(id => document.getElementById(id)).filter((el): el is HTMLElement => !!el);
+
+  if (sections.length) {
+    const inBand = new Set<string>();
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) inBand.add(entry.target.id);
+        else inBand.delete(entry.target.id);
+      }
+      // The topmost section crossing the middle of the viewport wins.
+      const current = sections.find(section => inBand.has(section.id));
+      for (const [id, link] of links) link.toggleAttribute('data-current', current?.id === id);
+    }, { rootMargin: '-45% 0px -45% 0px' });
+
+    for (const section of sections) observer.observe(section);
+  }
+</script>
+
+<style>
+  .south-hero{min-height:var(--hero-page)}
+  .south-hero .hero-copy{padding-bottom:48px}
+
+  .place-mark{display:flex;align-items:baseline;gap:12px}
+  .place-mark span{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:1.375rem;font-weight:400;letter-spacing:0;color:var(--tt-gold)}
+  .place-mark.on-dark span{color:var(--tt-gold-hover)}
+
+  /* ponytail: rail duplicated from the north page rather than lifted into global.css —
+     that component is being reworked on the north right now. Consolidate once it settles. */
+  .places{position:relative}
+  .place-rail{position:sticky;top:50vh;z-index:5;height:0}
+  .place-rail ol{position:absolute;top:0;right:6px;transform:translateY(-50%);width:100px;margin:0;padding:8px 10px;list-style:none;display:grid;gap:1px;text-align:right;border-radius:4px;background:rgb(241 241 241 / .86);backdrop-filter:blur(6px)}
+  .place-rail a{display:block;padding:4px 0;font-size:10px;line-height:1.5;font-weight:600;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap;color:var(--muted);transition:color 250ms}
+  .place-rail a:hover{color:var(--slate)}
+  .place-rail a[data-current]{color:var(--tt-gold)}
+  @media(max-width:1439px){.place-rail{display:none}}
+
+  /* ---- the atlas: area, not shape. The circles are the argument for flying. ---- */
+  .atlas{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:clamp(28px,5vw,72px);align-items:center}
+  .atlas-plate{margin:0;overflow-x:auto}
+  .atlas-map{display:block;width:100%;min-width:640px;height:auto}
+  .atlas-map .park{fill:#d3d8d0;stroke:var(--paper);stroke-width:1.5}
+  .atlas-map .coast{fill:none;stroke:var(--rule);stroke-width:1.5;stroke-linejoin:round}
+  .atlas-map .river{fill:none;stroke:#8fa3ad;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+  .atlas-map .ridge{fill:none;stroke:var(--slate);stroke-width:1.5;stroke-linejoin:round}
+  .atlas-map .atlas-town{fill:none;stroke:var(--muted);stroke-width:1.5}
+  .atlas-map text{font-family:var(--font-sans)}
+  .atlas-name{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;fill:var(--slate)}
+  .atlas-name.muted{font-weight:400;fill:var(--muted)}
+  .atlas-area{font-size:11px;letter-spacing:.02em;fill:var(--muted);font-variant-numeric:tabular-nums}
+  .atlas-note{font-size:11px;text-transform:uppercase;letter-spacing:.08em;fill:var(--muted)}
+  .atlas-scale line{stroke:var(--muted);stroke-width:1}
+  .atlas-scale text{font-size:11px;letter-spacing:.06em;fill:var(--muted)}
+  .atlas-pin:hover .atlas-name{fill:var(--tt-gold)}
+  .atlas-pin:focus-visible{outline:2px solid var(--tt-gold);outline-offset:2px}
+
+  .facts-scroll{margin-top:var(--space-section-half);overflow-x:auto}
+  .facts-table{width:100%;min-width:660px;border-collapse:collapse;text-align:left}
+  .facts-table caption{caption-side:bottom;margin-top:14px;text-align:left}
+  .facts-table th,.facts-table td{border-top:1px solid var(--rule);padding:14px 20px 14px 0;vertical-align:top;font-size:var(--text-small);line-height:1.6;font-weight:400;color:var(--muted)}
+  .facts-table thead th{border-top:0;border-bottom:1px solid var(--slate);padding-top:0;font-size:var(--text-label);line-height:2;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
+  .facts-table tbody th{width:14%;font-weight:600;color:var(--slate)}
+  .facts-table .num{width:10%;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+  /* Nyerere runs level: one wide river, then four frames all shot from the same height. */
+  .delta .placeholder{height:clamp(200px,28vw,480px)}
+  .waterline{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.2fr;gap:10px;height:clamp(170px,20vw,300px);margin-top:var(--space-section-half)}
+  .waterline>*{min-width:0;height:100%}
+  .waterline :global(img){width:100%;height:100%;object-fit:cover;border-radius:6px}
+  .waterline+.shell{padding-top:18px}
+
+  /* Ruaha takes the largest type and the most air on the page. */
+  .ruaha-title{padding-top:var(--space-chapter);padding-bottom:clamp(28px,4vw,48px)}
+  .ruaha-title h2{font-size:clamp(2.25rem,6.4vw,4.5rem);line-height:1.05;max-width:20ch;margin-top:16px}
+  .riverbed .placeholder{height:clamp(220px,32vw,560px)}
+  .ruaha-copy{padding-top:clamp(32px,4vw,56px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(240px,.7fr);gap:clamp(24px,5vw,72px);align-items:start}
+  .ruaha-copy dl{margin-top:0}
+  .pools{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(200px,.75fr);gap:clamp(16px,3vw,40px);align-items:start}
+  .pools figure{margin:0}
+  .pools-stack{display:grid;gap:clamp(10px,1.6vw,16px)}
+
+  dl{margin-top:26px;display:grid;grid-template-columns:auto 1fr;font-size:var(--text-small)}
+  dt,dd{border-top:1px solid var(--rule);padding:10px 0;margin:0}
+  dt{font-size:var(--text-label);line-height:2;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
+  dd{text-align:right;color:var(--muted)}
+  dt:last-of-type,dd:last-of-type{border-bottom:1px solid var(--rule)}
+
+  /* Udzungwa stands up: everything in this chapter is taller than it is wide. */
+  .pair{display:grid;grid-template-columns:minmax(220px,.72fr) 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+  .falls{aspect-ratio:9/16}
+  .canopy{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,24px);margin-top:var(--space-section-half)}
+  .canopy>*{aspect-ratio:2/3}
+  .canopy>*:nth-child(2){margin-top:clamp(14px,3vw,44px)}
+
+  .uluguru{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(24px,5vw,72px);align-items:center}
+  .uluguru-quote{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-h3);line-height:1.2;color:var(--slate);max-width:30ch;margin-top:16px}
+  .ridge-pair{display:grid;grid-template-columns:1.45fr 1fr;gap:clamp(12px,2vw,24px);margin-top:clamp(26px,4vw,52px)}
+  .ridge-pair>*{aspect-ratio:16/10}
+  .ridge-pair+.caption{margin-top:16px}
+
+  .mikumi{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(24px,4vw,56px);align-items:center}
+  .mkata{display:grid;grid-template-columns:1.55fr 1fr;gap:12px;align-items:start}
+
+  .saadani{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(28px,5vw,64px);align-items:center}
+  .wami{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(12px,2vw,20px);margin-top:var(--space-section-half)}
+  .wami>*{aspect-ratio:16/9}
+
+  .journeys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px;margin-top:34px}
+
+  @media(max-width:1000px){
+    .atlas{grid-template-columns:1fr;gap:clamp(24px,5vw,40px)}
+    .ruaha-copy{grid-template-columns:1fr;gap:clamp(24px,5vw,40px)}
+    .journeys{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media(max-width:760px){
+    .facts-scroll{overflow-x:visible}
+    .facts-table,.facts-table tbody{display:block;min-width:0}
+    .facts-table caption{display:block;margin:0 0 16px}
+    .facts-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+    .facts-table tr{display:grid;gap:4px;border-top:1px solid var(--rule);padding:16px 0}
+    .facts-table th,.facts-table td{border:0;padding:0;width:auto}
+    .facts-table tbody th{font-size:var(--text-body);color:var(--slate)}
+    .facts-table .num::before{content:'Nights: '}
+  }
+  @media(max-width:800px){
+    .waterline{grid-template-columns:repeat(2,1fr);height:auto;grid-auto-rows:38vw}
+    .pair{grid-template-columns:1fr}
+    .falls{aspect-ratio:3/4;max-width:420px}
+    .pools{grid-template-columns:1fr}
+    .pools-stack{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:640px){
+    .journeys{grid-template-columns:1fr}
+    .canopy{grid-template-columns:1fr 1fr}
+    .canopy>*:nth-child(3){grid-column:span 2;aspect-ratio:4/3;margin-top:0}
+    .ridge-pair,.mkata,.wami{grid-template-columns:1fr}
+  }
+</style>

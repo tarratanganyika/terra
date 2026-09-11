@@ -39,6 +39,8 @@ export interface Entry {
   highlights: string[];
   image?: string;
   alt?: string;
+  /** Focal position shared by catalogue cards and the wide itinerary header. */
+  imagePosition?: string;
   /** Used where no honest photograph exists yet. */
   placeholder?: string;
   /** Presentation group for near-identical variants, e.g. "Mount Meru climbs". */

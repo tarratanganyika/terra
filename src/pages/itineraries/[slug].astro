@@ -74,7 +74,7 @@ const stay = [
 
     <figure class="head-figure">
       {journey.image
-        ? <Photo name={journey.image} alt={journey.alt ?? journey.title} class="ratio-249" eager sizes="100vw" widths={[800, 1280, 1920]} />
+        ? <Photo name={journey.image} alt={journey.alt ?? journey.title} position={journey.imagePosition} class="ratio-249" eager sizes="100vw" widths={[800, 1280, 1920]} />
         : <div class="placeholder warm ratio-249"><span>{journey.placeholder}</span></div>}
     </figure>
 
@@ -261,7 +261,7 @@ const stay = [
   .day{border-bottom:1px solid var(--band)}
   .day summary{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;padding:16px 0;cursor:pointer;list-style:none}
   .day summary::-webkit-details-marker{display:none}
-  .day-title{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:1.25rem;line-height:1.3;color:var(--slate)}
+  .day-title{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-card);line-height:1.3;color:var(--slate)}
   .day summary:hover .day-title{color:var(--tt-gold)}
   .day-mark{flex:0 0 auto;width:14px;height:14px;margin-top:6px;position:relative}
   .day-mark::before,.day-mark::after{content:'';position:absolute;background:var(--muted);transition:transform 250ms}
@@ -289,7 +289,7 @@ const stay = [
 
   .summary{position:sticky;top:calc(var(--header-h) + 24px)}
   .summary-card{border:1px solid var(--rule);border-radius:6px;padding:24px;background:var(--card)}
-  .summary-price{margin-top:10px;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:1.5rem;line-height:1.25;color:var(--slate)}
+  .summary-price{margin-top:10px;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-card);line-height:1.25;color:var(--slate)}
   .tiers{width:100%;margin-top:16px;border-collapse:collapse;font-size:var(--text-small)}
   .tiers caption{text-align:left;padding-bottom:8px}
   .tiers th{text-align:left;font-weight:400;color:var(--muted);padding:5px 0;border-top:1px solid var(--band)}

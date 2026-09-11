@@ -11,7 +11,7 @@ import {
 const PAGE = 12;
 
 const shortcuts = [
-  { label: 'The Great Migration', line: 'Follow the herds across the northern plains.', filter: 'experience:migration', image: 'destinations/north/serengeti-river-crossing.jpg', alt: 'Wildebeest crossing a river in the Serengeti' },
+  { label: 'The Great Migration', line: 'Follow the herds across the northern plains.', filter: 'experience:migration', image: 'wildlife/wildebeest-river-crossing.jpg', alt: 'Wildebeest crowding a river crossing below a dusty bank' },
   { label: 'Remote Southern Wild', line: 'Rivers, predators and wide-open wilderness.', filter: 'region:southern', image: 'destinations/south/lion-ruaha.jpg', alt: 'A lion at a waterhole in Ruaha' },
   { label: 'Mountains & Highlands', line: 'Kilimanjaro, Meru and Tanzania’s green highlands.', filter: 'experience:mountains', image: 'trekking/kilimanjaro.jpg', alt: 'Kilimanjaro above the cloud line' },
   { label: 'Chimps & Tanganyika', line: 'Forest trails and remote lake shores.', filter: 'experience:chimpanzees', image: 'destinations/west/lake-tanganyika.jpg', alt: 'Forested hills meeting Lake Tanganyika' },
@@ -40,7 +40,7 @@ const filterGroups = [
   <main id="main">
 
     <section class="hero cat-hero">
-      <Photo name="destinations/north/serengeti-safari.jpg" alt="A safari vehicle among buffalo on the Serengeti plains" class="cover" position="50% 55%" eager sizes="100vw" widths={[800, 1280, 1920]} />
+      <Photo name="wildlife/leopard-resting-on-rock.jpg" alt="A leopard resting on a rock amid tall grass" class="cover" position="58% 30%" eager sizes="100vw" widths={[800, 1280, 1920]} />
       <div class="hero-scrim"></div>
       <div class="hero-copy">
         <p class="kicker on-image">Itineraries</p>
@@ -171,11 +171,11 @@ const filterGroups = [
   .tab:hover{color:var(--slate)}
   .tab[aria-pressed='true']{color:var(--slate);border-bottom-color:var(--tt-gold)}
   .tab:focus-visible{outline-offset:-3px}
-  .region-count{font-size:.75rem;font-weight:400;font-variant-numeric:tabular-nums;color:var(--muted)}
+  .region-count{font-size:var(--text-label);font-weight:400;font-variant-numeric:tabular-nums;color:var(--muted)}
   .tab[aria-pressed='true'] .region-count{background:var(--slate);color:white;border-radius:20px;padding:2px 6px}
   .filter-toggle{display:none}
   .filters{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;width:100%;padding-block:18px 12px}
-  .field{display:flex;min-width:0;flex-direction:column;gap:5px;font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .field{display:flex;min-width:0;flex-direction:column;gap:5px;font-size:var(--text-label);font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
   .field select{width:100%;border:1px solid var(--rule);border-radius:4px;background-color:var(--card);color:var(--slate);font-size:var(--text-ui);font-weight:400;padding:8px 28px 8px 10px;min-height:44px;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:right 13px top 52%,right 8px top 52%;background-size:5px 5px;background-repeat:no-repeat;text-overflow:ellipsis}
   .finder-status{display:flex;align-items:center;justify-content:space-between;gap:8px 20px;min-height:44px;padding-bottom:10px}
   #result-count{font-size:var(--text-ui);font-variant-numeric:tabular-nums}
@@ -218,7 +218,7 @@ const filterGroups = [
     .clear{order:3;margin-left:auto;min-height:40px;font-size:var(--text-label);padding-top:0}
     .filters{display:none}
     .filter-sheet .filters{display:grid;grid-template-columns:1fr 1fr;gap:18px 16px;padding-top:20px;padding-bottom:0}
-    .filter-sheet .field select{font-size:1rem;min-height:46px}
+    .filter-sheet .field select{font-size:var(--text-small);min-height:46px}
     .sheet-done{display:inline-flex;grid-column:1 / -1;width:100%;margin-top:8px}
     .grid-journeys{grid-template-columns:1fr;gap:24px}
     .plan-dock{display:block;position:fixed;right:var(--pad);bottom:calc(14px + env(safe-area-inset-bottom));z-index:800}

@@ -15,7 +15,8 @@ export const coast: Entry[] = [
     comfort: 'mid-range',
     transport: ['drive', 'boat'],
     family: 'Swahili coast history',
-    placeholder: 'image needed · Great Mosque at Kilwa Kisiwani, coral stone arches',
+    image: 'destinations/coast/kilwa-great-mosque.jpg',
+    alt: 'The coral-stone vaults of the Great Mosque at Kilwa Kisiwani under open sky',
     summary: 'Four days among the coral-stone remains of a city that ran Indian Ocean gold trade for three centuries, reached by boat from the mainland.',
     overview: 'Kilwa Kisiwani was one of the wealthiest ports on the East African coast, and Ibn Battuta called it one of the finest cities he had seen. The ruins — the Great Mosque, the Husuni Kubwa palace — are on an island a short boat ride offshore, inscribed by UNESCO together with Songo Mnara.',
     highlights: [
@@ -39,7 +40,8 @@ export const coast: Entry[] = [
     comfort: 'budget',
     transport: ['boat'],
     family: 'Swahili coast history',
-    placeholder: 'image needed · Songo Mnara ruins among the palms, tidal flat foreground',
+    image: 'destinations/coast/songo-mnara-ruins.jpg',
+    alt: 'The ruins at Songo Mnara standing among the palms',
     summary: 'A fourteenth-century town abandoned in the eighteenth, on an island reached at the right tide: thirty houses, five mosques, and nobody there.',
     overview: 'Songo Mnara was built as a single planned settlement and left almost intact when it was abandoned, which is why archaeologists rate it above Kilwa itself for what it shows about how a Swahili town actually worked.',
     highlights: [
@@ -63,7 +65,8 @@ export const coast: Entry[] = [
     comfort: 'mid-range',
     transport: ['drive', 'boat', 'fly-in'],
     family: 'Swahili coast history',
-    placeholder: 'image needed · Stone Town waterfront at dusk, dhow in the foreground',
+    image: 'destinations/coast/stone-town-waterfront.jpg',
+    alt: 'The Stone Town waterfront at dusk with a dhow in the foreground',
     summary: 'The whole coast in order — Bagamoyo, Kilwa, Mikindani, Stone Town — following the trade and the slaving routes that built all four.',
     overview: 'A thousand kilometres of coastline and a thousand years of Indian Ocean trade, taken town by town from Bagamoyo in the north to Mikindani near the Mozambique border, and finishing in Zanzibar.',
     highlights: [
@@ -87,7 +90,8 @@ export const coast: Entry[] = [
     comfort: 'budget',
     transport: ['drive'],
     family: 'Swahili coast history',
-    placeholder: 'image needed · Kaole ruins, thirteenth-century pillar tombs among the trees',
+    image: 'destinations/coast/kaole-ruins.jpg',
+    alt: 'Thirteenth-century pillar tombs standing among the trees at Kaole',
     summary: 'Two hours north of Dar: the terminus of the caravan routes, the mission that received freed slaves, and thirteenth-century tombs at Kaole.',
     overview: 'Bagamoyo was where the caravan roads from Lake Tanganyika met the sea, and later the first capital of German East Africa. The Kaole ruins just south of town are older than any of that — mosques and pillar tombs from the thirteenth century.',
     highlights: [
@@ -110,7 +114,8 @@ export const coast: Entry[] = [
     route: 'Dar es Salaam, hotel to hotel',
     comfort: 'budget',
     transport: ['drive'],
-    placeholder: 'image needed · Kivukoni fish market at the harbour mouth, morning',
+    image: 'destinations/coast/kivukoni-fish-market.jpg',
+    alt: 'Kivukoni fish market at the harbour mouth in the morning',
     summary: 'The fish market at the harbour mouth, the National Museum, the Village Museum and the Tingatinga painters — a working city, seen properly.',
     overview: 'Most people pass through Dar on the way somewhere else. A day here covers the harbour, the colonial-era core around the Askari monument, the national and village museums, and the cooperative where Tingatinga painting started.',
     highlights: [

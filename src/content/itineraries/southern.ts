@@ -63,7 +63,8 @@ export const southern: Entry[] = [
     route: 'Starts in Dar es Salaam, ends in Morogoro',
     comfort: 'mid-range',
     transport: ['train', 'drive'],
-    placeholder: 'image needed · Bondwa ridge above Morogoro, Uluguru slopes in cloud',
+    image: 'destinations/south/bondwa-ridge.jpg',
+    alt: 'The Uluguru slopes above Morogoro, cloud sitting in the valleys',
     summary: 'The electric train out of Dar, a mountain above Morogoro on foot, a waterfall to swim in, and a day in Mikumi. Three days, no long drive.',
     overview: 'The SGR gets you to Morogoro in under two hours, which makes the Uluguru mountains a weekend proposition. Bondwa Peak on the first afternoon, Choma waterfall on the second morning, and Mikumi in the afternoon.',
     highlights: [
@@ -112,7 +113,8 @@ export const southern: Entry[] = [
     comfort: 'luxury',
     transport: ['drive', 'boat'],
     family: 'Nyerere journeys',
-    placeholder: 'image needed · Rufiji channel at dusk, riverfront deck in frame',
+    image: 'destinations/south/rufiji-channel-dusk.jpg',
+    alt: 'A channel of the Rufiji at dusk',
     summary: 'A riverfront lodge with a plunge pool, private drives, and the Rufiji at the end of the veranda. Four days built for two people and nobody else.',
     overview: 'The same park as our budget route, approached completely differently: a private vehicle, a room on the river, and a pace that assumes you would rather stay put than move. Boat safaris happen when you want them, not on a schedule.',
     highlights: [
@@ -308,7 +310,8 @@ export const southern: Entry[] = [
     comfort: 'mid-range',
     transport: ['drive', 'boat'],
     family: 'Saadani: bush & beach',
-    placeholder: 'image needed · Saadani shoreline where the bush meets the sand',
+    image: 'destinations/south/saadani-shoreline.jpg',
+    alt: 'A tidal creek at Saadani where the bush meets the sand',
     summary: 'The longest of our Saadani routes, and the only one with a day that is genuinely free — game drive, river boat, walking safari, and time on the sand.',
     overview: 'Saadani is where a national park meets the Indian Ocean, and four days is enough to use all of it: the Wami river by boat, the coastal forest on foot, game drives inland, and a beach that happens to be inside a park.',
     highlights: [
@@ -332,7 +335,8 @@ export const southern: Entry[] = [
     comfort: 'budget',
     transport: ['drive', 'boat'],
     family: 'Saadani: bush & beach',
-    placeholder: 'image needed · Saadani shoreline where the bush meets the sand',
+    image: 'destinations/south/saadani-shoreline.jpg',
+    alt: 'A tidal creek at Saadani where the bush meets the sand',
     summary: 'One night on a coast that is also a game park. A drive on arrival, a boat up the Wami the next morning, and back to Dar by evening.',
     overview: 'The short version of Saadani, and the one most people take. It keeps the two activities that define the place — the game drive and the river — and cuts everything else.',
     highlights: [
@@ -477,7 +481,8 @@ export const southern: Entry[] = [
     route: 'Dar es Salaam, there and back',
     comfort: 'budget',
     transport: ['drive'],
-    placeholder: 'image needed · Pugu hills forest path, coastal forest canopy',
+    image: 'destinations/south/pugu-hills.jpg',
+    alt: 'Forested ridges of the Pugu Hills reserve at low sun',
     summary: 'Coastal forest half an hour from central Dar — walking trails, birds, and the caves in the hills, in a reserve most residents have never visited.',
     overview: 'The Pugu hills sit right behind Dar es Salaam and hold one of the last stands of Zanzibar-Inhambane coastal forest. It is not a wildlife park; it is a day in the trees, close to a city of six million.',
     highlights: [
@@ -501,7 +506,8 @@ export const southern: Entry[] = [
     comfort: 'budget',
     transport: ['drive', 'boat'],
     family: 'Saadani: bush & beach',
-    placeholder: 'image needed · Wami river boat safari, mangrove channel',
+    image: 'destinations/south/wami-river-boat.jpg',
+    alt: 'The Wami River running between wooded banks',
     summary: 'A fifteen-hour day: out at five, a game drive, a boat up the Wami, and back to Dar by eight. The only national park on this coast, in one push.',
     overview: 'Long, but it works. Saadani is close enough to Dar to reach before the morning game drive is over, and the Wami boat safari in the afternoon is the part everyone remembers.',
     highlights: [
@@ -649,7 +655,8 @@ export const southern: Entry[] = [
     comfort: 'mid-range',
     transport: ['drive', 'boat'],
     family: 'Saadani: bush & beach',
-    placeholder: 'image needed · Saadani shoreline where the bush meets the sand',
+    image: 'destinations/south/saadani-shoreline.jpg',
+    alt: 'A tidal creek at Saadani where the bush meets the sand',
     summary: 'The middle Saadani option: a game drive, a morning on the Wami, a village visit, and a walk — with a whole afternoon spare for the beach.',
     overview: 'Three days is where Saadani starts to make sense as a destination rather than a detour. It adds the village visit and the nature walk that the two-day route has to skip, and leaves time on the sand.',
     highlights: [
@@ -721,7 +728,8 @@ export const southern: Entry[] = [
     route: 'From the SGR station at Morogoro, there and back',
     comfort: 'budget',
     transport: ['train', 'drive'],
-    placeholder: 'image needed · Choma falls in the Uluguru forest, pool at the base',
+    image: 'destinations/south/choma-falls.jpg',
+    alt: 'Choma falls in the Uluguru forest, a pool at the base',
     summary: 'A three-hour walk up into the Uluguru mountains to a waterfall you can swim in, with lunch cooked by a family in the village below.',
     overview: 'The Uluguru range rises straight out of Morogoro and holds forest as old as the Eastern Arc gets. The walk to the Choma falls takes three to four hours round trip, through farmland and then trees.',
     highlights: [
@@ -819,7 +827,8 @@ export const southern: Entry[] = [
     comfort: 'mid-range',
     transport: ['boat'],
     family: 'Saadani: bush & beach',
-    placeholder: 'image needed \u00b7 Saadani shoreline where the bush meets the sand',
+    image: 'destinations/south/saadani-shoreline.jpg',
+    alt: 'A tidal creek at Saadani where the bush meets the sand',
     summary: 'Across the channel by boat at six, a game drive and a river safari, and back on the island by evening. The mainland in a single day.',
     overview: 'Saadani sits almost directly opposite Zanzibar, which makes it the only national park you can reach from the island and return from the same day. The crossing is by boat rather than ferry and road.',
     highlights: [
@@ -843,7 +852,8 @@ export const southern: Entry[] = [
     comfort: 'mid-range',
     transport: ['boat', 'drive'],
     family: 'Saadani: bush & beach',
-    placeholder: 'image needed \u00b7 Saadani shoreline where the bush meets the sand',
+    image: 'destinations/south/saadani-shoreline.jpg',
+    alt: 'A tidal creek at Saadani where the bush meets the sand',
     summary: 'The day trip with a night in the park, which adds the walking safari and the early morning drive the single day has no room for.',
     overview: 'Crossing by boat from Zanzibar and staying over turns Saadani from a long day into a short safari. The morning walk in coastal forest is the part the day trip cannot fit.',
     highlights: [
@@ -892,7 +902,8 @@ export const southern: Entry[] = [
     comfort: 'mid-range',
     transport: ['drive', 'boat'],
     family: 'Nyerere journeys',
-    placeholder: 'image needed \u00b7 Great Mosque at Kilwa Kisiwani, coral stone arches',
+    image: 'destinations/coast/kilwa-great-mosque.jpg',
+    alt: 'The coral-stone vaults of the Great Mosque at Kilwa Kisiwani under open sky',
     summary: 'Two days on the Rufiji, then south down the coast to the island city that ran the gold trade — the only route we run that pairs the two.',
     overview: 'Nyerere and Kilwa are a few hours apart and almost never visited together. This route gives the park two days, including the boat safari, then continues to Kilwa Masoko and across to the ruins at Kilwa Kisiwani.',
     highlights: [

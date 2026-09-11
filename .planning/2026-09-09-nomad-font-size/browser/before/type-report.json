@@ -1,0 +1,4617 @@
+[
+  {
+    "width": 390,
+    "route": "/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "TANZANIA, BEYOND THE ICONIC",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "TANZANIA · THE WHOLE BOOK",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Beyond the iconic",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Explore",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Go further",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Mahale Mountains",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Ruaha",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Mafia Island",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "What we offer",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Why travel with us",
+        "size": "13px"
+      }
+    ],
+    "type": [
+      {
+        "text": "Remarkable Safaris",
+        "size": "44px"
+      },
+      {
+        "text": "Come for the safari. Stay for everything else.",
+        "size": "20px"
+      },
+      {
+        "text": "Tanzania is beyond.",
+        "size": "36px"
+      },
+      {
+        "text": "Tanzania is not only Serengeti and Zanzibar.   It’s snow on Kilimanjar",
+        "size": "20px"
+      },
+      {
+        "text": "947,300 km² of stories.",
+        "size": "20px"
+      },
+      {
+        "text": "Serengeti and Zanzibar are just the beginning.",
+        "size": "20px"
+      },
+      {
+        "text": "See the Tanzania most travellers miss",
+        "size": "32px"
+      },
+      {
+        "text": "Everyone knows the Serengeti migration. Everyone dreams of Zanzibar’s ",
+        "size": "17px"
+      },
+      {
+        "text": "Travel south to Ruaha and Nyerere. Go west to the chimpanzees of Mahal",
+        "size": "17px"
+      },
+      {
+        "text": "Four Tanzanias, and they are not alike",
+        "size": "36px"
+      },
+      {
+        "text": "Tanzania beyond the classic safari.",
+        "size": "36px"
+      },
+      {
+        "text": "Hike through the forests above Lake Tanganyika and meet one of Africa’",
+        "size": "17px"
+      },
+      {
+        "text": "Big landscapes, elephants, lions and some of Tanzania’s most rewarding",
+        "size": "17px"
+      },
+      {
+        "text": "Leave the mainland behind for coral reefs, marine life and one of Tanz",
+        "size": "17px"
+      },
+      {
+        "text": "Ways to start",
+        "size": "36px"
+      },
+      {
+        "text": "Ten Days with the Migration",
+        "size": "28px"
+      },
+      {
+        "text": "Kilimanjaro by the Lemosho Route",
+        "size": "28px"
+      },
+      {
+        "text": "Mahale in Four Days",
+        "size": "28px"
+      },
+      {
+        "text": "Ruaha by Air — Three Days",
+        "size": "28px"
+      },
+      {
+        "text": "The South & Mafia Island",
+        "size": "28px"
+      },
+      {
+        "text": "Mikumi, Ruaha & Udzungwa",
+        "size": "28px"
+      },
+      {
+        "text": "Zanzibar in Three Days",
+        "size": "28px"
+      },
+      {
+        "text": "The Northern Circuit in Eight Days",
+        "size": "28px"
+      },
+      {
+        "text": "Travel with purpose.",
+        "size": "32px"
+      },
+      {
+        "text": "When you travel with us, part of your journey gives back to the places",
+        "size": "17px"
+      },
+      {
+        "text": "Through our Saving the Mountains and Their Cultural Heritages initiati",
+        "size": "17px"
+      },
+      {
+        "text": "Your journey creates an impact that lasts beyond the trip.",
+        "size": "17px"
+      },
+      {
+        "text": "Tell us where you want to wake up",
+        "size": "36px"
+      },
+      {
+        "text": "On the Serengeti plains. Beneath Kilimanjaro. Beside Lake Tanganyika. ",
+        "size": "20px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/destinations/northern-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter one — the north",
+        "size": "13px"
+      },
+      {
+        "name": "kicker atlas-label",
+        "text": "The north, in perspective",
+        "size": "13px"
+      },
+      {
+        "name": "atlas-fault-key",
+        "text": "Rift escarpment",
+        "size": "12px"
+      },
+      {
+        "name": "kicker",
+        "text": "The shape of it",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "01Serengeti — a system, not a place",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "December to March",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "May to July",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "July to September",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "02Ngorongoro — geology first",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark on-dark",
+        "text": "03Natron — the caustic end of the rift",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "04Tarangire — vertical country",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "05Manyara — the transition",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "06Mkomazi — the empty quarter",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark on-dark",
+        "text": "07Kilimanjaro — the north also rises",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-zone",
+        "text": "Cultivation",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-height",
+        "text": "800–1,800 m",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-zone",
+        "text": "Rainforest",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-height",
+        "text": "1,800–2,800 m",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-zone",
+        "text": "Heath and moorland",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-height",
+        "text": "2,800–4,000 m",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-zone",
+        "text": "Alpine desert",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-height",
+        "text": "4,000–5,000 m",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-zone",
+        "text": "Summit and glacier",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-height",
+        "text": "5,000–5,895 m",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Luxury",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Migration & Wildlife",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $7,510 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Climbing",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife & Hiking",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      }
+    ],
+    "type": [
+      {
+        "text": "You know the names",
+        "size": "48px"
+      },
+      {
+        "text": "Serengeti, Ngorongoro, Kilimanjaro. Not the whole story.",
+        "size": "20px"
+      },
+      {
+        "text": "Volcanoes and a rift valley made this landscape. Rain crosses it twice",
+        "size": "20px"
+      },
+      {
+        "text": "Everything hangs off one line",
+        "size": "32px"
+      },
+      {
+        "text": "The rift's western wall is the line the region is organised around. Na",
+        "size": "17px"
+      },
+      {
+        "text": "Six hundred metres at the Natron flats. Five thousand eight hundred an",
+        "size": "17px"
+      },
+      {
+        "text": "Grass, then rain, then everything following both",
+        "size": "36px"
+      },
+      {
+        "text": "The Serengeti is not one place you visit but a system you intercept. W",
+        "size": "17px"
+      },
+      {
+        "text": "Short-grass plains in the south-east. Calving country, and the flattes",
+        "size": "17px"
+      },
+      {
+        "text": "The move north-west through the corridor. Long columns, heavy dust, fe",
+        "size": "17px"
+      },
+      {
+        "text": "The Mara River. Crossings are weather-driven; nobody can promise you a",
+        "size": "17px"
+      },
+      {
+        "text": "A collapsed volcano, still standing",
+        "size": "32px"
+      },
+      {
+        "text": "You do not arrive at Ngorongoro so much as look down into it. The cald",
+        "size": "17px"
+      },
+      {
+        "text": "The coolest lava on earth",
+        "size": "32px"
+      },
+      {
+        "text": "Ol Doinyo Lengai is the only volcano anywhere still erupting natrocarb",
+        "size": "17px"
+      },
+      {
+        "text": "The lake below it is what that chemistry does to standing water. Ash a",
+        "size": "17px"
+      },
+      {
+        "text": "Baobabs, and a river that decides things",
+        "size": "32px"
+      },
+      {
+        "text": "Where the Serengeti runs flat, Tarangire stands up: baobab trunks, ter",
+        "size": "17px"
+      },
+      {
+        "text": "Escarpment on one side, groundwater forest at its foot, a soda lake be",
+        "size": "28px"
+      },
+      {
+        "text": "Manyara is narrow. The park is a strip caught between the rift wall an",
+        "size": "17px"
+      },
+      {
+        "text": "Where the north runs out",
+        "size": "32px"
+      },
+      {
+        "text": "Mkomazi is the argument against everything else on this page. Dry Nyik",
+        "size": "17px"
+      },
+      {
+        "text": "The animals are different here because the country is. Gerenuk standin",
+        "size": "17px"
+      },
+      {
+        "text": "Five ecosystems, one walk",
+        "size": "32px"
+      },
+      {
+        "text": "The mountain is not a safari add-on. You leave farmland in the morning",
+        "size": "17px"
+      },
+      {
+        "text": "Journeys through the north",
+        "size": "32px"
+      },
+      {
+        "text": "Routes that already run between these places. Any of them can be lengt",
+        "size": "17px"
+      },
+      {
+        "text": "Ten Days with the Migration",
+        "size": "26px"
+      },
+      {
+        "text": "Kilimanjaro by the Lemosho Route",
+        "size": "26px"
+      },
+      {
+        "text": "The Northern Circuit in Eight Days",
+        "size": "26px"
+      },
+      {
+        "text": "The landmarks were only the beginning",
+        "size": "36px"
+      },
+      {
+        "text": "Tell us which of these you already knew about, and we will build the j",
+        "size": "20px"
+      }
+    ],
+    "body": "17px",
+    "h1": "48px"
+  },
+  {
+    "width": 390,
+    "route": "/destinations/southern-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter two — the south",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Why you fly",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "01Nyerere — the river decides",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "02Ruaha — the deep end",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "03Udzungwa — the page turns green",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "04Uluguru — the other Eastern Arc",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "05Mikumi — the one you can drive to",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark on-dark",
+        "text": "06Saadani — where it stops being land",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Southern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife & Hiking",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $2,750 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Southern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Luxury",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $3,800 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Southern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife & Coast",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $732 per person",
+        "size": "13px"
+      }
+    ],
+    "type": [
+      {
+        "text": "The quiet half",
+        "size": "44px"
+      },
+      {
+        "text": "Nine in ten visitors go north. This is the other nine tenths of the co",
+        "size": "20px"
+      },
+      {
+        "text": "The south holds two of the largest parks in Africa, a rainforest with ",
+        "size": "20px"
+      },
+      {
+        "text": "Two parks the size of small countries",
+        "size": "32px"
+      },
+      {
+        "text": "Nyerere and Ruaha together cover more than 50,000 km². Put the whole n",
+        "size": "17px"
+      },
+      {
+        "text": "One river system ties the western half of it together. The Great Ruaha",
+        "size": "17px"
+      },
+      {
+        "text": "You travel this one by water",
+        "size": "36px"
+      },
+      {
+        "text": "Gazetted in 2019 out of the northern part of the Selous, Nyerere cover",
+        "size": "17px"
+      },
+      {
+        "text": "Big, dry, and almost nobody there",
+        "size": "36px"
+      },
+      {
+        "text": "More than 20,000 km² where the miombo woodland of southern Africa runs",
+        "size": "17px"
+      },
+      {
+        "text": "The Great Ruaha shrinks to sand through the dry season and the animals",
+        "size": "17px"
+      },
+      {
+        "text": "Vehicle traffic is thin enough that a sighting is usually yours alone.",
+        "size": "17px"
+      },
+      {
+        "text": "No roads through it, only paths",
+        "size": "32px"
+      },
+      {
+        "text": "The Eastern Arc mountains have been forested long enough to evolve the",
+        "size": "17px"
+      },
+      {
+        "text": "There is no road through the park. Every hour you spend inside it is w",
+        "size": "17px"
+      },
+      {
+        "text": "The Uluguru rise straight out of Morogoro to over two thousand metres.",
+        "size": "17px"
+      },
+      {
+        "text": "Open country, five hours from the city",
+        "size": "28px"
+      },
+      {
+        "text": "Closest of the southern parks to Dar es Salaam and reachable by road o",
+        "size": "17px"
+      },
+      {
+        "text": "The only park with a beach",
+        "size": "32px"
+      },
+      {
+        "text": "Saadani is the one Tanzanian national park that runs to the Indian Oce",
+        "size": "17px"
+      },
+      {
+        "text": "The village it is named for was a working port in the nineteenth centu",
+        "size": "17px"
+      },
+      {
+        "text": "Journeys through the south",
+        "size": "32px"
+      },
+      {
+        "text": "Routes that already run between these places, by air, by road and on t",
+        "size": "17px"
+      },
+      {
+        "text": "Mikumi, Ruaha & Udzungwa",
+        "size": "26px"
+      },
+      {
+        "text": "Ruaha by Air — Three Days",
+        "size": "26px"
+      },
+      {
+        "text": "Saadani in Three Days",
+        "size": "26px"
+      },
+      {
+        "text": "Quiet is the whole point",
+        "size": "36px"
+      },
+      {
+        "text": "Tell us how long you have, and we will work out which two of these it ",
+        "size": "20px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/destinations/western-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter three — the west",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "01Lake Tanganyika",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "1 night",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "2 nights",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "3–4 nights",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "3 nights",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark on-dark",
+        "text": "02Mahale Mountains",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "03Gombe",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "04Kigoma and Ujiji",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark on-dark",
+        "text": "05Katavi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Western Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Kigoma · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Chimpanzees & Hiking",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Western Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Kigoma · Budget",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Chimpanzees",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Western Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Chimpanzees & Hiking",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      }
+    ],
+    "type": [
+      {
+        "text": "The road ends before the journey does",
+        "size": "44px"
+      },
+      {
+        "text": "Nothing out here is on the way to anything. You fly, then you drive, t",
+        "size": "20px"
+      },
+      {
+        "text": "The mountains and the depth are the same event",
+        "size": "32px"
+      },
+      {
+        "text": "The lake sits in a trough the African rift pulled open somewhere betwe",
+        "size": "17px"
+      },
+      {
+        "text": "Only the top layer holds oxygen. Below a couple of hundred metres noth",
+        "size": "17px"
+      },
+      {
+        "text": "Forest, then beach, then no road at all",
+        "size": "36px"
+      },
+      {
+        "text": "Mahale is 1,613 km² of mountain standing straight out of the water. Nk",
+        "size": "17px"
+      },
+      {
+        "text": "The chimpanzee community here has been followed since the 1960s by res",
+        "size": "17px"
+      },
+      {
+        "text": "Afterwards there is the lake, which at this end is clear enough to see",
+        "size": "17px"
+      },
+      {
+        "text": "Twelve valleys running down to the water, thirty-five square kilometre",
+        "size": "28px"
+      },
+      {
+        "text": "Jane Goodall started work here in July 1960, and the Kasekela communit",
+        "size": "17px"
+      },
+      {
+        "text": "It is the smallest national park in Tanzania and there is still no roa",
+        "size": "17px"
+      },
+      {
+        "text": "The last tarmac, and the end of the line",
+        "size": "28px"
+      },
+      {
+        "text": "Kigoma is a working lake port, not a gateway. The Central Line railway",
+        "size": "17px"
+      },
+      {
+        "text": "The MV Liemba is still on the lake. She was built in Germany in 1913, ",
+        "size": "17px"
+      },
+      {
+        "text": "Ujiji is ten kilometres south. It was the inland end of the caravan ro",
+        "size": "17px"
+      },
+      {
+        "text": "A floodplain, and hardly anyone",
+        "size": "32px"
+      },
+      {
+        "text": "Roughly four and a half thousand square kilometres, and a visitor coun",
+        "size": "17px"
+      },
+      {
+        "text": "As the Katuma dries, hippo and crocodile compress into whatever water ",
+        "size": "17px"
+      },
+      {
+        "text": "Journeys through the west",
+        "size": "32px"
+      },
+      {
+        "text": "Routes that already run between these places, by air and by boat. Any ",
+        "size": "17px"
+      },
+      {
+        "text": "Mahale in Four Days",
+        "size": "26px"
+      },
+      {
+        "text": "Gombe in a Day, from Kigoma",
+        "size": "26px"
+      },
+      {
+        "text": "Gombe by Air — Four Days",
+        "size": "26px"
+      },
+      {
+        "text": "The distance is the point",
+        "size": "36px"
+      },
+      {
+        "text": "Eleven nights is a realistic minimum for Mahale and Katavi together. T",
+        "size": "20px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/destinations/coast-and-islands/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter four — the coast",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "The Swahili towns",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kaskazi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kusi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Mafia",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Zanzibar — Unguja and Pemba",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Pangani",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Kilwa",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Tides",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "What we offer",
+        "size": "13px"
+      }
+    ],
+    "type": [
+      {
+        "text": "Before the safari roads, there were ocean routes",
+        "size": "44px"
+      },
+      {
+        "text": "The coast is not where the country stops. For centuries it is where th",
+        "size": "20px"
+      },
+      {
+        "text": "Coral stone, lime plaster, carved doors",
+        "size": "32px"
+      },
+      {
+        "text": "These towns were built out of the reef itself — coral rag cut, stacked",
+        "size": "17px"
+      },
+      {
+        "text": "A marine park, not a resort strip",
+        "size": "32px"
+      },
+      {
+        "text": "Protected since 1995 and still worked by fishing villages. Whale shark",
+        "size": "17px"
+      },
+      {
+        "text": "The island everyone means, and the one they don’t",
+        "size": "32px"
+      },
+      {
+        "text": "Zanzibar is an archipelago, not a beach. Unguja holds Stone Town, the ",
+        "size": "17px"
+      },
+      {
+        "text": "Pemba, an hour further north, is hillier, greener and largely unvisite",
+        "size": "17px"
+      },
+      {
+        "text": "A river mouth and an old trade town, with mangrove channels behind the",
+        "size": "17px"
+      },
+      {
+        "text": "Ruins of a medieval trading city on an island you reach by dhow. Almos",
+        "size": "17px"
+      },
+      {
+        "text": "The range here is large. Crossings, reef walks and boat departures are",
+        "size": "17px"
+      },
+      {
+        "text": "Three ways to take the coast",
+        "size": "32px"
+      },
+      {
+        "text": "Tailored to the budget and the days you have, as everything here is.",
+        "size": "17px"
+      },
+      {
+        "text": "Island Holidays",
+        "size": "28px"
+      },
+      {
+        "text": "Bush to Beach",
+        "size": "28px"
+      },
+      {
+        "text": "Serengeti and the Sea",
+        "size": "28px"
+      },
+      {
+        "text": "Finish here, or start here",
+        "size": "36px"
+      },
+      {
+        "text": "Most people put the coast at the end of a safari. It also works the ot",
+        "size": "20px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/itineraries/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Itineraries",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "A little inspiration",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Your journey, your way",
+        "size": "13px"
+      },
+      {
+        "name": "note",
+        "text": "Showing 12 of 90 journeys",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Southern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife & Hiking",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $2,750 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Luxury",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Migration & Wildlife",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $7,510 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Climbing",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Western Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Kigoma · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Chimpanzees & Hiking",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Coast & Islands",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Coast & Culture",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife & Hiking",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Southern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Luxury",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $3,800 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $300 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Across Tanzania",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife & Hiking",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Southern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife & Coast",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $732 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Hiking & Culture",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Southern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $400 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Tailor-made Tanzania",
+        "size": "13px"
+      }
+    ],
+    "type": [
+      {
+        "text": "Find your way through Tanzania.",
+        "size": "44px"
+      },
+      {
+        "text": "From a single day in the wild to a journey across mountains, savannah ",
+        "size": "20px"
+      },
+      {
+        "text": "Begin with what calls you.",
+        "size": "32px"
+      },
+      {
+        "text": "Explore all journeys.",
+        "size": "32px"
+      },
+      {
+        "text": "Find your journey",
+        "size": "28px"
+      },
+      {
+        "text": "Mikumi, Ruaha & Udzungwa",
+        "size": "26px"
+      },
+      {
+        "text": "Ten Days with the Migration",
+        "size": "26px"
+      },
+      {
+        "text": "Kilimanjaro by the Lemosho Route",
+        "size": "26px"
+      },
+      {
+        "text": "Mahale in Four Days",
+        "size": "26px"
+      },
+      {
+        "text": "Zanzibar in Three Days",
+        "size": "26px"
+      },
+      {
+        "text": "The Northern Circuit in Eight Days",
+        "size": "26px"
+      },
+      {
+        "text": "Ruaha by Air — Three Days",
+        "size": "26px"
+      },
+      {
+        "text": "Ngorongoro Crater in a Day",
+        "size": "26px"
+      },
+      {
+        "text": "The South & Mafia Island",
+        "size": "26px"
+      },
+      {
+        "text": "Saadani in Three Days",
+        "size": "26px"
+      },
+      {
+        "text": "Ngorongoro Highlands Trek — Seven Days",
+        "size": "26px"
+      },
+      {
+        "text": "Mikumi by Train — a Weekend",
+        "size": "26px"
+      },
+      {
+        "text": "Machame, Classic Northern Safari & Zanzibar",
+        "size": "26px"
+      },
+      {
+        "text": "Kilwa & the Swahili Coast",
+        "size": "26px"
+      },
+      {
+        "text": "Arusha National Park in a Day",
+        "size": "26px"
+      },
+      {
+        "text": "Bagamoyo & the Kaole Ruins",
+        "size": "26px"
+      },
+      {
+        "text": "Choma Waterfall in a Day",
+        "size": "26px"
+      },
+      {
+        "text": "Dar es Salaam in a Day",
+        "size": "26px"
+      },
+      {
+        "text": "Gombe in a Day, from Kigoma",
+        "size": "26px"
+      },
+      {
+        "text": "Lake Manyara in a Day",
+        "size": "26px"
+      },
+      {
+        "text": "Mikumi in a Day, by Train",
+        "size": "26px"
+      },
+      {
+        "text": "Mkomazi in a Day",
+        "size": "26px"
+      },
+      {
+        "text": "Nyerere in a Day",
+        "size": "26px"
+      },
+      {
+        "text": "Pugu & Kazimzumbwi Forest",
+        "size": "26px"
+      },
+      {
+        "text": "Ruaha in a Day, from Iringa",
+        "size": "26px"
+      },
+      {
+        "text": "Saadani from Zanzibar, in a Day",
+        "size": "26px"
+      },
+      {
+        "text": "Saadani in a Day",
+        "size": "26px"
+      },
+      {
+        "text": "Songo Mnara in a Day",
+        "size": "26px"
+      },
+      {
+        "text": "Tarangire in a Day",
+        "size": "26px"
+      },
+      {
+        "text": "Materuni Village & the Waterfall",
+        "size": "26px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/itineraries/wildebeest-migration-10-day/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "head-meta",
+        "text": "10 days · Starts and ends at Kilimanjaro Airport · Luxury · ",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "What is included",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Not included",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Northern Circuit",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Hiking & Wildlife",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Across Tanzania",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Luxury",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Chimpanzees & Wildlife",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      }
+    ],
+    "type": [
+      {
+        "text": "Ten Days with the Migration",
+        "size": "44px"
+      },
+      {
+        "text": "Ten days shaped around where the herds actually are, ending in the nor",
+        "size": "20px"
+      },
+      {
+        "text": "At a glance",
+        "size": "28px"
+      },
+      {
+        "text": "Tarangire · Lake Natron · Serengeti · Ngorongoro · Lake Eyasi",
+        "size": "17px"
+      },
+      {
+        "text": "Great Migration, Wildlife safari, Culture & history",
+        "size": "17px"
+      },
+      {
+        "text": "Luxury · Drive",
+        "size": "17px"
+      },
+      {
+        "text": "Easy — most of the day is spent in a vehicle or on a boat",
+        "size": "17px"
+      },
+      {
+        "text": "Built for June to September, when the herds are on the northern Sereng",
+        "size": "17px"
+      },
+      {
+        "text": "Starts and ends at Kilimanjaro Airport",
+        "size": "17px"
+      },
+      {
+        "text": "Why this journey",
+        "size": "28px"
+      },
+      {
+        "text": "Camps in the northern Serengeti, where the river crossings happen",
+        "size": "17px"
+      },
+      {
+        "text": "A hot air balloon flight at dawn over the plains",
+        "size": "17px"
+      },
+      {
+        "text": "Lake Natron and the flamingo colonies on the way north",
+        "size": "17px"
+      },
+      {
+        "text": "Olduvai Gorge, on the road between the Serengeti and the crater",
+        "size": "17px"
+      },
+      {
+        "text": "A day with the Hadzabe community at Lake Eyasi",
+        "size": "17px"
+      },
+      {
+        "text": "Day by day",
+        "size": "28px"
+      },
+      {
+        "text": "The migration is not an event with a date; it is a continuous circuit,",
+        "size": "17px"
+      },
+      {
+        "text": "Welcome and transfer to a hotel in Arusha or nearby; rest and prepare ",
+        "size": "17px"
+      },
+      {
+        "text": "Morning and afternoon game drives exploring Tarangire's iconic baobab ",
+        "size": "17px"
+      },
+      {
+        "text": "Drive to Lake Natron, known for flamingos and striking scenery. Evenin",
+        "size": "17px"
+      },
+      {
+        "text": "Early morning at Lake Natron for flamingo viewing and sunrise photos, ",
+        "size": "17px"
+      },
+      {
+        "text": "Full-day game drive searching for wildebeest crossings and predator si",
+        "size": "17px"
+      },
+      {
+        "text": "Early morning balloon safari over the Serengeti plains, with a post-fl",
+        "size": "17px"
+      },
+      {
+        "text": "Morning game drive in the Seronera region, then drive toward Ngorongor",
+        "size": "17px"
+      },
+      {
+        "text": "Full day game drive inside the crater, home to the Big Five, then an e",
+        "size": "17px"
+      },
+      {
+        "text": "Morning hunting-and-gathering experience with the Hadzabe community; s",
+        "size": "17px"
+      },
+      {
+        "text": "Transfer back for departure.",
+        "size": "17px"
+      },
+      {
+        "text": "Stay and travel",
+        "size": "28px"
+      },
+      {
+        "text": "Premium camps and lodges, chosen for where they sit rather than how ma",
+        "size": "17px"
+      },
+      {
+        "text": "A 4×4 with a roof hatch and a window seat for everyone, driven by your",
+        "size": "17px"
+      },
+      {
+        "text": "Camps fill, and roads change with the rains. Where something has to ch",
+        "size": "17px"
+      },
+      {
+        "text": "Included and excluded",
+        "size": "28px"
+      },
+      {
+        "text": "Every activity named in the day-by-day",
+        "size": "16px"
+      },
+      {
+        "text": "Accommodation as listed, or a similar alternative if a camp is full",
+        "size": "16px"
+      },
+      {
+        "text": "Meals as noted against each day",
+        "size": "16px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/mt-trekking/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Kilimanjaro and Meru",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Choose a route",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Days, not fitness",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Meru first",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Season",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "The crew",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Arusha National Park",
+        "size": "13px"
+      }
+    ],
+    "type": [
+      {
+        "text": "Six ways up, and they are not equal",
+        "size": "44px"
+      },
+      {
+        "text": "The route decides how well you acclimatise, how much company you have ",
+        "size": "20px"
+      },
+      {
+        "text": "Uhuru Peak is 5,895 m and the walking is not technical. Altitude is wh",
+        "size": "20px"
+      },
+      {
+        "text": "Machame",
+        "size": "32px"
+      },
+      {
+        "text": "Known on the mountain as the Whiskey route. It climbs through rainfore",
+        "size": "17px"
+      },
+      {
+        "text": "Marangu",
+        "size": "32px"
+      },
+      {
+        "text": "The only route with permanent huts rather than tents, and the only one",
+        "size": "17px"
+      },
+      {
+        "text": "Rongai",
+        "size": "32px"
+      },
+      {
+        "text": "The only route that starts on the north side, near the Kenyan border. ",
+        "size": "17px"
+      },
+      {
+        "text": "Umbwe",
+        "size": "32px"
+      },
+      {
+        "text": "The steepest and most direct line on the mountain. Very little traffic",
+        "size": "17px"
+      },
+      {
+        "text": "Lemosho",
+        "size": "32px"
+      },
+      {
+        "text": "The long way in, from the west across the Shira plateau. Two days of w",
+        "size": "17px"
+      },
+      {
+        "text": "Mount Meru",
+        "size": "32px"
+      },
+      {
+        "text": "A different mountain: 4,562 m inside Arusha National Park, walked with",
+        "size": "17px"
+      },
+      {
+        "text": "What actually gets people to the top",
+        "size": "32px"
+      },
+      {
+        "text": "An extra night below 4,000 m does more for your chances than months in",
+        "size": "17px"
+      },
+      {
+        "text": "Four days on Meru before Kilimanjaro is the single most useful thing y",
+        "size": "17px"
+      },
+      {
+        "text": "January to March and June to October are the driest windows. Rongai ho",
+        "size": "17px"
+      },
+      {
+        "text": "Guides, cooks and porters are paid to KPAP-aligned rates and carry leg",
+        "size": "17px"
+      },
+      {
+        "text": "The mountain most people walk past",
+        "size": "32px"
+      },
+      {
+        "text": "Meru sits an hour from our office and is climbed by a fraction of the ",
+        "size": "17px"
+      },
+      {
+        "text": "Tell us how many days you actually have",
+        "size": "36px"
+      },
+      {
+        "text": "We will tell you which of the six that buys, and whether to spend two ",
+        "size": "20px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/cultural/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "type": [
+      {
+        "text": "Someone else’s home.A different way to see.",
+        "size": "44px"
+      },
+      {
+        "text": "The view changeswith the conversation.",
+        "size": "40px"
+      },
+      {
+        "text": "Make timeto listen.",
+        "size": "40px"
+      },
+      {
+        "text": "Good encounters beginwith respect.",
+        "size": "39px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/terra-tanganyika/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "type": [
+      {
+        "text": "A place we know.A story we share.",
+        "size": "44px"
+      },
+      {
+        "text": "There’s a differencebetween passing throughand getting to know a place",
+        "size": "39px"
+      },
+      {
+        "text": "Personal fromthe beginning.",
+        "size": "43px"
+      },
+      {
+        "text": "A journey should leavesomething good behind.",
+        "size": "39px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/faqs/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "type": [
+      {
+        "text": "Good journeys beginwith questions.",
+        "size": "44px"
+      },
+      {
+        "text": "Planning your journey",
+        "size": "32px"
+      },
+      {
+        "text": "Making it personal",
+        "size": "32px"
+      }
+    ],
+    "body": "17px",
+    "h1": "44px"
+  },
+  {
+    "width": 390,
+    "route": "/contacts/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "type": [
+      {
+        "text": "Let’s findyour Tanzania.",
+        "size": "56px"
+      },
+      {
+        "text": "Your draft is ready.",
+        "size": "42px"
+      }
+    ],
+    "body": "17px",
+    "h1": "56px"
+  },
+  {
+    "width": 390,
+    "route": "/travel-with-purpose/save-the-mountains/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 92,
+        "right": 240,
+        "top": 10,
+        "bottom": 50,
+        "width": 148,
+        "height": 40
+      },
+      {
+        "name": "actions",
+        "left": 272.5,
+        "right": 370.5,
+        "top": 8,
+        "bottom": 52,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "type": [
+      {
+        "text": "Save the mountains.Preserve the stories.",
+        "size": "49px"
+      },
+      {
+        "text": "What happens onthe mountain reachesfar beyond it.",
+        "size": "40px"
+      },
+      {
+        "text": "The landscapeand its people.",
+        "size": "40px"
+      },
+      {
+        "text": "Know the placeyou’re travelling to.",
+        "size": "36px"
+      }
+    ],
+    "body": "17px",
+    "h1": "49px"
+  },
+  {
+    "width": 1440,
+    "route": "/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "TANZANIA, BEYOND THE ICONIC",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "TANZANIA · THE WHOLE BOOK",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Beyond the iconic",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Explore",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Go further",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Mahale Mountains",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Ruaha",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Mafia Island",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "What we offer",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Why travel with us",
+        "size": "13px"
+      }
+    ],
+    "type": [
+      {
+        "text": "Remarkable Safaris",
+        "size": "64px"
+      },
+      {
+        "text": "Come for the safari. Stay for everything else.",
+        "size": "22px"
+      },
+      {
+        "text": "Tanzania is beyond.",
+        "size": "52px"
+      },
+      {
+        "text": "Tanzania is not only Serengeti and Zanzibar.   It’s snow on Kilimanjar",
+        "size": "22px"
+      },
+      {
+        "text": "947,300 km² of stories.",
+        "size": "22px"
+      },
+      {
+        "text": "Serengeti and Zanzibar are just the beginning.",
+        "size": "22px"
+      },
+      {
+        "text": "See the Tanzania most travellers miss",
+        "size": "44px"
+      },
+      {
+        "text": "Everyone knows the Serengeti migration. Everyone dreams of Zanzibar’s ",
+        "size": "18px"
+      },
+      {
+        "text": "Travel south to Ruaha and Nyerere. Go west to the chimpanzees of Mahal",
+        "size": "18px"
+      },
+      {
+        "text": "Four Tanzanias, and they are not alike",
+        "size": "52px"
+      },
+      {
+        "text": "Tanzania beyond the classic safari.",
+        "size": "48px"
+      },
+      {
+        "text": "Hike through the forests above Lake Tanganyika and meet one of Africa’",
+        "size": "18px"
+      },
+      {
+        "text": "Big landscapes, elephants, lions and some of Tanzania’s most rewarding",
+        "size": "18px"
+      },
+      {
+        "text": "Leave the mainland behind for coral reefs, marine life and one of Tanz",
+        "size": "18px"
+      },
+      {
+        "text": "Ways to start",
+        "size": "48px"
+      },
+      {
+        "text": "Ten Days with the Migration",
+        "size": "28px"
+      },
+      {
+        "text": "Kilimanjaro by the Lemosho Route",
+        "size": "28px"
+      },
+      {
+        "text": "Mahale in Four Days",
+        "size": "28px"
+      },
+      {
+        "text": "Ruaha by Air — Three Days",
+        "size": "28px"
+      },
+      {
+        "text": "The South & Mafia Island",
+        "size": "28px"
+      },
+      {
+        "text": "Mikumi, Ruaha & Udzungwa",
+        "size": "28px"
+      },
+      {
+        "text": "Zanzibar in Three Days",
+        "size": "28px"
+      },
+      {
+        "text": "The Northern Circuit in Eight Days",
+        "size": "28px"
+      },
+      {
+        "text": "Travel with purpose.",
+        "size": "44px"
+      },
+      {
+        "text": "When you travel with us, part of your journey gives back to the places",
+        "size": "18px"
+      },
+      {
+        "text": "Through our Saving the Mountains and Their Cultural Heritages initiati",
+        "size": "18px"
+      },
+      {
+        "text": "Your journey creates an impact that lasts beyond the trip.",
+        "size": "18px"
+      },
+      {
+        "text": "Tell us where you want to wake up",
+        "size": "52px"
+      },
+      {
+        "text": "On the Serengeti plains. Beneath Kilimanjaro. Beside Lake Tanganyika. ",
+        "size": "22px"
+      }
+    ],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/destinations/northern-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter one — the north",
+        "size": "13px"
+      },
+      {
+        "name": "kicker atlas-label",
+        "text": "The north, in perspective",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "The shape of it",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "01Serengeti — a system, not a place",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "December to March",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "May to July",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "July to September",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "02Ngorongoro — geology first",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark on-dark",
+        "text": "03Natron — the caustic end of the rift",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "04Tarangire — vertical country",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "05Manyara — the transition",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "06Mkomazi — the empty quarter",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark on-dark",
+        "text": "07Kilimanjaro — the north also rises",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-zone",
+        "text": "Cultivation",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-height",
+        "text": "800–1,800 m",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-zone",
+        "text": "Rainforest",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-height",
+        "text": "1,800–2,800 m",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-zone",
+        "text": "Heath and moorland",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-height",
+        "text": "2,800–4,000 m",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-zone",
+        "text": "Alpine desert",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-height",
+        "text": "4,000–5,000 m",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-zone",
+        "text": "Summit and glacier",
+        "size": "13px"
+      },
+      {
+        "name": "ascent-height",
+        "text": "5,000–5,895 m",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Luxury",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Migration & Wildlife",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $7,510 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Climbing",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife & Hiking",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      }
+    ],
+    "type": [
+      {
+        "text": "You know the names",
+        "size": "84px"
+      },
+      {
+        "text": "Serengeti, Ngorongoro, Kilimanjaro. Not the whole story.",
+        "size": "22px"
+      },
+      {
+        "text": "Volcanoes and a rift valley made this landscape. Rain crosses it twice",
+        "size": "22px"
+      },
+      {
+        "text": "Everything hangs off one line",
+        "size": "44px"
+      },
+      {
+        "text": "The rift's western wall is the line the region is organised around. Na",
+        "size": "18px"
+      },
+      {
+        "text": "Six hundred metres at the Natron flats. Five thousand eight hundred an",
+        "size": "18px"
+      },
+      {
+        "text": "Grass, then rain, then everything following both",
+        "size": "52px"
+      },
+      {
+        "text": "The Serengeti is not one place you visit but a system you intercept. W",
+        "size": "18px"
+      },
+      {
+        "text": "Short-grass plains in the south-east. Calving country, and the flattes",
+        "size": "18px"
+      },
+      {
+        "text": "The move north-west through the corridor. Long columns, heavy dust, fe",
+        "size": "18px"
+      },
+      {
+        "text": "The Mara River. Crossings are weather-driven; nobody can promise you a",
+        "size": "18px"
+      },
+      {
+        "text": "A collapsed volcano, still standing",
+        "size": "44px"
+      },
+      {
+        "text": "You do not arrive at Ngorongoro so much as look down into it. The cald",
+        "size": "18px"
+      },
+      {
+        "text": "The coolest lava on earth",
+        "size": "44px"
+      },
+      {
+        "text": "Ol Doinyo Lengai is the only volcano anywhere still erupting natrocarb",
+        "size": "18px"
+      },
+      {
+        "text": "The lake below it is what that chemistry does to standing water. Ash a",
+        "size": "18px"
+      },
+      {
+        "text": "Baobabs, and a river that decides things",
+        "size": "44px"
+      },
+      {
+        "text": "Where the Serengeti runs flat, Tarangire stands up: baobab trunks, ter",
+        "size": "18px"
+      },
+      {
+        "text": "Escarpment on one side, groundwater forest at its foot, a soda lake be",
+        "size": "36px"
+      },
+      {
+        "text": "Manyara is narrow. The park is a strip caught between the rift wall an",
+        "size": "18px"
+      },
+      {
+        "text": "Where the north runs out",
+        "size": "44px"
+      },
+      {
+        "text": "Mkomazi is the argument against everything else on this page. Dry Nyik",
+        "size": "18px"
+      },
+      {
+        "text": "The animals are different here because the country is. Gerenuk standin",
+        "size": "18px"
+      },
+      {
+        "text": "Five ecosystems, one walk",
+        "size": "44px"
+      },
+      {
+        "text": "The mountain is not a safari add-on. You leave farmland in the morning",
+        "size": "18px"
+      },
+      {
+        "text": "Journeys through the north",
+        "size": "44px"
+      },
+      {
+        "text": "Routes that already run between these places. Any of them can be lengt",
+        "size": "18px"
+      },
+      {
+        "text": "Ten Days with the Migration",
+        "size": "25.12px"
+      },
+      {
+        "text": "Kilimanjaro by the Lemosho Route",
+        "size": "25.12px"
+      },
+      {
+        "text": "The Northern Circuit in Eight Days",
+        "size": "25.12px"
+      },
+      {
+        "text": "The landmarks were only the beginning",
+        "size": "52px"
+      },
+      {
+        "text": "Tell us which of these you already knew about, and we will build the j",
+        "size": "22px"
+      }
+    ],
+    "body": "18px",
+    "h1": "84px"
+  },
+  {
+    "width": 1440,
+    "route": "/destinations/southern-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter two — the south",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Why you fly",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "01Nyerere — the river decides",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "02Ruaha — the deep end",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "03Udzungwa — the page turns green",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "04Uluguru — the other Eastern Arc",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "05Mikumi — the one you can drive to",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark on-dark",
+        "text": "06Saadani — where it stops being land",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Southern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife & Hiking",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $2,750 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Southern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Luxury",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $3,800 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Southern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife & Coast",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $732 per person",
+        "size": "13px"
+      }
+    ],
+    "type": [
+      {
+        "text": "The quiet half",
+        "size": "64px"
+      },
+      {
+        "text": "Nine in ten visitors go north. This is the other nine tenths of the co",
+        "size": "22px"
+      },
+      {
+        "text": "The south holds two of the largest parks in Africa, a rainforest with ",
+        "size": "22px"
+      },
+      {
+        "text": "Two parks the size of small countries",
+        "size": "44px"
+      },
+      {
+        "text": "Nyerere and Ruaha together cover more than 50,000 km². Put the whole n",
+        "size": "18px"
+      },
+      {
+        "text": "One river system ties the western half of it together. The Great Ruaha",
+        "size": "18px"
+      },
+      {
+        "text": "You travel this one by water",
+        "size": "52px"
+      },
+      {
+        "text": "Gazetted in 2019 out of the northern part of the Selous, Nyerere cover",
+        "size": "18px"
+      },
+      {
+        "text": "Big, dry, and almost nobody there",
+        "size": "72px"
+      },
+      {
+        "text": "More than 20,000 km² where the miombo woodland of southern Africa runs",
+        "size": "18px"
+      },
+      {
+        "text": "The Great Ruaha shrinks to sand through the dry season and the animals",
+        "size": "18px"
+      },
+      {
+        "text": "Vehicle traffic is thin enough that a sighting is usually yours alone.",
+        "size": "18px"
+      },
+      {
+        "text": "No roads through it, only paths",
+        "size": "44px"
+      },
+      {
+        "text": "The Eastern Arc mountains have been forested long enough to evolve the",
+        "size": "18px"
+      },
+      {
+        "text": "There is no road through the park. Every hour you spend inside it is w",
+        "size": "18px"
+      },
+      {
+        "text": "The Uluguru rise straight out of Morogoro to over two thousand metres.",
+        "size": "18px"
+      },
+      {
+        "text": "Open country, five hours from the city",
+        "size": "36px"
+      },
+      {
+        "text": "Closest of the southern parks to Dar es Salaam and reachable by road o",
+        "size": "18px"
+      },
+      {
+        "text": "The only park with a beach",
+        "size": "44px"
+      },
+      {
+        "text": "Saadani is the one Tanzanian national park that runs to the Indian Oce",
+        "size": "18px"
+      },
+      {
+        "text": "The village it is named for was a working port in the nineteenth centu",
+        "size": "18px"
+      },
+      {
+        "text": "Journeys through the south",
+        "size": "44px"
+      },
+      {
+        "text": "Routes that already run between these places, by air, by road and on t",
+        "size": "18px"
+      },
+      {
+        "text": "Mikumi, Ruaha & Udzungwa",
+        "size": "25.12px"
+      },
+      {
+        "text": "Ruaha by Air — Three Days",
+        "size": "25.12px"
+      },
+      {
+        "text": "Saadani in Three Days",
+        "size": "25.12px"
+      },
+      {
+        "text": "Quiet is the whole point",
+        "size": "52px"
+      },
+      {
+        "text": "Tell us how long you have, and we will work out which two of these it ",
+        "size": "22px"
+      }
+    ],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/destinations/western-tanzania/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter three — the west",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "01Lake Tanganyika",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "1 night",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "2 nights",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "3–4 nights",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "3 nights",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark on-dark",
+        "text": "02Mahale Mountains",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "03Gombe",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark",
+        "text": "04Kigoma and Ujiji",
+        "size": "13px"
+      },
+      {
+        "name": "kicker place-mark on-dark",
+        "text": "05Katavi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Western Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Kigoma · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Chimpanzees & Hiking",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Western Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Kigoma · Budget",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Chimpanzees",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Western Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Chimpanzees & Hiking",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      }
+    ],
+    "type": [
+      {
+        "text": "The road ends before the journey does",
+        "size": "64px"
+      },
+      {
+        "text": "Nothing out here is on the way to anything. You fly, then you drive, t",
+        "size": "22px"
+      },
+      {
+        "text": "The mountains and the depth are the same event",
+        "size": "44px"
+      },
+      {
+        "text": "The lake sits in a trough the African rift pulled open somewhere betwe",
+        "size": "18px"
+      },
+      {
+        "text": "Only the top layer holds oxygen. Below a couple of hundred metres noth",
+        "size": "18px"
+      },
+      {
+        "text": "Forest, then beach, then no road at all",
+        "size": "72px"
+      },
+      {
+        "text": "Mahale is 1,613 km² of mountain standing straight out of the water. Nk",
+        "size": "18px"
+      },
+      {
+        "text": "The chimpanzee community here has been followed since the 1960s by res",
+        "size": "18px"
+      },
+      {
+        "text": "Afterwards there is the lake, which at this end is clear enough to see",
+        "size": "18px"
+      },
+      {
+        "text": "Twelve valleys running down to the water, thirty-five square kilometre",
+        "size": "36px"
+      },
+      {
+        "text": "Jane Goodall started work here in July 1960, and the Kasekela communit",
+        "size": "18px"
+      },
+      {
+        "text": "It is the smallest national park in Tanzania and there is still no roa",
+        "size": "18px"
+      },
+      {
+        "text": "The last tarmac, and the end of the line",
+        "size": "36px"
+      },
+      {
+        "text": "Kigoma is a working lake port, not a gateway. The Central Line railway",
+        "size": "18px"
+      },
+      {
+        "text": "The MV Liemba is still on the lake. She was built in Germany in 1913, ",
+        "size": "18px"
+      },
+      {
+        "text": "Ujiji is ten kilometres south. It was the inland end of the caravan ro",
+        "size": "18px"
+      },
+      {
+        "text": "A floodplain, and hardly anyone",
+        "size": "44px"
+      },
+      {
+        "text": "Roughly four and a half thousand square kilometres, and a visitor coun",
+        "size": "18px"
+      },
+      {
+        "text": "As the Katuma dries, hippo and crocodile compress into whatever water ",
+        "size": "18px"
+      },
+      {
+        "text": "Journeys through the west",
+        "size": "44px"
+      },
+      {
+        "text": "Routes that already run between these places, by air and by boat. Any ",
+        "size": "18px"
+      },
+      {
+        "text": "Mahale in Four Days",
+        "size": "25.12px"
+      },
+      {
+        "text": "Gombe in a Day, from Kigoma",
+        "size": "25.12px"
+      },
+      {
+        "text": "Gombe by Air — Four Days",
+        "size": "25.12px"
+      },
+      {
+        "text": "The distance is the point",
+        "size": "52px"
+      },
+      {
+        "text": "Eleven nights is a realistic minimum for Mahale and Katavi together. T",
+        "size": "22px"
+      }
+    ],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/destinations/coast-and-islands/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Chapter four — the coast",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "The Swahili towns",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kaskazi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Kusi",
+        "size": "13px"
+      },
+      {
+        "name": "kicker on-dark",
+        "text": "Mafia",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Zanzibar — Unguja and Pemba",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Pangani",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Kilwa",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Tides",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "What we offer",
+        "size": "13px"
+      }
+    ],
+    "type": [
+      {
+        "text": "Before the safari roads, there were ocean routes",
+        "size": "64px"
+      },
+      {
+        "text": "The coast is not where the country stops. For centuries it is where th",
+        "size": "22px"
+      },
+      {
+        "text": "Coral stone, lime plaster, carved doors",
+        "size": "44px"
+      },
+      {
+        "text": "These towns were built out of the reef itself — coral rag cut, stacked",
+        "size": "18px"
+      },
+      {
+        "text": "A marine park, not a resort strip",
+        "size": "44px"
+      },
+      {
+        "text": "Protected since 1995 and still worked by fishing villages. Whale shark",
+        "size": "18px"
+      },
+      {
+        "text": "The island everyone means, and the one they don’t",
+        "size": "44px"
+      },
+      {
+        "text": "Zanzibar is an archipelago, not a beach. Unguja holds Stone Town, the ",
+        "size": "18px"
+      },
+      {
+        "text": "Pemba, an hour further north, is hillier, greener and largely unvisite",
+        "size": "18px"
+      },
+      {
+        "text": "A river mouth and an old trade town, with mangrove channels behind the",
+        "size": "18px"
+      },
+      {
+        "text": "Ruins of a medieval trading city on an island you reach by dhow. Almos",
+        "size": "18px"
+      },
+      {
+        "text": "The range here is large. Crossings, reef walks and boat departures are",
+        "size": "18px"
+      },
+      {
+        "text": "Three ways to take the coast",
+        "size": "44px"
+      },
+      {
+        "text": "Tailored to the budget and the days you have, as everything here is.",
+        "size": "18px"
+      },
+      {
+        "text": "Island Holidays",
+        "size": "28px"
+      },
+      {
+        "text": "Bush to Beach",
+        "size": "28px"
+      },
+      {
+        "text": "Serengeti and the Sea",
+        "size": "28px"
+      },
+      {
+        "text": "Finish here, or start here",
+        "size": "52px"
+      },
+      {
+        "text": "Most people put the coast at the end of a safari. It also works the ot",
+        "size": "22px"
+      }
+    ],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/itineraries/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Itineraries",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "A little inspiration",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Your journey, your way",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Southern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife & Hiking",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $2,750 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Luxury",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Migration & Wildlife",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $7,510 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Climbing",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Western Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Kigoma · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Chimpanzees & Hiking",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Coast & Islands",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Coast & Culture",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife & Hiking",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Southern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Luxury",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $3,800 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $300 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Across Tanzania",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife & Hiking",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Southern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife & Coast",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $732 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Hiking & Culture",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Southern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Wildlife",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "From $400 per person",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Tailor-made Tanzania",
+        "size": "13px"
+      }
+    ],
+    "type": [
+      {
+        "text": "Find your way through Tanzania.",
+        "size": "64px"
+      },
+      {
+        "text": "From a single day in the wild to a journey across mountains, savannah ",
+        "size": "22px"
+      },
+      {
+        "text": "Begin with what calls you.",
+        "size": "44px"
+      },
+      {
+        "text": "Explore all journeys.",
+        "size": "44px"
+      },
+      {
+        "text": "Find your journey",
+        "size": "28px"
+      },
+      {
+        "text": "Mikumi, Ruaha & Udzungwa",
+        "size": "25.12px"
+      },
+      {
+        "text": "Ten Days with the Migration",
+        "size": "25.12px"
+      },
+      {
+        "text": "Kilimanjaro by the Lemosho Route",
+        "size": "25.12px"
+      },
+      {
+        "text": "Mahale in Four Days",
+        "size": "25.12px"
+      },
+      {
+        "text": "Zanzibar in Three Days",
+        "size": "25.12px"
+      },
+      {
+        "text": "The Northern Circuit in Eight Days",
+        "size": "25.12px"
+      },
+      {
+        "text": "Ruaha by Air — Three Days",
+        "size": "25.12px"
+      },
+      {
+        "text": "Ngorongoro Crater in a Day",
+        "size": "25.12px"
+      },
+      {
+        "text": "The South & Mafia Island",
+        "size": "25.12px"
+      },
+      {
+        "text": "Saadani in Three Days",
+        "size": "25.12px"
+      },
+      {
+        "text": "Ngorongoro Highlands Trek — Seven Days",
+        "size": "25.12px"
+      },
+      {
+        "text": "Mikumi by Train — a Weekend",
+        "size": "25.12px"
+      },
+      {
+        "text": "Machame, Classic Northern Safari & Zanzibar",
+        "size": "25.12px"
+      },
+      {
+        "text": "Kilwa & the Swahili Coast",
+        "size": "25.12px"
+      },
+      {
+        "text": "Arusha National Park in a Day",
+        "size": "25.12px"
+      },
+      {
+        "text": "Bagamoyo & the Kaole Ruins",
+        "size": "25.12px"
+      },
+      {
+        "text": "Choma Waterfall in a Day",
+        "size": "25.12px"
+      },
+      {
+        "text": "Dar es Salaam in a Day",
+        "size": "25.12px"
+      },
+      {
+        "text": "Gombe in a Day, from Kigoma",
+        "size": "25.12px"
+      },
+      {
+        "text": "Lake Manyara in a Day",
+        "size": "25.12px"
+      },
+      {
+        "text": "Mikumi in a Day, by Train",
+        "size": "25.12px"
+      },
+      {
+        "text": "Mkomazi in a Day",
+        "size": "25.12px"
+      },
+      {
+        "text": "Nyerere in a Day",
+        "size": "25.12px"
+      },
+      {
+        "text": "Pugu & Kazimzumbwi Forest",
+        "size": "25.12px"
+      },
+      {
+        "text": "Ruaha in a Day, from Iringa",
+        "size": "25.12px"
+      },
+      {
+        "text": "Saadani from Zanzibar, in a Day",
+        "size": "25.12px"
+      },
+      {
+        "text": "Saadani in a Day",
+        "size": "25.12px"
+      },
+      {
+        "text": "Songo Mnara in a Day",
+        "size": "25.12px"
+      },
+      {
+        "text": "Tarangire in a Day",
+        "size": "25.12px"
+      },
+      {
+        "text": "Materuni Village & the Waterfall",
+        "size": "25.12px"
+      }
+    ],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/itineraries/wildebeest-migration-10-day/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "head-meta",
+        "text": "10 days · Starts and ends at Kilimanjaro Airport · Luxury · ",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "What is included",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Not included",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Northern Circuit",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Northern Circuit",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Arusha/Moshi · Mid-range",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Hiking & Wildlife",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      },
+      {
+        "name": "kicker jcard-tags",
+        "text": "Across Tanzania",
+        "size": "12px"
+      },
+      {
+        "name": "jcard-meta",
+        "text": "Starts Dar es Salaam · Luxury",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-experience",
+        "text": "Chimpanzees & Wildlife",
+        "size": "13px"
+      },
+      {
+        "name": "jcard-price",
+        "text": "Private journey · Price on request",
+        "size": "13px"
+      }
+    ],
+    "type": [
+      {
+        "text": "Ten Days with the Migration",
+        "size": "64px"
+      },
+      {
+        "text": "Ten days shaped around where the herds actually are, ending in the nor",
+        "size": "22px"
+      },
+      {
+        "text": "At a glance",
+        "size": "36px"
+      },
+      {
+        "text": "Tarangire · Lake Natron · Serengeti · Ngorongoro · Lake Eyasi",
+        "size": "18px"
+      },
+      {
+        "text": "Great Migration, Wildlife safari, Culture & history",
+        "size": "18px"
+      },
+      {
+        "text": "Luxury · Drive",
+        "size": "18px"
+      },
+      {
+        "text": "Easy — most of the day is spent in a vehicle or on a boat",
+        "size": "18px"
+      },
+      {
+        "text": "Built for June to September, when the herds are on the northern Sereng",
+        "size": "18px"
+      },
+      {
+        "text": "Starts and ends at Kilimanjaro Airport",
+        "size": "18px"
+      },
+      {
+        "text": "Why this journey",
+        "size": "36px"
+      },
+      {
+        "text": "Camps in the northern Serengeti, where the river crossings happen",
+        "size": "18px"
+      },
+      {
+        "text": "A hot air balloon flight at dawn over the plains",
+        "size": "18px"
+      },
+      {
+        "text": "Lake Natron and the flamingo colonies on the way north",
+        "size": "18px"
+      },
+      {
+        "text": "Olduvai Gorge, on the road between the Serengeti and the crater",
+        "size": "18px"
+      },
+      {
+        "text": "A day with the Hadzabe community at Lake Eyasi",
+        "size": "18px"
+      },
+      {
+        "text": "Day by day",
+        "size": "36px"
+      },
+      {
+        "text": "The migration is not an event with a date; it is a continuous circuit,",
+        "size": "18px"
+      },
+      {
+        "text": "Welcome and transfer to a hotel in Arusha or nearby; rest and prepare ",
+        "size": "18px"
+      },
+      {
+        "text": "Morning and afternoon game drives exploring Tarangire's iconic baobab ",
+        "size": "18px"
+      },
+      {
+        "text": "Drive to Lake Natron, known for flamingos and striking scenery. Evenin",
+        "size": "18px"
+      },
+      {
+        "text": "Early morning at Lake Natron for flamingo viewing and sunrise photos, ",
+        "size": "18px"
+      },
+      {
+        "text": "Full-day game drive searching for wildebeest crossings and predator si",
+        "size": "18px"
+      },
+      {
+        "text": "Early morning balloon safari over the Serengeti plains, with a post-fl",
+        "size": "18px"
+      },
+      {
+        "text": "Morning game drive in the Seronera region, then drive toward Ngorongor",
+        "size": "18px"
+      },
+      {
+        "text": "Full day game drive inside the crater, home to the Big Five, then an e",
+        "size": "18px"
+      },
+      {
+        "text": "Morning hunting-and-gathering experience with the Hadzabe community; s",
+        "size": "18px"
+      },
+      {
+        "text": "Transfer back for departure.",
+        "size": "18px"
+      },
+      {
+        "text": "Stay and travel",
+        "size": "36px"
+      },
+      {
+        "text": "Premium camps and lodges, chosen for where they sit rather than how ma",
+        "size": "18px"
+      },
+      {
+        "text": "A 4×4 with a roof hatch and a window seat for everyone, driven by your",
+        "size": "18px"
+      },
+      {
+        "text": "Camps fill, and roads change with the rains. Where something has to ch",
+        "size": "18px"
+      },
+      {
+        "text": "Included and excluded",
+        "size": "36px"
+      },
+      {
+        "text": "Every activity named in the day-by-day",
+        "size": "16px"
+      },
+      {
+        "text": "Accommodation as listed, or a similar alternative if a camp is full",
+        "size": "16px"
+      },
+      {
+        "text": "Meals as noted against each day",
+        "size": "16px"
+      }
+    ],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/mt-trekking/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [
+      {
+        "name": "kicker on-image",
+        "text": "Kilimanjaro and Meru",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Choose a route",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Days, not fitness",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Meru first",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "Season",
+        "size": "13px"
+      },
+      {
+        "name": "kicker gold",
+        "text": "The crew",
+        "size": "13px"
+      },
+      {
+        "name": "kicker",
+        "text": "Arusha National Park",
+        "size": "13px"
+      }
+    ],
+    "type": [
+      {
+        "text": "Six ways up, and they are not equal",
+        "size": "64px"
+      },
+      {
+        "text": "The route decides how well you acclimatise, how much company you have ",
+        "size": "22px"
+      },
+      {
+        "text": "Uhuru Peak is 5,895 m and the walking is not technical. Altitude is wh",
+        "size": "22px"
+      },
+      {
+        "text": "Machame",
+        "size": "44px"
+      },
+      {
+        "text": "Known on the mountain as the Whiskey route. It climbs through rainfore",
+        "size": "18px"
+      },
+      {
+        "text": "Marangu",
+        "size": "44px"
+      },
+      {
+        "text": "The only route with permanent huts rather than tents, and the only one",
+        "size": "18px"
+      },
+      {
+        "text": "Rongai",
+        "size": "44px"
+      },
+      {
+        "text": "The only route that starts on the north side, near the Kenyan border. ",
+        "size": "18px"
+      },
+      {
+        "text": "Umbwe",
+        "size": "44px"
+      },
+      {
+        "text": "The steepest and most direct line on the mountain. Very little traffic",
+        "size": "18px"
+      },
+      {
+        "text": "Lemosho",
+        "size": "44px"
+      },
+      {
+        "text": "The long way in, from the west across the Shira plateau. Two days of w",
+        "size": "18px"
+      },
+      {
+        "text": "Mount Meru",
+        "size": "44px"
+      },
+      {
+        "text": "A different mountain: 4,562 m inside Arusha National Park, walked with",
+        "size": "18px"
+      },
+      {
+        "text": "What actually gets people to the top",
+        "size": "44px"
+      },
+      {
+        "text": "An extra night below 4,000 m does more for your chances than months in",
+        "size": "18px"
+      },
+      {
+        "text": "Four days on Meru before Kilimanjaro is the single most useful thing y",
+        "size": "18px"
+      },
+      {
+        "text": "January to March and June to October are the driest windows. Rongai ho",
+        "size": "18px"
+      },
+      {
+        "text": "Guides, cooks and porters are paid to KPAP-aligned rates and carry leg",
+        "size": "18px"
+      },
+      {
+        "text": "The mountain most people walk past",
+        "size": "44px"
+      },
+      {
+        "text": "Meru sits an hour from our office and is climbed by a fraction of the ",
+        "size": "18px"
+      },
+      {
+        "text": "Tell us how many days you actually have",
+        "size": "52px"
+      },
+      {
+        "text": "We will tell you which of the six that buys, and whether to spend two ",
+        "size": "22px"
+      }
+    ],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/cultural/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "type": [
+      {
+        "text": "Someone else’s home.A different way to see.",
+        "size": "64px"
+      },
+      {
+        "text": "The view changeswith the conversation.",
+        "size": "57.6px"
+      },
+      {
+        "text": "Make timeto listen.",
+        "size": "57.6px"
+      },
+      {
+        "text": "Good encounters beginwith respect.",
+        "size": "52px"
+      }
+    ],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/terra-tanganyika/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "type": [
+      {
+        "text": "A place we know.A story we share.",
+        "size": "64px"
+      },
+      {
+        "text": "There’s a differencebetween passing throughand getting to know a place",
+        "size": "56px"
+      },
+      {
+        "text": "Personal fromthe beginning.",
+        "size": "57.6px"
+      },
+      {
+        "text": "A journey should leavesomething good behind.",
+        "size": "52px"
+      }
+    ],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/faqs/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "type": [
+      {
+        "text": "Good journeys beginwith questions.",
+        "size": "64px"
+      },
+      {
+        "text": "Planning your journey",
+        "size": "44px"
+      },
+      {
+        "text": "Making it personal",
+        "size": "44px"
+      }
+    ],
+    "body": "18px",
+    "h1": "64px"
+  },
+  {
+    "width": 1440,
+    "route": "/contacts/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "type": [
+      {
+        "text": "Let’s findyour Tanzania.",
+        "size": "79.2px"
+      },
+      {
+        "text": "Your draft is ready.",
+        "size": "42px"
+      }
+    ],
+    "body": "18px",
+    "h1": "79.2px"
+  },
+  {
+    "width": 1440,
+    "route": "/travel-with-purpose/save-the-mountains/",
+    "overflow": false,
+    "headerOverlap": false,
+    "header": [
+      {
+        "name": "brand",
+        "left": 43.1875,
+        "right": 254.078125,
+        "top": 10,
+        "bottom": 67,
+        "width": 210.890625,
+        "height": 57
+      },
+      {
+        "name": "primary",
+        "left": 274.1875,
+        "right": 1282.8125,
+        "top": 18.90625,
+        "bottom": 58.09375,
+        "width": 1008.625,
+        "height": 39.1875
+      },
+      {
+        "name": "actions",
+        "left": 1298.8125,
+        "right": 1396.8125,
+        "top": 16.5,
+        "bottom": 60.5,
+        "width": 98,
+        "height": 44
+      }
+    ],
+    "heroClipped": false,
+    "small": [],
+    "type": [
+      {
+        "text": "Save the mountains.Preserve the stories.",
+        "size": "92px"
+      },
+      {
+        "text": "What happens onthe mountain reachesfar beyond it.",
+        "size": "52px"
+      },
+      {
+        "text": "The landscapeand its people.",
+        "size": "57px"
+      },
+      {
+        "text": "Know the placeyou’re travelling to.",
+        "size": "52px"
+      }
+    ],
+    "body": "18px",
+    "h1": "92px"
+  }
+]

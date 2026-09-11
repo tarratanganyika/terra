@@ -27,5 +27,5 @@ export const primaryNav = [
   { name: 'The Coast', href: '/destinations/coast-and-islands/' },
   { name: 'Trekking', href: '/mt-trekking/' },
   { name: 'Itineraries', href: '/itineraries/' },
-  { name: 'Purpose', href: '/#purpose' },
+  { name: 'Why Trevel With Us', href: '/#purpose' },
 ];

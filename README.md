@@ -27,7 +27,8 @@ src/assets/images/          # Source images; Astro generates responsive WebP out
 ├── editorial/              # Press and publication imagery
 ├── manifesto/              # The four homepage slideshow photographs
 ├── safari/                 # Vehicles, aircraft and camp scenes
-└── trekking/               # Mountains and trekking routes
+├── trekking/               # Mountains and trekking routes
+└── wildlife/               # Wildlife photographs shared across pages
 
 public/
 ├── favicon.svg             # Conventional root URL: /favicon.svg
@@ -38,13 +39,25 @@ public/
     └── social/             # Social sharing preview image
 ```
 
-Use lowercase, descriptive filenames separated by hyphens. Keep each photograph in one source folder, even when multiple pages use it. Reference its path relative to `src/assets/images` in `Photo`:
+Use lowercase, descriptive filenames separated by hyphens. Keep each photograph in one source folder, even when multiple pages use it.
+
+Keep an original-to-asset mapping for supplied batches such as `some assets/`, and account for the full requested batch. Move photographs into the appropriate source folder before using them. For identical duplicates, verify the file hashes and reuse the existing source. Describe the subject without adding an unconfirmed location.
+
+Reference its path relative to `src/assets/images` in `Photo`:
 
 ```astro
 <Photo name="destinations/north/serengeti-safari.jpg" alt="A safari vehicle among buffalo on the Serengeti plains" />
 ```
 
 The manifesto imports its four images directly from `src/assets/images/manifesto/`. Replace an image at its existing path to retain all references; if renaming or moving it, update its imports or `Photo` names. `npm run build` catches missing source photographs. Do not create another root `assets/` folder or copy source photographs into `public`; the social preview is the deliberate exception because it needs a stable public URL. Generated files in `dist/_astro/` are build output and should not be edited.
+
+### Creative Commons photographs
+
+Some photographs come from Wikimedia Commons under CC BY or CC BY-SA. Those licences permit commercial use **only with attribution**, so every one of them has a row in `src/content/credits.ts` (file path, title, photographer, licence, link to the original) which renders at `/photo-credits/`, linked from the footer colophon.
+
+If you add, replace or remove one of these photographs, update `credits.ts` in the same change. If you replace one with a Terra Tanganyika original, delete its row. Never reuse a Commons photograph for a place it does not show: several placeholders in `src/pages` and `src/content/itineraries` are still unfilled precisely because no correctly identified free photograph of that place exists, and a wrong location is worse than an empty frame.
+
+Design placeholders still awaiting a photograph use `class="placeholder"` with an `image needed · …` brief describing the shot. Filled frames use `class="shot"` wrapping a `Photo`.
 
 Original website downloads, design screenshots and documents outside `src` and `public` are reference material, not build inputs. Duplicate public photographs and the retired WordPress `copy-assets.mjs` script are preserved locally under `old/assets-before-organization-2026-09-07/` (git-ignored). That script belongs to the archived migration workflow and should not be used to populate the current site.
 

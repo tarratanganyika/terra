@@ -1,0 +1,38 @@
+[
+  {
+    "original": "some picture/WhatsApp Image 2026-09-09 at 07.53.17.jpeg",
+    "asset": "src/assets/images/wildlife/lion-in-grassland.jpg",
+    "bytes": 202918,
+    "sha256": "fa33fd872106ddff785dec3c6d4a50d1d360c11f3487f23eaca181ace2d8c8e0"
+  },
+  {
+    "original": "some picture/WhatsApp Image 2026-09-09 at 07.53.49.jpeg",
+    "asset": "src/assets/images/wildlife/wildebeest-zebra-herd.jpg",
+    "bytes": 761598,
+    "sha256": "454aa07942cd0e186732308fbd9c10f9bcf70ad9b08d6078ec7d6ff7ea5e28d5"
+  },
+  {
+    "original": "some picture/WhatsApp Image 2026-09-09 at 07.53.49 (1).jpeg",
+    "asset": "src/assets/images/wildlife/elephants-under-baobab.jpg",
+    "bytes": 566423,
+    "sha256": "a8ea685f2348c13c7aa50da20c1de5a13fe60aaf77d38bb0f470a1550dccd710"
+  },
+  {
+    "original": "some picture/WhatsApp Image 2026-09-09 at 07.54.08.jpeg",
+    "asset": "src/assets/images/wildlife/rhino-grazing-with-zebras.jpg",
+    "bytes": 123266,
+    "sha256": "de45698952b534725ee52e73847d40b0a5aaf23d54dbde358f993ad2dd657454"
+  },
+  {
+    "original": "some picture/WhatsApp Image 2026-09-09 at 07.54.27.jpeg",
+    "asset": "src/assets/images/wildlife/elephants-baobabs-sunset.jpg",
+    "bytes": 187346,
+    "sha256": "c19be186bb32887fd4e3229ad0402c4f0f99d435e605b9b9b429e9f9947e6602"
+  },
+  {
+    "original": "some picture/WhatsApp Image 2026-09-09 at 07.54.48.jpeg",
+    "asset": "src/assets/images/wildlife/rhino-and-calf.jpg",
+    "bytes": 456427,
+    "sha256": "df957d73d0562f90460420b33c6b6c0c7931062801b47c5483120f9782dfa53d"
+  }
+]

@@ -15,7 +15,8 @@ export const western: Entry[] = [
     comfort: 'mid-range',
     transport: ['fly-in', 'boat'],
     family: 'Gombe journeys',
-    placeholder: 'image needed · Gombe forest above the Tanganyika shore, valley in frame',
+    image: 'destinations/west/gombe-forest-valley.jpg',
+    alt: 'The forested shore of Gombe running down to Lake Tanganyika',
     summary: 'Two tracking days in the forest where Jane Goodall started work in 1960, reached by boat along the lake shore from Kigoma.',
     overview: 'Gombe is small — 35 km² of steep valleys running down to Lake Tanganyika — and it holds the longest-running study of wild chimpanzees anywhere. There is no road in; you arrive by boat and walk from the beach.',
     highlights: [
@@ -90,7 +91,8 @@ export const western: Entry[] = [
     comfort: 'budget',
     transport: ['boat'],
     family: 'Gombe journeys',
-    placeholder: 'image needed · Speedboat on Lake Tanganyika, Gombe escarpment behind',
+    image: 'destinations/west/speedboat-tanganyika.jpg',
+    alt: 'A boat crossing Lake Tanganyika',
     summary: 'Two hours up the lake by speedboat, a morning tracking chimpanzees, and back to Kigoma by evening — the west without an overnight.',
     overview: 'For anyone already in Kigoma, Gombe is a day trip. The boat leaves at first light, the tracking happens in the morning when the chimpanzees are moving, and the lake crossing is half the pleasure of it.',
     highlights: [

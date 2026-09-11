@@ -79,6 +79,22 @@ docs/research/terratanganyikasafaris.com/raw/*/*
 # Agent instructions, kept local.
 AGENTS.md
 CLAUDE.md
+/.agents/
+/.claude/
+/.superpowers/
+/skills-lock.json
+
+# Local reference downloads and supplied originals (app copies live in src).
+/Terra Tanganyika website rebuild/
+/some picture/
+/Kinapa report-Italian Embassy ITA.pptx
+/image.png
+/image copy.png
+/screencapture-*.png
+/islands and the coast.md
+/northern.md
+/southern.md
+/western.md
 
 # The planning files are tracked deliberately. They were local through Phase A,
 # which meant a clone got the code and none of the reasoning behind it:
@@ -88,6 +104,13 @@ CLAUDE.md
 # what they cost. Losing that turns deliberate choices into arbitrary ones for
 # the next person to read the code.
 #   findings.md · progress.md · task_plan.md
+
+# Generated visual evidence and logs stay local; planning text remains tracked.
+/.planning/**/*.png
+/.planning/**/*.jpg
+/.planning/**/*.jpeg
+/.planning/**/*.webp
+/.planning/**/*.log
 
 # Astro build artifacts and original staging workspace
 /dist/

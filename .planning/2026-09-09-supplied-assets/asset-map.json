@@ -1,0 +1,112 @@
+[
+  {
+    "id": 8,
+    "source": "some assets/WhatsApp Image 2026-09-09 at 09.39.02.jpeg",
+    "width": 1500,
+    "height": 1000,
+    "sha256": "c2c29226fe32199dce5b3649d3c593603587f86c8ad7a0de5c12fdad2cb44c55",
+    "existing": null,
+    "asset": "src/assets/images/wildlife/cheetah-pair-on-termite-mound.jpg",
+    "placement": "Northern Tanzania, Serengeti wildlife strip",
+    "action": "move"
+  },
+  {
+    "id": 9,
+    "source": "some assets/WhatsApp Image 2026-09-09 at 09.39.14.jpeg",
+    "width": 1295,
+    "height": 864,
+    "sha256": "3b4d64aa0d63d7e088029250d358957382b7fcc556d780b9ceac3e12dfdec19e",
+    "existing": null,
+    "asset": "src/assets/images/wildlife/wildebeest-river-crossing.jpg",
+    "placement": "Northern Tanzania, Serengeti wildlife strip; itinerary migration shortcut",
+    "action": "move"
+  },
+  {
+    "id": 11,
+    "source": "some assets/WhatsApp Image 2026-09-09 at 09.39.48.jpeg",
+    "width": 1600,
+    "height": 1066,
+    "sha256": "0a99a2e2c5c4d21acfcc8a24ba274d92a0a329448b6dd39ff84bb6a883a1213e",
+    "existing": null,
+    "asset": "src/assets/images/wildlife/leopard-resting-on-rock.jpg",
+    "placement": "Itinerary catalogue hero",
+    "action": "move"
+  },
+  {
+    "id": 13,
+    "source": "some assets/WhatsApp Image 2026-09-09 at 09.44.33.jpeg",
+    "width": 1170,
+    "height": 546,
+    "sha256": "6f0b80254d22cf78743e91df214bc2a4b5f81318fcf22d88415cf19902acb271",
+    "existing": null,
+    "asset": "src/assets/images/wildlife/lion-pride-at-waterhole.jpg",
+    "placement": "Southern Tanzania, Ruaha pools",
+    "action": "move"
+  },
+  {
+    "id": 14,
+    "source": "some assets/WhatsApp Image 2026-09-09 at 09.45.17.jpeg",
+    "width": 1600,
+    "height": 1066,
+    "sha256": "be545b568f1cd0e46c47f82681f3969de2d6340dbf84c5ea21fdee03ed3181de",
+    "existing": null,
+    "asset": "src/assets/images/wildlife/giraffe-beside-baobab.jpg",
+    "placement": "Northern Tanzania, baobab strip",
+    "action": "move"
+  },
+  {
+    "id": 15,
+    "source": "some assets/WhatsApp Image 2026-09-09 at 09.46.10.jpeg",
+    "width": 1600,
+    "height": 1206,
+    "sha256": "cb81d5ba16c20cd06e75704c3c5e8b54d0a3ea9fc9b34041452c66bd3669b45a",
+    "existing": null,
+    "asset": "src/assets/images/wildlife/elephant-and-calf-by-river.jpg",
+    "placement": "Northern Tanzania, baobab strip",
+    "action": "move"
+  },
+  {
+    "id": 16,
+    "source": "some assets/WhatsApp Image 2026-09-09 at 09.46.19.jpeg",
+    "width": 1600,
+    "height": 1067,
+    "sha256": "b5b25d9705442ab420db36fd7633f1f1cc9e8127a4df0da4ca27a79e79d77560",
+    "existing": null,
+    "asset": "src/assets/images/wildlife/buffalo-herd-at-river.jpg",
+    "placement": "Western Tanzania, Katavi wildlife grid",
+    "action": "move"
+  },
+  {
+    "id": 19,
+    "source": "some assets/WhatsApp Image 2026-09-09 at 09.50.04.jpeg",
+    "width": 1600,
+    "height": 1066,
+    "sha256": "e5d302adf30f716336edc75afbade7d624113da7500a95bdedf4d46e6b4d5745",
+    "existing": null,
+    "asset": "src/assets/images/wildlife/hippos-on-sandy-riverbank.jpg",
+    "placement": "Western Tanzania, Katavi wildlife grid",
+    "action": "move"
+  },
+  {
+    "id": 22,
+    "source": "some assets/WhatsApp Image 2026-09-09 at 09.56.35.jpeg",
+    "width": 1600,
+    "height": 1066,
+    "sha256": "8dc4d1fe3e5984045bb3314fcb5c5d8bf0ceed521fa41e49d4a48156ca46edcf",
+    "existing": null,
+    "asset": "src/assets/images/wildlife/zebra-herd-in-tall-grass.jpg",
+    "placement": "Southern Tanzania, Mkata wildlife pair",
+    "action": "move"
+  },
+  {
+    "id": 23,
+    "source": "some assets/WhatsApp Image 2026-09-09 at 10.02.08.jpeg",
+    "width": 1600,
+    "height": 1161,
+    "sha256": "f73c0b27e0b920ac219aa78d3d939f92c8b239de31251f7293120fc34f8f1e13",
+    "existing": null,
+    "asset": "src/assets/images/wildlife/lioness-resting-on-rock.jpg",
+    "placement": "Southern Tanzania, Ruaha pools stack",
+    "action": "move"
+  }
+]

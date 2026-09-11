@@ -1,0 +1,683 @@
+{
+  "report": [
+    {
+      "route": "/",
+      "width": 390,
+      "assetIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        18
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-in-grassland.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=800&h=450&q=80&f=webp",
+          "loaded": true,
+          "alt": "A young lion walking through sunlit grassland toward the camera",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-in-grassland.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=800&h=450&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-in-grassland.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=1280&h=720&q=80&f=webp 1280w",
+          "width": 390,
+          "height": 774
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-baobabs-sunset.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=800&h=450&q=80&f=webp",
+          "loaded": true,
+          "alt": "",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-baobabs-sunset.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=800&h=450&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-baobabs-sunset.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=1280&h=720&q=80&f=webp 1280w",
+          "width": 390,
+          "height": 774
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=800&h=499&q=80&f=webp",
+          "loaded": true,
+          "alt": "",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=800&h=499&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=1280&h=799&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=1600&h=999&q=80&f=webp 1600w",
+          "width": 390,
+          "height": 774
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp",
+          "loaded": true,
+          "alt": "Elephants standing in golden grass beneath a large baobab tree",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1200&h=800&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w",
+          "width": 159,
+          "height": 344
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=480&h=312&q=80&f=webp",
+          "loaded": true,
+          "alt": "A rhino grazing on an open plain with zebras and antelope nearby",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=480&h=312&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=800&h=520&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=840&h=546&q=80&f=webp 840w",
+          "width": 159,
+          "height": 168
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=480&h=317&q=80&f=webp",
+          "loaded": true,
+          "alt": "An adult rhino and calf grazing below a green escarpment",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=480&h=317&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=800&h=528&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=1200&h=792&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=1600&h=1056&q=80&f=webp 1600w",
+          "width": 159,
+          "height": 168
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-pride-on-safari-track.jpg%3ForigWidth%3D900%26origHeight%3D600%26origFormat%3Djpg&w=480&h=320&q=80&f=webp",
+          "loaded": true,
+          "alt": "A pride of lions walking together along a sandy track beside green grass",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-pride-on-safari-track.jpg%3ForigWidth%3D900%26origHeight%3D600%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-pride-on-safari-track.jpg%3ForigWidth%3D900%26origHeight%3D600%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-pride-on-safari-track.jpg%3ForigWidth%3D900%26origHeight%3D600%26origFormat%3Djpg&w=900&h=600&q=80&f=webp 900w",
+          "width": 342,
+          "height": 256.5
+        }
+      ]
+    },
+    {
+      "route": "/itineraries/northern-circuit-8-day-mid-range/",
+      "width": 390,
+      "assetIds": [
+        7
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-on-mossy-branch.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp",
+          "loaded": true,
+          "alt": "A leopard resting along a moss-covered tree branch",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-on-mossy-branch.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-on-mossy-branch.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1280&h=853&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-on-mossy-branch.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w",
+          "width": 390,
+          "height": 146.25
+        }
+      ]
+    },
+    {
+      "route": "/destinations/northern-tanzania/",
+      "width": 390,
+      "assetIds": [
+        8,
+        9,
+        10,
+        14,
+        15,
+        21
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flions-resting-on-kopje.jpg%3ForigWidth%3D900%26origHeight%3D600%26origFormat%3Djpg&w=480&h=320&q=80&f=webp",
+          "loaded": true,
+          "alt": "Lions resting together on a granite outcrop in the shade of a tree",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flions-resting-on-kopje.jpg%3ForigWidth%3D900%26origHeight%3D600%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flions-resting-on-kopje.jpg%3ForigWidth%3D900%26origHeight%3D600%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flions-resting-on-kopje.jpg%3ForigWidth%3D900%26origHeight%3D600%26origFormat%3Djpg&w=900&h=600&q=80&f=webp 900w",
+          "width": 191,
+          "height": 127.328125
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-river-crossing.jpg%3ForigWidth%3D1295%26origHeight%3D864%26origFormat%3Djpg&w=480&h=320&q=80&f=webp",
+          "loaded": true,
+          "alt": "Wildebeest crowding a river crossing, with dust rising above the herd on the far bank",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-river-crossing.jpg%3ForigWidth%3D1295%26origHeight%3D864%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-river-crossing.jpg%3ForigWidth%3D1295%26origHeight%3D864%26origFormat%3Djpg&w=800&h=534&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-river-crossing.jpg%3ForigWidth%3D1295%26origHeight%3D864%26origFormat%3Djpg&w=1200&h=801&q=80&f=webp 1200w",
+          "width": 191,
+          "height": 127.328125
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-pair-on-termite-mound.jpg%3ForigWidth%3D1500%26origHeight%3D1000%26origFormat%3Djpg&w=480&h=320&q=80&f=webp",
+          "loaded": true,
+          "alt": "Two cheetahs watching the grassland from a termite mound",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-pair-on-termite-mound.jpg%3ForigWidth%3D1500%26origHeight%3D1000%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-pair-on-termite-mound.jpg%3ForigWidth%3D1500%26origHeight%3D1000%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-pair-on-termite-mound.jpg%3ForigWidth%3D1500%26origHeight%3D1000%26origFormat%3Djpg&w=1200&h=800&q=80&f=webp 1200w",
+          "width": 191,
+          "height": 248.484375
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-on-grassland-path.jpg%3ForigWidth%3D1066%26origHeight%3D1600%26origFormat%3Djpg&w=480&h=720&q=80&f=webp",
+          "loaded": true,
+          "alt": "A lone giraffe standing on a path through open grassland beneath a wide cloudy sky",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-on-grassland-path.jpg%3ForigWidth%3D1066%26origHeight%3D1600%26origFormat%3Djpg&w=480&h=720&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-on-grassland-path.jpg%3ForigWidth%3D1066%26origHeight%3D1600%26origFormat%3Djpg&w=800&h=1201&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-on-grassland-path.jpg%3ForigWidth%3D1066%26origHeight%3D1600%26origFormat%3Djpg&w=1066&h=1600&q=80&f=webp 1066w",
+          "width": 165,
+          "height": 220
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-beside-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=480&h=320&q=80&f=webp",
+          "loaded": true,
+          "alt": "A giraffe reaching toward the branches of a baobab in dry grassland",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-beside-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-beside-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-beside-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1200&h=800&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-beside-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w",
+          "width": 165,
+          "height": 265.5
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephant-and-calf-by-river.jpg%3ForigWidth%3D1600%26origHeight%3D1206%26origFormat%3Djpg&w=480&h=362&q=80&f=webp",
+          "loaded": true,
+          "alt": "An elephant and calf standing in golden grass beside a river and exposed sandbanks",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephant-and-calf-by-river.jpg%3ForigWidth%3D1600%26origHeight%3D1206%26origFormat%3Djpg&w=480&h=362&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephant-and-calf-by-river.jpg%3ForigWidth%3D1600%26origHeight%3D1206%26origFormat%3Djpg&w=800&h=603&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephant-and-calf-by-river.jpg%3ForigWidth%3D1600%26origHeight%3D1206%26origFormat%3Djpg&w=1200&h=905&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephant-and-calf-by-river.jpg%3ForigWidth%3D1600%26origHeight%3D1206%26origFormat%3Djpg&w=1600&h=1206&q=80&f=webp 1600w",
+          "width": 342,
+          "height": 256.5
+        }
+      ]
+    },
+    {
+      "route": "/itineraries/",
+      "width": 390,
+      "assetIds": [
+        11
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp",
+          "loaded": true,
+          "alt": "A leopard resting on a rock amid tall grass",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1280&h=853&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w",
+          "width": 390,
+          "height": 693.828125
+        }
+      ]
+    },
+    {
+      "route": "/itineraries/manyara-serengeti-ngorongoro-6-day/",
+      "width": 390,
+      "assetIds": [
+        12
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-on-golden-plain.jpg%3ForigWidth%3D1600%26origHeight%3D533%26origFormat%3Djpg&w=800&h=267&q=80&f=webp",
+          "loaded": true,
+          "alt": "A cheetah standing on a low mound above golden grassland",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-on-golden-plain.jpg%3ForigWidth%3D1600%26origHeight%3D533%26origFormat%3Djpg&w=800&h=267&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-on-golden-plain.jpg%3ForigWidth%3D1600%26origHeight%3D533%26origFormat%3Djpg&w=1280&h=426&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-on-golden-plain.jpg%3ForigWidth%3D1600%26origHeight%3D533%26origFormat%3Djpg&w=1600&h=533&q=80&f=webp 1600w",
+          "width": 390,
+          "height": 146.25
+        }
+      ]
+    },
+    {
+      "route": "/destinations/southern-tanzania/",
+      "width": 390,
+      "assetIds": [
+        13,
+        17,
+        22,
+        23
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fhippos-wading-in-river.jpg%3ForigWidth%3D735%26origHeight%3D412%26origFormat%3Djpg&w=480&h=269&q=80&f=webp",
+          "loaded": true,
+          "alt": "Two hippos wading through shallow water beside a green riverbank",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fhippos-wading-in-river.jpg%3ForigWidth%3D735%26origHeight%3D412%26origFormat%3Djpg&w=480&h=269&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fhippos-wading-in-river.jpg%3ForigWidth%3D735%26origHeight%3D412%26origFormat%3Djpg&w=735&h=412&q=80&f=webp 735w",
+          "width": 190,
+          "height": 148.1875
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-pride-at-waterhole.jpg%3ForigWidth%3D1170%26origHeight%3D546%26origFormat%3Djpg&w=480&h=224&q=80&f=webp",
+          "loaded": true,
+          "alt": "A pride of lions gathered at a waterhole, reflected in the still water",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-pride-at-waterhole.jpg%3ForigWidth%3D1170%26origHeight%3D546%26origFormat%3Djpg&w=480&h=224&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-pride-at-waterhole.jpg%3ForigWidth%3D1170%26origHeight%3D546%26origFormat%3Djpg&w=800&h=373&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-pride-at-waterhole.jpg%3ForigWidth%3D1170%26origHeight%3D546%26origFormat%3Djpg&w=1170&h=546&q=80&f=webp 1170w",
+          "width": 342,
+          "height": 213.75
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1161%26origFormat%3Djpg&w=480&h=348&q=80&f=webp",
+          "loaded": true,
+          "alt": "A lioness resting on a rounded rock and looking across the grassland",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1161%26origFormat%3Djpg&w=480&h=348&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1161%26origFormat%3Djpg&w=800&h=581&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1161%26origFormat%3Djpg&w=1200&h=871&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1161%26origFormat%3Djpg&w=1600&h=1161&q=80&f=webp 1600w",
+          "width": 166,
+          "height": 124.5
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fzebra-herd-in-tall-grass.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=480&h=320&q=80&f=webp",
+          "loaded": true,
+          "alt": "A herd of zebras standing close together in tall green grass",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fzebra-herd-in-tall-grass.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fzebra-herd-in-tall-grass.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fzebra-herd-in-tall-grass.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1200&h=800&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fzebra-herd-in-tall-grass.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w",
+          "width": 342,
+          "height": 256.5
+        }
+      ]
+    },
+    {
+      "route": "/destinations/western-tanzania/",
+      "width": 390,
+      "assetIds": [
+        16,
+        19
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fhippos-on-sandy-riverbank.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=480&h=320&q=80&f=webp",
+          "loaded": true,
+          "alt": "Hippos resting on a sandy riverbank and in the shallow water beside it",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fhippos-on-sandy-riverbank.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fhippos-on-sandy-riverbank.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fhippos-on-sandy-riverbank.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1200&h=800&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fhippos-on-sandy-riverbank.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w",
+          "width": 342,
+          "height": 342
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fbuffalo-herd-at-river.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=480&h=320&q=80&f=webp",
+          "loaded": true,
+          "alt": "A buffalo herd gathering to drink along a shallow river in dry woodland",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fbuffalo-herd-at-river.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fbuffalo-herd-at-river.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=800&h=534&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fbuffalo-herd-at-river.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=1200&h=800&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fbuffalo-herd-at-river.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=1600&h=1067&q=80&f=webp 1600w",
+          "width": 342,
+          "height": 342
+        }
+      ]
+    },
+    {
+      "route": "/itineraries/tarangire-day-trip/",
+      "width": 390,
+      "assetIds": [
+        20
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-touching-trunks.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=800&h=534&q=80&f=webp",
+          "loaded": true,
+          "alt": "Two elephants touching trunks in dry grassland beneath acacia trees",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-touching-trunks.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=800&h=534&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-touching-trunks.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=1280&h=854&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-touching-trunks.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=1600&h=1067&q=80&f=webp 1600w",
+          "width": 390,
+          "height": 146.25
+        }
+      ]
+    },
+    {
+      "route": "/itineraries/manyara-serengeti-crater-camping-4-day/",
+      "width": 390,
+      "assetIds": [
+        24
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-on-grassy-mound.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=800&h=534&q=80&f=webp",
+          "loaded": true,
+          "alt": "A cheetah sitting upright on a grassy mound with distant hills behind",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-on-grassy-mound.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=800&h=534&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-on-grassy-mound.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=1280&h=854&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-on-grassy-mound.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=1600&h=1067&q=80&f=webp 1600w",
+          "width": 390,
+          "height": 146.25
+        }
+      ]
+    },
+    {
+      "route": "/itineraries/serengeti-crater-camping-3-day/",
+      "width": 390,
+      "assetIds": [
+        25
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-standing-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1473%26origFormat%3Djpg&w=800&h=737&q=80&f=webp",
+          "loaded": true,
+          "alt": "A lioness standing on a rock in warm evening light",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-standing-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1473%26origFormat%3Djpg&w=800&h=737&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-standing-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1473%26origFormat%3Djpg&w=1280&h=1178&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-standing-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1473%26origFormat%3Djpg&w=1600&h=1473&q=80&f=webp 1600w",
+          "width": 390,
+          "height": 146.25
+        }
+      ]
+    },
+    {
+      "route": "/itineraries/tarangire-serengeti-crater-camping-4-day/",
+      "width": 390,
+      "assetIds": [
+        26
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-under-acacia.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp",
+          "loaded": true,
+          "alt": "A leopard sitting on a rocky ledge beneath spreading acacia branches",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-under-acacia.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-under-acacia.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1280&h=853&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-under-acacia.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w",
+          "width": 390,
+          "height": 146.25
+        }
+      ]
+    },
+    {
+      "route": "/itineraries/northern-camping-8-day/",
+      "width": 390,
+      "assetIds": [
+        27
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-looking-across-savanna.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp",
+          "loaded": true,
+          "alt": "A cheetah resting on a grass-covered mound and looking toward the camera",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-looking-across-savanna.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-looking-across-savanna.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1280&h=853&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-looking-across-savanna.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w",
+          "width": 390,
+          "height": 146.25
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "assetIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        18
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-in-grassland.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=1280&h=720&q=80&f=webp",
+          "loaded": true,
+          "alt": "A young lion walking through sunlit grassland toward the camera",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-in-grassland.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=800&h=450&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-in-grassland.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=1280&h=720&q=80&f=webp 1280w",
+          "width": 1440,
+          "height": 774
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-baobabs-sunset.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=1280&h=720&q=80&f=webp",
+          "loaded": true,
+          "alt": "",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-baobabs-sunset.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=800&h=450&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-baobabs-sunset.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=1280&h=720&q=80&f=webp 1280w",
+          "width": 1440,
+          "height": 774
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=1600&h=999&q=80&f=webp",
+          "loaded": true,
+          "alt": "",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=800&h=499&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=1280&h=799&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=1600&h=999&q=80&f=webp 1600w",
+          "width": 1440,
+          "height": 774
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1200&h=800&q=80&f=webp",
+          "loaded": true,
+          "alt": "Elephants standing in golden grass beneath a large baobab tree",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1200&h=800&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w",
+          "width": 296,
+          "height": 586.78125
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=480&h=312&q=80&f=webp",
+          "loaded": true,
+          "alt": "A rhino grazing on an open plain with zebras and antelope nearby",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=480&h=312&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=800&h=520&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=840&h=546&q=80&f=webp 840w",
+          "width": 296,
+          "height": 289.390625
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=480&h=317&q=80&f=webp",
+          "loaded": true,
+          "alt": "An adult rhino and calf grazing below a green escarpment",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=480&h=317&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=800&h=528&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=1200&h=792&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=1600&h=1056&q=80&f=webp 1600w",
+          "width": 296,
+          "height": 289.390625
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-pride-on-safari-track.jpg%3ForigWidth%3D900%26origHeight%3D600%26origFormat%3Djpg&w=800&h=533&q=80&f=webp",
+          "loaded": true,
+          "alt": "A pride of lions walking together along a sandy track beside green grass",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-pride-on-safari-track.jpg%3ForigWidth%3D900%26origHeight%3D600%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-pride-on-safari-track.jpg%3ForigWidth%3D900%26origHeight%3D600%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-pride-on-safari-track.jpg%3ForigWidth%3D900%26origHeight%3D600%26origFormat%3Djpg&w=900&h=600&q=80&f=webp 900w",
+          "width": 588,
+          "height": 441
+        }
+      ]
+    },
+    {
+      "route": "/itineraries/northern-circuit-8-day-mid-range/",
+      "width": 1440,
+      "assetIds": [
+        7
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-on-mossy-branch.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp",
+          "loaded": true,
+          "alt": "A leopard resting along a moss-covered tree branch",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-on-mossy-branch.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-on-mossy-branch.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1280&h=853&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-on-mossy-branch.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w",
+          "width": 1440,
+          "height": 540
+        }
+      ]
+    },
+    {
+      "route": "/destinations/northern-tanzania/",
+      "width": 1440,
+      "assetIds": [
+        8,
+        9,
+        10,
+        14,
+        15,
+        21
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flions-resting-on-kopje.jpg%3ForigWidth%3D900%26origHeight%3D600%26origFormat%3Djpg&w=480&h=320&q=80&f=webp",
+          "loaded": true,
+          "alt": "Lions resting together on a granite outcrop in the shade of a tree",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flions-resting-on-kopje.jpg%3ForigWidth%3D900%26origHeight%3D600%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flions-resting-on-kopje.jpg%3ForigWidth%3D900%26origHeight%3D600%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flions-resting-on-kopje.jpg%3ForigWidth%3D900%26origHeight%3D600%26origFormat%3Djpg&w=900&h=600&q=80&f=webp 900w",
+          "width": 337.921875,
+          "height": 392.5625
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-river-crossing.jpg%3ForigWidth%3D1295%26origHeight%3D864%26origFormat%3Djpg&w=480&h=320&q=80&f=webp",
+          "loaded": true,
+          "alt": "Wildebeest crowding a river crossing, with dust rising above the herd on the far bank",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-river-crossing.jpg%3ForigWidth%3D1295%26origHeight%3D864%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-river-crossing.jpg%3ForigWidth%3D1295%26origHeight%3D864%26origFormat%3Djpg&w=800&h=534&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-river-crossing.jpg%3ForigWidth%3D1295%26origHeight%3D864%26origFormat%3Djpg&w=1200&h=801&q=80&f=webp 1200w",
+          "width": 241.375,
+          "height": 392.5625
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-pair-on-termite-mound.jpg%3ForigWidth%3D1500%26origHeight%3D1000%26origFormat%3Djpg&w=480&h=320&q=80&f=webp",
+          "loaded": true,
+          "alt": "Two cheetahs watching the grassland from a termite mound",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-pair-on-termite-mound.jpg%3ForigWidth%3D1500%26origHeight%3D1000%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-pair-on-termite-mound.jpg%3ForigWidth%3D1500%26origHeight%3D1000%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-pair-on-termite-mound.jpg%3ForigWidth%3D1500%26origHeight%3D1000%26origFormat%3Djpg&w=1200&h=800&q=80&f=webp 1200w",
+          "width": 241.375,
+          "height": 392.5625
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-on-grassland-path.jpg%3ForigWidth%3D1066%26origHeight%3D1600%26origFormat%3Djpg&w=480&h=720&q=80&f=webp",
+          "loaded": true,
+          "alt": "A lone giraffe standing on a path through open grassland beneath a wide cloudy sky",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-on-grassland-path.jpg%3ForigWidth%3D1066%26origHeight%3D1600%26origFormat%3Djpg&w=480&h=720&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-on-grassland-path.jpg%3ForigWidth%3D1066%26origHeight%3D1600%26origFormat%3Djpg&w=800&h=1201&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-on-grassland-path.jpg%3ForigWidth%3D1066%26origHeight%3D1600%26origFormat%3Djpg&w=1066&h=1600&q=80&f=webp 1066w",
+          "width": 400,
+          "height": 533.328125
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-beside-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=480&h=320&q=80&f=webp",
+          "loaded": true,
+          "alt": "A giraffe reaching toward the branches of a baobab in dry grassland",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-beside-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-beside-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-beside-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1200&h=800&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fgiraffe-beside-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w",
+          "width": 394.65625,
+          "height": 648
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephant-and-calf-by-river.jpg%3ForigWidth%3D1600%26origHeight%3D1206%26origFormat%3Djpg&w=480&h=362&q=80&f=webp",
+          "loaded": true,
+          "alt": "An elephant and calf standing in golden grass beside a river and exposed sandbanks",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephant-and-calf-by-river.jpg%3ForigWidth%3D1600%26origHeight%3D1206%26origFormat%3Djpg&w=480&h=362&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephant-and-calf-by-river.jpg%3ForigWidth%3D1600%26origHeight%3D1206%26origFormat%3Djpg&w=800&h=603&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephant-and-calf-by-river.jpg%3ForigWidth%3D1600%26origHeight%3D1206%26origFormat%3Djpg&w=1200&h=905&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephant-and-calf-by-river.jpg%3ForigWidth%3D1600%26origHeight%3D1206%26origFormat%3Djpg&w=1600&h=1206&q=80&f=webp 1600w",
+          "width": 394.65625,
+          "height": 648
+        }
+      ]
+    },
+    {
+      "route": "/itineraries/",
+      "width": 1440,
+      "assetIds": [
+        11
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp",
+          "loaded": true,
+          "alt": "A leopard resting on a rock amid tall grass",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1280&h=853&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w",
+          "width": 1440,
+          "height": 666
+        }
+      ]
+    },
+    {
+      "route": "/itineraries/manyara-serengeti-ngorongoro-6-day/",
+      "width": 1440,
+      "assetIds": [
+        12
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-on-golden-plain.jpg%3ForigWidth%3D1600%26origHeight%3D533%26origFormat%3Djpg&w=1600&h=533&q=80&f=webp",
+          "loaded": true,
+          "alt": "A cheetah standing on a low mound above golden grassland",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-on-golden-plain.jpg%3ForigWidth%3D1600%26origHeight%3D533%26origFormat%3Djpg&w=800&h=267&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-on-golden-plain.jpg%3ForigWidth%3D1600%26origHeight%3D533%26origFormat%3Djpg&w=1280&h=426&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-on-golden-plain.jpg%3ForigWidth%3D1600%26origHeight%3D533%26origFormat%3Djpg&w=1600&h=533&q=80&f=webp 1600w",
+          "width": 1440,
+          "height": 540
+        }
+      ]
+    },
+    {
+      "route": "/destinations/southern-tanzania/",
+      "width": 1440,
+      "assetIds": [
+        13,
+        17,
+        22,
+        23
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fhippos-wading-in-river.jpg%3ForigWidth%3D735%26origHeight%3D412%26origFormat%3Djpg&w=480&h=269&q=80&f=webp",
+          "loaded": true,
+          "alt": "Two hippos wading through shallow water beside a green riverbank",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fhippos-wading-in-river.jpg%3ForigWidth%3D735%26origHeight%3D412%26origFormat%3Djpg&w=480&h=269&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fhippos-wading-in-river.jpg%3ForigWidth%3D735%26origHeight%3D412%26origFormat%3Djpg&w=735&h=412&q=80&f=webp 735w",
+          "width": 407.328125,
+          "height": 323.671875
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-pride-at-waterhole.jpg%3ForigWidth%3D1170%26origHeight%3D546%26origFormat%3Djpg&w=800&h=373&q=80&f=webp",
+          "loaded": true,
+          "alt": "A pride of lions gathered at a waterhole, reflected in the still water",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-pride-at-waterhole.jpg%3ForigWidth%3D1170%26origHeight%3D546%26origFormat%3Djpg&w=480&h=224&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-pride-at-waterhole.jpg%3ForigWidth%3D1170%26origHeight%3D546%26origFormat%3Djpg&w=800&h=373&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-pride-at-waterhole.jpg%3ForigWidth%3D1170%26origHeight%3D546%26origFormat%3Djpg&w=1170&h=546&q=80&f=webp 1170w",
+          "width": 794.65625,
+          "height": 496.65625
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1161%26origFormat%3Djpg&w=480&h=348&q=80&f=webp",
+          "loaded": true,
+          "alt": "A lioness resting on a rounded rock and looking across the grassland",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1161%26origFormat%3Djpg&w=480&h=348&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1161%26origFormat%3Djpg&w=800&h=581&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1161%26origFormat%3Djpg&w=1200&h=871&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-resting-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1161%26origFormat%3Djpg&w=1600&h=1161&q=80&f=webp 1600w",
+          "width": 397.328125,
+          "height": 297.984375
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fzebra-herd-in-tall-grass.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=480&h=320&q=80&f=webp",
+          "loaded": true,
+          "alt": "A herd of zebras standing close together in tall green grass",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fzebra-herd-in-tall-grass.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fzebra-herd-in-tall-grass.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fzebra-herd-in-tall-grass.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1200&h=800&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fzebra-herd-in-tall-grass.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w",
+          "width": 225.890625,
+          "height": 169.40625
+        }
+      ]
+    },
+    {
+      "route": "/destinations/western-tanzania/",
+      "width": 1440,
+      "assetIds": [
+        16,
+        19
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fhippos-on-sandy-riverbank.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=480&h=320&q=80&f=webp",
+          "loaded": true,
+          "alt": "Hippos resting on a sandy riverbank and in the shallow water beside it",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fhippos-on-sandy-riverbank.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fhippos-on-sandy-riverbank.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fhippos-on-sandy-riverbank.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1200&h=800&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fhippos-on-sandy-riverbank.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w",
+          "width": 402.65625,
+          "height": 402.671875
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fbuffalo-herd-at-river.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=480&h=320&q=80&f=webp",
+          "loaded": true,
+          "alt": "A buffalo herd gathering to drink along a shallow river in dry woodland",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fbuffalo-herd-at-river.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fbuffalo-herd-at-river.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=800&h=534&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fbuffalo-herd-at-river.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=1200&h=800&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fbuffalo-herd-at-river.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=1600&h=1067&q=80&f=webp 1600w",
+          "width": 402.671875,
+          "height": 402.671875
+        }
+      ]
+    },
+    {
+      "route": "/itineraries/tarangire-day-trip/",
+      "width": 1440,
+      "assetIds": [
+        20
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-touching-trunks.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=1600&h=1067&q=80&f=webp",
+          "loaded": true,
+          "alt": "Two elephants touching trunks in dry grassland beneath acacia trees",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-touching-trunks.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=800&h=534&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-touching-trunks.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=1280&h=854&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-touching-trunks.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=1600&h=1067&q=80&f=webp 1600w",
+          "width": 1440,
+          "height": 540
+        }
+      ]
+    },
+    {
+      "route": "/itineraries/manyara-serengeti-crater-camping-4-day/",
+      "width": 1440,
+      "assetIds": [
+        24
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-on-grassy-mound.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=1600&h=1067&q=80&f=webp",
+          "loaded": true,
+          "alt": "A cheetah sitting upright on a grassy mound with distant hills behind",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-on-grassy-mound.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=800&h=534&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-on-grassy-mound.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=1280&h=854&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-on-grassy-mound.jpg%3ForigWidth%3D1600%26origHeight%3D1067%26origFormat%3Djpg&w=1600&h=1067&q=80&f=webp 1600w",
+          "width": 1440,
+          "height": 540
+        }
+      ]
+    },
+    {
+      "route": "/itineraries/serengeti-crater-camping-3-day/",
+      "width": 1440,
+      "assetIds": [
+        25
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-standing-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1473%26origFormat%3Djpg&w=1600&h=1473&q=80&f=webp",
+          "loaded": true,
+          "alt": "A lioness standing on a rock in warm evening light",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-standing-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1473%26origFormat%3Djpg&w=800&h=737&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-standing-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1473%26origFormat%3Djpg&w=1280&h=1178&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flioness-standing-on-rock.jpg%3ForigWidth%3D1600%26origHeight%3D1473%26origFormat%3Djpg&w=1600&h=1473&q=80&f=webp 1600w",
+          "width": 1440,
+          "height": 540
+        }
+      ]
+    },
+    {
+      "route": "/itineraries/tarangire-serengeti-crater-camping-4-day/",
+      "width": 1440,
+      "assetIds": [
+        26
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-under-acacia.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp",
+          "loaded": true,
+          "alt": "A leopard sitting on a rocky ledge beneath spreading acacia branches",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-under-acacia.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-under-acacia.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1280&h=853&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fleopard-under-acacia.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w",
+          "width": 1440,
+          "height": 540
+        }
+      ]
+    },
+    {
+      "route": "/itineraries/northern-camping-8-day/",
+      "width": 1440,
+      "assetIds": [
+        27
+      ],
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-looking-across-savanna.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp",
+          "loaded": true,
+          "alt": "A cheetah resting on a grass-covered mound and looking toward the camera",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-looking-across-savanna.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-looking-across-savanna.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1280&h=853&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fcheetah-looking-across-savanna.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w",
+          "width": 1440,
+          "height": 540
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

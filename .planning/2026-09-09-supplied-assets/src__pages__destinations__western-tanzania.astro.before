@@ -1,0 +1,110 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import Photo from '../../components/Photo.astro';
+
+const lake = [
+  { figure: '1,470 m', label: 'maximum depth' },
+  { figure: '673 km', label: 'north to south' },
+  { figure: 'Four', label: 'countries on its shore' },
+  { figure: 'Endemic', label: 'cichlids, mostly' },
+];
+---
+<SiteLayout hero title="The West" description="Mahale, Katavi, Kigoma and Lake Tanganyika — chimpanzees tracked on foot, the emptiest floodplain in Tanzania, and the second-deepest lake in the world.">
+  <main id="main">
+
+    <section class="hero west-hero">
+      <Photo name="safari/safari-aircraft.jpg" alt="A light safari aircraft parked on a red-earth bush airstrip at sunset" class="cover" position="50% 55%" eager sizes="100vw" widths={[800, 1280, 1920]} />
+      <div class="hero-scrim"></div>
+      <div class="hero-copy">
+        <p class="kicker on-image">Chapter three — the west</p>
+        <h1 style="max-width:22ch">The road ends before the journey <em>does</em></h1>
+      </div>
+    </section>
+
+    <section class="shell-narrow pt-md">
+      <p class="lede strong" style="max-width:52ch">Nothing out here is on the way to anything. You fly, then you drive, then in one case you get into a boat, and the difficulty is not incidental — it is why the west still feels like this.</p>
+    </section>
+
+    <section class="shell pt-sm">
+      <div class="pair">
+        <div>
+          <p class="kicker">Kigoma — the way in</p>
+          <h2 class="h-sm" style="max-width:22ch;margin-top:12px">A lake port at the end of the railway</h2>
+          <p class="prose" style="margin-top:18px;max-width:44ch">Most journeys west start here: a flight in, a night by the water, and a boat the following morning. It is a working town on a very large lake, and the last place with a tarmac road for a long while.</p>
+        </div>
+        <div class="placeholder" style="aspect-ratio:16/10"><span>image needed · Kigoma harbour, boats at the jetty, wide</span></div>
+      </div>
+    </section>
+
+    <section class="band-brown mt-lg">
+      <div class="shell pair on-dark">
+        <figure class="chimps">
+          <div class="chimp-pair">
+            <Photo name="destinations/west/chimpanzee-adult-mahale.jpg" alt="An adult chimpanzee sitting in the forest on the slopes of Mahale" class="ratio-43 round" sizes="(max-width:900px) 50vw, 275px" />
+            <Photo name="destinations/west/chimpanzee-gombe.jpg" alt="A young chimpanzee holding on to a branch in the forest canopy at Gombe" class="ratio-43 round" sizes="(max-width:900px) 50vw, 275px" />
+          </div>
+          <figcaption class="caption on-dark-caption">Mahale and Gombe, further north up the same shore — the two places on the lake where chimpanzees have been followed for sixty years.</figcaption>
+        </figure>
+        <div>
+          <p class="kicker on-dark">Mahale Mountains</p>
+          <h2 class="h-md" style="max-width:20ch;margin-top:12px">Forest, then beach, then <em>no road at all</em></h2>
+          <p class="prose" style="margin-top:20px;max-width:44ch">Mahale is reached by boat and moved around on foot. Chimpanzees have been studied on these slopes since the 1960s, and tracking them means climbing steep, humid forest for as long as it takes. Afterwards the lake is clear enough to swim in from the sand.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-deep">
+      <div class="shell on-dark">
+        <p class="kicker on-dark">Lake Tanganyika</p>
+        <h2 style="max-width:24ch;margin-top:16px">The second-deepest lake <em>in the world</em></h2>
+        <div class="lake-stats">
+          {lake.map(item => <div><p class="stat-figure">{item.figure}</p><p class="stat-label">{item.label}</p></div>)}
+        </div>
+        <p class="prose" style="margin-top:34px;max-width:56ch">It is old enough — several million years — that most of the fish in it evolved there and exist nowhere else. From a boat at dawn the far shore is a country you are not visiting.</p>
+      </div>
+    </section>
+
+    <section class="band-night katavi">
+      <div class="shell on-dark">
+        <div style="max-width:46ch">
+          <p class="kicker on-dark">Katavi</p>
+          <h2 class="h-md" style="margin-top:12px">A floodplain, and <em>hardly anyone</em></h2>
+          <p class="prose katavi-copy" style="margin-top:20px">Katavi takes a fraction of the visitors the northern parks see in a week. As the Katuma River dries, hippo and crocodile compress into what water is left, and buffalo herds cross the Katisunga plain in numbers that are hard to photograph honestly.</p>
+        </div>
+        <div class="katavi-grid">
+          <Photo name="destinations/west/hippo-katavi.jpg" alt="A hippo rearing out of the shallows of the Katuma River with its mouth wide open" class="round" sizes="(max-width:700px) 100vw, 30vw" />
+          <Photo name="destinations/west/buffalo-katavi.jpg" alt="A buffalo herd moving across the open grass of the Katisunga plain" class="round" sizes="(max-width:700px) 100vw, 30vw" />
+          <div class="placeholder night"><span>image needed · fly camp at dusk, low light</span></div>
+        </div>
+      </div>
+      <div class="shell west-cta on-dark">
+        <h2 style="max-width:22ch;margin-inline:auto">It takes longer. That is <em>the reason</em></h2>
+        <p class="lede">Eleven nights is a realistic minimum for Mahale and Katavi together.</p>
+        <div class="cta-row">
+          <button type="button" class="pill" data-enquire>Plan the west</button>
+          <a class="pill-ghost on-dark" href="/destinations/coast-and-islands/">Next: the coast →</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</SiteLayout>
+
+<style>
+  .west-hero{min-height:var(--hero-page)}
+  .west-hero .hero-copy{padding-bottom:50px}
+  .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(28px,5vw,64px);align-items:center}
+  .band-deep .stat-figure,.band-night .stat-figure{color:#f1f1f1;font-size:var(--text-title)}
+  .band-deep .stat-label,.band-night .stat-label{color:var(--rule);margin-top:4px}
+  .lake-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px;margin-top:36px}
+  .lake-stats>div{border-top:1px solid rgb(241 241 241 / .22);padding-top:16px}
+  .chimps{margin:0}
+  .chimp-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .katavi-copy{color:var(--rule)}
+  .katavi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:34px}
+  .katavi-grid>*{aspect-ratio:1/1}
+  .katavi-grid :global(img){width:100%;height:100%;aspect-ratio:1/1;object-fit:cover}
+  .katavi{padding-bottom:var(--space-page-end)}
+  .west-cta{text-align:center;border-top:1px solid rgb(241 241 241 / .14);margin-top:var(--space-section-half);padding-top:var(--space-section-half)}
+  .west-cta .lede{color:var(--rule);margin:20px auto 30px;max-width:46ch}
+</style>

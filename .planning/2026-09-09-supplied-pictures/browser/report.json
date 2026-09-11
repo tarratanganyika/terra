@@ -1,0 +1,170 @@
+{
+  "report": [
+    {
+      "width": 390,
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-in-grassland.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=800&h=450&q=80&f=webp",
+          "alt": "A young lion walking through sunlit grassland toward the camera",
+          "loaded": true,
+          "position": "50% 45%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-in-grassland.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=800&h=450&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-in-grassland.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=1280&h=720&q=80&f=webp 1280w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Ftrekking%2Fkilimanjaro.jpg%3ForigWidth%3D3424%26origHeight%3D2280%26origFormat%3Djpg&w=800&h=533&q=80&f=webp",
+          "alt": "",
+          "loaded": true,
+          "position": "50% 45%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Ftrekking%2Fkilimanjaro.jpg%3ForigWidth%3D3424%26origHeight%3D2280%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Ftrekking%2Fkilimanjaro.jpg%3ForigWidth%3D3424%26origHeight%3D2280%26origFormat%3Djpg&w=1280&h=853&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Ftrekking%2Fkilimanjaro.jpg%3ForigWidth%3D3424%26origHeight%3D2280%26origFormat%3Djpg&w=1920&h=1279&q=80&f=webp 1920w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-baobabs-sunset.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=800&h=450&q=80&f=webp",
+          "alt": "",
+          "loaded": true,
+          "position": "60% 55%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-baobabs-sunset.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=800&h=450&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-baobabs-sunset.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=1280&h=720&q=80&f=webp 1280w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=800&h=499&q=80&f=webp",
+          "alt": "",
+          "loaded": true,
+          "position": "55% 60%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=800&h=499&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=1280&h=799&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=1600&h=999&q=80&f=webp 1600w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp",
+          "alt": "Elephants standing in golden grass beneath a large baobab tree",
+          "loaded": true,
+          "position": "50% 65%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1200&h=800&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=480&h=312&q=80&f=webp",
+          "alt": "A rhino grazing on an open plain with zebras and antelope nearby",
+          "loaded": true,
+          "position": "50% 65%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=480&h=312&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=800&h=520&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=840&h=546&q=80&f=webp 840w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=480&h=317&q=80&f=webp",
+          "alt": "An adult rhino and calf grazing below a green escarpment",
+          "loaded": true,
+          "position": "75% 75%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=480&h=317&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=800&h=528&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=1200&h=792&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=1600&h=1056&q=80&f=webp 1600w"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-in-grassland.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=800&h=450&q=80&f=webp",
+          "alt": "A young lion walking through sunlit grassland toward the camera",
+          "loaded": true,
+          "position": "50% 45%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-in-grassland.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=800&h=450&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-in-grassland.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=1280&h=720&q=80&f=webp 1280w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Ftrekking%2Fkilimanjaro.jpg%3ForigWidth%3D3424%26origHeight%3D2280%26origFormat%3Djpg&w=800&h=533&q=80&f=webp",
+          "alt": "",
+          "loaded": true,
+          "position": "50% 45%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Ftrekking%2Fkilimanjaro.jpg%3ForigWidth%3D3424%26origHeight%3D2280%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Ftrekking%2Fkilimanjaro.jpg%3ForigWidth%3D3424%26origHeight%3D2280%26origFormat%3Djpg&w=1280&h=853&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Ftrekking%2Fkilimanjaro.jpg%3ForigWidth%3D3424%26origHeight%3D2280%26origFormat%3Djpg&w=1920&h=1279&q=80&f=webp 1920w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-baobabs-sunset.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=800&h=450&q=80&f=webp",
+          "alt": "",
+          "loaded": true,
+          "position": "60% 55%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-baobabs-sunset.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=800&h=450&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-baobabs-sunset.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=1280&h=720&q=80&f=webp 1280w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=800&h=499&q=80&f=webp",
+          "alt": "",
+          "loaded": true,
+          "position": "55% 60%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=800&h=499&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=1280&h=799&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=1600&h=999&q=80&f=webp 1600w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp",
+          "alt": "Elephants standing in golden grass beneath a large baobab tree",
+          "loaded": true,
+          "position": "50% 65%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1200&h=800&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=480&h=312&q=80&f=webp",
+          "alt": "A rhino grazing on an open plain with zebras and antelope nearby",
+          "loaded": true,
+          "position": "50% 65%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=480&h=312&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=800&h=520&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=840&h=546&q=80&f=webp 840w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=480&h=317&q=80&f=webp",
+          "alt": "An adult rhino and calf grazing below a green escarpment",
+          "loaded": true,
+          "position": "75% 75%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=480&h=317&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=800&h=528&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=1200&h=792&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=1600&h=1056&q=80&f=webp 1600w"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "pictures": [
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-in-grassland.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=1280&h=720&q=80&f=webp",
+          "alt": "A young lion walking through sunlit grassland toward the camera",
+          "loaded": true,
+          "position": "50% 45%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-in-grassland.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=800&h=450&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Flion-in-grassland.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=1280&h=720&q=80&f=webp 1280w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Ftrekking%2Fkilimanjaro.jpg%3ForigWidth%3D3424%26origHeight%3D2280%26origFormat%3Djpg&w=1920&h=1279&q=80&f=webp",
+          "alt": "",
+          "loaded": true,
+          "position": "50% 45%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Ftrekking%2Fkilimanjaro.jpg%3ForigWidth%3D3424%26origHeight%3D2280%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Ftrekking%2Fkilimanjaro.jpg%3ForigWidth%3D3424%26origHeight%3D2280%26origFormat%3Djpg&w=1280&h=853&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Ftrekking%2Fkilimanjaro.jpg%3ForigWidth%3D3424%26origHeight%3D2280%26origFormat%3Djpg&w=1920&h=1279&q=80&f=webp 1920w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-baobabs-sunset.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=1280&h=720&q=80&f=webp",
+          "alt": "",
+          "loaded": true,
+          "position": "60% 55%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-baobabs-sunset.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=800&h=450&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-baobabs-sunset.jpg%3ForigWidth%3D1280%26origHeight%3D720%26origFormat%3Djpg&w=1280&h=720&q=80&f=webp 1280w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=1600&h=999&q=80&f=webp",
+          "alt": "",
+          "loaded": true,
+          "position": "55% 60%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=800&h=499&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=1280&h=799&q=80&f=webp 1280w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Fwildebeest-zebra-herd.jpg%3ForigWidth%3D1600%26origHeight%3D999%26origFormat%3Djpg&w=1600&h=999&q=80&f=webp 1600w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1200&h=800&q=80&f=webp",
+          "alt": "Elephants standing in golden grass beneath a large baobab tree",
+          "loaded": true,
+          "position": "50% 65%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=480&h=320&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=800&h=533&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1200&h=800&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Felephants-under-baobab.jpg%3ForigWidth%3D1600%26origHeight%3D1066%26origFormat%3Djpg&w=1600&h=1066&q=80&f=webp 1600w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=480&h=312&q=80&f=webp",
+          "alt": "A rhino grazing on an open plain with zebras and antelope nearby",
+          "loaded": true,
+          "position": "50% 65%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=480&h=312&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=800&h=520&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-grazing-with-zebras.jpg%3ForigWidth%3D840%26origHeight%3D546%26origFormat%3Djpg&w=840&h=546&q=80&f=webp 840w"
+        },
+        {
+          "source": "http://127.0.0.1:3000/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=480&h=317&q=80&f=webp",
+          "alt": "An adult rhino and calf grazing below a green escarpment",
+          "loaded": true,
+          "position": "75% 75%",
+          "srcset": "/_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=480&h=317&q=80&f=webp 480w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=800&h=528&q=80&f=webp 800w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=1200&h=792&q=80&f=webp 1200w, /_image/?href=%2F%40fs%2Fhome%2Fclinton%2Fdev%2Fterra%2Fsrc%2Fassets%2Fimages%2Fwildlife%2Frhino-and-calf.jpg%3ForigWidth%3D1600%26origHeight%3D1056%26origFormat%3Djpg&w=1600&h=1056&q=80&f=webp 1600w"
+        }
+      ],
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

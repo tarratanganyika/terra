@@ -27,7 +27,7 @@ const meta = [
   <a href={`/itineraries/${journey.slug}/`}>
     <div class="jcard-media">
     {journey.image
-      ? <Photo name={journey.image} alt={journey.alt ?? journey.title} class="jcard-image" eager={index < 3} sizes="(max-width:700px) 92vw, (max-width:1100px) 46vw, 31vw" widths={[400, 640, 900]} />
+      ? <Photo name={journey.image} alt={journey.alt ?? journey.title} position={journey.imagePosition} class="jcard-image" eager={index < 3} sizes="(max-width:700px) 92vw, (max-width:1100px) 46vw, 31vw" widths={[400, 640, 900]} />
       : <div class="jcard-placeholder jcard-image" aria-hidden="true"><span class="jcard-placeholder-name">{journey.destinations[0]}</span><span class="kicker">{journey.regionLabel}</span></div>}
       <span class="jcard-duration">{journey.days === 1 ? '1 day' : `${journey.days} days`}</span>
     </div>
@@ -52,8 +52,8 @@ const meta = [
   .jcard a:hover :global(.jcard-image){opacity:.9}
   .jcard-duration{position:absolute;top:14px;left:14px;padding:6px 11px;border-radius:3px;background:var(--paper);color:var(--slate);font-size:var(--text-label);line-height:1.5;font-weight:600;font-variant-numeric:tabular-nums}
   .jcard-body{display:flex;flex:1;flex-direction:column;padding:22px 24px 20px}
-  .jcard-tags{font-size:.75rem;color:var(--brown)}
-  .jcard .card-name{margin-top:7px;font-size:clamp(1.5rem,1.3rem + .3vw,1.75rem);line-height:1.2}
+  .jcard-tags{font-size:var(--text-label);color:var(--brown)}
+  .jcard .card-name{margin-top:7px;font-size:var(--text-card);line-height:1.2}
   .jcard a:hover .card-name{color:var(--brown)}
   .jcard-meta{margin-top:12px;font-size:var(--text-label);line-height:1.6;color:var(--muted)}
   .jcard-summary{margin-top:14px;font-size:var(--text-small);line-height:1.65;color:var(--muted)}
@@ -63,7 +63,7 @@ const meta = [
   .jcard-action{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;font-size:var(--text-label);font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
   .jcard-action>span{font-size:1.25rem;font-weight:400}
   .jcard-placeholder{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:50px 24px 24px;text-align:center;background:repeating-linear-gradient(135deg,transparent,transparent 20px,rgb(82 58 20 / .035) 20px,rgb(82 58 20 / .035) 21px),#e9e4da;color:var(--brown)}
-  .jcard-placeholder-name{font-family:var(--font-display);font-size:1.75rem;line-height:1.2;text-wrap:balance}
-  .jcard-placeholder .kicker{font-size:.6875rem;color:var(--brown)}
-  @media(max-width:700px){.jcard-body{padding:20px}.jcard .card-name{font-size:1.625rem}}
+  .jcard-placeholder-name{font-family:var(--font-display);font-size:var(--text-card);line-height:1.2;text-wrap:balance}
+  .jcard-placeholder .kicker{font-size:var(--text-label);color:var(--brown)}
+  @media(max-width:700px){.jcard-body{padding:20px}.jcard .card-name{font-size:var(--text-card)}}
 </style>

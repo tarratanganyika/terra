@@ -26,7 +26,7 @@
         },
         {
           "tag": "SPAN",
-          "class": "card-body"
+          "class": "card-tag"
         }
       ],
       "images": [],
@@ -38,7 +38,28 @@
       "title": "The North | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
-      "overflowElements": [],
+      "overflowElements": [
+        {
+          "tag": "LI",
+          "class": ""
+        },
+        {
+          "tag": "A",
+          "class": ""
+        },
+        {
+          "tag": "LI",
+          "class": ""
+        },
+        {
+          "tag": "A",
+          "class": ""
+        },
+        {
+          "tag": "SPAN",
+          "class": ""
+        }
+      ],
       "images": [],
       "horizontalWidth": 390
     },
@@ -65,10 +86,31 @@
     {
       "width": 390,
       "route": "/destinations/coast-and-islands/",
-      "title": "The Coast | Terra Tanganyika Safaris",
+      "title": "Islands & the Coast | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
-      "overflowElements": [],
+      "overflowElements": [
+        {
+          "tag": "A",
+          "class": ""
+        },
+        {
+          "tag": "A",
+          "class": ""
+        },
+        {
+          "tag": "SPAN",
+          "class": ""
+        },
+        {
+          "tag": "TR",
+          "class": ""
+        },
+        {
+          "tag": "TH",
+          "class": ""
+        }
+      ],
       "images": [],
       "horizontalWidth": 390
     },
@@ -80,7 +122,7 @@
       "overflow": false,
       "overflowElements": [
         {
-          "tag": "BUTTON",
+          "tag": "A",
           "class": "shortcut"
         },
         {
@@ -93,11 +135,11 @@
         },
         {
           "tag": "SPAN",
-          "class": "shortcut-line"
+          "class": ""
         },
         {
-          "tag": "BUTTON",
-          "class": "shortcut"
+          "tag": "SPAN",
+          "class": "shortcut-line"
         }
       ],
       "images": [],
@@ -200,7 +242,28 @@
       "title": "The North | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
-      "overflowElements": [],
+      "overflowElements": [
+        {
+          "tag": "LI",
+          "class": ""
+        },
+        {
+          "tag": "A",
+          "class": ""
+        },
+        {
+          "tag": "LI",
+          "class": ""
+        },
+        {
+          "tag": "A",
+          "class": ""
+        },
+        {
+          "tag": "SPAN",
+          "class": ""
+        }
+      ],
       "images": [],
       "horizontalWidth": 768
     },
@@ -227,7 +290,7 @@
     {
       "width": 768,
       "route": "/destinations/coast-and-islands/",
-      "title": "The Coast | Terra Tanganyika Safaris",
+      "title": "Islands & the Coast | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
       "overflowElements": [],
@@ -240,7 +303,20 @@
       "title": "Itineraries | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
-      "overflowElements": [],
+      "overflowElements": [
+        {
+          "tag": "BUTTON",
+          "class": "tab"
+        },
+        {
+          "tag": "SPAN",
+          "class": ""
+        },
+        {
+          "tag": "SPAN",
+          "class": "region-count"
+        }
+      ],
       "images": [],
       "horizontalWidth": 768
     },
@@ -368,7 +444,7 @@
     {
       "width": 1440,
       "route": "/destinations/coast-and-islands/",
-      "title": "The Coast | Terra Tanganyika Safaris",
+      "title": "Islands & the Coast | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
       "overflowElements": [],
@@ -446,7 +522,7 @@
       "horizontalWidth": 1440
     }
   ],
-  "linksChecked": 118,
+  "linksChecked": 146,
   "staticAssetsChecked": 5,
   "failures": []
 }

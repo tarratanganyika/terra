@@ -1,0 +1,148 @@
+[
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "height": 14329,
+    "atlasWidth": 667,
+    "sections": [
+      {
+        "id": "",
+        "cls": "hero north-hero",
+        "height": 666
+      },
+      {
+        "id": "",
+        "cls": "shell-narrow pt-md",
+        "height": 213
+      },
+      {
+        "id": "",
+        "cls": "shell pt-md",
+        "height": 1286
+      },
+      {
+        "id": "serengeti",
+        "cls": "mt-md",
+        "height": 1666
+      },
+      {
+        "id": "ngorongoro",
+        "cls": "band mt-lg",
+        "height": 646
+      },
+      {
+        "id": "",
+        "cls": "shell pt-half",
+        "height": 1065
+      },
+      {
+        "id": "natron",
+        "cls": "band-night mt-lg",
+        "height": 1685
+      },
+      {
+        "id": "tarangire",
+        "cls": "shell pt-md",
+        "height": 1369
+      },
+      {
+        "id": "manyara",
+        "cls": "shell pt-md",
+        "height": 778
+      },
+      {
+        "id": "mkomazi",
+        "cls": "pt-md",
+        "height": 1489
+      },
+      {
+        "id": "kilimanjaro",
+        "cls": "band-slate mt-lg",
+        "height": 1400
+      },
+      {
+        "id": "",
+        "cls": "shell pt-md",
+        "height": 958
+      },
+      {
+        "id": "",
+        "cls": "cta",
+        "height": 405
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "height": 20242,
+    "atlasWidth": 620,
+    "sections": [
+      {
+        "id": "",
+        "cls": "hero north-hero",
+        "height": 666
+      },
+      {
+        "id": "",
+        "cls": "shell-narrow pt-md",
+        "height": 268
+      },
+      {
+        "id": "",
+        "cls": "shell pt-md",
+        "height": 2781
+      },
+      {
+        "id": "serengeti",
+        "cls": "mt-md",
+        "height": 1682
+      },
+      {
+        "id": "ngorongoro",
+        "cls": "band mt-lg",
+        "height": 1005
+      },
+      {
+        "id": "",
+        "cls": "shell pt-half",
+        "height": 1398
+      },
+      {
+        "id": "natron",
+        "cls": "band-night mt-lg",
+        "height": 1774
+      },
+      {
+        "id": "tarangire",
+        "cls": "shell pt-md",
+        "height": 1895
+      },
+      {
+        "id": "manyara",
+        "cls": "shell pt-md",
+        "height": 1170
+      },
+      {
+        "id": "mkomazi",
+        "cls": "pt-md",
+        "height": 1758
+      },
+      {
+        "id": "kilimanjaro",
+        "cls": "band-slate mt-lg",
+        "height": 1867
+      },
+      {
+        "id": "",
+        "cls": "shell pt-md",
+        "height": 2427
+      },
+      {
+        "id": "",
+        "cls": "cta",
+        "height": 406
+      }
+    ]
+  }
+]

@@ -1,14 +1,16 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
 import Photo from '../components/Photo.astro';
+import JourneyCard from '../components/JourneyCard.astro';
+import { published } from '../content/itineraries';
 
 const routes = [
-  { name: 'Machame', days: 7, side: 'South-west approach', sleep: 'Tents', body: 'Known on the mountain as the Whiskey route. It climbs through rainforest onto the Shira plateau, traverses beneath the southern ice fields and drops off the Mweka side, so you never walk the same ground twice. Popular, and busy in the middle sections for that reason.', who: 'Some hiking behind you. Seven days gives the acclimatisation the six-day version does not.', img: 'trekking/umbwe-route.jpg', alt: 'Trekkers on a moorland path with the snow-capped Kibo massif ahead' },
-  { name: 'Marangu', days: 6, side: 'South-east approach', sleep: 'Huts', body: 'The only route with permanent huts rather than tents, and the only one that comes down the way it went up. Shorter, drier underfoot, and the least scenic variety of the six — the trade is comfort and a fixed roof at every stage.', who: 'Anyone who would rather sleep in a bunkhouse than a tent. Add the extra acclimatisation day.', img: 'trekking/rongai-route.jpg', alt: 'Porters and trekkers crossing the rocky alpine desert of Kilimanjaro' },
+  { name: 'Machame', slug: 'kilimanjaro-machame-8-day', days: 7, side: 'South-west approach', sleep: 'Tents', body: 'Known on the mountain as the Whiskey route. It climbs through rainforest onto the Shira plateau, traverses beneath the southern ice fields and drops off the Mweka side, so you never walk the same ground twice. Popular, and busy in the middle sections for that reason.', who: 'Some hiking behind you. Seven days gives the acclimatisation the six-day version does not.', img: 'trekking/umbwe-route.jpg', alt: 'Trekkers on a moorland path with the snow-capped Kibo massif ahead' },
+  { name: 'Marangu', slug: 'kilimanjaro-marangu-6-day', days: 6, side: 'South-east approach', sleep: 'Huts', body: 'The only route with permanent huts rather than tents, and the only one that comes down the way it went up. Shorter, drier underfoot, and the least scenic variety of the six — the trade is comfort and a fixed roof at every stage.', who: 'Anyone who would rather sleep in a bunkhouse than a tent. Add the extra acclimatisation day.', img: 'trekking/rongai-route.jpg', alt: 'Porters and trekkers crossing the rocky alpine desert of Kilimanjaro' },
   { name: 'Rongai', days: 7, side: 'Northern approach', sleep: 'Tents', body: 'The only route that starts on the north side, near the Kenyan border. Drier country, fewer people, and a long approach across the saddle before it joins Marangu at Kibo for the summit night.', who: 'The rainy months, when the southern routes are wettest, and anyone wanting quiet on the way up.', img: 'trekking/rongai-route.jpg', alt: 'Porters and trekkers crossing the rocky alpine desert of Kilimanjaro' },
   { name: 'Umbwe', days: 6, side: 'South approach', sleep: 'Tents', body: 'The steepest and most direct line on the mountain. Very little traffic, ridge walking above the forest almost immediately, and a fast gain in altitude that leaves no margin for a slow acclimatiser.', who: 'Experienced trekkers who already know how their body handles height. Not a first ascent.', img: 'trekking/kilimanjaro.jpg', alt: 'The snow-capped peak of Kilimanjaro rising above forested slopes' },
-  { name: 'Lemosho', days: 8, side: 'Western approach', sleep: 'Tents', body: 'The long way in, from the west across the Shira plateau. Two days of walking before the mountain proper, which is exactly why the summit rate on it is the best of the six. Remote at the start, and joins the southern circuit later.', who: 'Anyone whose priority is standing on the top rather than getting there quickly.', img: 'trekking/umbwe-route.jpg', alt: 'Trekkers on a moorland path with the snow-capped Kibo massif ahead' },
-  { name: 'Mount Meru', days: 4, side: 'Momella gate, Arusha NP', sleep: 'Huts', body: 'A different mountain: 4,562 m inside Arusha National Park, walked with an armed ranger because the lower slopes hold buffalo and elephant. The final ridge is narrow and the summit looks straight across at Kilimanjaro at dawn.', who: 'A serious climb in its own right, and the best acclimatisation there is before Kilimanjaro.', img: 'trekking/kilimanjaro.jpg', alt: 'A high peak rising above forested slopes' },
+  { name: 'Lemosho', slug: 'kilimanjaro-lemosho-9-day', days: 8, side: 'Western approach', sleep: 'Tents', body: 'The long way in, from the west across the Shira plateau. Two days of walking before the mountain proper, which is exactly why the summit rate on it is the best of the six. Remote at the start, and joins the southern circuit later.', who: 'Anyone whose priority is standing on the top rather than getting there quickly.', img: 'trekking/umbwe-route.jpg', alt: 'Trekkers on a moorland path with the snow-capped Kibo massif ahead' },
+  { name: 'Mount Meru', slug: 'mount-meru-4-day', days: 4, side: 'Momella gate, Arusha NP', sleep: 'Huts', body: 'A different mountain: 4,562 m inside Arusha National Park, walked with an armed ranger because the lower slopes hold buffalo and elephant. The final ridge is narrow and the summit looks straight across at Kilimanjaro at dawn.', who: 'A serious climb in its own right, and the best acclimatisation there is before Kilimanjaro.', img: 'trekking/kilimanjaro.jpg', alt: 'A high peak rising above forested slopes' },
 ];
 
 const advice = [
@@ -17,6 +19,15 @@ const advice = [
   { head: 'Season', body: 'January to March and June to October are the driest windows. Rongai holds up best in the wetter months.' },
   { head: 'The crew', body: 'Guides, cooks and porters are paid to KPAP-aligned rates and carry legal loads. It is in the price, not an add-on.' },
 ];
+
+// Rongai and Umbwe are compared here but not yet sold as a set itinerary — those stay enquiry-only.
+const journey = (slug?: string) => published.find(entry => entry.slug === slug);
+for (const route of routes) {
+  if (route.slug && !journey(route.slug)) throw new Error(`No published journey for trek route "${route.name}" (${route.slug})`);
+}
+
+const climbs = published.filter(entry => entry.experience.includes('climbing')).slice(0, 3);
+const mountainCount = published.filter(entry => entry.experience.some(tag => tag === 'climbing' || tag === 'hiking')).length;
 ---
 <SiteLayout hero title="Trekking" description="Six routes up Kilimanjaro and Mount Meru compared — approach, nights, where you sleep, and which one the days you have will actually buy.">
   <main id="main">
@@ -53,14 +64,17 @@ const advice = [
             <div class="route-detail" data-detail={index} hidden={index > 0}>
               <Photo name={route.img} alt={route.alt} class="ratio-1610 round" sizes="(max-width:900px) 100vw, 640px" />
               <div class="route-tags">
-                <span class="kicker gold">{route.days} days</span>
+                <span class="kicker gold">{route.days} days on the mountain</span>
                 <span class="kicker plain">{route.side}</span>
                 <span class="kicker plain">{route.sleep}</span>
               </div>
               <h2 class="h-md" style="margin-top:10px">{route.name}</h2>
               <p class="prose" style="margin-top:18px;max-width:48ch">{route.body}</p>
               <p class="route-who">{route.who}</p>
-              <button type="button" class="pill" data-enquire style="margin-top:26px">Enquire</button>
+              <div class="cta-row" style="margin-top:26px">
+                <button type="button" class="pill" data-enquire>Enquire</button>
+                {journey(route.slug) && <a class="pill-ghost" href={`/itineraries/${route.slug}/`}>The full {journey(route.slug)!.days}-day itinerary →</a>}
+              </div>
             </div>
           ))}
         </div>
@@ -77,13 +91,24 @@ const advice = [
     </section>
 
     <section class="shell meru pt-half">
-      <div class="placeholder" style="aspect-ratio:4/5"><span>image needed · Meru summit ridge at dawn, Kilimanjaro on the horizon, tall crop</span></div>
+      <div class="shot" style="aspect-ratio:4/5"><Photo name="destinations/north/meru-summit-ridge.jpg" alt="The summit ridge of Mount Meru at dawn with Kilimanjaro on the horizon" /></div>
       <div>
         <p class="kicker">Arusha National Park</p>
         <h2 class="h-md" style="max-width:20ch;margin-top:12px">The mountain most people <em>walk past</em></h2>
         <p class="prose" style="margin-top:20px;max-width:44ch">Meru sits an hour from our office and is climbed by a fraction of the people who fly in for Kilimanjaro. It starts at Momella gate, goes up through giraffe and buffalo country with a ranger, and finishes along a crater rim narrow enough to concentrate the mind.</p>
         <a class="rule-link" href="/destinations/northern-tanzania/" style="margin-top:24px">The north, on the ground →</a>
       </div>
+    </section>
+
+    <section class="shell pt-md">
+      <div class="split">
+        <h2 class="h-md" style="max-width:20ch">Climbs we <em>already run</em></h2>
+        <p class="prose" style="max-width:46ch">Day-by-day, what is included and what it costs. Every one of them can be lengthened, or bolted onto a safari.</p>
+      </div>
+      <div class="journeys">
+        {climbs.map((entry, index) => <JourneyCard journey={entry} index={index} />)}
+      </div>
+      <a class="rule-link" href="/itineraries/?experience=mountains" style="margin-top:34px">All {mountainCount} mountain and highland journeys →</a>
     </section>
 
     <section class="cta">
@@ -115,7 +140,7 @@ const advice = [
   @media(max-width:760px){.chooser{grid-template-columns:1fr}}
   .route-list{border-top:1px solid var(--rule)}
   .route{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:4px 16px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--rule);padding:16px;background:transparent;color:var(--ink);transition:background-color 250ms,color 250ms}
-  .route-name{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:1.75rem;line-height:1.1667}
+  .route-name{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-card);line-height:1.1667}
   .route-days{font-size:var(--text-label);line-height:2;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
   .route-meta{font-size:var(--text-small);line-height:1.3889;color:var(--muted)}
   .route[aria-pressed="true"]{background:var(--slate);color:#fff}
@@ -123,5 +148,10 @@ const advice = [
   .route[aria-pressed="true"] .route-meta{color:rgb(255 255 255 / .7)}
   .route-tags{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:20px}
   .route-who{font-size:var(--text-body);line-height:1.75;color:var(--ink);margin-top:16px;max-width:48ch;border-left:2px solid var(--tt-gold);padding-left:16px}
+  .split{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 40px}
+  .journeys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px;margin-top:34px}
+  .journeys+.rule-link{min-height:44px;display:inline-flex;align-items:center}
+  @media(max-width:1000px){.journeys{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:700px){.journeys{grid-template-columns:1fr;gap:24px}}
   .meru{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(24px,4vw,56px);align-items:center}
 </style>

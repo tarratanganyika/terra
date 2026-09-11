@@ -1,0 +1,40 @@
+{
+  "results": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "height": 30497,
+      "brokenImages": 0,
+      "missingAnchors": []
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "height": 27194,
+      "brokenImages": 0,
+      "missingAnchors": []
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "height": 19241,
+      "brokenImages": 0,
+      "missingAnchors": []
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "height": 16737,
+      "brokenImages": 0,
+      "missingAnchors": []
+    },
+    {
+      "width": 1800,
+      "scrollWidth": 1800,
+      "height": 17310,
+      "brokenImages": 0,
+      "missingAnchors": []
+    }
+  ],
+  "errors": []
+}

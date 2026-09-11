@@ -5,10 +5,10 @@ import Manifesto from '../components/Manifesto.astro';
 import { published, type Region } from '../content/itineraries';
 
 const heroSlides = [
-  { name: 'destinations/north/serengeti-safari.jpg', alt: 'A safari vehicle among a herd of buffalo on the open Serengeti plains, sunlight breaking through cloud', position: '50% 42%' },
+  { name: 'wildlife/lion-in-grassland.jpg', alt: 'A young lion walking through sunlit grassland toward the camera', position: '50% 45%' },
   { name: 'trekking/kilimanjaro.jpg', alt: 'The snow-capped peak of Kilimanjaro rising above forested slopes', position: '50% 45%' },
-  { name: 'destinations/north/mkomazi-rhino.jpg', alt: 'A rhino grazing in long grass beneath an acacia in Mkomazi National Park', position: '50% 55%' },
-  { name: 'destinations/north/wildebeest-serengeti.jpg', alt: 'A column of wildebeest raising dust as it descends a dry riverbank during the migration', position: '50% 50%' },
+  { name: 'wildlife/elephants-baobabs-sunset.jpg', alt: 'Elephants and calves among large baobab trees in warm evening light', position: '60% 55%' },
+  { name: 'wildlife/wildebeest-zebra-herd.jpg', alt: 'Wildebeest and zebras gathered along a shallow river, with herds stretching across the grassland beyond', position: '55% 60%' },
 ];
 
 const chapters = [
@@ -20,7 +20,7 @@ const chapters = [
 
 const panels = [
   { kicker: 'Mahale Mountains', title: 'Walk with chimpanzees in Mahale', body: 'Hike through the forests above Lake Tanganyika and meet one of Africa’s most remarkable chimpanzee populations.', link: 'Explore Mahale →', href: '/destinations/western-tanzania/', img: 'destinations/west/chimpanzee-mahale.jpg', alt: 'A chimpanzee sitting in the forest at Mahale Mountains National Park' },
-  { kicker: 'Ruaha', title: 'See wild Ruaha without the crowds', body: 'Big landscapes, elephants, lions and some of Tanzania’s most rewarding game viewing — far from the busiest safari routes.', link: 'Explore Ruaha →', href: '/destinations/southern-tanzania/', img: 'destinations/south/lion-ruaha.jpg', alt: 'A lion resting in dry grass in Ruaha National Park' },
+  { kicker: 'Ruaha', title: 'See wild Ruaha without the crowds', body: 'Big landscapes, elephants, lions and some of Tanzania’s most rewarding game viewing — far from the busiest safari routes.', link: 'Explore Ruaha →', href: '/destinations/southern-tanzania/', img: 'wildlife/lion-pride-on-safari-track.jpg', alt: 'A pride of lions walking together along a sandy track beside green grass' },
   { kicker: 'Mafia Island', title: 'Swim with whale sharks in Mafia', body: 'Leave the mainland behind for coral reefs, marine life and one of Tanzania’s most extraordinary ocean experiences.', link: 'Explore Mafia →', href: '/destinations/coast-and-islands/', img: 'destinations/coast/mafia-island-aerial.jpg', alt: 'Aerial view of a small forested island ringed by white sand and turquoise reef' },
 ];
 
@@ -46,8 +46,7 @@ const filters = ['All', ...Object.values(regionNames)];
           <Photo name={slide.name} alt={index === 0 ? slide.alt : ''} class="cover drift" position={slide.position} eager={index === 0} sizes="100vw" widths={[800, 1280, 1920]} />
         </div>
       ))}
-      <div class="scrim"></div>
-      <div class="grad"></div>
+      <div class="hero-scrim"></div>
       <div class="hero-controls">
         {heroSlides.map((_, index) => <button type="button" class="dot" data-hero-dot={index} aria-label={`Go to slide ${index + 1}`} aria-current={index === 0 ? 'true' : 'false'}></button>)}
         <button type="button" class="hero-toggle" aria-label="Pause slideshow" aria-pressed="false" hidden>❙❙</button>
@@ -75,9 +74,9 @@ const filters = ['All', ...Object.values(regionNames)];
           <a class="rule-link on-dark" href="#regions">Discover Tanzania →</a>
         </div>
         <div class="mosaic-grid">
-          <div class="tall"><Photo name="destinations/north/serengeti-river-crossing.jpg" alt="Wildebeest plunging into the river during a Great Migration crossing, the herd massed on the far bank" class="cover" position="50% 45%" sizes="(max-width:900px) 50vw, 320px" /></div>
-          <div><Photo name="safari/safari-aircraft.jpg" alt="A light safari aircraft parked on a red-earth bush airstrip at sunset" class="cover" sizes="(max-width:900px) 50vw, 320px" /></div>
-          <div><Photo name="safari/safari-chair.jpg" alt="A canvas safari chair set out on a grassy floodplain, with visitors and palms beside the water beyond" class="cover" position="50% 60%" sizes="(max-width:900px) 50vw, 320px" /></div>
+          <div class="tall"><Photo name="wildlife/elephants-under-baobab.jpg" alt="Elephants standing in golden grass beneath a large baobab tree" class="cover" position="50% 65%" sizes="(max-width:900px) 560px, 840px" /></div>
+          <div><Photo name="wildlife/rhino-grazing-with-zebras.jpg" alt="A rhino grazing on an open plain with zebras and antelope nearby" class="cover" position="50% 65%" sizes="(max-width:900px) 50vw, 320px" /></div>
+          <div><Photo name="wildlife/rhino-and-calf.jpg" alt="An adult rhino and calf grazing below a green escarpment" class="cover" position="75% 75%" sizes="(max-width:900px) 50vw, 320px" /></div>
         </div>
       </div>
     </section>
@@ -135,39 +134,6 @@ const filters = ['All', ...Object.values(regionNames)];
       </div>
     </section>
 
-    <section id="journeys" class="shell pt-sm">
-      <p class="kicker">What we offer</p>
-      <h2 class="h-lg" style="max-width:22ch;margin-bottom:26px">Ways to <em>start</em></h2>
-      <div class="journey-bar">
-        {filters.map(filter => <button type="button" class="chip" data-filter={filter} aria-pressed={filter === 'All' ? 'true' : 'false'}>{filter}</button>)}
-        <label class="search">
-          <span aria-hidden="true">⌕</span>
-          <input type="search" id="journey-search" placeholder="Search journeys or places" aria-label="Search journeys" />
-        </label>
-      </div>
-      <div class="journey-grid">
-        {journeys.map(journey => (
-          <a class="card journey" href={`/itineraries/${journey.slug}/`} data-region={regionNames[journey.region]} data-text={`${journey.title} ${journey.regionLabel} ${journey.destinations.join(' ')} ${journey.summary}`.toLowerCase()}>
-            <span class="journey-media">
-              <Photo name={journey.image!} alt={journey.alt ?? journey.title} class="cover" sizes="(max-width:700px) 100vw, 340px" widths={[400, 800]} />
-            </span>
-            <span class="journey-scrim"></span>
-            <span class="card-tag">{journey.days} days</span>
-            <span class="card-body">
-              <span class="kicker plain" style="display:block">{journey.regionLabel}</span>
-              <span class="card-name">{journey.title}</span>
-              <span class="note" style="display:block;margin-top:12px">{journey.summary}</span>
-              <span class="journey-action">View itinerary <span aria-hidden="true">→</span></span>
-            </span>
-          </a>
-        ))}
-      </div>
-      <div class="journey-footer">
-        <p class="note" id="journey-count" aria-live="polite">{journeys.length} journeys to inspire your own.</p>
-        <a class="rule-link" id="browse-journeys" href="/itineraries/">Browse every journey <span aria-hidden="true">→</span></a>
-      </div>
-    </section>
-
     <section id="purpose" class="purpose mt-lg">
       <Photo name="trekking/rongai-route.jpg" alt="Porters and trekkers crossing the rocky alpine desert of Kilimanjaro with the summit ahead" class="cover purpose-bg" position="30% 50%" sizes="100vw" widths={[800, 1280, 1920]} />
       <div class="shell purpose-inner">
@@ -184,6 +150,39 @@ const filters = ['All', ...Object.values(regionNames)];
             <a class="rule-link light" href="/travel-with-purpose/save-the-mountains/" style="margin-top:26px">Our commitment to communities →</a>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section id="journeys" class="shell pt-sm">
+      <p class="kicker">What we offer</p>
+      <h2 class="h-lg" style="max-width:22ch;margin-bottom:26px">Ways to <em>start</em></h2>
+      <div class="journey-bar">
+        {filters.map(filter => <button type="button" class="chip" data-filter={filter} aria-pressed={filter === 'All' ? 'true' : 'false'}>{filter}</button>)}
+        <label class="search">
+          <span aria-hidden="true">⌕</span>
+          <input type="search" id="journey-search" placeholder="Search journeys or places" aria-label="Search journeys" />
+        </label>
+      </div>
+      <div class="journey-grid">
+        {journeys.map(journey => (
+          <a class="card journey" href={`/itineraries/${journey.slug}/`} data-region={regionNames[journey.region]} data-text={`${journey.title} ${journey.regionLabel} ${journey.destinations.join(' ')} ${journey.summary}`.toLowerCase()}>
+            <span class="journey-media">
+              <Photo name={journey.image!} alt={journey.alt ?? journey.title} position={journey.imagePosition} class="cover" sizes="(max-width:700px) 100vw, 340px" widths={[400, 800]} />
+            </span>
+            <span class="journey-scrim"></span>
+            <span class="card-tag">{journey.days} days</span>
+            <span class="card-body">
+              <span class="kicker plain" style="display:block">{journey.regionLabel}</span>
+              <span class="card-name">{journey.title}</span>
+              <span class="note" style="display:block;margin-top:12px">{journey.summary}</span>
+              <span class="journey-action">View itinerary <span aria-hidden="true">→</span></span>
+            </span>
+          </a>
+        ))}
+      </div>
+      <div class="journey-footer">
+        <p class="note" id="journey-count" aria-live="polite">{journeys.length} journeys to inspire your own.</p>
+        <a class="rule-link" id="browse-journeys" href="/itineraries/">Browse every journey <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
@@ -312,8 +311,6 @@ const filters = ['All', ...Object.values(regionNames)];
   .slide{position:absolute;inset:0;transition:opacity 1500ms linear}
   .slide:not([data-slide="0"]){opacity:0}
   .slide :global(.drift){animation:tt-drift 20s ease-in-out infinite alternate}
-  .scrim{position:absolute;inset:0;background:rgb(36 43 48 / .6)}
-  .grad{position:absolute;inset:0;background:linear-gradient(to top,rgb(22 26 29 / .86) 0%,rgb(22 26 29 / .3) 48%,rgb(22 26 29 / .06) 100%)}
   .hero-controls{position:absolute;bottom:26px;right:5%;z-index:2;display:flex;align-items:center;gap:12px}
   .dot{width:8px;height:8px;margin:0 4px;padding:0;border:0;border-radius:50%;background:#fff;opacity:.5;transition:opacity 250ms}
   .dot[aria-current="true"]{opacity:1}
