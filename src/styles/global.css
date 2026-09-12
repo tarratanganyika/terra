@@ -1,4 +1,5 @@
-@font-face{font-family:'Bodoni Moda TT';src:url('/assets/fonts/bodoni-moda-variable.woff2') format('woff2');font-weight:400 700;font-display:swap;size-adjust:102.3%}
+/* Bodoni is a Didone: wght 400 hairlines thin out on screen, badly on dark. The face declares a 500 floor so every --font-display use clamps up, even ones that never set a weight. */
+@font-face{font-family:'Bodoni Moda TT';src:url('/assets/fonts/bodoni-moda-variable.woff2') format('woff2');font-weight:500 700;font-display:swap;size-adjust:102.3%}
 @font-face{font-family:'Sacramento TT';src:url('/assets/fonts/sacramento-regular.woff2') format('woff2');font-weight:400;font-display:swap;size-adjust:112.2%}
 @font-face{font-family:'Open Sans TT';src:url('/assets/fonts/open-sans-variable.woff2') format('woff2');font-weight:300 800;font-display:swap;font-stretch:100%}
 
@@ -40,7 +41,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 28px);-webkit-font-smoothing:antialiased}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:var(--text-body);line-height:1.75;text-wrap:pretty}
 body.no-scroll{overflow:hidden}
-h1,h2,h3,h4,blockquote{font-family:var(--font-display);font-weight:400;color:var(--slate);font-variation-settings:'opsz' 11;line-height:1.15;margin:0;text-wrap:balance}
+h1,h2,h3,h4,blockquote{font-family:var(--font-display);font-weight:500;color:var(--slate);font-variation-settings:'opsz' 11;line-height:1.15;margin:0;text-wrap:balance}
 h1{font-size:var(--text-h1)}
 h2{font-size:var(--text-h2)}
 h3{font-size:var(--text-h3)}
