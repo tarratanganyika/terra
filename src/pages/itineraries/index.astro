@@ -63,7 +63,7 @@ const filterGroups = [
         {shortcuts.map(shortcut => (
           <a class="shortcut" data-shortcut={shortcut.filter} href={`?${shortcut.filter.split(':').map(encodeURIComponent).join('=')}#journeys`}>
             <span class="shortcut-media" data-reveal="photo"><Photo name={shortcut.image} alt={shortcut.alt} class="shortcut-image" sizes="(max-width:700px) 62vw, (max-width:1000px) 30vw, 15vw" widths={[400, 640]} /></span>
-            <span class="shortcut-label">{shortcut.label}<span aria-hidden="true">↗</span></span>
+            <span class="shortcut-label">{shortcut.label}<span aria-hidden="true">→</span></span>
             <span class="shortcut-line">{shortcut.line}</span>
           </a>
         ))}

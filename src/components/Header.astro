@@ -26,7 +26,7 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
   </div>
   <div class="drawer-body">
     <nav class="drawer-links" aria-label="Main navigation">
-      {primaryNav.map(item => <a href={item.href} aria-current={current(item.href) ? 'page' : undefined}>{item.name}<span aria-hidden="true">↗</span></a>)}
+      {primaryNav.map(item => <a href={item.href} aria-current={current(item.href) ? 'page' : undefined}>{item.name}<span aria-hidden="true">→</span></a>)}
     </nav>
     <div class="drawer-contact">
       <span>{site.location}</span>
@@ -142,7 +142,7 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
   .drawer-close span::after{transform:rotate(-45deg)}
   .drawer-body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:8px 24px calc(24px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
   .drawer-links{flex:0 0 auto;padding-bottom:24px}
-  .drawer-links a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;padding:12px 0;border-bottom:1px solid rgb(255 255 255 / .12);font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-card);line-height:1.2;color:#f1f1f1;transition:color 160ms ease}
+  .drawer-links a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;padding:12px 0;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-weight:500;font-size:var(--text-card);line-height:1.2;color:#f1f1f1;transition:color 160ms ease}
   .drawer-links a span{font-family:var(--font-sans);font-size:18px;color:rgb(255 255 255 / .45)}
   .drawer-links a[aria-current],.drawer-links a[aria-current] span{color:var(--tt-gold-hover)}
   .drawer-contact{margin-top:auto;padding:16px 0;display:flex;flex-direction:column;gap:0;font-size:var(--text-ui);line-height:1.6;color:rgb(255 255 255 / .85)}
