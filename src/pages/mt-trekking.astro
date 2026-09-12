@@ -48,37 +48,43 @@ const mountainCount = published.filter(entry => entry.experience.some(tag => tag
     </section>
 
     <section class="shell pt-sm">
-      <p class="kicker">Choose a route</p>
-      <div class="chooser" style="margin-top:16px">
-        <div class="route-list">
-          {routes.map((route, index) => (
-            <button type="button" class="route" data-route={index} aria-pressed={index === 0 ? 'true' : 'false'}>
-              <span class="route-name">{route.name}</span>
-              <span class="route-days">{route.days} days</span>
-              <span class="route-meta">{route.side}</span>
-              <span class="route-meta">{route.sleep}</span>
-            </button>
-          ))}
-        </div>
-        <div class="route-details">
-          {routes.map((route, index) => (
-            <div class="route-detail" data-detail={index} data-off={index > 0 ? '' : undefined}>
-              <div class="shot ratio-1610" data-reveal="photo"><Photo name={route.img} alt={route.alt} sizes="(max-width:900px) 100vw, 640px" /></div>
-              <div class="route-tags">
-                <span class="kicker gold">{route.days} days on the mountain</span>
-                <span class="kicker plain">{route.side}</span>
-                <span class="kicker plain">{route.sleep}</span>
-              </div>
-              <h2 class="h-md" style="margin-top:10px">{route.name}</h2>
-              <p class="prose" style="margin-top:18px;max-width:48ch">{route.body}</p>
-              <p class="route-who">{route.who}</p>
-              <div class="cta-row" style="margin-top:26px">
-                <button type="button" class="pill" data-enquire>Enquire</button>
-                {journey(route.slug) && <a class="pill-ghost" href={`/itineraries/${route.slug}/`}>The full {journey(route.slug)!.days}-day itinerary →</a>}
-              </div>
+      <div class="chooser-track">
+        <div class="chooser-stage">
+          <p class="kicker">Choose a route</p>
+          <div class="chooser" style="margin-top:16px">
+            <div class="route-list">
+              {routes.map((route, index) => (
+                <button type="button" class="route" data-route={index} aria-pressed={index === 0 ? 'true' : 'false'}>
+                  <span class="route-name">{route.name}</span>
+                  <span class="route-days">{route.days} days</span>
+                  <span class="route-meta">{route.side}</span>
+                  <span class="route-meta">{route.sleep}</span>
+                </button>
+              ))}
             </div>
-          ))}
+            <div class="route-details">
+              {routes.map((route, index) => (
+                <div class="route-detail" data-detail={index} data-off={index > 0 ? 'down' : undefined}>
+                  <div class="shot ratio-1610" data-reveal="photo"><Photo name={route.img} alt={route.alt} sizes="(max-width:900px) 100vw, 640px" /></div>
+                  <div class="route-tags">
+                    <span class="kicker gold">{route.days} days on the mountain</span>
+                    <span class="kicker plain">{route.side}</span>
+                    <span class="kicker plain">{route.sleep}</span>
+                  </div>
+                  <h2 class="h-md" style="margin-top:10px">{route.name}</h2>
+                  <p class="prose" style="margin-top:18px;max-width:48ch">{route.body}</p>
+                  <p class="route-who">{route.who}</p>
+                  <div class="cta-row" style="margin-top:26px">
+                    <button type="button" class="pill" data-enquire>Enquire</button>
+                    {journey(route.slug) && <a class="pill-ghost" href={`/itineraries/${route.slug}/`}>The full {journey(route.slug)!.days}-day itinerary →</a>}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
+        {/* One empty step of track per route. The chooser holds still while these scroll through it, so the mountain changes under a view that never moves. */}
+        {routes.map((_route, index) => <div data-step={index}></div>)}
       </div>
     </section>
 
@@ -131,11 +137,43 @@ const mountainCount = published.filter(entry => entry.experience.some(tag => tag
 
   const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-route]')];
   const details = [...document.querySelectorAll<HTMLElement>('[data-detail]')];
-  buttons.forEach(button => button.addEventListener('click', () => {
-    const wanted = Number(button.dataset.route);
-    buttons.forEach(other => other.setAttribute('aria-pressed', String(other === button)));
-    details.forEach((detail, index) => detail.toggleAttribute('data-off', index !== wanted));
+  const steps = [...document.querySelectorAll<HTMLElement>('[data-step]')];
+
+  // Routes already passed leave upward and routes still to come wait below, so the six read as one column moving with the scroll.
+  const show = (wanted: number) => {
+    buttons.forEach((button, index) => button.setAttribute('aria-pressed', String(index === wanted)));
+    details.forEach((detail, index) => {
+      if (index === wanted) detail.removeAttribute('data-off');
+      else detail.setAttribute('data-off', index < wanted ? 'up' : 'down');
+    });
+  };
+
+  // Scroll position owns the choice, so a click moves the page to that route rather than fighting it.
+  // Phones have no track (the steps are display:none there), and tapping is the whole interaction.
+  let pending: number | null = null;
+  buttons.forEach((button, index) => button.addEventListener('click', () => {
+    show(index);
+    if (!steps[index].getClientRects().length) return;
+    pending = index;
+    steps[index].scrollIntoView({ block: 'center' });
   }));
+
+  const inBand = new Set<Element>();
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) inBand.add(entry.target);
+      else inBand.delete(entry.target);
+    }
+    // The step crossing the middle of the viewport is the route on show.
+    const current = steps.findIndex(step => inBand.has(step));
+    if (current < 0) return;
+    // Steps a clicked scroll passes over on the way are not choices; ignore them until it lands.
+    if (pending !== null && current !== pending) return;
+    pending = null;
+    show(current);
+  }, { rootMargin: '-48% 0px -48% 0px' });
+
+  steps.forEach(step => observer.observe(step));
 </script>
 
 <style>
@@ -150,10 +188,25 @@ const mountainCount = published.filter(entry => entry.experience.some(tag => tag
   .route[aria-pressed="true"] .route-days{color:var(--tt-gold-hover)}
   .route[aria-pressed="true"] .route-meta{color:rgb(255 255 255 / .7)}
   @media(hover:hover) and (pointer:fine){.route[aria-pressed="false"]:hover{background:var(--band)}}
-  /* All routes share one cell, so choosing another never shifts the page; the chosen one fades in. */
+  /* The chooser holds still for one empty step of track per route: the route changes, the view does not.
+     Only where the whole card fits the screen it is pinned in — below that it stays a list you click, since a pinned card taller than the viewport puts its own Enquire button out of reach.
+     The photograph is the part that gives: it shrinks to whatever the text leaves, rather than the text being cut. */
+  [data-step]{display:none}
+  @media(min-width:1100px) and (min-height:820px){
+    .chooser-stage{position:sticky;top:calc(var(--header-h) + 28px);display:flex;flex-direction:column;height:calc(100svh - var(--header-h) - 44px)}
+    .chooser{flex:1;min-height:0;grid-template-rows:minmax(0,1fr)}
+    .route-details{align-self:stretch;grid-template-rows:minmax(0,1fr)}
+    .route-detail{display:flex;flex-direction:column}
+    .route-detail .shot{min-height:0}
+    [data-step]{display:block;height:44svh}
+  }
+  /* All routes share one cell, so choosing another never shifts the page.
+     The one leaving goes first and quickly; the one arriving takes its time, so the two never sit on top of each other as ghosts. */
   .route-details{display:grid}
-  .route-detail{grid-area:1/1;transition:opacity 200ms var(--ease-out)}
-  .route-detail[data-off]{opacity:0;visibility:hidden}
+  .route-detail{grid-area:1/1;transition:opacity 280ms var(--ease-out) 60ms,transform 280ms var(--ease-out) 60ms}
+  .route-detail[data-off]{opacity:0;visibility:hidden;transition:opacity 180ms var(--ease-out),transform 180ms var(--ease-out),visibility 180ms}
+  .route-detail[data-off="up"]{transform:translateY(-28px)}
+  .route-detail[data-off="down"]{transform:translateY(28px)}
   .route-tags{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:20px}
   .route-who{font-size:var(--text-body);line-height:1.75;color:var(--ink);margin-top:16px;max-width:48ch;border-left:2px solid var(--tt-gold);padding-left:16px}
   .split{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 40px}
