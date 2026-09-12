@@ -115,11 +115,14 @@ try {
       assert.equal(await enquiry.isVisible(), false, 'Escape closes the booking dialog');
       await page.locator('[data-panel-dot="2"]').click();
       assert.equal(await page.locator('.panel-media [data-panel="2"]').isVisible(), true, 'Experience panels cycle');
-      assert.equal(await page.locator('.panel-media [data-panel="0"]').isVisible(), false, 'Only one experience shows at a time');
+      // The media layer keeps panel 0 painted underneath as the base of the crossfade, so the copy is what proves the swap.
+      assert.equal(await page.locator('.panel-copy [data-panel="0"]').isVisible(), false, 'Only one experience shows at a time');
       await page.locator('[data-filter="Coast"]').click();
       assert.equal(await page.locator('.journey:visible').count(), 1, 'Journey filters narrow the grid');
       await page.goto(`${base}/mt-trekking/`);
       await page.locator('[data-route="5"]').click();
+      // The route leaving stays visible for its 180ms exit, so read the swap once it has finished.
+      await page.waitForTimeout(300);
       assert.equal(await page.locator('[data-detail="5"]').isVisible(), true, 'Trekking routes swap the detail panel');
       assert.equal(await page.locator('[data-detail="0"]').isVisible(), false, 'Only one trekking route shows at a time');
     }
