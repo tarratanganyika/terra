@@ -20,7 +20,7 @@ const state = () => ({
   pressed: [...document.querySelectorAll('[data-route]')].findIndex(button => button.getAttribute('aria-pressed') === 'true'),
   shown: [...document.querySelectorAll('[data-detail]')].filter(detail => !detail.hasAttribute('data-off')).map(detail => Number(detail.dataset.detail)),
   stageTop: Math.round(document.querySelector('.chooser-stage').getBoundingClientRect().top),
-  cardBottom: Math.round(document.querySelector('[data-detail]:not([data-off]) .cta-row').getBoundingClientRect().bottom),
+  cardBottom: Math.round(document.querySelector('[data-detail]:not([data-off]) .cta-row')?.getBoundingClientRect().bottom ?? 0),
 });
 
 const browser = await chromium.launch();
@@ -93,19 +93,64 @@ try {
   const afterNudge = await page.evaluate(`(${state.toString()})()`);
   check(afterNudge.pressed === 4, 'a nudge of the wheel does not undo the click', `pressed ${afterNudge.pressed}`);
 
-  // Phones get no track: the chooser is taller than the viewport, so it cannot be pinned.
+  // Phones read the six routes in turn under a sticky rail: no pinned card (it would not fit one) and
+  // nothing hidden, so every route is reachable by scrolling alone.
   const phone = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true });
   const small = await phone.newPage();
+  const phoneErrors = [];
+  small.on('pageerror', error => phoneErrors.push(String(error)));
   await small.goto(`${base}/mt-trekking/`, { waitUntil: 'networkidle' });
-  const trackHeight = await small.evaluate(() => document.querySelector('.chooser-track').getBoundingClientRect().height - document.querySelector('.chooser-stage').getBoundingClientRect().height);
-  check(Math.round(trackHeight) <= 0, 'the phone gets no empty track', `${Math.round(trackHeight)}px`);
-  await small.tap('[data-route="3"]');
-  await small.evaluate(async () => {
-    scrollBy({ top: 300, behavior: 'instant' });
-    await new Promise(resolve => requestAnimationFrame(() => setTimeout(resolve, 60)));
+  await small.addStyleTag({ content: 'html{scroll-behavior:auto!important}' });
+  const stacked = await small.evaluate(() => {
+    const boxes = [...document.querySelectorAll('[data-detail]')].map(detail => detail.getBoundingClientRect());
+    return {
+      hidden: [...document.querySelectorAll('[data-detail]')].filter(detail => getComputedStyle(detail).visibility === 'hidden').length,
+      stacked: boxes.every((box, index) => index === 0 || box.top > boxes[index - 1].bottom - 1),
+      track: Math.round(document.querySelector('.chooser-track').getBoundingClientRect().height - document.querySelector('.chooser-stage').getBoundingClientRect().height),
+      railScrolls: (rail => rail.scrollWidth > rail.clientWidth)(document.querySelector('.route-list')),
+    };
   });
+  check(stacked.hidden === 0 && stacked.stacked, 'the phone reads all six routes in turn', `${stacked.hidden} hidden`);
+  check(stacked.track <= 0, 'the phone gets no empty track', `${stacked.track}px`);
+
+  // The rail is the only thing marking which route you are in, so it has to hold under the header and follow along.
+  const railWalk = await small.evaluate(async ({ state }) => {
+    const read = new Function(`return (${state})()`);
+    const seen = [];
+    const end = document.documentElement.scrollHeight;
+    for (let y = 0; y < end; y += innerHeight / 3) {
+      scrollTo({ top: y, behavior: 'instant' });
+      await new Promise(resolve => requestAnimationFrame(() => setTimeout(resolve, 120)));
+      const rail = document.querySelector('.route-list').getBoundingClientRect();
+      const pressed = document.querySelector('[data-route][aria-pressed="true"]').getBoundingClientRect();
+      const chooser = document.querySelector('.chooser').getBoundingClientRect();
+      // "Reading the routes" is the span where the chooser has passed under the header and still has a screenful left.
+      seen.push({ ...read(), railTop: Math.round(rail.top), pressedVisible: pressed.left >= -1 && pressed.right <= innerWidth + 1, reading: chooser.top < 59 && chooser.bottom > 400 });
+    }
+    return seen;
+  }, { state: state.toString() });
+  const railOrder = railWalk.map(frame => frame.pressed).filter((value, index, all) => value !== all[index - 1]);
+  check(
+    railOrder.join(',') === '0,1,2,3,4,5',
+    'scrolling the phone marks each route in turn',
+    railOrder.join(',') || 'nothing changed',
+  );
+  const onScreen = railWalk.filter(frame => frame.reading);
+  check(
+    onScreen.length > 6 && onScreen.every(frame => frame.railTop === 59),
+    'the rail holds under the header while the routes pass',
+    `${Math.min(...onScreen.map(f => f.railTop))}–${Math.max(...onScreen.map(f => f.railTop))}px`,
+  );
+  check(
+    onScreen.every(frame => frame.pressedVisible),
+    'the route being read stays visible in the rail',
+    `${onScreen.filter(frame => !frame.pressedVisible).length} frames off-screen`,
+  );
+  await small.tap('[data-route="3"]');
+  await small.waitForTimeout(500);
   const tapped = await small.evaluate(`(${state.toString()})()`);
-  check(tapped.pressed === 3 && tapped.shown[0] === 3, 'tapping still switches routes on a phone', `pressed ${tapped.pressed}`);
+  check(tapped.pressed === 3, 'tapping the rail jumps to that route', `pressed ${tapped.pressed}`);
+  check(phoneErrors.length === 0, 'no console errors on a phone', phoneErrors.join(' | ') || 'clean');
   await phone.close();
 
   check(errors.length === 0, 'no console errors', errors.join(' | ') || 'clean');
