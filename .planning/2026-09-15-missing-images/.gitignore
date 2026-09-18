@@ -1,0 +1,9 @@
+candidates/
+*.conf
+*.jpg
+candidates.json
+flickr-*.json
+mahale-mother.json
+browser/
+*.log
+wildlife-choice.json

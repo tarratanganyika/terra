@@ -91,8 +91,9 @@ export const western: Entry[] = [
     comfort: 'budget',
     transport: ['boat'],
     family: 'Gombe journeys',
-    image: 'destinations/west/speedboat-tanganyika.jpg',
-    alt: 'A boat crossing Lake Tanganyika',
+    image: 'destinations/west/gombe-chimpanzees-playing.jpg',
+    imagePosition: 'center 70%',
+    alt: 'Two young chimpanzees playing together in the forest at Gombe National Park',
     summary: 'Two hours up the lake by speedboat, a morning tracking chimpanzees, and back to Kigoma by evening — the west without an overnight.',
     overview: 'For anyone already in Kigoma, Gombe is a day trip. The boat leaves at first light, the tracking happens in the morning when the chimpanzees are moving, and the lake crossing is half the pleasure of it.',
     highlights: [

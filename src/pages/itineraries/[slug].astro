@@ -80,6 +80,7 @@ const stay = [
       {journey.image
         ? <Photo name={journey.image} alt={journey.alt ?? journey.title} position={journey.imagePosition} class="ratio-249" eager sizes="100vw" widths={[800, 1280, 1920]} />
         : <div class="placeholder warm ratio-249"><span>{journey.placeholder}</span></div>}
+      {journey.imageCaption && <figcaption class="caption shell">{journey.imageCaption}</figcaption>}
     </figure>
 
     <div class="shell layout">

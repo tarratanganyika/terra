@@ -1,0 +1,363 @@
+{
+  "existingCount": 136,
+  "addedCount": 17,
+  "report": [
+    {
+      "file": "destinations/coast/pemba-chake-chake-inlet.jpg",
+      "sha256": "b152229d45f5a032a369c6cb1276926d11da7d26fc7d2380f3ef5bdef21dd95d",
+      "nearest": [
+        {
+          "file": "src/assets/images/culture/maasai-cattle-highland.jpg",
+          "same": false,
+          "meanPixelDifference": 29.8271484375
+        },
+        {
+          "file": "src/assets/images/trekking/kilimanjaro-montane-forest.jpg",
+          "same": false,
+          "meanPixelDifference": 33.3955078125
+        },
+        {
+          "file": "src/assets/images/destinations/north/gerenuk-browsing.jpg",
+          "same": false,
+          "meanPixelDifference": 36.822265625
+        }
+      ]
+    },
+    {
+      "file": "destinations/south/magoroto-misty-lake.jpg",
+      "sha256": "9f5052cb6cd9f51a8bd157ac7e1c6ab9d2cda584c12e34f0655f989908fa0c7a",
+      "nearest": [
+        {
+          "file": "src/assets/images/destinations/north/gerenuk-browsing.jpg",
+          "same": false,
+          "meanPixelDifference": 31.3876953125
+        },
+        {
+          "file": "src/assets/images/destinations/south/pugu-hills.jpg",
+          "same": false,
+          "meanPixelDifference": 31.5234375
+        },
+        {
+          "file": "src/assets/images/manifesto/snow-on-kilimanjaro.png",
+          "same": false,
+          "meanPixelDifference": 32.275390625
+        }
+      ]
+    },
+    {
+      "file": "destinations/south/magoroto-lakeside.jpg",
+      "sha256": "5ab6b763bedfbf215383215e303cb9c39889b03bae3a57b6a7c61770b51c29c3",
+      "nearest": [
+        {
+          "file": "src/assets/images/culture/maasai-cattle-highland.jpg",
+          "same": false,
+          "meanPixelDifference": 43.3251953125
+        },
+        {
+          "file": "src/assets/images/wildlife/elephant-and-calf-by-river.jpg",
+          "same": false,
+          "meanPixelDifference": 43.8076171875
+        },
+        {
+          "file": "src/assets/images/destinations/coast/pemba-chake-chake-inlet.jpg",
+          "same": false,
+          "meanPixelDifference": 45.419921875
+        }
+      ]
+    },
+    {
+      "file": "destinations/west/mahale-mountains-from-lake.jpg",
+      "sha256": "057aa28a3680dc8a5e84287c35cc299c7c702d95584af467a7348b7799aae965",
+      "nearest": [
+        {
+          "file": "src/assets/images/destinations/west/lake-tanganyika-section.png",
+          "same": false,
+          "meanPixelDifference": 27.2197265625
+        },
+        {
+          "file": "src/assets/images/safari/safari-aircraft.jpg",
+          "same": false,
+          "meanPixelDifference": 36.8076171875
+        },
+        {
+          "file": "src/assets/images/destinations/south/pugu-hills.jpg",
+          "same": false,
+          "meanPixelDifference": 38.99609375
+        }
+      ]
+    },
+    {
+      "file": "destinations/west/mahale-forested-shore.jpg",
+      "sha256": "480e4e4a9b6d9900e04a61722fa870a014789402c2867716805dff0e5670f39b",
+      "nearest": [
+        {
+          "file": "src/assets/images/destinations/south/pugu-hills.jpg",
+          "same": false,
+          "meanPixelDifference": 23.697265625
+        },
+        {
+          "file": "src/assets/images/destinations/north/gerenuk-browsing.jpg",
+          "same": false,
+          "meanPixelDifference": 25.2978515625
+        },
+        {
+          "file": "src/assets/images/destinations/south/magoroto-misty-lake.jpg",
+          "same": false,
+          "meanPixelDifference": 28.857421875
+        }
+      ]
+    },
+    {
+      "file": "destinations/south/saadani-tidal-beach.jpg",
+      "sha256": "55bcb55070ad86e04b4cb62a08b3963b87b2416f4e50fcf2889038114122bb93",
+      "nearest": [
+        {
+          "file": "src/assets/images/wildlife/cheetah-on-grassy-mound.jpg",
+          "same": false,
+          "meanPixelDifference": 41.6455078125
+        },
+        {
+          "file": "src/assets/images/culture/maasai-ngorongoro.jpg",
+          "same": false,
+          "meanPixelDifference": 43.1142578125
+        },
+        {
+          "file": "src/assets/images/destinations/coast/stone-town-waterfront.jpg",
+          "same": false,
+          "meanPixelDifference": 43.59375
+        }
+      ]
+    },
+    {
+      "file": "destinations/south/rufiji-river-channel.jpg",
+      "sha256": "528d2b397bf03c2b2714e54599b35312d9ac7298bea001fedd295362bd055d22",
+      "nearest": [
+        {
+          "file": "src/assets/images/wildlife/rhino-and-calf.jpg",
+          "same": false,
+          "meanPixelDifference": 33.970703125
+        },
+        {
+          "file": "src/assets/images/wildlife/lion-in-grassland.jpg",
+          "same": false,
+          "meanPixelDifference": 36.6396484375
+        },
+        {
+          "file": "src/assets/images/destinations/south/uluguru-ridge.jpg",
+          "same": false,
+          "meanPixelDifference": 38.8125
+        }
+      ]
+    },
+    {
+      "file": "destinations/south/rufiji-river-sunset.jpg",
+      "sha256": "8f69ba89fb0813a049d0ce4208d71ad77a7684b840e787fa1a5acfba1b77233f",
+      "nearest": [
+        {
+          "file": "src/assets/images/wildlife/elephants-under-baobab.jpg",
+          "same": false,
+          "meanPixelDifference": 31.3310546875
+        },
+        {
+          "file": "src/assets/images/destinations/south/udzungwa-forest-path.jpg",
+          "same": false,
+          "meanPixelDifference": 34.5576171875
+        },
+        {
+          "file": "src/assets/images/wildlife/lioness-standing-on-rock.jpg",
+          "same": false,
+          "meanPixelDifference": 35.6533203125
+        }
+      ]
+    },
+    {
+      "file": "destinations/north/mkomazi-wooded-riverbed.jpg",
+      "sha256": "26807611b7616fb2440cd3af5a0647f32d6422daeca780dc3df246ca19604303",
+      "nearest": [
+        {
+          "file": "src/assets/images/culture/maasai-cattle-highland.jpg",
+          "same": false,
+          "meanPixelDifference": 34.984375
+        },
+        {
+          "file": "src/assets/images/destinations/coast/pemba-chake-chake-inlet.jpg",
+          "same": false,
+          "meanPixelDifference": 38.6416015625
+        },
+        {
+          "file": "src/assets/images/destinations/north/gerenuk-browsing.jpg",
+          "same": false,
+          "meanPixelDifference": 39.1259765625
+        }
+      ]
+    },
+    {
+      "file": "destinations/north/mkomazi-river-pool.jpg",
+      "sha256": "a87b54bdc31af0257ce9e6c4caca7ae6478d3c1c99834e3b266356565ecd8f41",
+      "nearest": [
+        {
+          "file": "src/assets/images/destinations/coast/stone-town-waterfront.jpg",
+          "same": false,
+          "meanPixelDifference": 37.5537109375
+        },
+        {
+          "file": "src/assets/images/destinations/coast/pemba-chake-chake-inlet.jpg",
+          "same": false,
+          "meanPixelDifference": 39.58984375
+        },
+        {
+          "file": "src/assets/images/culture/maasai-cattle-highland.jpg",
+          "same": false,
+          "meanPixelDifference": 39.9267578125
+        }
+      ]
+    },
+    {
+      "file": "destinations/north/lake-natron-shallows.jpg",
+      "sha256": "80cb0f6f83bcf6859737a01a38e64198aa4fdfd05bd5585ce42229d675223ab0",
+      "nearest": [
+        {
+          "file": "src/assets/images/destinations/north/lake-victoria-mwanza.jpg",
+          "same": false,
+          "meanPixelDifference": 23.9267578125
+        },
+        {
+          "file": "src/assets/images/destinations/north/serengeti-safari.jpg",
+          "same": false,
+          "meanPixelDifference": 29.4765625
+        },
+        {
+          "file": "src/assets/images/wildlife/giraffe-on-grassland-path.jpg",
+          "same": false,
+          "meanPixelDifference": 30.8212890625
+        }
+      ]
+    },
+    {
+      "file": "trekking/marangu-banana-plantation.jpg",
+      "sha256": "139e6ec69bdf9446ec2650d8e1407dd119b8bcaeb47631d8c0e2a08d8264be57",
+      "nearest": [
+        {
+          "file": "src/assets/images/wildlife/cheetah-on-grassy-mound.jpg",
+          "same": false,
+          "meanPixelDifference": 37.1806640625
+        },
+        {
+          "file": "src/assets/images/wildlife/cheetah-looking-across-savanna.jpg",
+          "same": false,
+          "meanPixelDifference": 38.38671875
+        },
+        {
+          "file": "src/assets/images/wildlife/cheetah-pair-on-termite-mound.jpg",
+          "same": false,
+          "meanPixelDifference": 38.4697265625
+        }
+      ]
+    },
+    {
+      "file": "destinations/west/mahale-chimpanzee-forest-floor.jpg",
+      "sha256": "7ae956d602facd2fb5d5bf429c031dc18227304a2d7dd8481bec2267c48a79d1",
+      "nearest": [
+        {
+          "file": "src/assets/images/wildlife/elephants-under-baobab.jpg",
+          "same": false,
+          "meanPixelDifference": 41.5068359375
+        },
+        {
+          "file": "src/assets/images/destinations/north/manyara-groundwater-forest.jpg",
+          "same": false,
+          "meanPixelDifference": 41.966796875
+        },
+        {
+          "file": "src/assets/images/destinations/south/saadani-shoreline.jpg",
+          "same": false,
+          "meanPixelDifference": 43.3974609375
+        }
+      ]
+    },
+    {
+      "file": "destinations/north/pare-mountains-road.jpg",
+      "sha256": "632e3cba15b4ccece7a7527e7eb6a5b4eed72373119aa20456701fe6ee23a66b",
+      "nearest": [
+        {
+          "file": "src/assets/images/trekking/kilimanjaro-forest.jpg",
+          "same": false,
+          "meanPixelDifference": 30.7978515625
+        },
+        {
+          "file": "src/assets/images/destinations/south/saadani-shoreline.jpg",
+          "same": false,
+          "meanPixelDifference": 32.2900390625
+        },
+        {
+          "file": "src/assets/images/destinations/north/serengeti-river-crossing.jpg",
+          "same": false,
+          "meanPixelDifference": 35.61328125
+        }
+      ]
+    },
+    {
+      "file": "destinations/west/mahale-chimpanzee-mother-and-young.jpg",
+      "sha256": "4fb14f3f9321c76e16d4250a32060ae4d80875efd9cd40f0dc68fb5e901c6392",
+      "nearest": [
+        {
+          "file": "src/assets/images/destinations/west/chimpanzee-adult-mahale.jpg",
+          "same": false,
+          "meanPixelDifference": 42.6533203125
+        },
+        {
+          "file": "src/assets/images/destinations/north/manyara-groundwater-forest.jpg",
+          "same": false,
+          "meanPixelDifference": 42.6982421875
+        },
+        {
+          "file": "src/assets/images/wildlife/lion-in-grassland.jpg",
+          "same": false,
+          "meanPixelDifference": 44.123046875
+        }
+      ]
+    },
+    {
+      "file": "destinations/north/engare-sero-footprints.jpg",
+      "sha256": "0f52c0d03b04d2f4131ea0b527e96ecd8c3dc107c8a861f6e650047e628ad2f8",
+      "nearest": [
+        {
+          "file": "src/assets/images/destinations/north/gerenuk-browsing.jpg",
+          "same": false,
+          "meanPixelDifference": 24.0400390625
+        },
+        {
+          "file": "src/assets/images/manifesto/snow-on-kilimanjaro.png",
+          "same": false,
+          "meanPixelDifference": 30.609375
+        },
+        {
+          "file": "src/assets/images/trekking/umbwe-route.jpg",
+          "same": false,
+          "meanPixelDifference": 30.6474609375
+        }
+      ]
+    },
+    {
+      "file": "wildlife/impala-herd-mikumi.jpg",
+      "sha256": "91877c8b91fbd3f0c1157ea047f4731bf378d439c87885ab67311a142205b4ba",
+      "nearest": [
+        {
+          "file": "src/assets/images/destinations/north/cheetahs-serengeti.jpg",
+          "same": false,
+          "meanPixelDifference": 28.5498046875
+        },
+        {
+          "file": "src/assets/images/wildlife/elephant-and-calf-by-river.jpg",
+          "same": false,
+          "meanPixelDifference": 30.6005859375
+        },
+        {
+          "file": "src/assets/images/safari/safari-chair.jpg",
+          "same": false,
+          "meanPixelDifference": 30.833984375
+        }
+      ]
+    }
+  ]
+}

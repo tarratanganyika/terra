@@ -657,7 +657,8 @@ export const northern: Entry[] = [
     route: 'Starts and ends in Arusha',
     comfort: 'budget',
     transport: ['drive'],
-    placeholder: 'image needed · Chome forest ridge in the South Pare, cloud in the valleys',
+    image: 'destinations/north/pare-mountains-road.jpg',
+    alt: 'An unpaved road winding through the Pare Mountains towards Chome',
     summary: 'Five days walking in the South Pare mountains — Chome forest, the Shengena ridge and village hills that see almost no outside visitors.',
     overview: 'The Pare mountains are the northern end of the Eastern Arc, and Chome is one of the last big forest reserves on them. This route walks up through the villages at Manka to the Tona moorland and the Shengena ridge, with Materuni on Kilimanjaro at the start.',
     highlights: [

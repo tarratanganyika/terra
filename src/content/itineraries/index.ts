@@ -41,6 +41,8 @@ export interface Entry {
   alt?: string;
   /** Focal position shared by catalogue cards and the wide itinerary header. */
   imagePosition?: string;
+  /** Visible source context when the cover is illustrative of the wildlife. */
+  imageCaption?: string;
   /** Used where no honest photograph exists yet. */
   placeholder?: string;
   /** Presentation group for near-identical variants, e.g. "Mount Meru climbs". */

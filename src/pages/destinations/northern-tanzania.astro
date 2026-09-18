@@ -63,7 +63,7 @@ const natron = [
 
 /** Read left to right, the strip climbs. Each step is one vegetation zone. */
 const ascent = [
-  { zone: 'Cultivation', height: '800–1,800 m', brief: 'image needed · banana and coffee shamba on the lower slopes, tall crop' },
+  { zone: 'Cultivation', height: '800–1,800 m', image: 'trekking/marangu-banana-plantation.jpg', alt: 'Bananas growing beneath broad leaves on a plantation near Marangu' },
   { zone: 'Rainforest', height: '1,800–2,800 m', image: 'trekking/kilimanjaro-montane-forest.jpg', alt: 'Closed montane forest on Kilimanjaro, moss along a wet trail' },
   { zone: 'Heath and moorland', height: '2,800–4,000 m', image: 'trekking/umbwe-route.jpg', alt: 'Trekkers on a path through giant heather with the snow-capped Kibo massif ahead' },
   { zone: 'Alpine desert', height: '4,000–5,000 m', image: 'trekking/rongai-route.jpg', alt: 'Porters crossing bare rock and scree above the cloud line, the summit ahead' },
@@ -255,8 +255,8 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
         <div class="shell">
           <div class="natron-row">
             <div class="natron-flam" data-reveal="photo"><Photo name="destinations/north/flamingos-lake-natron.jpg" alt="A massed flock of lesser flamingos standing in the shallows of Lake Natron, one bird in flight, an escarpment ridge behind" class="cover" position="50% 58%" sizes="(max-width:900px) 100vw, 62vw" widths={[800, 1280, 1800]} /> </div>
-            <div class="placeholder night natron-crust" data-reveal="photo"><span>image needed · the soda crust close up, cracked white and pink over black mud, no horizon, tall crop</span></div>
-            <div class="placeholder night natron-steps" data-reveal="photo"><span>image needed · the hominin footprints at Engare Sero in the hardened ash, raking light along the trackway, scale in frame, wide crop</span></div>
+            <div class="shot natron-crust" data-reveal="photo"><Photo name="destinations/north/lake-natron-shallows.jpg" alt="The textured shallows along the southern shore of Lake Natron, with flamingos beyond" sizes="(max-width:900px) 50vw, 24vw" /></div>
+            <div class="shot natron-steps" data-reveal="photo"><Photo name="destinations/north/engare-sero-footprints.jpg" alt="Preserved human footprints in the hardened ash at Engare Sero, with Ol Doinyo Lengai beyond" sizes="(max-width:900px) 100vw, 36vw" /></div>
           </div>
           <p class="caption on-dark-caption">On the southern shore at Engare Sero, an ash flow set around a few hundred human footprints and held them. Dating puts them somewhere between six and nineteen thousand years old — the largest set of ancient footprints found anywhere in Africa, left by people crossing the same flats.</p>
         </div>
@@ -301,7 +301,7 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
           <p class="kicker place-mark"><span>{mark('mkomazi')}</span>Mkomazi — the empty quarter</p>
         </div>
         <div class="nyika">
-          <div class="placeholder warm" data-reveal="wide"><span>image needed · thornbush running unbroken to the horizon, the Pare range low behind it, nothing else in frame, panoramic crop</span></div>
+          <div class="shot" data-reveal="wide"><Photo name="destinations/north/mkomazi-wooded-riverbed.jpg" alt="A sandy riverbed winding through the woodland in Mkomazi National Park" sizes="100vw" position="50% 65%" /></div>
         </div>
         <div class="shell mkomazi">
           <div data-reveal>
@@ -317,9 +317,9 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
         <div class="shell">
           <div class="nyika-pair">
             <div class="shot" data-reveal="photo"><Photo name="destinations/north/gerenuk-browsing.jpg" alt="A gerenuk standing on its hind legs to browse an acacia" /></div>
-            <div class="placeholder warm" data-reveal="photo"><span>image needed · Kilimanjaro from Mkomazi on a clear morning, the mountain small and far, dry bush across the foreground</span></div>
+            <div class="shot" data-reveal="photo"><Photo name="destinations/north/mkomazi-river-pool.jpg" alt="A pool beside an exposed sandy bank and green woodland in Mkomazi National Park" sizes="(max-width:800px) 100vw, 50vw" /></div>
           </div>
-          <p class="caption">On a clear morning the mountain is visible from here, a hundred kilometres off and still the largest thing in the frame.</p>
+          <p class="caption">A quiet pool and wooded banks in Mkomazi, alongside the dry-country wildlife.</p>
         </div>
       </section>
 
@@ -336,9 +336,7 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
           <ol class="ascent on-dark" data-reveal="drawn">
             {ascent.map((step, index) => (
               <li style={`--step:${ascent.length - 1 - index};--order:${index}`}>
-                {step.image
-                  ? <div class="shot" data-frame><Photo name={step.image} alt={step.alt!} sizes="(max-width:800px) 45vw, 18vw" widths={[320, 480, 800]} /></div>
-                  : <div class="placeholder night" data-frame><span>{step.brief}</span></div>}
+                <div class="shot" data-frame><Photo name={step.image} alt={step.alt} sizes="(max-width:800px) 45vw, 18vw" widths={[320, 480, 800]} /></div>
                 <p class="ascent-zone">{step.zone}</p>
                 <p class="ascent-height">{step.height}</p>
               </li>
@@ -572,6 +570,8 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
   .places :global(img){outline:1px solid rgb(0 0 0 / .1);outline-offset:-1px}
   .band-slate :global(img),.band-night :global(img){outline-color:rgb(255 255 255 / .1)}
   .placeholder.night span{color:#bcb8b0}
+  /* The footprint photograph is licensed for unaltered use: preserve its full frame. */
+  .natron-steps :global(img){object-fit:contain;background:var(--slate)}
 
   @media(max-width:1200px){
     .atlas{grid-template-columns:1fr;gap:clamp(24px,5vw,40px)}

@@ -286,7 +286,8 @@ export const southern: Entry[] = [
     comfort: 'mid-range',
     transport: ['drive'],
     family: 'Magoroto forest stays',
-    placeholder: 'image needed · Magoroto crater lake with forest to the waterline',
+    image: 'destinations/south/magoroto-misty-lake.jpg',
+    alt: 'Mist above the forest and palms reflected in Magoroto lake',
     summary: 'A crater lake in the East Usambara forest, on an old German plantation that gave up palm oil for conservation. Nothing to do but walk and swim.',
     overview: 'Magoroto is 591 hectares of the East Usambara mountains, planted in 1896 as a German estate and now managed for the forest rather than the crop. It is part of an area recognised as a biodiversity hotspot, and it is very quiet.',
     highlights: [
@@ -581,7 +582,8 @@ export const southern: Entry[] = [
     comfort: 'mid-range',
     transport: ['drive', 'boat'],
     family: 'Magoroto forest stays',
-    placeholder: 'image needed · Magoroto crater lake with forest to the waterline',
+    image: 'destinations/south/magoroto-lakeside.jpg',
+    alt: 'Palms and lakeside buildings beside the green water at Magoroto',
     summary: 'Forest first, coast second: a crater lake in the East Usambaras, then down through Pangani to the one national park on the Indian Ocean.',
     overview: 'Five days along the northern coast road, pairing the Magoroto forest estate with Saadani. Pangani, the old Swahili port between them, is where the route turns south to the park.',
     highlights: [
@@ -752,7 +754,9 @@ export const southern: Entry[] = [
     route: 'Starts and ends in Dar es Salaam',
     comfort: 'mid-range',
     transport: ['drive', 'boat'],
-    placeholder: 'image needed \u00b7 Wami river at Wami-Mbiki, miombo woodland on the bank',
+    image: 'wildlife/impala-herd-mikumi.jpg',
+    alt: 'A herd of impalas in Mikumi National Park, Tanzania',
+    imageCaption: 'Wildlife illustration: impalas photographed in Mikumi National Park.',
     summary: 'A community-managed reserve on the corridor between Mikumi and Nyerere, where the day runs to game drives, sport fishing and a night drive.',
     overview: 'Wami-Mbiki is a wildlife management area run by the villages around it, sitting on the corridor animals use between Mikumi and Nyerere. It is not a national park, which is why night drives and fishing are allowed here and not next door.',
     highlights: [
