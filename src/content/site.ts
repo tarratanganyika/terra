@@ -19,13 +19,11 @@ export const navigation = [
   { name: 'Our story', href: '/terra-tanganyika/' },
 ];
 
-// Primary navigation as designed: four regions, trekking, itineraries, then travel with purpose.
+// Primary navigation: three regions, itineraries, then why travel with us.
 export const primaryNav = [
-  { name: 'The North', href: '/destinations/northern-tanzania/' },
-  { name: 'The South', href: '/destinations/southern-tanzania/' },
-  { name: 'The West', href: '/destinations/western-tanzania/' },
-  { name: 'The Coast', href: '/destinations/coast-and-islands/' },
-  { name: 'Trekking', href: '/mt-trekking/' },
+  { name: 'Northern Tanzania', href: '/destinations/northern-tanzania/' },
+  { name: 'Southern Tanzania', href: '/destinations/southern-tanzania/' },
+  { name: 'Western Tanzania', href: '/destinations/western-tanzania/' },
   { name: 'Itineraries', href: '/itineraries/' },
   { name: 'Why Travel With Us', href: '/travel-with-purpose/save-the-mountains/' },
 ];

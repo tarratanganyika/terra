@@ -1,5 +1,5 @@
 {
-  "base": "http://127.0.0.1:3000",
+  "base": "http://127.0.0.1:4321",
   "results": [
     {
       "width": 390,
@@ -126,6 +126,10 @@
           "class": "shortcut"
         },
         {
+          "tag": "SPAN",
+          "class": "shortcut-media"
+        },
+        {
           "tag": "IMG",
           "class": "shortcut-image"
         },
@@ -136,10 +140,6 @@
         {
           "tag": "SPAN",
           "class": ""
-        },
-        {
-          "tag": "SPAN",
-          "class": "shortcut-line"
         }
       ],
       "images": [],
@@ -151,7 +151,28 @@
       "title": "Trekking | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
-      "overflowElements": [],
+      "overflowElements": [
+        {
+          "tag": "BUTTON",
+          "class": "route"
+        },
+        {
+          "tag": "SPAN",
+          "class": "route-name"
+        },
+        {
+          "tag": "SPAN",
+          "class": "route-days"
+        },
+        {
+          "tag": "BUTTON",
+          "class": "route"
+        },
+        {
+          "tag": "SPAN",
+          "class": "route-name"
+        }
+      ],
       "images": [],
       "horizontalWidth": 390
     },
@@ -522,7 +543,7 @@
       "horizontalWidth": 1440
     }
   ],
-  "linksChecked": 146,
+  "linksChecked": 144,
   "staticAssetsChecked": 5,
   "failures": []
 }

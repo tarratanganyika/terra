@@ -103,7 +103,7 @@ try {
     if (width === 1440) {
       await page.goto(base);
       const header = page.locator('.site-header');
-      assert.equal(await page.locator('.site-header nav.primary a').count(), 7, 'Primary navigation lists four regions, trekking, itineraries and purpose');
+      assert.equal(await page.locator('.site-header nav.primary a').count(), 5, 'Primary navigation lists three regions, itineraries and why travel with us');
       assert.equal(await header.evaluate(el => el.classList.contains('stuck')), false, 'Header starts transparent over the hero');
       await page.evaluate(() => window.scrollTo(0, 400));
       await page.waitForFunction(() => document.querySelector('.site-header').classList.contains('stuck'));
