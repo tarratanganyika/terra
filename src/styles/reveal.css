@@ -8,8 +8,9 @@
 }
 
 /* Photographs unmask upward and settle, instead of sliding as a block.
-   The settle is an animation, so it never displaces a component's own hover transition. */
-[data-reveal="photo"][data-reveal-state] { opacity: 1; transform: none; }
+   The settle is an animation, so it never displaces a component's own hover transition.
+   Clip scaled images to their frames so full-width photographs cannot widen the page. */
+[data-reveal="photo"][data-reveal-state] { opacity: 1; transform: none; overflow: clip; }
 [data-reveal="photo"][data-reveal-state="pending"] { clip-path: inset(100% 0 0 0); }
 [data-reveal="photo"][data-reveal-state="pending"] img { transform: scale(1.08); }
 [data-reveal="photo"][data-reveal-state="visible"] { clip-path: inset(0); transition: clip-path 900ms var(--ease-out) var(--reveal-delay, 0ms); }

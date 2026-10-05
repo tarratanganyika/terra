@@ -3,6 +3,7 @@ import SiteLayout from '../../layouts/SiteLayout.astro';
 import Photo from '../../components/Photo.astro';
 import JourneyCard from '../../components/JourneyCard.astro';
 import '../../styles/reveal.css';
+import { regionNames } from '../../content/site';
 import { published, recommended } from '../../content/itineraries';
 
 /** The rail order is the page order: expansive, geological, caustic, sculptural, transitional, empty, vertical. */
@@ -73,17 +74,17 @@ const ascent = [
 const journeys = recommended.filter(journey => journey.region === 'northern').slice(0, 3);
 const journeyCount = published.filter(journey => journey.region === 'northern').length;
 ---
-<SiteLayout hero title="The North" description="Serengeti, Ngorongoro, Natron, Tarangire, Manyara, Mkomazi and Kilimanjaro — three volcanoes, a rift wall and the migration that follows the rain across northern Tanzania.">
+<SiteLayout hero title={regionNames.northern} description="Serengeti, Ngorongoro, Natron, Tarangire, Manyara, Mkomazi and Kilimanjaro — three volcanoes, a rift wall and the migration that follows the rain across northern Tanzania.">
   <main id="main">
 
     <section class="hero north-hero">
       <Photo name="destinations/north/wildebeest-serengeti.jpg" alt="A column of wildebeest raising dust as it descends a dry riverbank during the migration" class="cover" position="50% 55%" eager sizes="100vw" widths={[800, 1280, 1920]} />
       <div class="hero-scrim"></div>
       <div class="hero-copy">
-        <p class="kicker on-image">Chapter one — the north</p>
+        <p class="kicker on-image">Chapter one — {regionNames.northern}</p>
         <h1 style="max-width:20ch">You know the <em>names</em></h1>
         <p class="lede" style="max-width:34ch">Serengeti, Ngorongoro, Kilimanjaro. Not the whole story.</p>
-        <a class="hero-index" href="#north-atlas">Explore the north <span aria-hidden="true">↓</span></a>
+        <a class="hero-index" href="#north-atlas">Explore {regionNames.northern} <span aria-hidden="true">↓</span></a>
       </div>
     </section>
 
@@ -94,7 +95,7 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
     <section id="north-atlas" class="shell pt-md">
       <div class="atlas">
         <figure class="atlas-plate" data-reveal="drawn">
-          <p class="kicker atlas-label">The north, in perspective</p>
+          <p class="kicker atlas-label">{regionNames.northern}, in perspective</p>
           <svg class="atlas-map" viewBox="50 -14 730 566" role="group" aria-labelledby="atlas-title">
             <title id="atlas-title">Northern Tanzania: seven places positioned by coordinate, each labelled with its altitude, against the western wall of the Rift Valley</title>
 
@@ -165,7 +166,7 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
     </section>
 
     <div class="places">
-      <nav class="place-rail" aria-label="Places in the north">
+      <nav class="place-rail" aria-label={`Places in ${regionNames.northern}`}>
         <ol class="shell">
           {places.map(place => (
             <li><a href={`#${place.id}`} data-place-link={place.id}><span aria-hidden="true">{mark(place.id)}</span>{place.name}</a></li>
@@ -283,7 +284,8 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
         <div class="manyara" data-reveal>
           <div>
             <p class="kicker place-mark"><span>{mark('manyara')}</span>Manyara — the transition</p>
-            <h2 class="manyara-quote">Escarpment on one side, groundwater forest at its foot, a soda lake below full of birds. Twenty minutes changes the vegetation entirely.</h2>
+            <h2>From the rift wall <em>to the lake</em></h2>
+            <p class="lede">Escarpment on one side, groundwater forest at its foot, a soda lake below full of birds. Twenty minutes changes the vegetation entirely.</p>
           </div>
           <p class="prose" style="max-width:44ch">Manyara is narrow. The park is a strip caught between the rift wall and the water, and the whole sequence — rock, forest, floodplain, lake — happens across a few kilometres. It is the one place in the north where you can watch the geology change the vegetation in front of you, and the reason it belongs between the crater and the plains rather than competing with either.</p>
         </div>
@@ -305,8 +307,8 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
         </div>
         <div class="shell mkomazi">
           <div data-reveal>
-            <h2 class="h-md">Where the north <em>runs out</em></h2>
-            <p class="prose" style="margin-top:20px;max-width:44ch">Mkomazi is the argument against everything else on this page. Dry Nyika thornbush, no crowd, no circuit, running east until it becomes Tsavo on the Kenyan side of an unmarked boundary — together one of the largest connected protected landscapes left in East Africa.</p>
+            <h2 class="h-md">Where {regionNames.northern} <em>runs out</em></h2>
+            <p class="prose" style="margin-top:20px;max-width:44ch">Mkomazi is the argument against everything else on this page. Dry Nyika thornbush, no crowd, no busy safari route, running east until it becomes Tsavo on the Kenyan side of an unmarked boundary — together one of the largest connected protected landscapes left in East Africa.</p>
             <p class="prose" style="max-width:44ch">The animals are different here because the country is. Gerenuk standing on their hind legs to browse, lesser kudu, oryx — dry-country antelope you will not meet in the Serengeti. Black rhino were brought back into a fenced sanctuary inside the park from the late nineties, and a wild dog programme has run alongside it since. Neither is a game drive. Both are the reason the park exists in its current form.</p>
           </div>
           <figure>
@@ -326,7 +328,7 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
       <section id="kilimanjaro" class="band-slate mt-lg">
         <div class="shell kili on-dark">
           <div data-reveal>
-            <p class="kicker place-mark on-dark"><span>{mark('kilimanjaro')}</span>Kilimanjaro — the north also rises</p>
+            <p class="kicker place-mark on-dark"><span>{mark('kilimanjaro')}</span>Kilimanjaro — {regionNames.northern}</p>
             <h2 class="h-md" style="margin-top:14px">Five ecosystems, <em>one walk</em></h2>
             <p class="prose" style="margin-top:20px;max-width:42ch">The mountain is not a safari add-on. You leave farmland in the morning and are in alpine desert three days later, having crossed more vegetation zones than most countries contain. Uhuru Peak stands at 5,895 m.</p>
           </div>
@@ -348,7 +350,7 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
 
     <section class="shell pt-md">
       <div class="split" data-reveal>
-        <h2 class="h-md" style="max-width:20ch">Journeys through <em>the north</em></h2>
+        <h2 class="h-md" style="max-width:20ch">Journeys through <em>{regionNames.northern}</em></h2>
         <p class="prose" style="max-width:46ch">Routes that already run between these places. Any of them can be lengthened, shortened or rebuilt around the week you can travel.</p>
       </div>
       <div class="journeys">
@@ -361,8 +363,8 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
       <h2>The landmarks were only <em>the beginning</em></h2>
       <p class="lede">Tell us which of these you already knew about, and we will build the journey between them.</p>
       <div class="cta-row">
-        <button type="button" class="pill" data-enquire>Plan the north</button>
-        <a class="pill-ghost" href="/destinations/southern-tanzania/">Next: the south <span aria-hidden="true">→</span></a>
+        <button type="button" class="pill" data-enquire>Plan {regionNames.northern}</button>
+        <a class="rule-link" href="/destinations/southern-tanzania/">Next: {regionNames.southern} <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
@@ -424,9 +426,9 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
 <style>
   .north-hero{min-height:var(--hero-page)}
   .north-hero .hero-copy{padding-bottom:clamp(32px,4vw,58px)}
-  .north-hero h1{font-size:clamp(3rem,6vw,5.25rem);letter-spacing:-.025em}
+  .north-hero h1{font-size:var(--text-h1);letter-spacing:-.025em}
   .hero-index{display:flex;align-items:center;justify-content:space-between;gap:36px;align-self:flex-start;min-height:44px;margin-top:24px;border-bottom:1px solid rgb(255 255 255 / .5);color:var(--paper);font-size:var(--text-label);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
-  .hero-index:hover{color:var(--tt-gold-hover);border-color:currentColor}
+  .hero-index:hover{color:var(--accent);border-color:currentColor}
   .hero-index span{font-size:20px;font-weight:400}
   /* Arrows lean the way their links lead: down the page, or on to what's next. */
   .hero-index span,.facts-table tbody th a span,.journeys+.rule-link span,.cta-row a span{transition:transform 200ms var(--ease-out)}
@@ -439,8 +441,8 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
 
   /* A number against each place, so the order still reads as a sequence on a phone. */
   .place-mark{display:flex;align-items:baseline;gap:12px}
-  .place-mark span{flex-shrink:0;min-width:1.5em;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:1.375rem;font-weight:400;letter-spacing:0;color:var(--slate)}
-  .place-mark.on-dark span{color:var(--tt-gold-hover)}
+  .place-mark span{flex-shrink:0;min-width:1.5em;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-body);font-weight:400;letter-spacing:0;color:var(--slate)}
+  .place-mark.on-dark span{color:var(--accent)}
 
   /* ---- the atlas: one drawn map and one table, the page's index ---- */
   .atlas{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr);gap:clamp(28px,5vw,72px);align-items:center}
@@ -495,7 +497,7 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
   @media(hover:hover) and (pointer:fine){.place-rail a:hover{color:var(--slate)}.place-rail a:hover::after{transform:none}}
   @media(prefers-reduced-motion:reduce){.place-rail a::after{transition:none}}
   .place-rail a:focus-visible{outline-offset:-4px}
-  #serengeti .fact .kicker{color:#805900}
+  #serengeti .fact .kicker{color:var(--accent)}
 
   /* Serengeti reads across: one edge-to-edge row, every crop wider than it is tall. */
   .plains{display:grid;grid-template-columns:1.4fr 1fr 1.25fr 1fr 1.15fr;gap:10px;height:clamp(190px,23vw,330px);margin-top:var(--space-section-half)}
@@ -539,7 +541,8 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
   .baobabs>:global(:nth-child(3)){margin-top:clamp(9px,2vw,28px)}
 
   .manyara{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(24px,5vw,72px);align-items:center}
-  .manyara-quote{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-h3);line-height:1.2;color:var(--slate);max-width:30ch;margin-top:16px}
+  .manyara h2{max-width:20ch;margin-top:16px}
+  .manyara .lede{max-width:43ch;margin-top:20px}
   /* One cut through the park, read left to right, and opened west to east. Level, where Kilimanjaro's strip climbs. */
   .cross{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-width:1040px;margin-top:clamp(26px,4vw,52px)}
   .cross>*{aspect-ratio:3/4}

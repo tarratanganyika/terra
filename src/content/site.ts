@@ -3,15 +3,21 @@ export const site = {
   email: 'info@terratanganyikasafaris.com',
   phone: '+39 371 176 4350',
   phoneHref: 'tel:+393711764350',
+  phoneLabel: 'Italy line',
   location: 'Arusha, Tanzania',
 };
 
+export const regionNames = {
+  northern: 'Northern Tanzania',
+  southern: 'Southern Tanzania',
+  western: 'Western Tanzania',
+} as const;
+
 export const regions = [
-  { name: 'The North', label: 'Plains, craters & migration', href: '/destinations/northern-tanzania/' },
-  { name: 'The South', label: 'Rivers & open wilderness', href: '/destinations/southern-tanzania/' },
-  { name: 'The West', label: 'Forests & Lake Tanganyika', href: '/destinations/western-tanzania/' },
-  { name: 'The Coast', label: 'Islands, tides & Swahili towns', href: '/destinations/coast-and-islands/' },
-];
+  { key: 'northern', name: regionNames.northern, label: 'Plains, craters & migration', href: '/destinations/northern-tanzania/' },
+  { key: 'southern', name: regionNames.southern, label: 'Rivers & open wilderness', href: '/destinations/southern-tanzania/' },
+  { key: 'western', name: regionNames.western, label: 'Forests & Lake Tanganyika', href: '/destinations/western-tanzania/' },
+] as const;
 
 export const navigation = [
   { name: 'Journeys', href: '/itineraries/' },
@@ -21,9 +27,7 @@ export const navigation = [
 
 // Primary navigation: three regions, itineraries, then why travel with us.
 export const primaryNav = [
-  { name: 'Northern Tanzania', href: '/destinations/northern-tanzania/' },
-  { name: 'Southern Tanzania', href: '/destinations/southern-tanzania/' },
-  { name: 'Western Tanzania', href: '/destinations/western-tanzania/' },
+  ...regions.map(({ name, href }) => ({ name, href })),
   { name: 'Itineraries', href: '/itineraries/' },
   { name: 'Why Travel With Us', href: '/travel-with-purpose/save-the-mountains/' },
 ];

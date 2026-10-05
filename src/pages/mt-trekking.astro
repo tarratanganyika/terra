@@ -10,7 +10,7 @@ const routes = [
   { name: 'Marangu', slug: 'kilimanjaro-marangu-6-day', days: 6, side: 'South-east approach', sleep: 'Huts', body: 'The only route with permanent huts rather than tents, and the only one that comes down the way it went up. Shorter, drier underfoot, and the least scenic variety of the six — the trade is comfort and a fixed roof at every stage.', who: 'Anyone who would rather sleep in a bunkhouse than a tent. Add the extra acclimatisation day.', img: 'trekking/rongai-route.jpg', alt: 'Porters and trekkers crossing the rocky alpine desert of Kilimanjaro' },
   { name: 'Rongai', days: 7, side: 'Northern approach', sleep: 'Tents', body: 'The only route that starts on the north side, near the Kenyan border. Drier country, fewer people, and a long approach across the saddle before it joins Marangu at Kibo for the summit night.', who: 'The rainy months, when the southern routes are wettest, and anyone wanting quiet on the way up.', img: 'trekking/rongai-route.jpg', alt: 'Porters and trekkers crossing the rocky alpine desert of Kilimanjaro' },
   { name: 'Umbwe', days: 6, side: 'South approach', sleep: 'Tents', body: 'The steepest and most direct line on the mountain. Very little traffic, ridge walking above the forest almost immediately, and a fast gain in altitude that leaves no margin for a slow acclimatiser.', who: 'Experienced trekkers who already know how their body handles height. Not a first ascent.', img: 'trekking/kilimanjaro.jpg', alt: 'The snow-capped peak of Kilimanjaro rising above forested slopes' },
-  { name: 'Lemosho', slug: 'kilimanjaro-lemosho-9-day', days: 8, side: 'Western approach', sleep: 'Tents', body: 'The long way in, from the west across the Shira plateau. Two days of walking before the mountain proper, which is exactly why the summit rate on it is the best of the six. Remote at the start, and joins the southern circuit later.', who: 'Anyone whose priority is standing on the top rather than getting there quickly.', img: 'trekking/umbwe-route.jpg', alt: 'Trekkers on a moorland path with the snow-capped Kibo massif ahead' },
+  { name: 'Lemosho', slug: 'kilimanjaro-lemosho-9-day', days: 8, side: 'Western approach', sleep: 'Tents', body: 'The long way in, from the west across the Shira plateau. Two days of walking before the mountain proper, which is exactly why the summit rate on it is the best of the six. Remote at the start, and joins the southern trail later.', who: 'Anyone whose priority is standing on the top rather than getting there quickly.', img: 'trekking/umbwe-route.jpg', alt: 'Trekkers on a moorland path with the snow-capped Kibo massif ahead' },
   { name: 'Mount Meru', slug: 'mount-meru-4-day', days: 4, side: 'Momella gate, Arusha NP', sleep: 'Huts', body: 'A different mountain: 4,562 m inside Arusha National Park, walked with an armed ranger because the lower slopes hold buffalo and elephant. The final ridge is narrow and the summit looks straight across at Kilimanjaro at dawn.', who: 'A serious climb in its own right, and the best acclimatisation there is before Kilimanjaro.', img: 'trekking/kilimanjaro.jpg', alt: 'A high peak rising above forested slopes' },
 ];
 
@@ -76,7 +76,7 @@ const mountainCount = published.filter(entry => entry.experience.some(tag => tag
                   <p class="route-who">{route.who}</p>
                   <div class="cta-row" style="margin-top:26px">
                     <button type="button" class="pill" data-enquire>Enquire</button>
-                    {journey(route.slug) && <a class="pill-ghost" href={`/itineraries/${route.slug}/`}>The full {journey(route.slug)!.days}-day itinerary →</a>}
+                    {journey(route.slug) && <a class="rule-link" href={`/itineraries/${route.slug}/`}>The full {journey(route.slug)!.days}-day itinerary →</a>}
                   </div>
                 </div>
               ))}
@@ -103,7 +103,7 @@ const mountainCount = published.filter(entry => entry.experience.some(tag => tag
         <p class="kicker">Arusha National Park</p>
         <h2 class="h-md" style="max-width:20ch;margin-top:12px">The mountain most people <em>walk past</em></h2>
         <p class="prose" style="margin-top:20px;max-width:44ch">Meru sits an hour from our office and is climbed by a fraction of the people who fly in for Kilimanjaro. It starts at Momella gate, goes up through giraffe and buffalo country with a ranger, and finishes along a crater rim narrow enough to concentrate the mind.</p>
-        <a class="rule-link" href="/destinations/northern-tanzania/" style="margin-top:24px">The north, on the ground →</a>
+        <a class="rule-link" href="/destinations/northern-tanzania/" style="margin-top:24px">Northern Tanzania, on the ground →</a>
       </div>
     </section>
 
@@ -123,7 +123,7 @@ const mountainCount = published.filter(entry => entry.experience.some(tag => tag
       <p class="lede" style="max-width:46ch">We will tell you which of the six that buys, and whether to spend two of them on Meru first.</p>
       <div class="cta-row">
         <button type="button" class="pill" data-enquire>Plan the climb</button>
-        <a class="pill-ghost" href="/">Back to the start</a>
+        <a class="rule-link" href="/">Back to the start <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
@@ -190,8 +190,8 @@ const mountainCount = published.filter(entry => entry.experience.some(tag => tag
   .route-name{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-card);line-height:1.1667}
   .route-days{font-size:var(--text-label);line-height:2;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
   .route-meta{font-size:var(--text-small);line-height:1.3889;color:var(--muted)}
-  .route[aria-pressed="true"]{background:var(--slate);color:#fff}
-  .route[aria-pressed="true"] .route-days{color:var(--tt-gold-hover)}
+  .route[aria-pressed="true"]{--accent:var(--tt-gold);background:var(--slate);color:#fff}
+  .route[aria-pressed="true"] .route-days{color:var(--accent)}
   .route[aria-pressed="true"] .route-meta{color:rgb(255 255 255 / .7)}
   @media(hover:hover) and (pointer:fine){.route[aria-pressed="false"]:hover{background:var(--band)}}
   /* By default the six routes are simply read in turn and the list is a sticky index marking the one you are in — the rail the northern and coast pages already use. */

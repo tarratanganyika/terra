@@ -1,0 +1,163 @@
+---
+import { primaryNav, site } from '../content/site';
+interface Props { solid?: boolean }
+const { solid = false } = Astro.props;
+const path = Astro.url.pathname;
+const current = (href: string) => !href.includes('#') && (path === href || path.startsWith(href));
+---
+<header class:list={['site-header', { solid }]} data-solid={solid ? '' : undefined}>
+  <div class="bar">
+    <button type="button" class="drawer-toggle" aria-label="Open menu" aria-controls="site-drawer" aria-expanded="false"><span></span></button>
+    <a class="brand" href="/" title="Home"><img src="/assets/brand/terra-tanganyika.png" alt="Terra Tanganyika Safaris" width="629" height="170" /></a>
+    <nav class="primary" aria-label="Primary">
+      {primaryNav.map(item => <a href={item.href} aria-current={current(item.href) ? 'page' : undefined}>{item.name}</a>)}
+    </nav>
+    <div class="actions">
+      <a class="phone" href={site.phoneHref}>{site.phone}</a>
+      <button type="button" class="pill" data-enquire>Enquire</button>
+    </div>
+  </div>
+</header>
+
+<dialog id="site-drawer" class="drawer" aria-label="Site menu">
+  <div class="drawer-head">
+    <a class="drawer-brand" href="/" aria-label="Terra Tanganyika — home"><img src="/assets/brand/terra-tanganyika.png" alt="Terra Tanganyika Safaris" width="629" height="170" /></a>
+    <button type="button" class="drawer-close" aria-label="Close menu" autofocus><span aria-hidden="true"></span></button>
+  </div>
+  <div class="drawer-body">
+    <nav class="drawer-links" aria-label="Main navigation">
+      {primaryNav.map(item => <a href={item.href} aria-current={current(item.href) ? 'page' : undefined}>{item.name}<span aria-hidden="true">→</span></a>)}
+    </nav>
+    <div class="drawer-contact">
+      <span>{site.location}</span>
+      <a href={site.phoneHref}>{site.phone}</a>
+      <a href={`mailto:${site.email}`}>{site.email}</a>
+    </div>
+    <div class="drawer-cta"><button type="button" class="pill" data-enquire>Plan a journey</button></div>
+  </div>
+</dialog>
+
+<script>
+  const header = document.querySelector<HTMLElement>('.site-header')!;
+  const drawer = document.querySelector<HTMLDialogElement>('#site-drawer')!;
+  const toggle = document.querySelector<HTMLButtonElement>('.drawer-toggle')!;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let closing = false;
+
+  if (!header.classList.contains('solid')) {
+    const sync = () => header.classList.toggle('stuck', window.scrollY > 20);
+    addEventListener('scroll', sync, { passive: true });
+    sync();
+  }
+
+  toggle.addEventListener('click', event => {
+    closing = false;
+    drawer.toggleAttribute('data-instant', event.detail === 0 || reduced.matches);
+    drawer.showModal();
+    drawer.querySelector('.drawer-body')!.scrollTop = 0;
+    toggle.setAttribute('aria-expanded', 'true');
+    document.body.classList.add('no-scroll');
+    // Establish the closed transform before retargeting the CSS transition.
+    drawer.getBoundingClientRect();
+    drawer.setAttribute('data-visible', '');
+  });
+  const close = async (instant = false) => {
+    if (!drawer.open) return;
+    drawer.toggleAttribute('data-instant', instant || reduced.matches);
+    drawer.removeAttribute('data-visible');
+    if (instant || reduced.matches) { drawer.close(); return; }
+    if (closing) return;
+    closing = true;
+    // Keep native modality/focus until the exit has finished; cancellation also settles.
+    await Promise.allSettled(drawer.getAnimations().map(animation => animation.finished));
+    if (closing && drawer.open) drawer.close();
+  };
+  drawer.querySelector('.drawer-close')!.addEventListener('click', event => void close((event as MouseEvent).detail === 0));
+  let backdropPress = false;
+  const outside = (event: MouseEvent) => {
+    const rect = drawer.getBoundingClientRect();
+    return event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom;
+  };
+  drawer.addEventListener('pointerdown', event => { backdropPress = event.target === drawer && outside(event); });
+  drawer.addEventListener('click', event => {
+    if (backdropPress && event.target === drawer && outside(event)) void close();
+    backdropPress = false;
+    if ((event.target as Element).closest('a[href]')) void close(true);
+  });
+  drawer.addEventListener('cancel', event => { event.preventDefault(); void close(true); });
+  drawer.addEventListener('close', () => {
+    // A native close can be followed by an immediate reopen or enquiry handoff.
+    if (drawer.open) return;
+    closing = false;
+    drawer.removeAttribute('data-visible');
+    toggle.setAttribute('aria-expanded', 'false');
+    if (!document.querySelector('dialog[open]')) document.body.classList.remove('no-scroll');
+  });
+  reduced.addEventListener('change', event => { if (event.matches) { drawer.setAttribute('data-instant', ''); if (closing) void close(true); } });
+  matchMedia('(min-width:1241px)').addEventListener('change', event => { if (event.matches) void close(true); });
+</script>
+
+<style>
+  .site-header{position:fixed;left:0;right:0;top:0;z-index:1001;height:var(--header-h);color:#fff;isolation:isolate}
+  .site-header::before{content:'';position:absolute;inset:0;z-index:-1;background:var(--slate);box-shadow:0 1px 0 rgb(255 255 255 / .08),0 4px 18px rgb(0 0 0 / .1);opacity:0;transition:opacity 250ms var(--ease-out)}
+  .site-header.stuck::before,.site-header.solid::before{opacity:1}
+  .bar{margin-inline:auto;height:100%;max-width:var(--shell);padding-inline:var(--pad);display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:0 12px}
+  .drawer-toggle{grid-column:1;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:rgb(255 255 255 / .15);color:#fff;transition:background-color 200ms ease,color 200ms ease,transform 160ms var(--ease-out)}
+  .site-header.stuck .drawer-toggle,.site-header.solid .drawer-toggle{background:#fff;color:var(--slate)}
+  .drawer-toggle span{display:block;width:14px;height:10px;border-top:2px solid currentColor;border-bottom:2px solid currentColor;position:relative}
+  .drawer-toggle span::before{content:'';position:absolute;top:3px;left:0;right:0;height:2px;background:currentColor}
+  .brand{grid-column:2;justify-self:center;display:flex;align-items:center;min-height:44px;max-width:100%}
+  .brand img{width:160px;height:auto}
+  .primary{display:none}
+  .actions{grid-column:3;justify-self:end;display:flex;align-items:center;gap:24px}
+  .phone{display:none;font-size:var(--text-ui);line-height:1.3889;white-space:nowrap;color:#fff}
+  .actions .pill{min-width:0}
+  @media(max-width:400px){.bar{gap:10px}.brand img{width:clamp(96px,30vw,120px)}}
+  @media(min-width:1241px){
+    .bar{grid-template-columns:215px minmax(0,1fr) auto;gap:16px}
+    .drawer-toggle{display:none}
+    .brand{grid-column:1;justify-self:start}
+    .brand img{width:211px}
+    .primary{grid-column:2;display:flex;justify-content:center;gap:0;text-align:center}
+    .primary a{position:relative;display:inline-flex;align-items:center;min-height:44px;margin:0 2px;padding:6px;font-size:var(--text-label);line-height:2;font-weight:600;text-transform:uppercase;white-space:nowrap;color:#fff;transition:color 160ms ease}
+    .primary a::after{content:'';position:absolute;left:6px;right:6px;bottom:3px;height:1px;background:var(--tt-gold-hover);transform:scaleX(0);transform-origin:left;transition:transform 200ms var(--ease-out)}
+    .primary a[aria-current]{color:var(--accent)}
+    .primary a[aria-current]::after{transform:scaleX(1)}
+  }
+  @media(min-width:1800px){.phone{display:block}.phone:hover{color:var(--accent)}}
+
+  .drawer{position:fixed;inset:0 auto 0 0;margin:0;width:min(440px,calc(100vw - 24px));max-width:100%;height:100dvh;max-height:none;padding:0;border:0;background:var(--slate);color:#fff;overflow:hidden;transform:translateX(-100%);transition:transform 260ms var(--ease-drawer)}
+  .drawer:not([open]){display:none}
+  .drawer[open]{display:flex;flex-direction:column}
+  .drawer[data-visible]{transform:translateX(0)}
+  .drawer::backdrop{background:rgb(22 26 29 / .65);opacity:0;transition:opacity 260ms var(--ease-out)}
+  .drawer[data-visible]::backdrop{opacity:1}
+  .drawer[data-instant],.drawer[data-instant]::backdrop{transition:none}
+  .drawer-head{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:calc(12px + env(safe-area-inset-top)) 20px 12px 24px;background:var(--slate)}
+  .drawer-brand{display:flex;align-items:center;min-height:44px}
+  .drawer-brand img{width:174px;height:auto}
+  .drawer-close{width:44px;height:44px;flex-shrink:0;display:grid;place-items:center;background:transparent;border:1px solid rgb(255 255 255 / .2);border-radius:50%;color:#fff;transition:color 160ms ease,background-color 160ms ease,transform 160ms var(--ease-out)}
+  .drawer-close span{position:relative;width:16px;height:16px}
+  .drawer-close span::before,.drawer-close span::after{content:'';position:absolute;inset:7px 0 auto;height:1.5px;background:currentColor;transform:rotate(45deg)}
+  .drawer-close span::after{transform:rotate(-45deg)}
+  .drawer-body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:8px 24px calc(24px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
+  .drawer-links{flex:0 0 auto;padding-bottom:24px}
+  .drawer-links a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;padding:12px 0;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-weight:500;font-size:var(--text-card);line-height:1.2;color:#f1f1f1;transition:color 160ms ease}
+  .drawer-links a span{font-family:var(--font-sans);font-size:18px;color:rgb(255 255 255 / .45)}
+  .drawer-links a[aria-current],.drawer-links a[aria-current] span{color:var(--accent)}
+  .drawer-contact{margin-top:auto;padding:16px 0;display:flex;flex-direction:column;gap:0;font-size:var(--text-ui);line-height:1.6;color:rgb(255 255 255 / .85)}
+  .drawer-contact>span{margin-bottom:6px;color:rgb(255 255 255 / .6)}
+  .drawer-contact a{display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+  .drawer-cta{padding-top:8px;line-height:1}
+  .drawer-cta .pill{width:100%}
+  .drawer-toggle:active,.drawer-close:active{transform:scale(.96)}
+  @media(hover:hover) and (pointer:fine){
+    .primary a:hover{color:var(--accent)}
+    .primary a:hover::after{transform:scaleX(1)}
+    .drawer-links a:hover,.drawer-contact a:hover{color:var(--accent)}
+    .drawer-close:hover{background:rgb(255 255 255 / .08);color:var(--accent)}
+  }
+  @media(max-height:500px){.drawer-head{padding-block:8px}.drawer-brand img{width:148px}.drawer-links a{min-height:52px;padding-block:10px;font-size:1.625rem}}
+  @media(prefers-reduced-motion:reduce){.drawer-toggle:active,.drawer-close:active{transform:none}}
+  @media print{.site-header,.drawer{display:none!important}}
+</style>

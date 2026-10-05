@@ -18,7 +18,7 @@ const initialScene = 'natron';
   <div class="intro">
     <div data-reveal>
       <p class="kicker">TANZANIA · THE WHOLE BOOK</p>
-      <h2 id="manifesto-heading">Tanzania is <em>beyond</em>.</h2>
+      <h2 id="manifesto-heading">Tanzania is <em>beyond</em></h2>
     </div>
     <div class="intro-copy lede" data-reveal>
       <p>Tanzania is not only Serengeti and Zanzibar.</p>
@@ -47,11 +47,7 @@ const initialScene = 'natron';
     </div>
     <figcaption class="caption">
       <span>{scenes.map(scene => <span data-manifesto-caption={scene.id} hidden={scene.id !== initialScene}>{scene.caption}</span>)}</span>
-      <button type="button" class="manifesto-playback" data-manifesto-playback data-paused="false" aria-label="Pause slideshow" aria-controls="manifesto-photograph" hidden>
-        <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
-          <g class="pause-icon"><rect x="4" y="3" width="3" height="10" rx=".5" /><rect x="9" y="3" width="3" height="10" rx=".5" /></g>
-          <path class="play-icon" d="M5 2.5v11L13 8Z" />
-        </svg>
+      <button type="button" class="manifesto-playback playback" data-manifesto-playback data-paused="false" aria-label="Pause slideshow" aria-controls="manifesto-photograph" aria-pressed="false" hidden>
         <span data-playback-label>Pause</span>
       </button>
     </figcaption>
@@ -139,6 +135,7 @@ const initialScene = 'natron';
     playback.addEventListener('click', () => {
       paused = !paused;
       playback.dataset.paused = String(paused);
+      playback.setAttribute('aria-pressed', String(paused));
       playback.setAttribute('aria-label', paused ? 'Play slideshow' : 'Pause slideshow');
       playbackLabel.textContent = paused ? 'Play' : 'Pause';
       scheduleAutoplay();
@@ -201,11 +198,8 @@ const initialScene = 'natron';
   .manifesto-image img{width:100%;height:100%;object-fit:cover}
   .manifesto[data-instant="true"] .manifesto-image{transition:none}
   .caption{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:14px;min-height:44px}
-  .manifesto-playback{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex-shrink:0;min-width:96px;min-height:44px;padding:8px 14px;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--slate);font:inherit;font-size:var(--text-ui);transition:background-color 200ms ease,border-color 200ms ease}
-  .manifesto-playback[hidden],.manifesto-playback .play-icon,.manifesto-playback[data-paused="true"] .pause-icon{display:none}
-  .manifesto-playback[data-paused="true"] .play-icon{display:block}
   .intro-close{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(24px,4vw,64px);align-items:start;margin-top:28px}
-  @media(hover:hover) and (pointer:fine){.manifesto-line:enabled:hover{color:var(--slate);text-decoration-color:var(--tt-gold)}.manifesto-playback:hover{background:var(--band);border-color:var(--tt-gold)}}
+  @media(hover:hover) and (pointer:fine){.manifesto-line:enabled:hover{color:var(--slate);text-decoration-color:var(--tt-gold)}}
   @media(max-width:700px){.manifesto-frame{aspect-ratio:3/2}}
   @media(prefers-reduced-motion:reduce){.manifesto-image,.manifesto-line,.manifesto-playback{transition:none}}
 </style>

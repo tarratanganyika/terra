@@ -1,0 +1,1310 @@
+{
+  "reports": [
+    {
+      "route": "/coast-consistency-preview/",
+      "width": 1440,
+      "status": 200,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Islands & the coast",
+          "size": 80,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "One shore, different worlds",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "A history you can walk through",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "More than the sultans’ story",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "An African trading town",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "The sultans and the port",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "Market closure and abolition",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "A British protectorate",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "The union with Tanganyika",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Four stops, several centuries",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "The Old Fort",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "The Old Dispensary & carved doors",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "Darajani & the waterfront",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "The former slave market & Christ Church",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "From the market to the shore",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Forest above, reefs below",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "The story continues underwater",
+          "size": 60,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "A bay with several habitats",
+          "size": 32,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Whale sharks, on their own terms",
+          "size": 32,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Coral cities, an ocean of connections",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Two islands, one shared history",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Where the rivers meet the sea",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Where inland routes met the sea",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Follow the riverfront",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "The Wami reaches the ocean",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Two calendars: rain and tide",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Journeys to the coast",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Saadani from Zanzibar, in a Day",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Saadani from Zanzibar — Two Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Saadani in Two Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Make room for the shore",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "P",
+          "text": "Tanzania / The Indian Ocean",
+          "size": 15,
+          "color": "rgb(241, 241, 241)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Before choosing an island",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "An Indian Ocean atlas",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "01Zanzibar — begin in Stone Town",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "The history behind the visit",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Stone Town, on foot",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Omani rule, in stone",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "The city’s architectural language",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "A port that still works",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "A place for remembrance",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Make room for the town",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "From the market to the shore",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "02Pemba",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "03Mafia Island",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Look beyond the coral",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Kilindoni / Mafia’s western side",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "04Kilwa Kisiwani & Songo Mnara",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Swahili cities, Indian Ocean trade",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "05The mainland coast",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Bagamoyo / the caravan terminus",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Pangani / river to ocean",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "A wildlife connection / Saadani",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Planning for weather and water",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Start with a published route",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Southern Tanzania",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Southern Tanzania",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Southern Tanzania",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "From the interior to the ocean",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        }
+      ],
+      "sizes": [
+        15,
+        16,
+        20,
+        24,
+        32,
+        60,
+        80
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 104,
+        "content": 104,
+        "footer": 104
+      },
+      "words": 1469,
+      "brokenImages": [],
+      "contrastRuns": 251,
+      "contrastFailures": [],
+      "media": {
+        "sections": 2,
+        "measured": 11,
+        "failures": [],
+        "runs": [
+          {
+            "text": "Northern Tanzania",
+            "colour": "rgb(255, 255, 255)",
+            "rgba": [
+              255,
+              255,
+              255,
+              1
+            ],
+            "size": 15,
+            "min": 4.5,
+            "component": "?",
+            "inHeader": true,
+            "marker": "photograph or header surface",
+            "ratio": 14.16,
+            "worst": 14.16
+          },
+          {
+            "text": "Southern Tanzania",
+            "colour": "rgb(255, 255, 255)",
+            "rgba": [
+              255,
+              255,
+              255,
+              1
+            ],
+            "size": 15,
+            "min": 4.5,
+            "component": "?",
+            "inHeader": true,
+            "marker": "photograph or header surface",
+            "ratio": 14.16,
+            "worst": 14.16
+          },
+          {
+            "text": "Western Tanzania",
+            "colour": "rgb(255, 255, 255)",
+            "rgba": [
+              255,
+              255,
+              255,
+              1
+            ],
+            "size": 15,
+            "min": 4.5,
+            "component": "?",
+            "inHeader": true,
+            "marker": "photograph or header surface",
+            "ratio": 14.16,
+            "worst": 14.16
+          },
+          {
+            "text": "Itineraries",
+            "colour": "rgb(255, 255, 255)",
+            "rgba": [
+              255,
+              255,
+              255,
+              1
+            ],
+            "size": 15,
+            "min": 4.5,
+            "component": "?",
+            "inHeader": true,
+            "marker": "photograph or header surface",
+            "ratio": 14.16,
+            "worst": 14.16
+          },
+          {
+            "text": "Why Travel With Us",
+            "colour": "rgb(255, 255, 255)",
+            "rgba": [
+              255,
+              255,
+              255,
+              1
+            ],
+            "size": 15,
+            "min": 4.5,
+            "component": "?",
+            "inHeader": true,
+            "marker": "photograph or header surface",
+            "ratio": 14.16,
+            "worst": 14.16
+          },
+          {
+            "text": "Tanzania / The Indian Ocean",
+            "colour": "rgb(241, 241, 241)",
+            "rgba": [
+              241,
+              241,
+              241,
+              1
+            ],
+            "size": 15,
+            "min": 4.5,
+            "component": "?",
+            "inHeader": false,
+            "marker": "photograph or header surface",
+            "ratio": 6.97,
+            "worst": 6.45
+          },
+          {
+            "text": "Islands &",
+            "colour": "rgb(241, 241, 241)",
+            "rgba": [
+              241,
+              241,
+              241,
+              1
+            ],
+            "size": 80,
+            "min": 3,
+            "component": "?",
+            "inHeader": false,
+            "marker": "photograph or header surface",
+            "ratio": 7.74,
+            "worst": 7.19
+          },
+          {
+            "text": "the coast",
+            "colour": "rgb(199, 140, 0)",
+            "rgba": [
+              199,
+              140,
+              0,
+              1
+            ],
+            "size": 80,
+            "min": 3,
+            "component": "?",
+            "inHeader": false,
+            "marker": "photograph or header surface",
+            "ratio": 3.14,
+            "worst": 2.92
+          },
+          {
+            "text": "Ports, forested islands and reefs. A shore",
+            "colour": "rgb(222, 222, 222)",
+            "rgba": [
+              222,
+              222,
+              222,
+              1
+            ],
+            "size": 24,
+            "min": 3,
+            "component": "?",
+            "inHeader": false,
+            "marker": "photograph or header surface",
+            "ratio": 9.54,
+            "worst": 7.37
+          },
+          {
+            "text": "Explore the coast",
+            "colour": "rgb(241, 241, 241)",
+            "rgba": [
+              241,
+              241,
+              241,
+              1
+            ],
+            "size": 16,
+            "min": 4.5,
+            "component": "?",
+            "inHeader": false,
+            "marker": "photograph or header surface",
+            "ratio": 14.5,
+            "worst": 13.83
+          },
+          {
+            "text": "↓",
+            "colour": "rgb(241, 241, 241)",
+            "rgba": [
+              241,
+              241,
+              241,
+              1
+            ],
+            "size": 16,
+            "min": 4.5,
+            "component": "?",
+            "inHeader": false,
+            "marker": "photograph or header surface",
+            "ratio": 14.68,
+            "worst": 14.18
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "route": "/coast-consistency-preview/",
+      "width": 390,
+      "status": 200,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Islands & the coast",
+          "size": 48,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "One shore, different worlds",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "A history you can walk through",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "More than the sultans’ story",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "An African trading town",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "The sultans and the port",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "Market closure and abolition",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "A British protectorate",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "The union with Tanganyika",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Four stops, several centuries",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "The Old Fort",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "The Old Dispensary & carved doors",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "Darajani & the waterfront",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "The former slave market & Christ Church",
+          "size": 24,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "From the market to the shore",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Forest above, reefs below",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "The story continues underwater",
+          "size": 40,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "A bay with several habitats",
+          "size": 32,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Whale sharks, on their own terms",
+          "size": 32,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Coral cities, an ocean of connections",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Two islands, one shared history",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Where the rivers meet the sea",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Where inland routes met the sea",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Follow the riverfront",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "The Wami reaches the ocean",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Two calendars: rain and tide",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Journeys to the coast",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Saadani from Zanzibar, in a Day",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Saadani from Zanzibar — Two Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Saadani in Two Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Make room for the shore",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "P",
+          "text": "Tanzania / The Indian Ocean",
+          "size": 15,
+          "color": "rgb(241, 241, 241)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Before choosing an island",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "An Indian Ocean atlas",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "01Zanzibar — begin in Stone Town",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "The history behind the visit",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Stone Town, on foot",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Omani rule, in stone",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "The city’s architectural language",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "A port that still works",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "A place for remembrance",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Make room for the town",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "From the market to the shore",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "02Pemba",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "03Mafia Island",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Look beyond the coral",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Kilindoni / Mafia’s western side",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "04Kilwa Kisiwani & Songo Mnara",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Swahili cities, Indian Ocean trade",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "05The mainland coast",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Bagamoyo / the caravan terminus",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Pangani / river to ocean",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "A wildlife connection / Saadani",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Planning for weather and water",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Start with a published route",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Southern Tanzania",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Southern Tanzania",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Southern Tanzania",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "From the interior to the ocean",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        }
+      ],
+      "sizes": [
+        15,
+        16,
+        20,
+        24,
+        32,
+        40,
+        48
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 24,
+        "content": 24,
+        "footer": 24
+      },
+      "words": 1512,
+      "brokenImages": [],
+      "contrastRuns": 257,
+      "contrastFailures": [],
+      "media": {
+        "sections": 2,
+        "measured": 6,
+        "failures": [],
+        "runs": [
+          {
+            "text": "Tanzania / The Indian Ocean",
+            "colour": "rgb(241, 241, 241)",
+            "rgba": [
+              241,
+              241,
+              241,
+              1
+            ],
+            "size": 15,
+            "min": 4.5,
+            "component": "?",
+            "inHeader": false,
+            "marker": "photograph or header surface",
+            "ratio": 9.12,
+            "worst": 6.85
+          },
+          {
+            "text": "Islands &",
+            "colour": "rgb(241, 241, 241)",
+            "rgba": [
+              241,
+              241,
+              241,
+              1
+            ],
+            "size": 48,
+            "min": 3,
+            "component": "?",
+            "inHeader": false,
+            "marker": "photograph or header surface",
+            "ratio": 7.8,
+            "worst": 6.28
+          },
+          {
+            "text": "the coast",
+            "colour": "rgb(199, 140, 0)",
+            "rgba": [
+              199,
+              140,
+              0,
+              1
+            ],
+            "size": 48,
+            "min": 3,
+            "component": "?",
+            "inHeader": false,
+            "marker": "photograph or header surface",
+            "ratio": 3.11,
+            "worst": 2.96
+          },
+          {
+            "text": "Ports, forested islands and reefs. A shore",
+            "colour": "rgb(222, 222, 222)",
+            "rgba": [
+              222,
+              222,
+              222,
+              1
+            ],
+            "size": 24,
+            "min": 3,
+            "component": "?",
+            "inHeader": false,
+            "marker": "photograph or header surface",
+            "ratio": 9.68,
+            "worst": 7.01
+          },
+          {
+            "text": "Explore the coast",
+            "colour": "rgb(241, 241, 241)",
+            "rgba": [
+              241,
+              241,
+              241,
+              1
+            ],
+            "size": 16,
+            "min": 4.5,
+            "component": "?",
+            "inHeader": false,
+            "marker": "photograph or header surface",
+            "ratio": 14.33,
+            "worst": 13.68
+          },
+          {
+            "text": "↓",
+            "colour": "rgb(241, 241, 241)",
+            "rgba": [
+              241,
+              241,
+              241,
+              1
+            ],
+            "size": 16,
+            "min": 4.5,
+            "component": "?",
+            "inHeader": false,
+            "marker": "photograph or header surface",
+            "ratio": 14.3,
+            "worst": 14.01
+          }
+        ]
+      },
+      "errors": []
+    }
+  ],
+  "failures": []
+}

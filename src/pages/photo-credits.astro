@@ -1,6 +1,7 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
 import { credits } from '../content/credits';
+import { regionNames } from '../content/site';
 
 /** Group by the folder each photograph sits in, so the list reads by subject. */
 const sections = new Map<string, typeof credits>();
@@ -9,10 +10,10 @@ for (const credit of credits) {
   sections.set(key, [...(sections.get(key) ?? []), credit]);
 }
 const labels: Record<string, string> = {
-  'destinations/coast': 'The Coast & Islands',
-  'destinations/north': 'The North',
-  'destinations/south': 'The South',
-  'destinations/west': 'The West',
+  'destinations/coast': 'Indian Ocean photographs',
+  'destinations/north': regionNames.northern,
+  'destinations/south': regionNames.southern,
+  'destinations/west': regionNames.western,
   'trekking': 'Kilimanjaro & Meru',
   'culture': 'People & culture',
   'wildlife': 'Wildlife',
@@ -23,7 +24,7 @@ const groups = [...sections].sort((a, b) => (labels[a[0]] ?? a[0]).localeCompare
   <main id="main">
     <section class="wrap page-intro">
       <span class="eyebrow">Where these pictures came from</span>
-      <h1>Photograph<br /><em>credits.</em></h1>
+      <h1>Photograph<br /><em>credits</em></h1>
       <p>The photographs below come from Wikimedia Commons, Flickr and credited contributors. Each entry names the photographer and links to the original photograph and its reuse terms.</p>
     </section>
     <div class="wrap credit-layout">
@@ -42,7 +43,7 @@ const groups = [...sections].sort((a, b) => (labels[a[0]] ?? a[0]).localeCompare
         </section>
       ))}
       <p class="note">Photographs are resized and compressed for this site, and may be cropped to fit their frames. Photographs marked CC BY-ND are shown in full. Adapted CC BY-SA photographs remain available under their original licence.</p>
-      <p class="note">Every other photograph on this site belongs to Terra Tanganyika. If you believe a credit here is wrong or incomplete, please <a class="text-link" href="/contacts/">tell us</a> and we will correct it.</p>
+      <p class="note">Every other photograph on this site belongs to Terra Tanganyika. If you believe a credit here is wrong or incomplete, please <a class="text-link" href="/contacts/">tell us <span aria-hidden="true">→</span></a> and we will correct it.</p>
     </div>
   </main>
 </SiteLayout>

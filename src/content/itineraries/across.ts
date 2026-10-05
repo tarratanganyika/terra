@@ -3,8 +3,9 @@ import type { Entry } from './index';
 export const across: Entry[] = [
   {
     slug: 'grand-safari-south-north-20-day',
+    bestTime: 'June to October generally suits the overland parks from Nyerere and Ruaha to Northern Tanzania. For the Mara River part, July to September is usually the better window; herd location still determines camps and no crossing is guaranteed.',
     source: '20-day-grand-safari-explore-tanzanias-southern-northern-circuits',
-    title: 'The Grand Safari — South to North',
+    title: 'The Grand Safari — Southern Tanzania to Northern Tanzania',
     days: 20,
     region: 'across',
     destinations: ['Nyerere', 'Mikumi', 'Ruaha', 'Dodoma', 'Tarangire', 'Ngorongoro', 'Serengeti', 'Lake Natron'],
@@ -15,10 +16,10 @@ export const across: Entry[] = [
     transport: ['drive'],
     image: 'destinations/north/serengeti-safari.jpg',
     alt: 'A safari vehicle among buffalo on the Serengeti plains',
-    summary: 'Both circuits in one overland journey, south to north through Dodoma — the only route we run that crosses the whole country by road.',
+    summary: 'Southern Tanzania and Northern Tanzania in one overland journey through Dodoma — the only route we run that crosses the whole country by road.',
     overview: 'Twenty days from the Rufiji to Lake Natron, driving the length of Tanzania rather than flying over it. The middle of the trip crosses the central plateau through Dodoma, which nobody sees on a normal safari.',
     highlights: [
-      'Every major park on both circuits',
+      'Every major park in both regions',
       'The drive across the central plateau through Dodoma',
       'Three days in Ruaha, including a night drive and a walking safari',
       'The Mara River in the northern Serengeti',
@@ -27,6 +28,7 @@ export const across: Entry[] = [
   },
   {
     slug: 'southern-highlands-ruaha-zanzibar-14-day',
+    bestTime: 'September to October is usually a useful compromise for the highland walks, Ruaha game viewing and Zanzibar beach days. Kitulo flowers instead favour the wetter November to April season; choosing them means accepting rain on the trails and checking Ruaha camp access. June to August can be cold and foggy on the plateau.',
     source: '14-day-tanzania-southern-highlands-wildlife-zanzibar-escape',
     title: 'Southern Highlands, Ruaha & Zanzibar',
     days: 14,
@@ -51,8 +53,9 @@ export const across: Entry[] = [
   },
   {
     slug: 'south-and-mafia-17-day',
+    bestTime: 'June to October usually gives a good balance for Ruaha and Nyerere game viewing, Udzungwa walking and the Mafia coast. If whale sharks are a priority, discuss later dates and the safari trade-off separately; sea crossings depend on weather.',
     source: '17-day-safari-adventure-and-relaxation-on-mafia-island',
-    title: 'The South & Mafia Island',
+    title: 'Southern Tanzania & Mafia Island',
     days: 17,
     region: 'across',
     destinations: ['Ruaha', 'Mikumi', 'Udzungwa', 'Nyerere', 'Mafia Island'],
@@ -64,7 +67,7 @@ export const across: Entry[] = [
     image: 'destinations/coast/mafia-island-aerial.jpg',
     alt: 'The reef and shallows of Mafia Island from the air',
     summary: 'Four southern parks over twelve days, then the boat to Mafia — a marine park where whale sharks feed off the north coast in season.',
-    overview: 'The long southern circuit followed by a genuine stop rather than a beach afterthought. Mafia is a marine park, not a resort island, and the crossing from Nyamisati by boat is part of the point.',
+    overview: 'An extended journey through Southern Tanzania followed by a genuine stop rather than a beach afterthought. Mafia is a marine park, not a resort island, and the crossing from Nyamisati by boat is part of the point.',
     highlights: [
       'Four days at Ruaha, longer than any other route we run',
       'A full day of boat safari on the Rufiji at Nyerere',
@@ -75,6 +78,7 @@ export const across: Entry[] = [
   },
   {
     slug: 'south-zanzibar-luxury-14-day',
+    bestTime: 'June to October usually combines strong Ruaha and Nyerere game viewing with drier Zanzibar beach days. In the wet season, confirm camp openings and river activities before arranging flights; island boat outings still depend on sea conditions.',
     source: '14day-luxury-safari-zanzibar',
     title: 'Ruaha, Nyerere & Zanzibar — Fly-In',
     days: 14,
@@ -99,6 +103,7 @@ export const across: Entry[] = [
   },
   {
     slug: 'mahale-ruaha-7-day',
+    bestTime: 'June to October is usually the best overlap between Mahale chimpanzee tracking and Ruaha game viewing. Forest rain and changing chimpanzee locations can lengthen the walks, while flight and lake-transfer arrangements need confirming for your dates.',
     source: 'wc02-mahale-chimpanzee-safari',
     ref: 'WC02',
     title: 'Mahale Chimpanzees & Ruaha',
@@ -125,9 +130,10 @@ export const across: Entry[] = [
   },
   {
     slug: 'south-west-fly-in-22-day',
+    bestTime: 'June to October generally suits the dry-season game viewing in Katavi and Ruaha, Mahale chimpanzee walks and the Zanzibar and Pemba coast. Rain can affect remote camp operations; island boats and lake transfers need separate weather checks.',
     source: 'ts03-tanzania-southern-western-circuits-fly-inn-safari',
     ref: 'TS03',
-    title: 'Southern & Western Circuits by Air',
+    title: 'Southern Tanzania & Western Tanzania by Air',
     days: 22,
     region: 'across',
     destinations: ['Mikumi', 'Nyerere', 'Ruaha', 'Katavi', 'Mahale', 'Zanzibar', 'Pemba'],
@@ -150,9 +156,10 @@ export const across: Entry[] = [
   },
   {
     slug: 'north-and-south-20-day',
+    bestTime: 'June to October usually gives the most consistent conditions for the northern and southern parks, the Kolo visit and Udzungwa walking. This long road journey is more vulnerable to wet tracks than a single-park stay; confirm Nyerere access in the rains.',
     source: 'ts01-explore-the-northern-and-southern-tanzania',
     ref: 'TS01',
-    title: 'North & South in Twenty Days',
+    title: 'Northern Tanzania & Southern Tanzania in Twenty Days',
     days: 20,
     region: 'across',
     destinations: ['Lake Manyara', 'Serengeti', 'Ngorongoro', 'Tarangire', 'Kolo', 'Ruaha', 'Udzungwa', 'Mikumi', 'Nyerere'],
@@ -175,9 +182,10 @@ export const across: Entry[] = [
   },
   {
     slug: 'honeymoon-north-zanzibar-13-day',
+    bestTime: 'June to October usually balances the northern game drives with Zanzibar beach time; January and February are a greener safari alternative. The Menai Bay sailing day depends on sea weather and tides, and migration viewing needs a separately positioned route.',
     source: 'ts02-tanzania-honeymoon-safari',
     ref: 'TS02',
-    title: 'Honeymoon — North & Zanzibar',
+    title: 'Honeymoon — Northern Tanzania & Zanzibar',
     days: 13,
     region: 'across',
     destinations: ['Lake Manyara', 'Serengeti', 'Ngorongoro', 'Stone Town', 'Menai Bay'],
@@ -200,9 +208,10 @@ export const across: Entry[] = [
   },
   {
     slug: 'west-south-mafia-21-day',
+    bestTime: 'July to October usually offers a good overlap for Gombe chimpanzee tracking, southern game drives, Udzungwa walking and the Mafia stay. Whale-shark interests may call for later dates, with a wetter safari trade-off; lake and sea transfers remain weather-dependent.',
     source: 'ts04-africa-relaxation-wildlife-safari',
     ref: 'TS04',
-    title: 'Gombe, the South & Mafia Island',
+    title: 'Gombe, Southern Tanzania & Mafia Island',
     days: 21,
     region: 'across',
     destinations: ['Gombe', 'Ruaha', 'Udzungwa', 'Mikumi', 'Nyerere', 'Mafia Island'],
@@ -225,6 +234,10 @@ export const across: Entry[] = [
   },
   {
     slug: 'machame-northern-safari-zanzibar-22-day',
+    bestTime: 'June to October generally suits the Machame climb, northern safari and Zanzibar coast together. January and February are another climbing window with greener parks; April and May bring more rain on the mountain and during the safari.',
+    travelStyle: 'Camping trek, wildlife safari & beach · Road transfers and flights',
+    accommodation: { label: 'Mountain camping & lodges', description: 'Mountain tents on Machame, followed by safari camps or lodges and hotel nights on Zanzibar, as listed in the programme.' },
+    gettingAround: 'Walk the Machame route with your mountain guide and crew, then travel by road through the northern safari parks. The route flies to Zanzibar, with local transfers on the island.',
     source: 'ts05-kilimanjaro-tanzania-wildlife-culture-zanzibar',
     ref: 'TS05',
     title: 'Machame, Classic Northern Safari & Zanzibar',
@@ -250,6 +263,10 @@ export const across: Entry[] = [
   },
   {
     slug: 'lemosho-migration-zanzibar-22-day',
+    bestTime: 'July to September usually offers the best overlap for the Lemosho climb, northern Serengeti migration and Zanzibar beach days. The herds follow rainfall and river crossings are uncertain; camp locations must suit the dates of the safari leg.',
+    travelStyle: 'Camping trek, migration safari & beach · Road transfers and flights',
+    accommodation: { label: 'Mountain camping & lodges', description: 'Mountain camps on Lemosho, then the safari camps or lodges and Zanzibar hotel stays listed against each day.' },
+    gettingAround: 'The Lemosho climb is on foot with a mountain guide and crew. Road transfers and game drives cover the northern safari, followed by the flight to Zanzibar and local island transfers.',
     source: '22-day-kilimanjaro-climb-safari-zanzibar-escape',
     title: 'Lemosho, Northern Migration & Zanzibar',
     days: 22,
@@ -274,6 +291,7 @@ export const across: Entry[] = [
   },
   {
     slug: 'northern-safari-zanzibar-honeymoon-11-day',
+    bestTime: 'June to October and January to February generally combine northern game viewing with drier Zanzibar beach days. Serengeti wildlife lives here year-round, but herd location changes; the island boat excursions depend on local sea conditions.',
     source: '11-day-tanzania-safari-zanzibar-beach-adventure',
     title: 'Northern Safari & Zanzibar — Honeymoon',
     days: 11,
@@ -298,6 +316,7 @@ export const across: Entry[] = [
   },
   {
     slug: 'northern-safari-usambara-zanzibar-15-day',
+    bestTime: 'June to October usually offers a good balance for northern game drives, Usambara and Magoroto walking, and Zanzibar beach time. Mountain paths can still be damp; the March to May rains make the walking and road sections less predictable.',
     source: 'nc25-tanzania-safari-and-zanzibar',
     ref: 'NC25',
     title: 'Northern Safari, Usambara & Zanzibar',

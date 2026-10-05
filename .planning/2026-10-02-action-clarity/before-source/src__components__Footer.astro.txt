@@ -1,0 +1,53 @@
+---
+import { regions, site } from '../content/site';
+---
+<footer>
+  <div class="footer-grid">
+    <div>
+      <a class="footer-brand" href="/" aria-label="Terra Tanganyika — home"><img src="/assets/brand/terra-tanganyika.png" alt="Terra Tanganyika Safaris" width="629" height="170" /></a>
+      <p>At Terra Tanganyika, we specialize in crafting extraordinary and authentic safari adventures that immerse you in the heart of Tanzania’s stunning landscapes, rich wildlife, and diverse cultures.</p>
+    </div>
+    <nav aria-label="Regions">
+      <h4>Regions</h4>
+      <div class="links">{regions.map(region => <a href={region.href}>{region.name}</a>)}</div>
+    </nav>
+    <div>
+      <h4>Get in touch</h4>
+      <div class="links">
+        <span>{site.location}</span>
+        <a href={site.phoneHref}>{site.phone}</a>
+        <a class="break" href={`mailto:${site.email}`}>{site.email}</a>
+      </div>
+    </div>
+    <div>
+      <h4>Working under known regulatories</h4>
+      <div class="regulators">
+        <img src="/assets/partners/tanapa.png" alt="Tanzania National Parks (TANAPA)" />
+        <img src="/assets/partners/tato.png" alt="Tanzania Association of Tour Operators (TATO)" />
+        <img src="/assets/partners/ttb.png" alt="Tanzania Tourist Board" />
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="colophon"><p>Copyright © {new Date().getFullYear()} Terra Tanganyika, All rights reserved. <a href="/photo-credits/">Photograph credits</a></p></div>
+
+<style>
+  footer{width:100%;background:var(--slate);color:#fff}
+  .footer-grid{max-width:var(--shell);margin-inline:auto;padding:var(--space-footer) var(--pad);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:40px}
+  .footer-brand{display:inline-block;margin-bottom:24px}
+  .footer-brand img{width:220px;height:auto}
+  footer p{font-size:var(--text-body);line-height:1.75;color:rgb(255 255 255 / .85);max-width:36ch}
+  h4{font-family:var(--font-sans);font-size:var(--text-ui);font-weight:600;line-height:1.5;color:#fff;margin-bottom:16px}
+  .links{display:flex;flex-direction:column;gap:8px;font-size:var(--text-body);color:rgb(255 255 255 / .85)}
+  .links a{color:rgb(255 255 255 / .85)}
+  .links a:hover{color:var(--accent)}
+  .break{word-break:break-word}
+  .regulators{display:flex;flex-wrap:wrap;gap:14px;align-items:center;background:var(--paper);border-radius:6px;padding:12px 14px;max-width:280px}
+  .regulators img:nth-child(1){height:42px;width:auto}
+  .regulators img:nth-child(2){height:38px;width:auto}
+  .regulators img:nth-child(3){height:32px;width:auto}
+  .colophon{width:100%;background:var(--slate);border-top:1px solid rgb(255 255 255 / .15);padding:24px 0}
+  .colophon p{max-width:var(--shell);margin-inline:auto;padding-inline:var(--pad);text-align:left;font-size:var(--text-small);line-height:1.6;color:rgb(255 255 255 / .85)}
+  .colophon a{color:rgb(255 255 255 / .85);border-bottom:1px solid rgb(255 255 255 / .35)}
+  .colophon a:hover{color:var(--accent);border-bottom-color:var(--tt-gold)}
+</style>

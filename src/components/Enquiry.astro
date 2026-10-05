@@ -1,9 +1,9 @@
 ---
 import { site } from '../content/site';
 ---
-<dialog id="enquiry" class="enquiry" aria-label="Make an enquiry">
+<dialog id="enquiry" class="enquiry" aria-labelledby="enquiry-title">
   <button type="button" class="close" aria-label="Close">✕</button>
-  <h2 class="h-md">Make your booking today <em>with us.</em></h2>
+  <h2 id="enquiry-title" class="h-md">Let’s plan <em>your journey</em></h2>
   <p class="note">Tell us the shape of the trip and we will come back with a route, not a catalogue.</p>
   <form data-email={site.email}>
     <input name="name" placeholder="Name" aria-label="Name" autocomplete="name" required maxlength="100" />
@@ -46,7 +46,7 @@ import { site } from '../content/site';
   .enquiry{border:0;padding:clamp(24px,4vw,42px);padding-top:56px;background:var(--paper);color:var(--ink);border-radius:6px;max-width:520px;width:calc(100% - 48px);position:fixed;margin:auto}
   .enquiry::backdrop{background:rgb(22 26 29 / .72)}
   .close{position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;border:1px solid var(--rule);background:transparent;color:var(--slate)}
-  h2{max-width:16ch}
+  h2{font-size:var(--text-h3);max-width:16ch}
   .note{margin:14px 0 22px}
   form{display:flex;flex-direction:column;gap:12px}
   input,textarea{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;font-size:var(--text-body);background:#fff;color:var(--ink);width:100%}

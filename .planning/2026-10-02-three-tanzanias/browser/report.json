@@ -1,0 +1,29 @@
+[
+  {
+    "width": 1440,
+    "regionCounts": {
+      "northern": 30,
+      "southern": 36,
+      "western": 4
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "regionCounts": {
+      "northern": 30,
+      "southern": 36,
+      "western": 4
+    },
+    "errors": []
+  },
+  {
+    "width": 320,
+    "regionCounts": {
+      "northern": 30,
+      "southern": 36,
+      "western": 4
+    },
+    "errors": []
+  }
+]

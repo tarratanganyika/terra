@@ -96,7 +96,7 @@ const story = [
       <div class="hero-scrim"></div>
       <div class="hero-copy">
         <p class="kicker on-image">Travel with purpose</p>
-        <h1 style="max-width:18ch">Save the mountains. Preserve <em>the stories</em>.</h1>
+        <h1 style="max-width:18ch">Save the mountains. Preserve <em>the stories</em></h1>
         <p class="lede" style="max-width:44ch">Kilimanjaro is more than a summit. It is water, forest, livelihood and home.</p>
       </div>
     </section>
@@ -202,7 +202,7 @@ const story = [
       <p class="lede" data-reveal>Ask us about the project, our partners and how your journey connects to the work.</p>
       <div class="cta-row" data-reveal>
         <button type="button" class="pill" data-enquire>Ask about the project</button>
-        <a class="pill-ghost" href="/mt-trekking/">Compare the routes</a>
+        <a class="rule-link" href="/mt-trekking/">Compare the routes <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
@@ -235,7 +235,7 @@ const story = [
   .ticks li::before{content:'';position:absolute;left:0;top:1.4em;width:10px;height:2px;background:var(--tt-gold)}
   .objectives{margin-top:34px;counter-reset:objective;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 40px}
   .objectives li{counter-increment:objective;display:grid;grid-template-columns:2.5rem 1fr;gap:12px;padding:16px 0;font-size:var(--text-body);line-height:1.6;color:#dedede}
-  .objectives li::before{content:counter(objective,decimal-leading-zero);font-size:var(--text-label);font-weight:600;line-height:2.6;color:var(--tt-gold-hover)}
+  .objectives li::before{content:counter(objective,decimal-leading-zero);font-size:var(--text-label);font-weight:600;line-height:2.6;color:var(--accent)}
   .story{margin-top:34px}
   .story>li{display:grid;gap:20px clamp(24px,4vw,56px);align-items:center;padding-block:clamp(28px,3vw,40px)}
   .story .shot{aspect-ratio:16/10}

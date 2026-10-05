@@ -3,6 +3,7 @@ import SiteLayout from '../../layouts/SiteLayout.astro';
 import Photo from '../../components/Photo.astro';
 import JourneyCard from '../../components/JourneyCard.astro';
 import '../../styles/reveal.css';
+import { regionNames } from '../../content/site';
 import { published, recommended } from '../../content/itineraries';
 
 /** Page order is the brief's, not the map's: the lake first, then the two forests standing
@@ -16,20 +17,20 @@ const arrivals = [
   ['Kigoma', 'Fly from Dar es Salaam, about two and a half hours. Or take the Central Line train, which is two nights when it runs to time.', '1 night'],
   ['Gombe', 'A boat north along the shore from Kigoma, one to two hours. There is no road in. You land on the beach and walk up.', '2 nights'],
   ['Mahale', 'Light aircraft to the airstrip, then a boat down the shore. Nothing inside the park moves on wheels, including you.', '3–4 nights'],
-  ['Katavi', 'Light aircraft, on the same scheduled circuit that serves Mahale — which is why the two are almost always flown together.', '3 nights'],
+  ['Katavi', 'Light aircraft, on the same scheduled flight route that serves Mahale — which is why the two are almost always flown together.', '3 nights'],
 ];
 
 const journeys = recommended.filter(journey => journey.region === 'western').slice(0, 3);
 const journeyCount = published.filter(journey => journey.region === 'western').length;
 ---
-<SiteLayout hero title="The West" description="Lake Tanganyika, Mahale, Gombe, Kigoma and Katavi — chimpanzees tracked on foot in a park with no roads, the second-deepest lake in the world, and a floodplain almost nobody reaches.">
+<SiteLayout hero title={regionNames.western} description="Lake Tanganyika, Mahale, Gombe, Kigoma and Katavi — chimpanzees tracked on foot in a park with no roads, the second-deepest lake in the world, and a floodplain almost nobody reaches.">
   <main id="main">
 
     <section class="hero west-hero">
       <Photo name="destinations/west/lake-tanganyika.jpg" alt="Forested hills dropping to the shore of Lake Tanganyika, the far side of the water lost in haze" class="cover" position="50% 52%" eager sizes="100vw" widths={[800, 1280, 1920]} />
       <div class="hero-scrim"></div>
       <div class="hero-copy">
-        <p class="kicker on-image">Chapter three — the west</p>
+        <p class="kicker on-image">Chapter three — {regionNames.western}</p>
         <h1 style="max-width:22ch">The road ends before the journey <em>does</em></h1>
       </div>
     </section>
@@ -108,7 +109,8 @@ const journeyCount = published.filter(journey => journey.region === 'western').l
       <div class="gombe">
         <div class="gombe-copy" data-reveal>
           <p class="kicker place-mark"><span>{mark('gombe')}</span>Gombe</p>
-          <h2 class="gombe-quote">Twelve valleys running down to the water, thirty-five square kilometres in total, and the longest continuous study of wild chimpanzees anywhere.</h2>
+          <h2>Twelve valleys, <em>one long study</em></h2>
+          <p class="lede">Twelve valleys running down to the water, thirty-five square kilometres in total, and the longest continuous study of wild chimpanzees anywhere.</p>
           <p class="prose" style="margin-top:24px">Jane Goodall started work here in July 1960, and the Kasekela community has been watched almost daily since. That record is the park's real subject — the individuals are known by name across five generations, and the behaviour that rewrote the textbooks was first written down on this hillside.</p>
           <p class="prose">It is the smallest national park in Tanzania and there is still no road into it. The boat drops you on the beach, and the walking starts immediately and goes uphill. The chimpanzees range where they want to; some mornings they are twenty minutes from the shore and some mornings they are not.</p>
         </div>
@@ -172,7 +174,7 @@ const journeyCount = published.filter(journey => journey.region === 'western').l
 
     <section class="shell pt-md">
       <div class="split" data-reveal>
-        <h2 class="h-md" style="max-width:20ch">Journeys through <em>the west</em></h2>
+        <h2 class="h-md" style="max-width:20ch">Journeys through <em>{regionNames.western}</em></h2>
         <p class="prose" style="max-width:46ch">Routes that already run between these places, by air and by boat. Any of them can be lengthened, shortened or rebuilt around the week you can travel.</p>
       </div>
       <div class="journeys">
@@ -185,8 +187,8 @@ const journeyCount = published.filter(journey => journey.region === 'western').l
       <h2 style="max-width:20ch">The distance is <em>the point</em></h2>
       <p class="lede">Eleven nights is a realistic minimum for Mahale and Katavi together. Tell us the days you have and we will say what actually fits inside them.</p>
       <div class="cta-row">
-        <button type="button" class="pill" data-enquire>Plan the west</button>
-        <a class="pill-ghost" href="/destinations/coast-and-islands/">Next: the coast <span aria-hidden="true">→</span></a>
+        <button type="button" class="pill" data-enquire>Plan {regionNames.western}</button>
+        <a class="rule-link" href="/#regions">Explore all three Tanzanias <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
@@ -198,8 +200,8 @@ const journeyCount = published.filter(journey => journey.region === 'western').l
   .west-hero .hero-copy{padding-bottom:50px}
 
   .place-mark{display:flex;align-items:baseline;gap:12px}
-  .place-mark span{flex-shrink:0;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:1.375rem;font-weight:400;letter-spacing:0;color:var(--tt-gold)}
-  .place-mark.on-dark span{color:var(--tt-gold-hover)}
+  .place-mark span{flex-shrink:0;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-body);font-weight:400;letter-spacing:0;color:var(--accent)}
+  .place-mark.on-dark span{color:var(--accent)}
 
   /* ---- the depth section: the north's map is a line and the south's is an area.
          The west's only drawn plate points downwards, because that is where the lake goes. ---- */
@@ -217,8 +219,8 @@ const journeyCount = published.filter(journey => journey.region === 'western').l
   /* Mahale runs edge to edge before it says anything, and the type is the largest on the page. */
   .approach-wide{margin-top:var(--space-chapter)}
   .approach-wide>*{height:clamp(220px,34vw,620px);border-radius:0}
-  .mahale-band{padding:var(--space-section-lg) 0 var(--space-section-lg)}
-  .mahale-title{font-size:clamp(2.25rem,6.4vw,4.5rem);line-height:1.05;max-width:16ch;margin-top:16px;color:#f1f1f1}
+  .mahale-band{padding:var(--space-section-half) 0}
+  .mahale-title{font-size:var(--text-h2);line-height:1.05;max-width:16ch;margin-top:16px;color:#f1f1f1}
   .mahale-copy{margin-top:clamp(24px,3.4vw,44px);columns:2;column-gap:clamp(28px,5vw,72px)}
   .mahale-copy .prose{color:var(--rule)}
   .mahale-copy .prose+.prose{margin-top:18px}
@@ -236,13 +238,14 @@ const journeyCount = published.filter(journey => journey.region === 'western').l
   /* Gombe holds one narrow column and two tall frames. Nothing here is wide. */
   .gombe{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,.55fr);gap:clamp(28px,5vw,80px);align-items:start}
   .gombe-copy{max-width:46ch}
-  .gombe-quote{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-h3);line-height:1.2;color:var(--slate);max-width:26ch;margin-top:16px}
+  .gombe h2{max-width:20ch;margin-top:16px}
+  .gombe .lede{max-width:43ch;margin-top:20px}
   /* Two tall frames stacked, not a row: Gombe is a narrow park and the column says so. */
   .gombe-frames{display:grid;gap:clamp(10px,1.6vw,16px)}
   .gombe-frames>.shot{aspect-ratio:4/5}
   .gombe+.caption{margin-top:26px}
 
-  .kigoma-band{padding:var(--space-section-md) 0}
+  .kigoma-band{padding:var(--space-section-half) 0}
   .kigoma{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
   .kigoma-frames{display:grid;gap:clamp(10px,1.6vw,16px)}
   .kigoma-pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.6vw,16px)}
@@ -252,7 +255,7 @@ const journeyCount = published.filter(journey => journey.region === 'western').l
   .katavi-wide{margin:var(--space-chapter) 0 0}
   .katavi-wide :global(img){border-radius:0}
   .katavi-wide figcaption{max-width:56ch;margin:14px 0 0}
-  .katavi-band{padding:var(--space-section-lg) 0 var(--space-page-end)}
+  .katavi-band{padding:var(--space-section-half) 0}
   .katavi-head{max-width:30ch}
   .katavi-copy{margin-top:clamp(20px,2.6vw,32px);max-width:44ch}
   .katavi-copy .prose{color:var(--rule)}

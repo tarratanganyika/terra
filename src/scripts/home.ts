@@ -54,7 +54,7 @@ function slideshow(root: HTMLElement, groups: HTMLElement[][], dots: HTMLButtonE
     paused = !paused;
     playback.setAttribute('aria-pressed', String(paused));
     playback.setAttribute('aria-label', `${paused ? 'Play' : 'Pause'} ${label}`);
-    playback.textContent = label === 'slideshow' ? (paused ? '▶' : '❙❙') : (paused ? 'Play' : 'Pause');
+    playback.textContent = paused ? 'Play' : 'Pause';
     schedule();
   });
   interaction.addEventListener('pointerenter', event => { hovered = finePointer.matches && event.pointerType === 'mouse'; schedule(); });
@@ -91,7 +91,6 @@ const search = home.querySelector<HTMLInputElement>('#journey-search')!;
 const count = home.querySelector<HTMLElement>('#journey-count')!;
 const browse = home.querySelector<HTMLAnchorElement>('#browse-journeys')!;
 const playback = home.querySelector<HTMLButtonElement>('[data-journey-playback]')!;
-const collectionRegions: Record<string, string> = { North: 'northern', South: 'southern', West: 'western', Coast: 'coast', 'Across Tanzania': 'across' };
 let region = 'All';
 let paused = false;
 let visible = false;
@@ -127,7 +126,7 @@ const sync = () => {
   playback.hidden = reduced.matches || overflow <= cardStep;
   playback.setAttribute('aria-pressed', String(paused));
   playback.setAttribute('aria-label', paused ? 'Play journeys' : 'Pause journeys');
-  playback.textContent = paused ? 'Play journeys' : 'Pause journeys';
+  playback.textContent = paused ? 'Play' : 'Pause';
   if (canGlide()) {
     if (!frame) { offset = track.scrollLeft; frame = requestAnimationFrame(glide); }
   } else stop();
@@ -169,8 +168,9 @@ const applyFilters = () => {
   });
   track.scrollLeft = offset = 0;
   count.textContent = shown ? `${shown} of ${cards.length} journeys to inspire your own.` : 'No featured journeys match. Try another place or browse the collection.';
-  browse.href = region === 'All' ? '/itineraries/' : `/itineraries/?region=${collectionRegions[region]}#journeys`;
-  browse.textContent = region === 'All' ? 'Browse every journey →' : `Browse ${region === 'Across Tanzania' ? 'across Tanzania' : `the ${region.toLowerCase()}`} →`;
+  browse.href = region === 'All' ? '/itineraries/' : `/itineraries/?region=${region}#journeys`;
+  const regionLabel = chips.find(chip => chip.dataset.filter === region)?.textContent?.trim();
+  browse.textContent = region === 'All' ? 'Browse every journey →' : `Browse ${regionLabel} →`;
   measure();
 };
 chips.forEach(chip => chip.addEventListener('click', () => {

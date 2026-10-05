@@ -4,7 +4,7 @@ import { chromium } from 'playwright';
 
 const base = process.env.TERRA_URL || 'http://127.0.0.1:3000';
 const artifactDir = process.env.TERRA_ARTIFACT_DIR || '.planning/2026-09-05-terra-rebuild/browser';
-const routes = ['/', '/destinations/northern-tanzania/', '/destinations/southern-tanzania/', '/destinations/western-tanzania/', '/destinations/coast-and-islands/', '/itineraries/', '/mt-trekking/', '/cultural/', '/terra-tanganyika/', '/faqs/', '/contacts/', '/travel-with-purpose/save-the-mountains/'];
+const routes = ['/', '/destinations/northern-tanzania/', '/destinations/southern-tanzania/', '/destinations/western-tanzania/', '/itineraries/', '/mt-trekking/', '/cultural/', '/terra-tanganyika/', '/faqs/', '/contacts/', '/travel-with-purpose/save-the-mountains/'];
 await mkdir(artifactDir, { recursive: true });
 const browser = await chromium.launch({ headless: true });
 const failures = [];
@@ -79,7 +79,7 @@ try {
       assert.equal(await toggle.getAttribute('aria-expanded'), 'false');
       assert.equal(await toggle.evaluate(el => el === document.activeElement), true);
       await page.goto(`${base}/contacts/?region=West`);
-      assert.equal(await page.getByLabel('Where are you drawn to?').inputValue(), 'West');
+      assert.equal(await page.getByLabel('Where are you drawn to?').inputValue(), 'Western Tanzania');
       await page.getByRole('button', { name: 'Prepare my email' }).click();
       assert.equal(await page.locator('#enquiry-form').isVisible(), true);
       await page.getByLabel('Your name').fill('Test Traveller');
@@ -117,7 +117,7 @@ try {
       assert.equal(await page.locator('.panel-media [data-panel="2"]').isVisible(), true, 'Experience panels cycle');
       // The media layer keeps panel 0 painted underneath as the base of the crossfade, so the copy is what proves the swap.
       assert.equal(await page.locator('.panel-copy [data-panel="0"]').isVisible(), false, 'Only one experience shows at a time');
-      await page.locator('[data-filter="Coast"]').click();
+      await page.locator('[data-filter="western"]').click();
       assert.equal(await page.locator('.journey:visible').count(), 1, 'Journey filters narrow the grid');
       await page.goto(`${base}/mt-trekking/`);
       await page.locator('[data-route="5"]').click();

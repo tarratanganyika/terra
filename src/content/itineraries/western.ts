@@ -3,6 +3,7 @@ import type { Entry } from './index';
 export const western: Entry[] = [
   {
     slug: 'gombe-fly-in-4-day',
+    bestTime: 'July to October usually gives favourable conditions for Gombe chimpanzee tracking and forest walks. Tracking is possible outside this window but can take longer on wet paths; the Kigoma boat transfer depends on lake weather.',
     source: 'wc01-4-days-gombe-fly-in-safari-chimpanzee-trekking-tour',
     ref: 'WC01',
     title: 'Gombe by Air — Four Days',
@@ -29,6 +30,7 @@ export const western: Entry[] = [
   },
   {
     slug: 'mahale-4-day',
+    bestTime: 'May to October is usually the preferred window for Mahale chimpanzee tracking, with drier forest paths. Rain is possible in any month, and the chimpanzees choose their own location; boat transfers depend on Lake Tanganyika conditions.',
     source: 'wc03-4-days-mahale-mountains-safari',
     ref: 'WC03',
     title: 'Mahale in Four Days',
@@ -55,6 +57,7 @@ export const western: Entry[] = [
   },
   {
     slug: 'mahale-5-day-from-dar',
+    bestTime: 'May to October generally suits the Mahale forest walks and chimpanzee tracking days. The route from Dar also needs coordinated flights and a lake transfer; wetter months can change camp access and make the paths slower.',
     source: '5-days-mahale-mountain-national-park-safari-from-dar-es-salaam',
     title: 'Mahale in Five Days, from Dar',
     days: 5,
@@ -80,6 +83,7 @@ export const western: Entry[] = [
   },
   {
     slug: 'gombe-day-trip-from-kigoma',
+    bestTime: 'July to October usually improves the chances of a manageable chimpanzee search at Gombe. On a day trip, long tracking walks and weather on the boat crossing can limit the visit; a sighting cannot be promised.',
     source: 'gombe-safari-from-kigoma-top-day-trip-experience',
     title: 'Gombe in a Day, from Kigoma',
     days: 1,

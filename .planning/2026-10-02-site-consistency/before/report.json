@@ -1,0 +1,5073 @@
+{
+  "reports": [
+    {
+      "route": "/",
+      "width": 1440,
+      "status": 200,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Remarkable Safaris",
+          "size": 80,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "-2px"
+        },
+        {
+          "tag": "H2",
+          "text": "Tanzania is beyond.",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Four Tanzanias, and they are not alike",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Tanzania beyond the classic safari.",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Walk with chimpanzees in Mahale",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Travel with purpose.",
+          "size": 50,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Ways to start",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Tell us where you want to wake up",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "P",
+          "text": "TANZANIA · THE WHOLE BOOK",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Explore",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "The North",
+          "size": 15,
+          "color": "rgb(217, 162, 26)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "The South",
+          "size": 15,
+          "color": "rgb(217, 162, 26)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "The West",
+          "size": 15,
+          "color": "rgb(217, 162, 26)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "The Coast",
+          "size": 15,
+          "color": "rgb(217, 162, 26)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Go further",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Mahale Mountains",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Why travel with us",
+          "size": 15,
+          "color": "rgb(217, 162, 26)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "What we offer",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Northern Circuit",
+          "size": 15,
+          "color": "rgb(241, 241, 241)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Northern Circuit",
+          "size": 15,
+          "color": "rgb(241, 241, 241)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Western Circuit",
+          "size": 15,
+          "color": "rgb(241, 241, 241)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Southern Circuit",
+          "size": 15,
+          "color": "rgb(241, 241, 241)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Across Tanzania",
+          "size": 15,
+          "color": "rgb(241, 241, 241)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Southern Circuit",
+          "size": 15,
+          "color": "rgb(241, 241, 241)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Coast & Islands",
+          "size": 15,
+          "color": "rgb(241, 241, 241)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Northern Circuit",
+          "size": 15,
+          "color": "rgb(241, 241, 241)",
+          "weight": "400",
+          "tracking": "1.2px"
+        }
+      ],
+      "sizes": [
+        13,
+        15,
+        16,
+        18,
+        20,
+        24,
+        32,
+        40,
+        50,
+        60,
+        80,
+        112
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 104,
+        "content": 104,
+        "footer": 152
+      },
+      "words": 643,
+      "brokenImages": [],
+      "contrastRuns": 139,
+      "contrastFailures": [
+        {
+          "text": "Northern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Southern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Western Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Itineraries",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Why Travel With Us",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "beyond",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "not alike",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "The North",
+          "ratio": 2.04,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(217, 162, 26)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Migration, Kilimanjaro & Ngorongoro",
+          "ratio": 1,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(241, 241, 241)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "The Tanzania of legendary safaris, volcani",
+          "ratio": 1.19,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(222, 222, 222)",
+          "size": 20,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Explore the north",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 16,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "→",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 16,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "The South",
+          "ratio": 2.04,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(217, 162, 26)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Ruaha, Nyerere & Wild Tanzania",
+          "ratio": 1,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(241, 241, 241)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Vast wilderness, fewer vehicles and some o",
+          "ratio": 1.19,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(222, 222, 222)",
+          "size": 20,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Explore the south",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 16,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "→",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 16,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "The West",
+          "ratio": 2.04,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(217, 162, 26)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Chimpanzees & Lake Tanganyika",
+          "ratio": 1,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(241, 241, 241)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Remote forests, extraordinary primates and",
+          "ratio": 1.19,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(222, 222, 222)",
+          "size": 20,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Explore the west",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 16,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "→",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 16,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "The Coast",
+          "ratio": 2.04,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(217, 162, 26)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Islands, Reefs & Swahili Culture",
+          "ratio": 1,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(241, 241, 241)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Zanzibar, Mafia, Pangani and a coastline s",
+          "ratio": 1.19,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(222, 222, 222)",
+          "size": 20,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Explore the coast",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 16,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "→",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 16,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "classic safari",
+          "ratio": 2.17,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(222, 222, 222)",
+          "inHeader": false
+        },
+        {
+          "text": "Mahale Mountains",
+          "ratio": 2.17,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(222, 222, 222)",
+          "inHeader": false
+        },
+        {
+          "text": "start",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "⌕",
+          "ratio": 4.29,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(122, 122, 122)",
+          "size": 13,
+          "component": "?",
+          "ground": "rgb(255, 255, 255)",
+          "inHeader": false
+        },
+        {
+          "text": "wake up",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route": "/destinations/northern-tanzania/",
+      "width": 1440,
+      "status": 200,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "You know the names",
+          "size": 84,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "-2.1px"
+        },
+        {
+          "tag": "H2",
+          "text": "Everything hangs off one line",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Grass, then rain, then everything following both",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "A collapsed volcano, still standing",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "The coolest lava on earth",
+          "size": 50,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Baobabs, and a river that decides things",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Escarpment on one side, groundwater forest at its foot, a soda lake below full of birds. Twenty minu",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Where the north runs out",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Five ecosystems, one walk",
+          "size": 50,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Journeys through the north",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Ten Days with the Migration",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Kilimanjaro by the Lemosho Route",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "The Northern Circuit in Eight Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "The landmarks were only the beginning",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "P",
+          "text": "Chapter one — the north",
+          "size": 15,
+          "color": "rgb(255, 255, 255)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "The north, in perspective",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "The shape of it",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "01Serengeti — a system, not a place",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "December to March",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "May to July",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "July to September",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "02Ngorongoro — geology first",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "03Natron — the caustic end of the rift",
+          "size": 15,
+          "color": "rgb(217, 162, 26)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "04Tarangire — vertical country",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "05Manyara — the transition",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "06Mkomazi — the empty quarter",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "07Kilimanjaro — the north also rises",
+          "size": 15,
+          "color": "rgb(217, 162, 26)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Northern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Northern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Northern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        }
+      ],
+      "sizes": [
+        15,
+        16,
+        18,
+        20,
+        22,
+        24,
+        32,
+        40,
+        50,
+        60,
+        84,
+        117.6
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 104,
+        "content": 104,
+        "footer": 152
+      },
+      "words": 1476,
+      "brokenImages": [],
+      "contrastRuns": 219,
+      "contrastFailures": [
+        {
+          "text": "Northern Tanzania",
+          "ratio": 2.04,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(217, 162, 26)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Southern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Western Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Itineraries",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Why Travel With Us",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "one line",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "following both",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "still standing",
+          "ratio": 2.17,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(222, 222, 222)",
+          "inHeader": false
+        },
+        {
+          "text": "decides things",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "runs out",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "the north",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "the beginning",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route": "/destinations/southern-tanzania/",
+      "width": 1440,
+      "status": 200,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "The quiet half",
+          "size": 80,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Two parks the size of small countries",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "You travel this one by water",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Big, dry, and almost nobody there",
+          "size": 72,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "No roads through it, only paths",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Open country, five hours from the city",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "The only park with a beach",
+          "size": 50,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Journeys through the south",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Mikumi, Ruaha & Udzungwa",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Ruaha by Air — Three Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Saadani in Three Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Quiet is the whole point",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "P",
+          "text": "Chapter two — the south",
+          "size": 15,
+          "color": "rgb(255, 255, 255)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Why you fly",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "01Nyerere — the river decides",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "02Ruaha — the deep end",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "03Udzungwa — the page turns green",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "04Uluguru — the other Eastern Arc",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "05Mikumi — the one you can drive to",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "06Saadani — where it stops being land",
+          "size": 15,
+          "color": "rgb(217, 162, 26)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Southern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Southern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Southern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        }
+      ],
+      "sizes": [
+        10,
+        15,
+        16,
+        18,
+        20,
+        22,
+        24,
+        32,
+        40,
+        50,
+        60,
+        72,
+        80,
+        112
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 104,
+        "content": 104,
+        "footer": 152
+      },
+      "words": 1257,
+      "brokenImages": [],
+      "contrastRuns": 149,
+      "contrastFailures": [
+        {
+          "text": "Northern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Southern Tanzania",
+          "ratio": 2.04,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(217, 162, 26)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Western Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Itineraries",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Why Travel With Us",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "small countries",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "01",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 22,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "by water",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "02",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 22,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "almost nobody there",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 72,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "03",
+          "ratio": 2.17,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 22,
+          "component": "?",
+          "ground": "rgb(222, 222, 222)",
+          "inHeader": false
+        },
+        {
+          "text": "only paths",
+          "ratio": 2.17,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(222, 222, 222)",
+          "inHeader": false
+        },
+        {
+          "text": "04",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 22,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "05",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 22,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "five hours from the city",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 40,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "the south",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "whole point",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route": "/destinations/western-tanzania/",
+      "width": 1440,
+      "status": 200,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "The road ends before the journey does",
+          "size": 80,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "The mountains and the depth are the same event",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Forest, then beach, then no road at all",
+          "size": 72,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Twelve valleys running down to the water, thirty-five square kilometres in total, and the longest co",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "The last tarmac, and the end of the line",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "A floodplain, and hardly anyone",
+          "size": 50,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Journeys through the west",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Mahale in Four Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Gombe in a Day, from Kigoma",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Gombe by Air — Four Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "The distance is the point",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "P",
+          "text": "Chapter three — the west",
+          "size": 15,
+          "color": "rgb(255, 255, 255)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "01Lake Tanganyika",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "1 night",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "2 nights",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "3–4 nights",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "3 nights",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "02Mahale Mountains",
+          "size": 15,
+          "color": "rgb(217, 162, 26)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "03Gombe",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "04Kigoma and Ujiji",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "05Katavi",
+          "size": 15,
+          "color": "rgb(217, 162, 26)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Western Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Western Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Western Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        }
+      ],
+      "sizes": [
+        15,
+        16,
+        18,
+        20,
+        22,
+        24,
+        32,
+        40,
+        50,
+        60,
+        72,
+        80,
+        112
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 104,
+        "content": 104,
+        "footer": 152
+      },
+      "words": 1198,
+      "brokenImages": [],
+      "contrastRuns": 112,
+      "contrastFailures": [
+        {
+          "text": "Northern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Southern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Western Tanzania",
+          "ratio": 2.04,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(217, 162, 26)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Itineraries",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Why Travel With Us",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "01",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 22,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "the same event",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "1 night",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "2 nights",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "3–4 nights",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "3 nights",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "03",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 22,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "04",
+          "ratio": 2.17,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 22,
+          "component": "?",
+          "ground": "rgb(222, 222, 222)",
+          "inHeader": false
+        },
+        {
+          "text": "the end of the line",
+          "ratio": 2.17,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 40,
+          "component": "?",
+          "ground": "rgb(222, 222, 222)",
+          "inHeader": false
+        },
+        {
+          "text": "the west",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "the point",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route": "/destinations/coast-and-islands/",
+      "width": 1440,
+      "status": 200,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Islands & the coast",
+          "size": 80,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Follow the shore.Notice the differences.",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "What brings you to the coast?",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "A history you can walk through",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "More than the sultans’ story",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "An African trading town",
+          "size": 26,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "The sultans and the port",
+          "size": 26,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "Market closure and abolition",
+          "size": 26,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "A British protectorate",
+          "size": 26,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "The union with Tanganyika",
+          "size": 26,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Four stops. Several centuries.",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "The Old Fort",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "The Old Dispensary & carved doors",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "Darajani & the waterfront",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H4",
+          "text": "The former slave market & Christ Church",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Follow what passesthrough the port.",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Hills above the channel.Forest behind the shore.",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "The wildlife storycontinues underwater.",
+          "size": 60,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "A bay with several habitats.",
+          "size": 40,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Whale sharks, on their own terms.",
+          "size": 40,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "A city built from coral.Connected to an ocean.",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Two islands.One World Heritage property.",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "River mouths.Caravan towns.A shore still at work.",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Where inland routes met the sea.",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Follow the riverfront.",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "The Wami reaches the ocean.",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Two calendars:rain and tide.",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Journeys along the coast.",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Zanzibar in Three Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Kilwa & the Swahili Coast",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "The Swahili Coast in Ten Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Make room for the shore’s own story.",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "P",
+          "text": "Tanzania / The Indian Ocean",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Before choosing an island",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "An Indian Ocean atlas",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "01Zanzibar — begin in Stone Town",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "The history behind the visit",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Stone Town, on foot",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Omani rule, in stone",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "The city’s architectural language",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "A port that still works",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "A place for remembrance",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Make room for the town",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "From the market to the shore",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "02Pemba",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Make a stay of it",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "03Mafia Island",
+          "size": 15,
+          "color": "rgb(217, 162, 26)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Look beyond the coral",
+          "size": 15,
+          "color": "rgb(217, 162, 26)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Kilindoni / Mafia’s western side",
+          "size": 15,
+          "color": "rgb(217, 162, 26)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "04Kilwa Kisiwani & Songo Mnara",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Swahili cities, Indian Ocean trade",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Stay with the history",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "05The mainland coast",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Bagamoyo / the caravan terminus",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Pangani / river to ocean",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "A wildlife connection / Saadani",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Planning for weather and water",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Start with a published route",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Coast & Islands",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Coast & Islands",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Coast & Islands",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "From the interior to the ocean",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        }
+      ],
+      "sizes": [
+        15,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        31.68,
+        32,
+        40,
+        60,
+        80
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 104,
+        "content": 104,
+        "footer": 152
+      },
+      "words": 2341,
+      "brokenImages": [],
+      "contrastRuns": 285,
+      "contrastFailures": [
+        {
+          "text": "Northern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Southern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Western Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Itineraries",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Why Travel With Us",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route": "/itineraries/",
+      "width": 1440,
+      "status": 200,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Find your way through Tanzania.",
+          "size": 80,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Begin with what calls you.",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Explore all journeys.",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Mikumi, Ruaha & Udzungwa",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Ten Days with the Migration",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Kilimanjaro by the Lemosho Route",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Mahale in Four Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Zanzibar in Three Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "The Northern Circuit in Eight Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Ruaha by Air — Three Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Ngorongoro Crater in a Day",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "The South & Mafia Island",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Saadani in Three Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Ngorongoro Highlands Trek — Seven Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Mikumi by Train — a Weekend",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "The right journey may be the one we build with you.",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "P",
+          "text": "Itineraries",
+          "size": 15,
+          "color": "rgb(255, 255, 255)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "A little inspiration",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Your journey, your way",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Southern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Northern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Northern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Western Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Coast & Islands",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Northern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Southern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Northern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Across Tanzania",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Southern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Northern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Southern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Tailor-made Tanzania",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        }
+      ],
+      "sizes": [
+        15,
+        16,
+        18,
+        19,
+        20,
+        24,
+        32,
+        50,
+        60,
+        80,
+        112
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 104,
+        "content": 104,
+        "footer": 152
+      },
+      "words": 882,
+      "brokenImages": [],
+      "contrastRuns": 186,
+      "contrastFailures": [
+        {
+          "text": "Northern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Southern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Western Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Itineraries",
+          "ratio": 2.04,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(217, 162, 26)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Why Travel With Us",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "what calls you.",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "journeys.",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Tailor-made Tanzania",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "we build with you.",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route": "/itineraries/zanzibar-3-day/",
+      "width": 1440,
+      "status": 200,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Zanzibar in Three Days",
+          "size": 80,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "At a glance",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Why this journey",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Day by day",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Stay and travel",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Included and excluded",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Practical information",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Related journeys",
+          "size": 40,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Zanzibar in Two Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Kilwa & the Swahili Coast",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Choma Waterfall in a Day",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Every route here can be changed.",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "DT",
+          "text": "Destinations",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "DT",
+          "text": "Best for",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "DT",
+          "text": "Travel style",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "DT",
+          "text": "Activity level",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "DT",
+          "text": "Best time to travel",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "DT",
+          "text": "Start and end",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "What is included",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Not included",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "DT",
+          "text": "Luggage on light aircraft",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "DT",
+          "text": "Visas, insurance and tipping",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Coast & Islands",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Coast & Islands",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Coast & Islands",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Southern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        }
+      ],
+      "sizes": [
+        15,
+        16,
+        18,
+        20,
+        24,
+        32,
+        40,
+        60,
+        80
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 104,
+        "content": 104,
+        "footer": 152
+      },
+      "words": 814,
+      "brokenImages": [],
+      "contrastRuns": 135,
+      "contrastFailures": [
+        {
+          "text": "Northern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Southern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Western Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Itineraries",
+          "ratio": 2.04,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(217, 162, 26)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Why Travel With Us",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Destinations",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Best for",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Travel style",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Activity level",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Best time to travel",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Start and end",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "What is included",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Luggage on light aircraft",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Visas, insurance and tipping",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Coast & Islands",
+          "ratio": 2.92,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(255, 255, 255)",
+          "inHeader": false
+        },
+        {
+          "text": "can be changed.",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route": "/terra-tanganyika/",
+      "width": 1440,
+      "status": 200,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "A place we know.A story we share.",
+          "size": 80,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "There’s a differencebetween passing throughand getting to know a place.",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Personal fromthe beginning.",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "A journey should leavesomething good behind.",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "SPAN",
+          "text": "Our story / Arusha, Tanzania",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.5px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Remarkable safari territory",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.5px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "How we work",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.5px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "The place comes first",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.5px"
+        }
+      ],
+      "sizes": [
+        15,
+        16,
+        20,
+        24,
+        40,
+        60,
+        80
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 104,
+        "content": 80.640625,
+        "footer": 152
+      },
+      "words": 263,
+      "brokenImages": [],
+      "contrastRuns": 44,
+      "contrastFailures": [
+        {
+          "text": "Northern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Southern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Western Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Itineraries",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Why Travel With Us",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Our story / Arusha, Tanzania",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "A story we share.",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 80,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Remarkable safari territory",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "How we work",
+          "ratio": 2.45,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(233, 236, 226)",
+          "inHeader": false
+        },
+        {
+          "text": "The place comes first",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route": "/contacts/",
+      "width": 1440,
+      "status": 200,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Let’s findyour Tanzania.",
+          "size": 79.2,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "SPAN",
+          "text": "Every journey starts somewhere",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.5px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Speak to us directly",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.5px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Your journey, in a few words",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.5px"
+        }
+      ],
+      "sizes": [
+        15,
+        16,
+        18,
+        20,
+        79.2
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 104,
+        "content": 80.640625,
+        "footer": 152
+      },
+      "words": 116,
+      "brokenImages": [],
+      "contrastRuns": 39,
+      "contrastFailures": [
+        {
+          "text": "Northern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Southern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Western Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Itineraries",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Why Travel With Us",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Every journey starts somewhere",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "your Tanzania.",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 79.2,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Speak to us directly",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Your journey, in a few words",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route": "/photo-credits/",
+      "width": 1440,
+      "status": 200,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Photographcredits.",
+          "size": 80,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Kilimanjaro & Meru",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "People & culture",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "The Coast & Islands",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "The North",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "The South",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "The West",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Wildlife",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "SPAN",
+          "text": "Where these pictures came from",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.5px"
+        }
+      ],
+      "sizes": [
+        15,
+        16,
+        18,
+        24,
+        50,
+        80
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 104,
+        "content": 80.640625,
+        "footer": 152
+      },
+      "words": 849,
+      "brokenImages": [],
+      "contrastRuns": 229,
+      "contrastFailures": [
+        {
+          "text": "Northern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Southern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Western Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Itineraries",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Why Travel With Us",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Where these pictures came from",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "credits.",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 80,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route": "/cultural/",
+      "width": 1440,
+      "status": 200,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Someone else’s home.A different way to see.",
+          "size": 80,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "The view changeswith the conversation.",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Make timeto listen.",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Good encounters beginwith respect.",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "SPAN",
+          "text": "People & place",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.5px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Ngorongoro highlands",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.5px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Lake Eyasi",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.5px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "A guest, always",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.5px"
+        }
+      ],
+      "sizes": [
+        15,
+        16,
+        18,
+        20,
+        24,
+        60,
+        80
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 104,
+        "content": 80.640625,
+        "footer": 152
+      },
+      "words": 215,
+      "brokenImages": [],
+      "contrastRuns": 39,
+      "contrastFailures": [
+        {
+          "text": "Northern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Southern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Western Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Itineraries",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Why Travel With Us",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "People & place",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "A different way to see.",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 80,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Ngorongoro highlands",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "Lake Eyasi",
+          "ratio": 2.32,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(232, 229, 219)",
+          "inHeader": false
+        },
+        {
+          "text": "A guest, always",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route": "/mt-trekking/",
+      "width": 1440,
+      "status": 200,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Six ways up, and they are not equal",
+          "size": 80,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Machame",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Marangu",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Rongai",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Umbwe",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Lemosho",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Mount Meru",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "What actually gets people to the top",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "The mountain most people walk past",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Climbs we already run",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Mount Meru in Three Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Mount Meru in Four Days",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Kilimanjaro by the Marangu Route",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Tell us how many days you actually have",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "P",
+          "text": "Kilimanjaro and Meru",
+          "size": 15,
+          "color": "rgb(255, 255, 255)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Choose a route",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "7 days on the mountain",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "South-west approach",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Tents",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "6 days on the mountain",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "South-east approach",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Huts",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "7 days on the mountain",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Northern approach",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Tents",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "6 days on the mountain",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "South approach",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Tents",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "8 days on the mountain",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Western approach",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Tents",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "4 days on the mountain",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Momella gate, Arusha NP",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Huts",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "400",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Days, not fitness",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Meru first",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Season",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "The crew",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Arusha National Park",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Northern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Northern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Northern Circuit",
+          "size": 15,
+          "color": "rgb(82, 58, 20)",
+          "weight": "600",
+          "tracking": "1.2px"
+        }
+      ],
+      "sizes": [
+        15,
+        16,
+        18,
+        20,
+        24,
+        32,
+        50,
+        60,
+        80,
+        112
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 104,
+        "content": 104,
+        "footer": 152
+      },
+      "words": 568,
+      "brokenImages": [],
+      "contrastRuns": 109,
+      "contrastFailures": [
+        {
+          "text": "Northern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Southern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Western Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Itineraries",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Why Travel With Us",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "7 days on the mountain",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "to the top",
+          "ratio": 2.17,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(222, 222, 222)",
+          "inHeader": false
+        },
+        {
+          "text": "Days, not fitness",
+          "ratio": 2.17,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(222, 222, 222)",
+          "inHeader": false
+        },
+        {
+          "text": "Meru first",
+          "ratio": 2.17,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(222, 222, 222)",
+          "inHeader": false
+        },
+        {
+          "text": "Season",
+          "ratio": 2.17,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(222, 222, 222)",
+          "inHeader": false
+        },
+        {
+          "text": "The crew",
+          "ratio": 2.17,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(222, 222, 222)",
+          "inHeader": false
+        },
+        {
+          "text": "walk past",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "already run",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "actually have",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route": "/faqs/",
+      "width": 1440,
+      "status": 200,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Good journeys beginwith questions.",
+          "size": 80,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Planning your journey",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Making it personal",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "SPAN",
+          "text": "A little clarity before you go",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.5px"
+        },
+        {
+          "tag": "SPAN",
+          "text": "On this page",
+          "size": 15,
+          "color": "rgb(199, 140, 0)",
+          "weight": "600",
+          "tracking": "1.5px"
+        }
+      ],
+      "sizes": [
+        15,
+        16,
+        18,
+        20,
+        24,
+        25,
+        50,
+        80
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 104,
+        "content": 80.640625,
+        "footer": 152
+      },
+      "words": 133,
+      "brokenImages": [],
+      "contrastRuns": 58,
+      "contrastFailures": [
+        {
+          "text": "Northern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Southern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Western Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Itineraries",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Why Travel With Us",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "A little clarity before you go",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "with questions.",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 80,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "On this page",
+          "ratio": 2.59,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(199, 140, 0)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "+",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 25,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "+",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 25,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "+",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 25,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "+",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 25,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "+",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 25,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "+",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 25,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "+",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 25,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "+",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 25,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route": "/travel-with-purpose/save-the-mountains/",
+      "width": 1440,
+      "status": 200,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Save the mountains. Preserve the stories.",
+          "size": 80,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "What happens on the mountain reaches far beyond it",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "What the mountain gives back",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Seven climates on one mountain",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Well protected, and still fragile",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "What the park is doing",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Objectives we share",
+          "size": 50,
+          "color": "rgb(241, 241, 241)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "From Bergamo to the Marangu gate",
+          "size": 50,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "A handshake over two flags",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "The first expedition",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "Building the partnership",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H3",
+          "text": "The official expedition",
+          "size": 32,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        },
+        {
+          "tag": "H2",
+          "text": "Know the place you’re travelling to",
+          "size": 60,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "P",
+          "text": "Travel with purpose",
+          "size": 15,
+          "color": "rgb(255, 255, 255)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Why it matters",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "From the plains to Uhuru Peak",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Under pressure",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "From Italy to the world",
+          "size": 15,
+          "color": "rgb(217, 162, 26)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "The story so far",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "2024 · Ponte San Pietro, Bergamo",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "2024 · Kilimanjaro",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "Moshi · Dar es Salaam · Bergamo",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "2025 · Kilimanjaro and Tarangire",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        },
+        {
+          "tag": "P",
+          "text": "In KINAPA’s words",
+          "size": 15,
+          "color": "rgb(90, 90, 90)",
+          "weight": "600",
+          "tracking": "1.2px"
+        }
+      ],
+      "sizes": [
+        15,
+        16,
+        18,
+        20,
+        24,
+        32,
+        40,
+        50,
+        60,
+        80,
+        112
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 104,
+        "content": 104,
+        "footer": 152
+      },
+      "words": 844,
+      "brokenImages": [],
+      "contrastRuns": 117,
+      "contrastFailures": [
+        {
+          "text": "Northern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Southern Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Western Tanzania",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Itineraries",
+          "ratio": 1.13,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(255, 255, 255)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "Why Travel With Us",
+          "ratio": 2.04,
+          "min": 4.5,
+          "large": false,
+          "colour": "rgb(217, 162, 26)",
+          "size": 15,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": true
+        },
+        {
+          "text": "reaches far beyond it",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "gives back",
+          "ratio": 2.17,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(222, 222, 222)",
+          "inHeader": false
+        },
+        {
+          "text": "one mountain",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "still fragile",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "to the Marangu gate",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 50,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        },
+        {
+          "text": "you’re travelling to",
+          "ratio": 2.59,
+          "min": 3,
+          "large": true,
+          "colour": "rgb(199, 140, 0)",
+          "size": 60,
+          "component": "?",
+          "ground": "rgb(241, 241, 241)",
+          "inHeader": false
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "failures": []
+}

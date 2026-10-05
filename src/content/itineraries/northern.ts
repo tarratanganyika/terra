@@ -3,6 +3,10 @@ import type { Entry } from './index';
 export const northern: Entry[] = [
   {
     slug: 'kilimanjaro-lemosho-9-day',
+    bestTime: 'January to February and June to October are usually the drier climbing windows for Lemosho. Rain is still possible in the forest, and the summit is cold in every month; allow time for acclimatisation whatever your dates.',
+    travelStyle: 'Camping trek · On foot, with road transfers',
+    accommodation: { label: 'Mountain camping', description: 'Mountain tents on the Lemosho route, with camp meals prepared by the crew. Hotel or lodge nights off the mountain are as listed in the programme.' },
+    gettingAround: 'The mountain route is on foot with a mountain guide and crew. Road transfers connect the agreed pick-up, trailhead and drop-off points.',
     source: 'kilimanjaro-routes-overview-kilimanjaro-via-lemosho-route',
     ref: 'KIL-LEM',
     title: 'Kilimanjaro by the Lemosho Route',
@@ -18,7 +22,7 @@ export const northern: Entry[] = [
     image: 'trekking/kilimanjaro-ascent.jpg',
     alt: 'A trekker on the upper slopes of Kilimanjaro',
     summary: 'The long way up the western side, with two nights on the Shira Plateau before the Barranco Wall. The extra days are what get people to the top.',
-    overview: 'Lemosho approaches Kilimanjaro from the west, through forest that still holds wildlife, and joins the southern circuit high on the mountain. It is the longest of the three routes we run, and the profile is the reason: more nights above 3,000 m means more time to acclimatise before the summit night.',
+    overview: 'Lemosho approaches Kilimanjaro from the west, through forest that still holds wildlife, and joins the southern trail high on the mountain. It is the longest of the three routes we run, and the profile is the reason: more nights above 3,000 m means more time to acclimatise before the summit night.',
     highlights: [
       'Nine days on the mountain, with the ascent profile that gives the best summit odds',
       'Two nights on the Shira Plateau, one of the few flat expanses on Kilimanjaro',
@@ -29,6 +33,10 @@ export const northern: Entry[] = [
   },
   {
     slug: 'kilimanjaro-machame-8-day',
+    bestTime: 'Choose January to February or June to October for generally drier conditions on Machame. The rainforest approach and Barranco Wall can be wet in any season, with heavier rain usually in April and May.',
+    travelStyle: 'Camping trek · On foot, with road transfers',
+    accommodation: { label: 'Mountain camping', description: 'Dome tents at the Machame mountain camps, with meals prepared by the camp cooks. Accommodation before and after the trek is as listed in the programme.' },
+    gettingAround: 'Walk the Machame route with a mountain guide and crew. A vehicle takes you to the gate and collects you after the descent.',
     source: 'kilimanjaro-routes-overview-kilimanjaro-via-machame-route',
     ref: 'KIL-MAC',
     title: 'Kilimanjaro by the Machame Route',
@@ -55,6 +63,10 @@ export const northern: Entry[] = [
   },
   {
     slug: 'kilimanjaro-marangu-6-day',
+    bestTime: 'January to February and June to October generally suit the Marangu climb. Huts provide shelter at night, but rain still affects the forest path and cold conditions persist on the summit; the acclimatisation day matters in every season.',
+    travelStyle: 'Mountain hut trek · On foot, with road transfers',
+    accommodation: { label: 'Mountain huts', description: 'Shared mountain huts with bunk beds on the Marangu route. Accommodation off the mountain is as listed in the programme.' },
+    gettingAround: 'The ascent and descent follow the Marangu trail on foot with your mountain guide. Road transfers connect Arusha and the park gate.',
     source: 'kilimanjaro-routes-overview-kilimanjaro-via-marangu-route',
     ref: 'KIL-MAR',
     title: 'Kilimanjaro by the Marangu Route',
@@ -81,6 +93,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'ngorongoro-crater-day-safari',
+    bestTime: 'The crater holds resident wildlife throughout the year. June to October usually gives drier access and clearer game viewing; the March to May rains bring greener scenery and wetter roads on the long day from Arusha.',
     source: 'ngorongoro-crater-day-safari-adventure',
     title: 'Ngorongoro Crater in a Day',
     days: 1,
@@ -105,6 +118,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'mkomazi-day-safari',
+    bestTime: 'June to October usually suits a short visit to Mkomazi, with drier tracks and more open views through the bush. The green months favour birdwatching; confirm sanctuary visits separately when planning your day.',
     source: '1-day-mkomazi-national-park-safari-from-moshi-arusha',
     title: 'Mkomazi in a Day',
     days: 1,
@@ -130,6 +144,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'wildebeest-migration-10-day',
+    bestTime: 'This route is planned for June to September. July to September usually gives the best chance of finding the herds near the northern Serengeti and Mara River; in June their position may call for different camps. Crossings are never guaranteed.',
     source: 'great-wildebeest-migration-safari-jun-sep-2026',
     title: 'Ten Days with the Migration',
     days: 10,
@@ -140,11 +155,11 @@ export const northern: Entry[] = [
     route: 'Starts and ends at Kilimanjaro Airport',
     comfort: 'luxury',
     transport: ['drive'],
-    season: 'Built for June to September, when the herds are on the northern Serengeti and the Mara River crossings happen. The route runs in other months, but we would change where you sleep.',
+    season: 'Planned for June to September. For northern Serengeti river-crossing opportunities, July to September is usually the better window; herd movements determine the camps, and crossings are never guaranteed.',
     image: 'destinations/north/serengeti-river-crossing.jpg',
     alt: 'Wildebeest making a river crossing in the Serengeti',
     summary: 'Ten days shaped around where the herds actually are, ending in the northern Serengeti for the river crossings, with a balloon flight over the plains.',
-    overview: 'The migration is not an event with a date; it is a continuous circuit, and this route follows the northern half of it. Tarangire and Lake Natron open the journey, then five days in the Serengeti positioned for the Mara River, and the crater on the way back.',
+    overview: 'The migration is not an event with a date; it is a continuous movement, and this route follows the northern half of it. Tarangire and Lake Natron open the journey, then five days in the Serengeti positioned for the Mara River, and the crater on the way back.',
     highlights: [
       'Camps in the northern Serengeti, where the river crossings happen',
       'A hot air balloon flight at dawn over the plains',
@@ -155,8 +170,9 @@ export const northern: Entry[] = [
   },
   {
     slug: 'northern-circuit-8-day-mid-range',
+    bestTime: 'June to October is a useful window for the Tarangire and Serengeti drives and the Lake Natron walks. Rain makes the waterfall paths slippery; Serengeti camp locations should follow the herds rather than a fixed calendar.',
     source: 'explore-tanzania-7-day-mid-range-safari-adventure',
-    title: 'The Northern Circuit in Eight Days',
+    title: 'Northern Tanzania in Eight Days',
     days: 8,
     region: 'northern',
     destinations: ['Tarangire', 'Lake Manyara', 'Ngorongoro', 'Serengeti', 'Lake Natron'],
@@ -179,6 +195,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'mkomazi-2-day-escape',
+    bestTime: 'Plan June to October for two days on generally drier Mkomazi tracks. January and February can also work between the rains; greener bush changes visibility, so leave time for slower game drives.',
     source: 'mkomazi-safari-2-day-escape-from-arusha-moshi',
     title: 'Two Days in Mkomazi',
     days: 2,
@@ -198,12 +215,13 @@ export const northern: Entry[] = [
       'Morning and evening game drives, the two hours that matter',
       'The rhino and wild dog sanctuaries, visited with a park ranger',
       'A transboundary ecosystem shared with Kenya’s Tsavo',
-      'Far fewer vehicles than anywhere on the crater circuit',
+      'Far fewer vehicles than anywhere on the usual crater routes',
       'Close to Moshi, so no internal flight and no long transfer',
     ],
   },
   {
     slug: 'lake-manyara-day-trip',
+    bestTime: 'Lake Manyara can be visited year-round. June to October generally makes a one-day game drive easier on the tracks; wetter months bring greener forest and birdlife. Flamingo numbers depend on lake conditions, not a promised date.',
     source: 'wildlife-nature-lake-manyara-day-trip-adventure',
     title: 'Lake Manyara in a Day',
     days: 1,
@@ -228,6 +246,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'serengeti-ndutu-calving-6-day',
+    bestTime: 'Late January to March is the intended window for calving on the Ndutu short-grass plains. Rainfall determines where the herds settle, so confirm their location and the camps before booking this particular route.',
     source: '6-day-serengeti-migration-ndutu-calving-safari-2',
     status: 'draft',
     hold: 'Published with highlights but no day-by-day. Held until the programme is written.',
@@ -254,6 +273,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'usambara-mkomazi-materuni-6-day',
+    bestTime: 'June to October usually offers a good balance for Usambara walking, Mkomazi game drives and the Materuni waterfall path. January and February are another option; forest trails can still be wet, and mountain views depend on cloud.',
     source: '6-days-western-usaramba-mountains-safari-mkomazi-materuni',
     title: 'Usambara, Mkomazi & Materuni',
     days: 6,
@@ -278,6 +298,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'manyara-serengeti-ngorongoro-6-day',
+    bestTime: 'June to October usually gives drier game drives across Manyara, the Serengeti and Ngorongoro. January and February offer greener landscapes; the Serengeti herds may be elsewhere, so migration viewing needs camps chosen for your dates.',
     source: '6-days-tanzania-safari-manyara-serengeti-ngorongoro-crater',
     title: 'Manyara, Serengeti & the Crater',
     days: 6,
@@ -302,6 +323,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'lake-natron-2-day',
+    bestTime: 'June to October generally gives drier access for the Lake Natron walks. The lake shore is hot even in the dry season, while rain can change waterfall-gorge conditions; arrange early starts and check the paths locally.',
     source: '2-day-safari-arusha-to-lake-natron-adventure',
     title: 'Two Days at Lake Natron',
     days: 2,
@@ -326,8 +348,9 @@ export const northern: Entry[] = [
   },
   {
     slug: 'northern-camping-8-day',
+    bestTime: 'June to October generally suits camping between Tarangire, the Serengeti and Ngorongoro, with less rain on the road and at camp. The crater rim is cool at night throughout the year; April and May are usually wetter.',
     source: '8-day-northern-tanzania-budget-camping-safari',
-    title: 'Eight Days Camping in the North',
+    title: 'Eight Days Camping in Northern Tanzania',
     days: 8,
     region: 'northern',
     destinations: ['Tarangire', 'Mto wa Mbu', 'Serengeti', 'Ngorongoro'],
@@ -351,6 +374,8 @@ export const northern: Entry[] = [
   },
   {
     slug: 'materuni-village-2-day',
+    bestTime: 'The village and coffee visits can be arranged throughout the year. June to October and January to February usually give drier walking conditions at Materuni; rain makes the waterfall and farm paths muddy, and mountain views are weather-dependent.',
+    travelStyle: 'Village visits & guided walks · Road transfers',
     source: 'materuni-village-tour',
     title: 'Materuni Village & the Waterfall',
     days: 2,
@@ -375,6 +400,10 @@ export const northern: Entry[] = [
   },
   {
     slug: 'mount-meru-safari-7-day',
+    bestTime: 'June to October usually combines drier Meru trekking with good conditions for the northern safari. January and February are another climbing window; allow for cold summit weather and wet forest paths even when the parks below are dry.',
+    travelStyle: 'Mountain hut trek & wildlife safari · Road transfers',
+    accommodation: { label: 'Mountain huts & safari stays', description: 'Miriakamba and Saddle huts on Mount Meru, followed by the safari lodges or camps listed in the programme.' },
+    gettingAround: 'The Meru ascent is on foot with a guide and armed park ranger. Road transfers and a safari vehicle connect the mountain with the northern parks.',
     source: 'mount-meru-climbing-adventures',
     title: 'Mount Meru & the Northern Parks',
     days: 7,
@@ -399,6 +428,10 @@ export const northern: Entry[] = [
   },
   {
     slug: 'mount-meru-4-day',
+    bestTime: 'June to October and January to February usually suit the Meru ascent, with drier forest paths and better chances of clear summit views. Rain and cloud remain possible; the extra day helps pace and acclimatisation in any month.',
+    travelStyle: 'Mountain hut trek · On foot, with road transfers',
+    accommodation: { label: 'Mountain huts', description: 'Mountain huts at Miriakamba and Saddle on the Meru route, with meals as listed against each day.' },
+    gettingAround: 'Trek on foot with your guide and an armed park ranger. Road transfers connect Arusha and Momella Gate.',
     source: 'climbing-mount-meru-in-4-days-ultimate-adventure-guide',
     title: 'Mount Meru in Four Days',
     days: 4,
@@ -424,6 +457,10 @@ export const northern: Entry[] = [
   },
   {
     slug: 'mount-meru-3-day',
+    bestTime: 'Aim for June to October or January to February for generally drier conditions on Meru. Wet paths make the already long summit-and-descent day harder, so weather and fitness matter particularly on this compressed trek.',
+    travelStyle: 'Mountain hut trek · On foot, with road transfers',
+    accommodation: { label: 'Mountain huts', description: 'Miriakamba and Saddle mountain huts, with one night at each before the long summit-and-descent day.' },
+    gettingAround: 'The mountain days are on foot with a guide and armed park ranger. A vehicle handles the transfers between Arusha and Momella Gate.',
     source: '3-day-mount-meru-climbing-adventure',
     title: 'Mount Meru in Three Days',
     days: 3,
@@ -449,6 +486,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'lake-victoria-serengeti-10-day',
+    bestTime: 'June to October is a good starting window for this route from Lake Victoria through the Serengeti. Herd movements affect the western-corridor drives, while weather on the lake can change the Saanane boat visit.',
     source: 'tanzania-wildlife-safari',
     title: 'Lake Victoria & the Serengeti',
     days: 10,
@@ -473,6 +511,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'ngorongoro-manyara-2-day',
+    bestTime: 'Manyara and the Ngorongoro Crater can be visited in every season. June to October generally gives drier driving conditions over this short break; rain brings greener scenery, and the crater-rim evening stays cool year-round.',
     source: 'ngorongoro-crater-safari-lake-manyara',
     title: 'The Crater & Lake Manyara',
     days: 2,
@@ -497,6 +536,8 @@ export const northern: Entry[] = [
   },
   {
     slug: 'ngorongoro-highlands-trek-9-day',
+    bestTime: 'June to October usually gives firmer trails for the Ngorongoro Highlands trek and drier game drives in Tarangire and Manyara. Highland camps can be cold, Lake Natron is hot, and the March to May rains can make walking muddy.',
+    travelStyle: 'Highland trek & wildlife safari · Road transfers',
     source: '9-days-ngorongoro-highlands-trek',
     title: 'Ngorongoro Highlands Trek — Nine Days',
     days: 9,
@@ -522,6 +563,8 @@ export const northern: Entry[] = [
   },
   {
     slug: 'ngorongoro-highlands-trek-7-day',
+    bestTime: 'June to October is usually the more practical window for the Empakai and Ngorongoro Highlands walking route. Rain can make trails slippery; pack for cold highland nights and hot days at Natron. Any Lengai ascent depends on local conditions.',
+    travelStyle: 'Highland trek · On foot, with road transfers',
     source: '7-days-ngorongoro-crater-highland-trekking',
     title: 'Ngorongoro Highlands Trek — Seven Days',
     days: 7,
@@ -547,6 +590,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'serengeti-balloon-8-day',
+    bestTime: 'June to October usually gives drier conditions for the Serengeti safari and camping. Balloon launches depend on the wind and weather on the morning itself; no season guarantees a flight or places the migration beneath the balloon.',
     source: 'serengeti-balloon-safari',
     title: 'The Serengeti by Balloon',
     days: 8,
@@ -559,7 +603,7 @@ export const northern: Entry[] = [
     transport: ['drive'],
     image: 'destinations/north/serengeti-elephants.jpg',
     alt: 'Elephants moving across open Serengeti grassland',
-    summary: 'The northern circuit at the top end, built around a dawn balloon flight over the Serengeti and a champagne breakfast on the plain where you land.',
+    summary: 'Northern Tanzania at the top end, built around a dawn balloon flight over the Serengeti and a champagne breakfast on the plain where you land.',
     overview: 'A balloon takes off at first light and drifts wherever the wind is going, a hundred metres over the grass. The rest of the route is the classic northern loop at a comfortable pace — Manyara, the Serengeti, the crater, then Tarangire on the way back.',
     highlights: [
       'A dawn balloon flight over the Serengeti, landing to breakfast on the plain',
@@ -571,6 +615,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'manyara-serengeti-crater-camping-4-day',
+    bestTime: 'June to October generally suits this short camping route through Manyara, the Serengeti and the crater. January and February can offer greener scenery; heavier rain in April and May affects tracks and time spent outdoors at camp.',
     source: '4-days-iconic-tanzania-wildlife-safari',
     title: 'Manyara, Serengeti & Crater — Camping',
     days: 4,
@@ -596,6 +641,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'tarangire-serengeti-crater-camping-4-day',
+    bestTime: 'June to October is a strong window for this camping route, particularly for wildlife near the Tarangire River. The Serengeti and crater remain worth visiting outside it, but wet tracks can slow a four-day itinerary.',
     source: 'budget-camping-safari-4-days-in-tarangire-serengeti-ngorongoro',
     title: 'Tarangire, Serengeti & Crater — Camping',
     days: 4,
@@ -610,7 +656,7 @@ export const northern: Entry[] = [
     image: 'wildlife/leopard-under-acacia.jpg',
     alt: 'A leopard sitting on a rocky ledge beneath spreading acacia branches',
     summary: 'The same four-day camping loop entered through Tarangire instead of Manyara — baobabs and elephant herds on the first day rather than forest.',
-    overview: 'Identical in length and cost to the Manyara version; the difference is the first day. Tarangire in the dry season concentrates elephants along its river in numbers you will not see anywhere else on the circuit.',
+    overview: 'Identical in length and cost to the Manyara version; the difference is the first day. Tarangire in the dry season concentrates elephants along its river in numbers you will not see anywhere else on the route.',
     highlights: [
       'Tarangire’s elephant herds and baobabs on day one',
       'A night in the Serengeti and a crater descent on the last morning',
@@ -621,6 +667,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'serengeti-crater-camping-3-day',
+    bestTime: 'June to October usually offers drier roads and camping conditions for the Serengeti and crater in three days. Wildlife lives in both year-round; migration viewing would need a route matched to the herd location and your limited time.',
     source: 'explore-the-wild3-day-camping-safari',
     title: 'Serengeti & Crater — Three Days',
     days: 3,
@@ -647,6 +694,8 @@ export const northern: Entry[] = [
   },
   {
     slug: 'materuni-pare-mountains-5-day',
+    bestTime: 'June to October and January to February usually give drier walking conditions from Materuni to the Pare Mountains. Chome Forest can remain damp and clouded; recent rain affects both the waterfall path and the Shengena trek.',
+    travelStyle: 'Mountain and forest walks · Road transfers',
     source: 'materuni-waterfall-trek-pare-mountains',
     title: 'Materuni & the Pare Mountains',
     days: 5,
@@ -671,6 +720,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'tarangire-day-trip',
+    bestTime: 'June to October is usually the best window for a single day in Tarangire, when wildlife gathers near the river. In the rains the landscape is greener and animals range more widely, which changes what a short visit can cover.',
     source: 'day-trip-safari-adventure-at-tarangire-park',
     title: 'Tarangire in a Day',
     days: 1,
@@ -687,7 +737,7 @@ export const northern: Entry[] = [
     overview: 'In the dry season the Tarangire river is the only permanent water for a long way, and the animals come to it. That concentration is what makes a single day here worth the drive, in a way it would not be in the Serengeti.',
     highlights: [
       'Elephant herds along the Tarangire river',
-      'Baobabs — the densest stand on the northern circuit',
+      'Baobabs — the densest stand on Northern Tanzania',
       'A full day of game driving, not a morning',
       'Under two hours from Arusha each way',
       'Good birding: hornbills, bee-eaters and raptors along the river',
@@ -695,6 +745,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'tarangire-serengeti-eyasi-7-day',
+    bestTime: 'June to October generally suits the Tarangire and Serengeti game drives and access to Lake Eyasi. Community visits depend on hosts and local arrangements throughout the year; the Serengeti camp position should suit your dates.',
     source: '6-day-tanzania-safari-tarangire-serengeti-lake-eyasi',
     title: 'Tarangire, Serengeti & Lake Eyasi',
     days: 7,
@@ -719,6 +770,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'arusha-national-park-day',
+    bestTime: 'June to October and January to February usually offer drier conditions for the Arusha National Park walk and game drive. The forest can still be wet, and views of Meru and Kilimanjaro depend on cloud on the day.',
     source: 'exciting-day-safari-at-arusha-national-park',
     title: 'Arusha National Park in a Day',
     days: 1,
@@ -743,6 +795,7 @@ export const northern: Entry[] = [
   },
   {
     slug: 'serengeti-crater-from-zanzibar-5-day',
+    bestTime: 'June to October generally gives drier driving conditions in Tarangire, the Serengeti and Ngorongoro. Choose safari dates around the parks you will visit; a Zanzibar departure does not change herd movements or guarantee migration sightings.',
     source: '5-day-tanzania-safari-from-zanzibar-serengeti-ngorongoro',
     title: 'Serengeti & Crater, from Zanzibar',
     days: 5,
@@ -756,7 +809,7 @@ export const northern: Entry[] = [
     image: 'destinations/north/serengeti-elephants.jpg',
     alt: 'Elephants moving across open Serengeti grassland',
     summary: 'Five days off the island and into the northern parks, flying both ways — Tarangire, the Serengeti and the crater, with no day lost to the coast road.',
-    overview: 'The northern circuit reached from the wrong end of the country. Flights from Zanzibar to the Arusha area and back turn what would be a two-week undertaking into five days, with tented camps between the parks.',
+    overview: 'Northern Tanzania reached from the wrong end of the country. Flights from Zanzibar to the Arusha area and back turn what would be a two-week undertaking into five days, with tented camps between the parks.',
     highlights: [
       'Flights from Zanzibar at both ends of the safari',
       'Tarangire, the Serengeti and the crater in five days',

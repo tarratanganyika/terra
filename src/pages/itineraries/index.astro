@@ -3,6 +3,7 @@ import SiteLayout from '../../layouts/SiteLayout.astro';
 import Photo from '../../components/Photo.astro';
 import JourneyCard from '../../components/JourneyCard.astro';
 import '../../styles/reveal.css';
+import { regions } from '../../content/site';
 import {
   recommended, regionLabels, experienceLabels, durationLabels,
   startLabels, comfortLabels, transportLabels,
@@ -16,13 +17,13 @@ const shortcuts = [
   { label: 'Remote Southern Wild', line: 'Rivers, predators and wide-open wilderness.', filter: 'region:southern', image: 'destinations/south/lion-ruaha.jpg', alt: 'A lion at a waterhole in Ruaha' },
   { label: 'Mountains & Highlands', line: 'Kilimanjaro, Meru and Tanzania’s green highlands.', filter: 'experience:mountains', image: 'trekking/kilimanjaro.jpg', alt: 'Kilimanjaro above the cloud line' },
   { label: 'Chimps & Tanganyika', line: 'Forest trails and remote lake shores.', filter: 'experience:chimpanzees', image: 'destinations/west/lake-tanganyika.jpg', alt: 'Forested hills meeting Lake Tanganyika' },
-  { label: 'Coast & Islands', line: 'Swahili history, reefs and Indian Ocean calm.', filter: 'region:coast', image: 'destinations/coast/zanzibar-beach.jpg', alt: 'A white-sand shoreline in Zanzibar' },
   { label: 'Grand Journeys', line: 'Combine more than one side of Tanzania.', filter: 'duration:15+', image: 'safari/safari-aircraft.jpg', alt: 'A light aircraft on a bush airstrip' },
 ];
 
 const regionTabs: ({ value: 'all'; label: string } | { value: Region; label: string })[] = [
   { value: 'all', label: 'All journeys' },
-  ...(Object.keys(regionLabels) as Region[]).map(value => ({ value, label: regionLabels[value] })),
+  ...regions.map(region => ({ value: region.key, label: region.name })),
+  { value: 'across', label: regionLabels.across },
 ];
 
 const filterGroups = [
@@ -45,24 +46,24 @@ const filterGroups = [
       <div class="hero-scrim"></div>
       <div class="hero-copy">
         <p class="kicker on-image">Itineraries</p>
-        <h1 style="max-width:16ch">Find your way through <em>Tanzania.</em></h1>
+        <h1 style="max-width:16ch">Find your way through <em>Tanzania</em></h1>
         <p class="lede" style="max-width:52ch">From a single day in the wild to a journey across mountains, savannah and coast, explore routes shaped around the way you want to travel.</p>
         <div class="cta-row hero-actions">
-          <a class="pill" href="#journeys">Explore the journeys ↓</a>
-          <button type="button" class="pill-ghost on-image" data-enquire>Plan a private journey →</button>
+          <button type="button" class="pill" data-enquire>Plan a private journey</button>
+          <a class="rule-link light" href="#journeys">Explore the journeys <span aria-hidden="true">↓</span></a>
         </div>
       </div>
     </section>
 
     <section class="shell pt-md" aria-labelledby="inspiration-title">
       <div class="section-heading" data-reveal>
-        <div><p class="kicker">A little inspiration</p><h2 class="h-md" id="inspiration-title">Begin with <em>what calls you.</em></h2></div>
+        <div><p class="kicker">A little inspiration</p><h2 class="h-md" id="inspiration-title">Begin with <em>what calls you</em></h2></div>
         <p class="note">Follow a feeling. We’ll help you find the route.</p>
       </div>
       <div class="shortcuts">
         {shortcuts.map(shortcut => (
           <a class="shortcut" data-shortcut={shortcut.filter} href={`?${shortcut.filter.split(':').map(encodeURIComponent).join('=')}#journeys`}>
-            <span class="shortcut-media" data-reveal="photo"><Photo name={shortcut.image} alt={shortcut.alt} class="shortcut-image" sizes="(max-width:700px) 62vw, (max-width:1000px) 30vw, 15vw" widths={[400, 640]} /></span>
+            <span class="shortcut-media" data-reveal="photo"><Photo name={shortcut.image} alt={shortcut.alt} class="shortcut-image" sizes="(max-width:700px) 62vw, (max-width:1000px) 30vw, 18vw" widths={[400, 640]} /></span>
             <span class="shortcut-label">{shortcut.label}<span aria-hidden="true">→</span></span>
             <span class="shortcut-line">{shortcut.line}</span>
           </a>
@@ -72,7 +73,7 @@ const filterGroups = [
 
     <section id="journeys" class="shell pt-lg">
       <div class="section-heading collection-heading" data-reveal>
-        <div><p class="kicker">Your journey, your way</p><h2 class="h-md" id="collection-title">Explore all <em>journeys.</em></h2></div>
+        <div><p class="kicker">Your journey, your way</p><h2 class="h-md" id="collection-title">Explore all <em>journeys</em></h2></div>
         <p class="note">Choose your corner of Tanzania, then find the pace and places that feel right.</p>
       </div>
     </section>
@@ -131,11 +132,11 @@ const filterGroups = [
 
     <section class="cta" data-reveal>
       <p class="kicker gold">Tailor-made Tanzania</p>
-      <h2 style="max-width:22ch;margin-top:12px">The right journey may be the one <em>we build with you.</em></h2>
+      <h2 style="max-width:22ch;margin-top:12px">The right journey may be the one <em>we build with you</em></h2>
       <p class="lede">Tell us how long you have, what you want to experience and how you like to travel. We will shape the route, pace and places around you.</p>
       <div class="cta-row">
-        <button type="button" class="pill" data-enquire>Start planning →</button>
-        <a class="pill-ghost" href="/contacts/">Talk to a travel specialist</a>
+        <button type="button" class="pill" data-enquire>Start planning</button>
+        <a class="rule-link" href="/contacts/">Talk to a travel specialist <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
@@ -175,13 +176,13 @@ const filterGroups = [
   .section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px 40px}
   .section-heading h2{margin-top:8px}
   .section-heading>.note{max-width:32ch}
-  .shortcuts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;margin-top:28px}
+  .shortcuts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin-top:28px}
   .shortcut{display:block;min-width:0;color:inherit;border-radius:4px}
   .shortcut-media{display:block;border-radius:4px;overflow:hidden}
   .shortcut :global(.shortcut-image){width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px;outline:1px solid rgb(0 0 0 / .1);outline-offset:-1px;transition:opacity 180ms}
   .shortcut:hover :global(.shortcut-image){opacity:.86}
-  .shortcut-label{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:12px;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:1.1875rem;line-height:1.3;color:var(--slate)}
-  .shortcut-label>span{font-family:var(--font-sans);font-size:1rem;color:var(--muted);transition:transform 200ms var(--ease-out)}
+  .shortcut-label{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:12px;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-body);line-height:1.3;color:var(--slate)}
+  .shortcut-label>span{font-family:var(--font-sans);font-size:var(--text-ui);color:var(--muted);transition:transform 200ms var(--ease-out)}
   .shortcut:hover .shortcut-label{color:var(--brown)}
   @media(hover:hover) and (pointer:fine){.shortcut:hover .shortcut-label>span{transform:translate(2px,-2px)}}
   .shortcut-line{display:block;margin-top:8px;font-size:var(--text-ui);line-height:1.6;color:var(--muted)}
@@ -226,8 +227,8 @@ const filterGroups = [
     .filter-sheet:not([open])::backdrop{opacity:0}
   }
   .sheet-header{display:flex;align-items:center;justify-content:space-between;gap:14px}
-  .sheet-header h2{font-size:1.75rem}
-  .sheet-close{display:grid;place-items:center;flex-shrink:0;width:44px;height:44px;border:1px solid var(--rule);border-radius:50%;background:transparent;color:var(--slate);font-size:1.75rem;line-height:1}
+  .sheet-header h2{font-size:var(--text-h3)}
+  .sheet-close{display:grid;place-items:center;flex-shrink:0;width:44px;height:44px;border:1px solid var(--rule);border-radius:50%;background:transparent;color:var(--slate);font-size:var(--text-h3);line-height:1}
   @media(max-width:1100px){.tabs{gap:18px}.tab{font-size:var(--text-label)}.filters{gap:10px}.field select{font-size:var(--text-label)}}
   @media(max-width:1000px){
     .section-heading{display:block}
@@ -243,7 +244,7 @@ const filterGroups = [
     .hero-actions .pill,.hero-actions .pill-ghost{flex:1 1 auto}
     .shortcuts{display:flex;gap:16px;overflow-x:auto;margin-inline:calc(var(--pad) * -1);padding:2px var(--pad) 14px;scroll-snap-type:x mandatory;scroll-padding-inline:var(--pad);scrollbar-width:thin}
     .shortcut{flex:0 0 62vw;scroll-snap-align:start}
-    .shortcut-label{font-size:1.375rem}
+    .shortcut-label{font-size:var(--text-body)}
     .shortcut-line{font-size:var(--text-small)}
     .finder>.shell{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:12px}
     .finder-bar{display:contents}
@@ -261,6 +262,6 @@ const filterGroups = [
     .grid-journeys{grid-template-columns:1fr;gap:24px}
     .plan-dock{display:block;position:fixed;right:var(--pad);bottom:calc(14px + env(safe-area-inset-bottom));z-index:800;transition:transform 400ms var(--ease-drawer),visibility 0s}
     .plan-dock[data-hidden]:not(:focus-within){visibility:hidden;transform:translateY(calc(100% + 14px + env(safe-area-inset-bottom)));transition:transform 400ms var(--ease-drawer),visibility 0s 400ms}
-    .plan-dock .pill{min-width:0;padding:10px 18px;font-size:var(--text-label);box-shadow:0 4px 16px rgb(22 26 29 / .3)}
+    .plan-dock .pill{min-width:0;padding:12px 20px;font-size:var(--text-ui);box-shadow:0 4px 16px rgb(22 26 29 / .3)}
   }
 </style>

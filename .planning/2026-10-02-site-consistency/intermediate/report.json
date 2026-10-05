@@ -1,0 +1,380 @@
+{
+  "reports": [
+    {
+      "route": "/__coast-consistency-preview/",
+      "width": 1440,
+      "status": 404,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Let’s findyour way back",
+          "size": 80,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "SPAN",
+          "text": "404 / A small detour",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        }
+      ],
+      "sizes": [
+        15,
+        16,
+        20,
+        80
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 104,
+        "content": null,
+        "footer": 104
+      },
+      "words": 24,
+      "brokenImages": [],
+      "contrastRuns": 18,
+      "contrastFailures": [],
+      "media": {
+        "sections": 1,
+        "measured": 5,
+        "failures": [],
+        "runs": [
+          {
+            "text": "Northern Tanzania",
+            "colour": "rgb(255, 255, 255)",
+            "rgba": [
+              255,
+              255,
+              255,
+              1
+            ],
+            "size": 15,
+            "min": 4.5,
+            "component": "?",
+            "inHeader": true,
+            "marker": "photograph or header surface",
+            "ratio": 14.35,
+            "worst": 14.35
+          },
+          {
+            "text": "Southern Tanzania",
+            "colour": "rgb(255, 255, 255)",
+            "rgba": [
+              255,
+              255,
+              255,
+              1
+            ],
+            "size": 15,
+            "min": 4.5,
+            "component": "?",
+            "inHeader": true,
+            "marker": "photograph or header surface",
+            "ratio": 14.35,
+            "worst": 14.35
+          },
+          {
+            "text": "Western Tanzania",
+            "colour": "rgb(255, 255, 255)",
+            "rgba": [
+              255,
+              255,
+              255,
+              1
+            ],
+            "size": 15,
+            "min": 4.5,
+            "component": "?",
+            "inHeader": true,
+            "marker": "photograph or header surface",
+            "ratio": 14.35,
+            "worst": 14.35
+          },
+          {
+            "text": "Itineraries",
+            "colour": "rgb(255, 255, 255)",
+            "rgba": [
+              255,
+              255,
+              255,
+              1
+            ],
+            "size": 15,
+            "min": 4.5,
+            "component": "?",
+            "inHeader": true,
+            "marker": "photograph or header surface",
+            "ratio": 14.35,
+            "worst": 14.35
+          },
+          {
+            "text": "Why Travel With Us",
+            "colour": "rgb(255, 255, 255)",
+            "rgba": [
+              255,
+              255,
+              255,
+              1
+            ],
+            "size": 15,
+            "min": 4.5,
+            "component": "?",
+            "inHeader": true,
+            "marker": "photograph or header surface",
+            "ratio": 14.35,
+            "worst": 14.35
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "route": "/__coast-consistency-preview/",
+      "width": 390,
+      "status": 404,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Let’s findyour way back",
+          "size": 48,
+          "color": "rgb(36, 43, 48)",
+          "weight": "500",
+          "tracking": "normal"
+        }
+      ],
+      "labels": [
+        {
+          "tag": "SPAN",
+          "text": "404 / A small detour",
+          "size": 15,
+          "color": "rgb(128, 89, 0)",
+          "weight": "600",
+          "tracking": "1.2px"
+        }
+      ],
+      "sizes": [
+        15,
+        16,
+        20,
+        48
+      ],
+      "overflow": false,
+      "edges": {
+        "header": 24,
+        "content": null,
+        "footer": 24
+      },
+      "words": 24,
+      "brokenImages": [],
+      "contrastRuns": 18,
+      "contrastFailures": [],
+      "media": {
+        "sections": 1,
+        "measured": 0,
+        "failures": [],
+        "runs": []
+      },
+      "errors": []
+    }
+  ],
+  "failures": [
+    {
+      "route": "/__coast-consistency-preview/",
+      "width": 1440,
+      "type": "page health",
+      "row": {
+        "route": "/__coast-consistency-preview/",
+        "width": 1440,
+        "status": 404,
+        "headings": [
+          {
+            "tag": "H1",
+            "text": "Let’s findyour way back",
+            "size": 80,
+            "color": "rgb(36, 43, 48)",
+            "weight": "500",
+            "tracking": "normal"
+          }
+        ],
+        "labels": [
+          {
+            "tag": "SPAN",
+            "text": "404 / A small detour",
+            "size": 15,
+            "color": "rgb(128, 89, 0)",
+            "weight": "600",
+            "tracking": "1.2px"
+          }
+        ],
+        "sizes": [
+          15,
+          16,
+          20,
+          80
+        ],
+        "overflow": false,
+        "edges": {
+          "header": 104,
+          "content": null,
+          "footer": 104
+        },
+        "words": 24,
+        "brokenImages": [],
+        "contrastRuns": 18,
+        "contrastFailures": [],
+        "media": {
+          "sections": 1,
+          "measured": 5,
+          "failures": [],
+          "runs": [
+            {
+              "text": "Northern Tanzania",
+              "colour": "rgb(255, 255, 255)",
+              "rgba": [
+                255,
+                255,
+                255,
+                1
+              ],
+              "size": 15,
+              "min": 4.5,
+              "component": "?",
+              "inHeader": true,
+              "marker": "photograph or header surface",
+              "ratio": 14.35,
+              "worst": 14.35
+            },
+            {
+              "text": "Southern Tanzania",
+              "colour": "rgb(255, 255, 255)",
+              "rgba": [
+                255,
+                255,
+                255,
+                1
+              ],
+              "size": 15,
+              "min": 4.5,
+              "component": "?",
+              "inHeader": true,
+              "marker": "photograph or header surface",
+              "ratio": 14.35,
+              "worst": 14.35
+            },
+            {
+              "text": "Western Tanzania",
+              "colour": "rgb(255, 255, 255)",
+              "rgba": [
+                255,
+                255,
+                255,
+                1
+              ],
+              "size": 15,
+              "min": 4.5,
+              "component": "?",
+              "inHeader": true,
+              "marker": "photograph or header surface",
+              "ratio": 14.35,
+              "worst": 14.35
+            },
+            {
+              "text": "Itineraries",
+              "colour": "rgb(255, 255, 255)",
+              "rgba": [
+                255,
+                255,
+                255,
+                1
+              ],
+              "size": 15,
+              "min": 4.5,
+              "component": "?",
+              "inHeader": true,
+              "marker": "photograph or header surface",
+              "ratio": 14.35,
+              "worst": 14.35
+            },
+            {
+              "text": "Why Travel With Us",
+              "colour": "rgb(255, 255, 255)",
+              "rgba": [
+                255,
+                255,
+                255,
+                1
+              ],
+              "size": 15,
+              "min": 4.5,
+              "component": "?",
+              "inHeader": true,
+              "marker": "photograph or header surface",
+              "ratio": 14.35,
+              "worst": 14.35
+            }
+          ]
+        },
+        "errors": []
+      }
+    },
+    {
+      "route": "/__coast-consistency-preview/",
+      "width": 390,
+      "type": "page health",
+      "row": {
+        "route": "/__coast-consistency-preview/",
+        "width": 390,
+        "status": 404,
+        "headings": [
+          {
+            "tag": "H1",
+            "text": "Let’s findyour way back",
+            "size": 48,
+            "color": "rgb(36, 43, 48)",
+            "weight": "500",
+            "tracking": "normal"
+          }
+        ],
+        "labels": [
+          {
+            "tag": "SPAN",
+            "text": "404 / A small detour",
+            "size": 15,
+            "color": "rgb(128, 89, 0)",
+            "weight": "600",
+            "tracking": "1.2px"
+          }
+        ],
+        "sizes": [
+          15,
+          16,
+          20,
+          48
+        ],
+        "overflow": false,
+        "edges": {
+          "header": 24,
+          "content": null,
+          "footer": 24
+        },
+        "words": 24,
+        "brokenImages": [],
+        "contrastRuns": 18,
+        "contrastFailures": [],
+        "media": {
+          "sections": 1,
+          "measured": 0,
+          "failures": [],
+          "runs": []
+        },
+        "errors": []
+      }
+    }
+  ]
+}

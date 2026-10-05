@@ -2,18 +2,18 @@
 import Photo from './Photo.astro';
 import { shortLabels, priceLabel, comfortLabels, type Journey } from '../content/itineraries';
 
-interface Props { journey: Journey; index: number; hidden?: boolean }
-const { journey, index, hidden = false } = Astro.props;
+interface Props { journey: Journey; index: number; hidden?: boolean; featured?: boolean }
+const { journey, index, hidden = false, featured = false } = Astro.props;
 
 // Blueprint: never more than two tags on a card.
 const tags = journey.experience.slice(0, 2).map(tag => shortLabels[tag]).join(' & ');
 const meta = [
   `Starts ${journey.startLabel}`,
-  comfortLabels[journey.comfort],
+  journey.accommodation?.label ?? comfortLabels[journey.comfort],
 ].join(' · ');
 ---
 <article
-  class="jcard"
+  class:list={['jcard', { journey: featured }]}
   hidden={hidden}
   data-journey
   data-region={journey.region}
@@ -23,6 +23,7 @@ const meta = [
   data-comfort={journey.comfort}
   data-transport={journey.transport.join(' ')}
   data-days={journey.days}
+  data-text={featured ? `${journey.title} ${journey.regionLabel} ${journey.destinations.join(' ')} ${journey.summary}`.toLowerCase() : undefined}
 >
   <a href={`/itineraries/${journey.slug}/`}>
     <div class="jcard-media" data-reveal="photo">
@@ -52,7 +53,7 @@ const meta = [
   .jcard a:hover :global(.jcard-image){opacity:.9}
   .jcard-duration{position:absolute;top:14px;left:14px;padding:6px 11px;border-radius:3px;background:var(--paper);color:var(--slate);font-size:var(--text-label);line-height:1.5;font-weight:600;font-variant-numeric:tabular-nums}
   .jcard-body{display:flex;flex:1;flex-direction:column;padding:22px 24px 20px}
-  .jcard-tags{font-size:var(--text-label);color:var(--brown)}
+  .jcard-tags{font-size:var(--text-label);color:var(--accent)}
   .jcard .card-name{margin-top:7px;font-size:var(--text-card);line-height:1.2}
   .jcard a:hover .card-name{color:var(--brown)}
   .jcard-meta{margin-top:12px;font-size:var(--text-label);line-height:1.6;color:var(--muted)}
@@ -65,6 +66,6 @@ const meta = [
   @media(hover:hover) and (pointer:fine){.jcard a:hover .jcard-action>span{transform:translateX(4px)}}
   .jcard-placeholder{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:50px 24px 24px;text-align:center;background:repeating-linear-gradient(135deg,transparent,transparent 20px,rgb(82 58 20 / .035) 20px,rgb(82 58 20 / .035) 21px),#e9e4da;color:var(--brown)}
   .jcard-placeholder-name{font-family:var(--font-display);font-size:var(--text-card);line-height:1.2;text-wrap:balance}
-  .jcard-placeholder .kicker{font-size:var(--text-label);color:var(--brown)}
+  .jcard-placeholder .kicker{font-size:var(--text-label);color:var(--accent)}
   @media(max-width:700px){.jcard-body{padding:20px}.jcard .card-name{font-size:var(--text-card)}}
 </style>

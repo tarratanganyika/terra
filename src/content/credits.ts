@@ -77,14 +77,6 @@ export const credits: Credit[] = [
     source: 'https://commons.wikimedia.org/wiki/File:Lake_Tanganyika_at_Gombe_Stream_National_Park.jpg',
   },
   {
-    file: 'destinations/south/great-ruaha-riverbed.jpg',
-    title: 'Dry Ruaha River and.jpg',
-    artist: 'Paul Shaffner, Iringa, Tanzania',
-    licence: 'CC BY 2.0',
-    licenceUrl: 'https://creativecommons.org/licenses/by/2.0/',
-    source: 'https://commons.wikimedia.org/wiki/File:Dry_Ruaha_River_and.jpg',
-  },
-  {
     file: 'destinations/north/irente-viewpoint.jpg',
     title: 'Usambara Mountains, Tanzania (2393641522).jpg',
     artist: 'Joachim Huber from Switzerland',
@@ -451,14 +443,6 @@ export const credits: Credit[] = [
     licence: "Attribution required",
     licenceUrl: "https://commons.wikimedia.org/wiki/File:Mahale.jpg#Licensing",
     source: "https://commons.wikimedia.org/wiki/File:Mahale.jpg",
-  },
-  {
-    file: "destinations/south/saadani-tidal-beach.jpg",
-    title: "Saadani beach.jpg",
-    artist: "Murky1",
-    licence: "CC BY-SA 2.0",
-    licenceUrl: "https://creativecommons.org/licenses/by-sa/2.0",
-    source: "https://commons.wikimedia.org/wiki/File:Saadani_beach.jpg",
   },
   {
     file: "destinations/south/rufiji-river-channel.jpg",

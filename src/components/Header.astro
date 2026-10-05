@@ -13,7 +13,7 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
       {primaryNav.map(item => <a href={item.href} aria-current={current(item.href) ? 'page' : undefined}>{item.name}</a>)}
     </nav>
     <div class="actions">
-      <a class="phone" href={site.phoneHref}>{site.phone}</a>
+      <a class="phone" href={site.phoneHref}>{site.phoneLabel}: {site.phone}</a>
       <button type="button" class="pill" data-enquire>Enquire</button>
     </div>
   </div>
@@ -30,7 +30,7 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
     </nav>
     <div class="drawer-contact">
       <span>{site.location}</span>
-      <a href={site.phoneHref}>{site.phone}</a>
+      <a href={site.phoneHref}>{site.phoneLabel}: {site.phone}</a>
       <a href={`mailto:${site.email}`}>{site.email}</a>
     </div>
     <div class="drawer-cta"><button type="button" class="pill" data-enquire>Plan a journey</button></div>
@@ -99,7 +99,7 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
 
 <style>
   .site-header{position:fixed;left:0;right:0;top:0;z-index:1001;height:var(--header-h);color:#fff;isolation:isolate}
-  .site-header::before{content:'';position:absolute;inset:0;z-index:-1;background:var(--slate);box-shadow:0 1px 0 rgb(255 255 255 / .08),0 4px 18px rgb(0 0 0 / .1);opacity:0;transition:opacity 250ms var(--ease-out)}
+  .site-header::before{content:'';position:absolute;inset:0;z-index:-1;background:var(--slate);box-shadow:0 1px 0 rgb(255 255 255 / .08),0 4px 18px rgb(0 0 0 / .1);opacity:.98;transition:opacity 250ms var(--ease-out)}
   .site-header.stuck::before,.site-header.solid::before{opacity:1}
   .bar{margin-inline:auto;height:100%;max-width:var(--shell);padding-inline:var(--pad);display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:0 12px}
   .drawer-toggle{grid-column:1;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:rgb(255 255 255 / .15);color:#fff;transition:background-color 200ms ease,color 200ms ease,transform 160ms var(--ease-out)}
@@ -111,8 +111,8 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
   .primary{display:none}
   .actions{grid-column:3;justify-self:end;display:flex;align-items:center;gap:24px}
   .phone{display:none;font-size:var(--text-ui);line-height:1.3889;white-space:nowrap;color:#fff}
-  .actions .pill{min-width:0;padding-inline:16px}
-  @media(max-width:400px){.bar{padding-inline:16px;gap:10px}.actions .pill{font-size:.875rem;padding-inline:14px}}
+  .actions .pill{min-width:0}
+  @media(max-width:400px){.bar{gap:10px}.brand img{width:clamp(96px,30vw,120px)}}
   @media(min-width:1241px){
     .bar{grid-template-columns:215px minmax(0,1fr) auto;gap:16px}
     .drawer-toggle{display:none}
@@ -121,10 +121,10 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
     .primary{grid-column:2;display:flex;justify-content:center;gap:0;text-align:center}
     .primary a{position:relative;display:inline-flex;align-items:center;min-height:44px;margin:0 2px;padding:6px;font-size:var(--text-label);line-height:2;font-weight:600;text-transform:uppercase;white-space:nowrap;color:#fff;transition:color 160ms ease}
     .primary a::after{content:'';position:absolute;left:6px;right:6px;bottom:3px;height:1px;background:var(--tt-gold-hover);transform:scaleX(0);transform-origin:left;transition:transform 200ms var(--ease-out)}
-    .primary a[aria-current]{color:var(--tt-gold-hover)}
+    .primary a[aria-current]{color:var(--accent)}
     .primary a[aria-current]::after{transform:scaleX(1)}
   }
-  @media(min-width:1800px){.phone{display:block}.phone:hover{color:var(--tt-gold)}}
+  @media(min-width:1800px){.phone{display:block}.phone:hover{color:var(--accent)}}
 
   .drawer{position:fixed;inset:0 auto 0 0;margin:0;width:min(440px,calc(100vw - 24px));max-width:100%;height:100dvh;max-height:none;padding:0;border:0;background:var(--slate);color:#fff;overflow:hidden;transform:translateX(-100%);transition:transform 260ms var(--ease-drawer)}
   .drawer:not([open]){display:none}
@@ -143,8 +143,8 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
   .drawer-body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:8px 24px calc(24px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
   .drawer-links{flex:0 0 auto;padding-bottom:24px}
   .drawer-links a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;padding:12px 0;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-weight:500;font-size:var(--text-card);line-height:1.2;color:#f1f1f1;transition:color 160ms ease}
-  .drawer-links a span{font-family:var(--font-sans);font-size:18px;color:rgb(255 255 255 / .45)}
-  .drawer-links a[aria-current],.drawer-links a[aria-current] span{color:var(--tt-gold-hover)}
+  .drawer-links a span{font-family:var(--font-sans);font-size:var(--text-ui);color:rgb(255 255 255 / .45)}
+  .drawer-links a[aria-current],.drawer-links a[aria-current] span{color:var(--accent)}
   .drawer-contact{margin-top:auto;padding:16px 0;display:flex;flex-direction:column;gap:0;font-size:var(--text-ui);line-height:1.6;color:rgb(255 255 255 / .85)}
   .drawer-contact>span{margin-bottom:6px;color:rgb(255 255 255 / .6)}
   .drawer-contact a{display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
@@ -152,12 +152,12 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
   .drawer-cta .pill{width:100%}
   .drawer-toggle:active,.drawer-close:active{transform:scale(.96)}
   @media(hover:hover) and (pointer:fine){
-    .primary a:hover{color:var(--tt-gold-hover)}
+    .primary a:hover{color:var(--accent)}
     .primary a:hover::after{transform:scaleX(1)}
-    .drawer-links a:hover,.drawer-contact a:hover{color:var(--tt-gold-hover)}
-    .drawer-close:hover{background:rgb(255 255 255 / .08);color:var(--tt-gold-hover)}
+    .drawer-links a:hover,.drawer-contact a:hover{color:var(--accent)}
+    .drawer-close:hover{background:rgb(255 255 255 / .08);color:var(--accent)}
   }
-  @media(max-height:500px){.drawer-head{padding-block:8px}.drawer-brand img{width:148px}.drawer-links a{min-height:52px;padding-block:10px;font-size:1.625rem}}
+  @media(max-height:500px){.drawer-head{padding-block:8px}.drawer-brand img{width:148px}.drawer-links a{min-height:52px;padding-block:10px;font-size:var(--text-lede)}}
   @media(prefers-reduced-motion:reduce){.drawer-toggle:active,.drawer-close:active{transform:none}}
   @media print{.site-header,.drawer{display:none!important}}
 </style>

@@ -206,7 +206,7 @@ const lum = (r, g, b) => 0.2126 * srgb(r) + 0.7152 * srgb(g) + 0.0722 * srgb(b);
  * Additive: `sections`, `measured` and `failures` are unchanged, so the Phase 3
  * and Phase 5 gates see exactly what they saw before.
  */
-export async function measureOverMedia(page, selector = '[data-over-media]') {
+export async function measureOverMedia(page, selector = '[data-over-media]', runSelector = 'p, h1, h2, h3, blockquote, li, a, button') {
   const sections = await page.$$(selector);
   const failures = [];
   /* Not `runs`: the loop below already binds that name to the element handles it
@@ -226,7 +226,7 @@ export async function measureOverMedia(page, selector = '[data-over-media]') {
        alone does not reach them, because a nav item's text belongs to the
        interactive child and the `ownText` guard below correctly rejects the
        wrapper. Opaque CTA buttons are still excluded by the fill guard below. */
-    const runs = await section.$$('p, h1, h2, h3, blockquote, li, a, button');
+    const runs = await section.$$(runSelector);
     for (const run of runs) {
       const info = await run.evaluate((el) => {
         const cs = getComputedStyle(el);

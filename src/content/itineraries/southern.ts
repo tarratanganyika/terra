@@ -3,6 +3,7 @@ import type { Entry } from './index';
 export const southern: Entry[] = [
   {
     slug: 'ruaha-fly-in-3-day',
+    bestTime: 'June to October is usually best for Ruaha game viewing, with wildlife easier to find around remaining water. Flying removes the long road journey, but does not remove wet-season limits on tracks, walks or camp availability.',
     source: 'fly-in-safari-discover-the-beauty-of-ruaha-in-3-days',
     title: 'Ruaha by Air — Three Days',
     days: 3,
@@ -28,6 +29,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'nyerere-budget-3-day',
+    bestTime: 'June to October usually suits the Nyerere game drives, walking safari and Rufiji boat trip. During the March to May rains, tracks and some camps may be unavailable; confirm the boat activity for the river conditions at the time.',
     source: '3-day-nyerere-park-budget-safari',
     title: 'Nyerere in Three Days — Budget',
     days: 3,
@@ -53,6 +55,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'uluguru-mikumi-sgr-3-day',
+    bestTime: 'June to October usually gives the best balance for Bondwa and Choma walking paths and the Mikumi game drive. The train runs independently of hiking conditions; rain can still make the Uluguru slopes slippery and obscure the views.',
     source: '3-day-adventure-uluguru-mountain-trek-mikumi-safari-via-sgr-train-experience',
     title: 'Uluguru Trek & Mikumi by Train',
     days: 3,
@@ -77,6 +80,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'mikumi-sgr-weekend',
+    bestTime: 'Mikumi is accessible year-round, with June to October generally offering drier game-drive tracks. For a short train weekend, confirm departure times and the road transfer as well as the park conditions; wetter months favour greener scenery and birds.',
     source: '2-day-mikumi-safari-by-sgr-train',
     title: 'Mikumi by Train — a Weekend',
     days: 2,
@@ -102,6 +106,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'nyerere-honeymoon-4-day',
+    bestTime: 'June to October generally suits four days combining Nyerere drives, a walk and time on the Rufiji. The wetter months bring greener scenery but may limit camp access and activities, so confirm the lodge and river plans for your dates.',
     source: '4-day-nyerere-luxury-honeymoon-safari',
     title: 'Nyerere for Two — Honeymoon',
     days: 4,
@@ -127,6 +132,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'mikumi-ruaha-budget-6-day',
+    bestTime: 'June to October is usually the most practical window for the overland journey through Mikumi and Ruaha. Game viewing in Ruaha benefits from the dry conditions; rain can slow the longer road legs and affect simple camps.',
     source: 'sc05-masaai-culture-mikumi-ruaha-national-parks',
     ref: 'SC05',
     title: 'Mikumi & Ruaha — Six Days, Budget',
@@ -152,6 +158,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'mikumi-chizua-waterfall-2-day',
+    bestTime: 'June to October usually gives drier footing for the Chizua waterfall walk and easier Mikumi game drives. Waterfall flow depends on recent rain; a wetter visit can mean more water but muddier mountain paths.',
     source: 'scenic-2-day-adventure-mikumi-national-park-chizua-waterfall-hike',
     title: 'Mikumi & the Chizua Waterfall',
     days: 2,
@@ -177,6 +184,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'nyerere-budget-2-day',
+    bestTime: 'June to October usually makes the short road trip into Nyerere more reliable and gives easier game viewing. Rain in March to May can affect tracks and camp access; Rufiji boat plans also depend on current river conditions.',
     source: '2-days-budget-safari-nyerere-park-from-dar-es-salaam',
     title: 'Nyerere in Two Days — Budget',
     days: 2,
@@ -202,6 +210,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'mikumi-ruaha-udzungwa-7-day',
+    bestTime: 'June to October is usually a good compromise for Mikumi and Ruaha game viewing and the Udzungwa forest walk. The forest remains damp, so expect some slippery footing even while the savannah parks are dry.',
     source: 'explore-mikumi-ruaha-udzungwa-7-day-safari',
     title: 'Mikumi, Ruaha & Udzungwa',
     days: 7,
@@ -215,7 +224,7 @@ export const southern: Entry[] = [
     image: 'destinations/south/udzungwa.jpg',
     alt: 'Forested slopes of the Udzungwa Mountains',
     summary: 'Move from open savannah and predator-rich plains into the rainforest trails and waterfalls of the Udzungwa Mountains — three landscapes, one road.',
-    overview: 'The southern circuit’s natural shape: Mikumi’s floodplain, then Ruaha’s miombo and river, then up into the Eastern Arc forest at Udzungwa, where there are no roads and the only way in is on foot.',
+    overview: 'A natural route through Southern Tanzania: Mikumi’s floodplain, then Ruaha’s miombo and river, then up into the Eastern Arc forest at Udzungwa, where there are no roads and the only way in is on foot.',
     highlights: [
       'Three days at Ruaha, including a walking safari and a night drive',
       'The Sanje waterfall hike in Udzungwa on the last day',
@@ -226,6 +235,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'south-bush-to-beach-9-day',
+    bestTime: 'June to October generally works well for Ruaha and Mikumi drives, Udzungwa walking and the Saadani coast. Forest paths can still be wet; rain and river conditions may change boat activities, so check each part of the route.',
     source: '9-day-tanzania-safari-mikumi-ruaha-udzungwa-saadani',
     title: 'Bush to Beach — Nine Days',
     days: 9,
@@ -250,6 +260,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'mikumi-from-zanzibar-3-day',
+    bestTime: 'June to October usually offers drier tracks for the Mikumi safari after flying from Zanzibar. Mikumi can also be visited in wetter months; choose dates for the game drive rather than assuming island weather describes the mainland park.',
     source: 'unforgettable-3-day-mikumi-national-park-safari-adventure',
     title: 'Mikumi from Zanzibar',
     days: 3,
@@ -275,6 +286,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'magoroto-forest-3-day',
+    bestTime: 'June to October and January to February usually offer drier walking days in Magoroto and the East Usambara hills. The forest remains humid and can receive rain in any month; cloud and muddy paths can change the walks.',
     source: '3-day-magoroto-forest-adventure-retreat',
     title: 'Magoroto Forest',
     days: 3,
@@ -300,6 +312,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'saadani-4-day',
+    bestTime: 'June to September and January to February usually suit Saadani game drives and time on the coast. Rain can restrict park tracks, and the Wami boat safari depends on local river conditions rather than the beach weather alone.',
     source: '4-day-saadani-beach-safari',
     title: 'Saadani in Four Days',
     days: 4,
@@ -325,6 +338,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'saadani-2-day',
+    bestTime: 'June to September or January to February is usually a useful window for a short Saadani stay. With only two days, wet tracks or a change to the Wami boat trip have more effect on what you can cover.',
     source: '2-day-safari-saadani-park',
     title: 'Saadani in Two Days',
     days: 2,
@@ -350,6 +364,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'nyerere-budget-4-day',
+    bestTime: 'June to October generally gives good access for four days of Nyerere drives, walks and the Rufiji. The extra time helps vary the activities, but March to May rain can still limit roads and close some accommodation.',
     source: 'budget-4-day-nyerere-national-park-safari-from-dar-es-salaam',
     title: 'Nyerere in Four Days — Budget',
     days: 4,
@@ -375,6 +390,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'mikumi-udzungwa-3-day',
+    bestTime: 'June to October usually balances drier Mikumi game drives with manageable paths to the Udzungwa waterfalls. Recent rain affects the forest walk and waterfall flow; take footwear for slippery ground in every season.',
     source: '3-day-mikumi-safari-udzungwa-mountains-adventure',
     title: 'Mikumi & Udzungwa',
     days: 3,
@@ -399,6 +415,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'mikumi-nyerere-5-day',
+    bestTime: 'June to October generally suits both Mikumi game drives and the Nyerere road and river activities. Mikumi is accessible year-round, while heavy rain can restrict Nyerere tracks, camps and the transfer between parks.',
     source: '5-day-safari-adventure-mikumi-nyerere-parks',
     title: 'Mikumi & Nyerere — Five Days',
     days: 5,
@@ -423,8 +440,9 @@ export const southern: Entry[] = [
   },
   {
     slug: 'grand-southern-circuit-8-day',
+    bestTime: 'June to October usually gives the most consistent access across Nyerere, Mikumi and Ruaha, with drier conditions for the Udzungwa walk. The forest and river activities still need local checks; March to May rain complicates this overland route.',
     source: '8-day-tanzania-safari-explore-nyerere-mikumi-ruaha-udzungwa',
-    title: 'The Grand Southern Circuit',
+    title: 'The Grand Journey through Southern Tanzania',
     days: 8,
     region: 'southern',
     destinations: ['Nyerere', 'Mikumi', 'Ruaha', 'Udzungwa'],
@@ -435,18 +453,20 @@ export const southern: Entry[] = [
     transport: ['drive', 'boat'],
     image: 'destinations/south/lion-ruaha.jpg',
     alt: 'A lion drinking at a waterhole in Ruaha',
-    summary: 'All four southern parks in one road journey, west from the Rufiji to Ruaha and back through the forest. The complete version of the circuit.',
+    summary: 'All four southern parks in one road journey, west from the Rufiji to Ruaha and back through the forest. The complete route through Southern Tanzania.',
     overview: 'Nyerere, Mikumi, Ruaha and Udzungwa in eight days — the whole south, in the order the road takes them. Each park gets a full day, and the last is spent walking up to the Sanje falls.',
     highlights: [
       'Four parks, four ecosystems, one route',
       'The Rufiji by boat at the start',
       'A full day in Ruaha, plus a walking safari',
       'Sanje waterfall in Udzungwa on the final day',
-      'No flights — the whole circuit by road',
+      'No flights — the whole route by road',
     ],
   },
   {
     slug: 'udzungwa-primates-waterfalls-5-day',
+    bestTime: 'June to September usually offers drier trails for the Udzungwa forest walks and Mwanihana ascent. Wetter months bring fuller vegetation and waterfalls, but muddy paths and cloud can make walking slower; primate sightings are never guaranteed.',
+    travelStyle: 'Forest walks & mountain trek · Road transfers',
     source: '5-day-trekking-adventure-in-udzungwa-mountains-national-park',
     title: 'Udzungwa Primates & Waterfalls',
     days: 5,
@@ -472,6 +492,8 @@ export const southern: Entry[] = [
   },
   {
     slug: 'pugu-forest-day-trip',
+    bestTime: 'June to October usually gives drier paths for walking in Pugu and Kazimzumbwi. This is a forest visit, so recent rain and muddy footing matter more than a wildlife season; check local trail conditions before setting out.',
+    travelStyle: 'Guided forest walks · Road transfers',
     source: 'explore-kazimzumbwi-forest',
     title: 'Pugu & Kazimzumbwi Forest',
     days: 1,
@@ -496,6 +518,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'saadani-day-trip',
+    bestTime: 'June to September and January to February usually give better access for a one-day Saadani visit. Rain can reduce the tracks you can cover, and the Wami boat trip must be confirmed for conditions on the day.',
     source: 'day-trip-safari-saadani-park',
     title: 'Saadani in a Day',
     days: 1,
@@ -521,6 +544,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'nyerere-day-trip',
+    bestTime: 'June to October usually gives the most practical conditions for the long drive from Dar and a short Nyerere game drive. Heavy rain can slow access and park tracks, which matters especially when returning the same evening.',
     source: 'day-trip-safari-nyerere-park',
     title: 'Nyerere in a Day',
     days: 1,
@@ -546,6 +570,8 @@ export const southern: Entry[] = [
   },
   {
     slug: 'udzungwa-mwanihana-3-day',
+    bestTime: 'June to September is usually the better window for the Mwanihana trek, with drier paths and fewer rain interruptions at camp. The forest remains damp year-round; rain makes the steep ascent and descent more slippery.',
+    travelStyle: 'Forest trek · On foot, with road transfers',
     source: 'conquer-mwanihama-a-thrilling-3-day-journey-through-the-udzungwa-mountains',
     title: 'Mwanihana Peak in Three Days',
     days: 3,
@@ -571,6 +597,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'magoroto-saadani-5-day',
+    bestTime: 'June to September and January to February usually work well for Magoroto forest walking and Saadani game drives. Expect damp paths in the hills; Pangani and Wami boat plans also need checks on local water and weather conditions.',
     source: '4-day-safari-explore-magoroto-forest-saadani-park',
     title: 'Magoroto Forest & Saadani',
     days: 5,
@@ -596,6 +623,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'ruaha-day-trip-from-iringa',
+    bestTime: 'June to October usually gives the strongest game-viewing conditions for one day in Ruaha from Iringa. Drier tracks help make use of the limited time; in the rains the greener park takes longer to explore.',
     source: 'day-trip-wildlife-safari-to-ruaha-from-iringa',
     title: 'Ruaha in a Day, from Iringa',
     days: 1,
@@ -621,6 +649,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'ruaha-2-day-from-iringa',
+    bestTime: 'June to October usually suits the road journey from Iringa and wildlife viewing around the Great Ruaha River. The park can be visited at other times, but rain changes the tracks and how widely animals range.',
     source: 'ruaha-2-day-safari-from-iringa',
     title: 'Ruaha in Two Days, from Iringa',
     days: 2,
@@ -646,6 +675,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'saadani-3-day',
+    bestTime: 'June to September and January to February usually suit the Saadani drives, Wami boat safari and coastal walks. Rain may restrict some tracks; arrange the village visit with hosts and confirm boat conditions for your dates.',
     source: '3-day-safari-adventure-at-saadani-national-park',
     title: 'Saadani in Three Days',
     days: 3,
@@ -671,6 +701,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'nyerere-mikumi-udzungwa-6-day',
+    bestTime: 'June to October generally offers a good balance for Nyerere and Mikumi game viewing and the Udzungwa waterfall walk. Rain can affect the longer transfers and river activities, while forest paths remain damp even in the dry months.',
     source: '6-day-midrange-safari-nyerere-mikumi-udzungwa',
     title: 'Nyerere, Mikumi & Udzungwa',
     days: 6,
@@ -684,7 +715,7 @@ export const southern: Entry[] = [
     image: 'destinations/south/udzungwa.jpg',
     alt: 'Forested slopes of the Udzungwa Mountains',
     summary: 'Three southern parks without the long haul west to Ruaha — river, floodplain and rainforest in six days, with a whole day for the Sanje falls.',
-    overview: 'The southern circuit minus its longest drive. Nyerere for the Rufiji, Mikumi for the open plain, and a full day walking up to the Sanje falls in Udzungwa, rather than the half-day most routes allow.',
+    overview: 'Southern Tanzania without the longest drive. Nyerere for the Rufiji, Mikumi for the open plain, and a full day walking up to the Sanje falls in Udzungwa, rather than the half-day most routes allow.',
     highlights: [
       'A full day for the Sanje waterfall hike',
       'Boat safari on the Rufiji',
@@ -695,6 +726,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'mikumi-luxury-3-day',
+    bestTime: 'June to October usually gives drier tracks for three days of Mikumi game drives. The park is accessible in other months too; greener scenery and birdlife can reward a wet-season visit, with the train and lodge confirmed separately.',
     source: '3-day-luxury-safari-to-mikumi-from-dar-es-salaam',
     title: 'Mikumi at the Top End',
     days: 3,
@@ -720,6 +752,8 @@ export const southern: Entry[] = [
   },
   {
     slug: 'choma-waterfall-day-trip',
+    bestTime: 'June to October usually gives drier footing on the Uluguru paths to Choma Waterfall. The flow varies with recent rainfall; wet weather can make the walk slippery, so check trail conditions as well as the Morogoro train times.',
+    travelStyle: 'Waterfall walk · SGR train and road transfers',
     source: 'explore-choma-waterfall-a-thrilling-day-trip-adventure-in-uluguru-mountains',
     title: 'Choma Waterfall in a Day',
     days: 1,
@@ -744,6 +778,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'wami-mbiki-3-day',
+    bestTime: 'June to October usually suits Wami-Mbiki game drives on drier tracks. The fishing and boat portions depend on current river levels and local arrangements, so confirm those for your dates rather than assuming the driest month is best for every activity.',
     source: '3-day-safari-from-dar-es-salaam-to-wamimbiki-reserve',
     title: 'Wami-Mbiki — Game & Fishing',
     days: 3,
@@ -769,6 +804,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'nyerere-from-zanzibar-2-day',
+    bestTime: 'June to October generally gives drier Nyerere game drives after the flight from Zanzibar. Flying avoids the road transfer, but camp access and the Rufiji boat safari still depend on rain and river conditions.',
     source: 'epic-2-day-fly-in-safari-zanzibar-to-nyerere-park',
     title: 'Nyerere from Zanzibar — Fly-In',
     days: 2,
@@ -794,6 +830,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'nyerere-from-zanzibar-3-day',
+    bestTime: 'June to October usually suits a fly-in Nyerere stay with time for game drives and the Rufiji. Confirm the source programme before booking this held route; wet-season camp availability and river conditions need checking as well.',
     source: '3-day-zanzibar-to-nyerere-safari-adventure',
     status: 'draft',
     hold: 'The published day-by-day belongs to a different trip entirely. Held until the correct programme is written.',
@@ -820,6 +857,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'saadani-from-zanzibar-day-trip',
+    bestTime: 'June to September and January to February usually give drier conditions for the Saadani game drive. This day trip also depends on the sea crossing from Zanzibar; wind and sea conditions can change the boat departure even in a dry month.',
     source: 'explore-saadani-national-park-zanzibar-day-trip-adventure',
     title: 'Saadani from Zanzibar, in a Day',
     days: 1,
@@ -845,6 +883,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'saadani-from-zanzibar-2-day',
+    bestTime: 'June to September or January to February usually suits the Saadani safari and overnight stay. Allow for weather on the Zanzibar sea crossing as well as conditions on the Wami River; dry park tracks do not guarantee calm water.',
     source: '2-day-zanzibar-to-saadani-national-park-safari-by-boat',
     title: 'Saadani from Zanzibar — Two Days',
     days: 2,
@@ -870,6 +909,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'mikumi-from-zanzibar-3-day-ferry',
+    bestTime: 'June to October usually offers drier Mikumi game drives. For this held ferry route, confirm the programme and crossing first; sea conditions and the onward road transfer matter as much as the park season on a short itinerary.',
     source: '3-day-mikumi-safari-from-zanzibar-adventure-wildlife',
     status: 'draft',
     hold: 'Duplicates the canonical Mikumi from Zanzibar journey, and its published day-by-day belongs to a different trip. Superseded.',
@@ -895,6 +935,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'nyerere-kilwa-5-day',
+    bestTime: 'June to October usually suits Nyerere game viewing and outdoor visits to the Kilwa ruins. Rain can affect the park tracks and coastal roads; the Kilwa Kisiwani boat visit must also fit tides and sea conditions.',
     source: '5-day-nyerere-national-park-rich-history-of-kilwa',
     title: 'Nyerere & the Kilwa Ruins',
     days: 5,
@@ -920,6 +961,7 @@ export const southern: Entry[] = [
   },
   {
     slug: 'mikumi-day-trip-by-train',
+    bestTime: 'June to October usually gives drier Mikumi tracks for the game drive between train journeys. The park is accessible year-round, but rain can slow a short visit; confirm train times and the station-to-park transfer before booking.',
     source: 'experience-a-day-safari-adventure-from-dar-es-salaam-to-mikumi-park',
     title: 'Mikumi in a Day, by Train',
     days: 1,

@@ -1,3 +1,4 @@
+import { regionNames } from '../site';
 import { programmes, type PriceTier, type Programme } from './programmes';
 import { northern } from './northern';
 import { southern } from './southern';
@@ -5,7 +6,7 @@ import { western } from './western';
 import { coast } from './coast';
 import { across } from './across';
 
-export type Region = 'northern' | 'southern' | 'western' | 'coast' | 'across';
+export type Region = keyof typeof regionNames | 'coast' | 'across';
 export type Experience = 'wildlife' | 'migration' | 'climbing' | 'hiking' | 'chimpanzees' | 'culture' | 'beach' | 'honeymoon';
 export type Comfort = 'budget' | 'mid-range' | 'luxury';
 export type Transport = 'drive' | 'fly-in' | 'train' | 'boat';
@@ -31,6 +32,12 @@ export interface Entry {
   route: string;
   comfort: Comfort;
   transport: Transport[];
+  /** Authored for this route's destinations and activities; no regional fallback. */
+  bestTime: string;
+  /** Where transfers alone would misrepresent how the journey is experienced. */
+  travelStyle?: string;
+  accommodation?: { label: string; description: string };
+  gettingAround?: string;
   /** One unique sentence for the card. 20–30 words. */
   summary: string;
   /** Two or three sentences opening the detail page. Never repeats the summary. */
@@ -64,10 +71,9 @@ export type Journey = Entry & {
 export type DurationBand = 'day' | '2-4' | '5-8' | '9-14' | '15+';
 
 export const regionLabels: Record<Region, string> = {
-  northern: 'Northern Circuit',
-  southern: 'Southern Circuit',
-  western: 'Western Circuit',
-  coast: 'Coast & Islands',
+  ...regionNames,
+  // Kept only for archived coastal records, which are excluded from publication.
+  coast: 'Tanzania',
   across: 'Across Tanzania',
 };
 
@@ -125,6 +131,9 @@ export const transportLabels: Record<Transport, string> = {
   boat: 'Ferry/boat',
 };
 
+export const travelStyle = (journey: Journey): string => journey.travelStyle
+  ?? `${comfortLabels[journey.comfort]} · ${journey.transport.map(mode => transportLabels[mode]).join(', ')}`;
+
 /** Applies to every journey. Per-trip additions live in each programme's alsoIncluded. */
 export const standardIncluded = [
   'Every activity named in the day-by-day',
@@ -152,6 +161,7 @@ const band = (days: number): DurationBand =>
 const entries: Entry[] = [...northern, ...southern, ...western, ...coast, ...across];
 
 const build = (entry: Entry): Journey => {
+  if (!entry.bestTime?.trim()) throw new Error(`No travel timing for itinerary "${entry.slug}"`);
   const programme = programmes[entry.source];
   if (!programme) throw new Error(`No programme for itinerary "${entry.slug}" (source: ${entry.source})`);
   return {
@@ -166,9 +176,9 @@ const build = (entry: Entry): Journey => {
 
 export const journeys: Journey[] = entries.map(build);
 
-/** Everything the catalogue and the routes may show. Drafts are held back by design. */
+/** Public journeys. Drafts and the retired coastal collection stay in the source archive. */
 export const published: Journey[] = journeys
-  .filter(journey => journey.status !== 'draft')
+  .filter(journey => journey.status !== 'draft' && journey.region !== 'coast')
   .sort((a, b) => a.days - b.days || a.title.localeCompare(b.title));
 
 export const drafts: Journey[] = journeys.filter(journey => journey.status === 'draft');
@@ -182,7 +192,6 @@ const featured = [
   'wildebeest-migration-10-day',
   'kilimanjaro-lemosho-9-day',
   'mahale-4-day',
-  'zanzibar-3-day',
   'northern-circuit-8-day-mid-range',
   'ruaha-fly-in-3-day',
   'ngorongoro-crater-day-safari',
@@ -191,7 +200,6 @@ const featured = [
   'ngorongoro-highlands-trek-7-day',
   'mikumi-sgr-weekend',
   'machame-northern-safari-zanzibar-22-day',
-  'kilwa-swahili-coast-4-day',
 ];
 
 const rank = (journey: Journey) => {
@@ -228,15 +236,7 @@ export const related = (journey: Journey): Journey[] => {
   return picks.slice(0, 3);
 };
 
-const seasons: Record<Region, string> = {
-  northern: 'June to October is the dry season and the easiest game viewing. The calving on the southern Serengeti plains runs late January to March.',
-  southern: 'June to October, when the rivers shrink and the animals concentrate on what water is left. Some southern camps close during the March–May rains.',
-  western: 'May to October for chimpanzee tracking, when the forest paths are passable and the groups range lower.',
-  coast: 'Good all year. The long rains fall from March to May, and the humidity peaks either side of them.',
-  across: 'June to October suits most of this route. Tell us your dates and we will say honestly what they will and will not give you.',
-};
-
-export const bestTime = (journey: Journey): string => journey.season ?? seasons[journey.region];
+export const bestTime = (journey: Journey): string => journey.bestTime;
 
 /** A short, honest read on how hard the days are. */
 export const activityLevel = (journey: Journey): string =>

@@ -1,0 +1,184 @@
+{
+  "baseline": true,
+  "checks": [
+    {
+      "name": "1440: hero planning link opens enquiry immediately",
+      "passed": true
+    },
+    {
+      "name": "1440: enquiry invites journey planning",
+      "passed": false,
+      "error": "The input did not match the regular expression /plan.*journey/i. Input:\n\n'Make your booking today with us'\n"
+    },
+    {
+      "name": "1440: enquiry fits the viewport",
+      "passed": true
+    },
+    {
+      "name": "1440: Escape closes enquiry and restores hero focus",
+      "passed": true
+    },
+    {
+      "name": "1440: Italy line is labeled in all homepage contact links",
+      "passed": false,
+      "error": "The input did not match the regular expression /Italy line.*\\+39/i. Input:\n\n'+39 371 176 4350'\n"
+    },
+    {
+      "name": "1440: header layout has no clipped or overlapping actions",
+      "passed": true
+    },
+    {
+      "name": "1440: direct contact pairs Italy line with the Arusha location",
+      "passed": false,
+      "error": "The input did not match the regular expression /Italy line.*\\+39/i. Input:\n\n'+39 371 176 4350'\n"
+    },
+    {
+      "name": "1440: itinerary action clearly describes printing and PDF saving",
+      "passed": false,
+      "error": "The input did not match the regular expression /print.*pdf/i. Input:\n\n'DOWNLOAD ITINERARY'\n"
+    },
+    {
+      "name": "1440: itinerary action expands every day and invokes printing once",
+      "passed": true
+    },
+    {
+      "name": "1280: hero planning link opens enquiry immediately",
+      "passed": true
+    },
+    {
+      "name": "1280: enquiry invites journey planning",
+      "passed": false,
+      "error": "The input did not match the regular expression /plan.*journey/i. Input:\n\n'Make your booking today with us'\n"
+    },
+    {
+      "name": "1280: enquiry fits the viewport",
+      "passed": true
+    },
+    {
+      "name": "1280: Escape closes enquiry and restores hero focus",
+      "passed": true
+    },
+    {
+      "name": "1280: Italy line is labeled in all homepage contact links",
+      "passed": false,
+      "error": "The input did not match the regular expression /Italy line.*\\+39/i. Input:\n\n'+39 371 176 4350'\n"
+    },
+    {
+      "name": "1280: header layout has no clipped or overlapping actions",
+      "passed": true
+    },
+    {
+      "name": "1280: direct contact pairs Italy line with the Arusha location",
+      "passed": false,
+      "error": "The input did not match the regular expression /Italy line.*\\+39/i. Input:\n\n'+39 371 176 4350'\n"
+    },
+    {
+      "name": "1280: itinerary action clearly describes printing and PDF saving",
+      "passed": false,
+      "error": "The input did not match the regular expression /print.*pdf/i. Input:\n\n'DOWNLOAD ITINERARY'\n"
+    },
+    {
+      "name": "1280: itinerary action expands every day and invokes printing once",
+      "passed": true
+    },
+    {
+      "name": "390: hero planning link opens enquiry immediately",
+      "passed": true
+    },
+    {
+      "name": "390: enquiry invites journey planning",
+      "passed": false,
+      "error": "The input did not match the regular expression /plan.*journey/i. Input:\n\n'Make your booking today with us'\n"
+    },
+    {
+      "name": "390: enquiry fits the viewport",
+      "passed": true
+    },
+    {
+      "name": "390: Escape closes enquiry and restores hero focus",
+      "passed": true
+    },
+    {
+      "name": "390: Italy line is labeled in all homepage contact links",
+      "passed": false,
+      "error": "The input did not match the regular expression /Italy line.*\\+39/i. Input:\n\n'+39 371 176 4350'\n"
+    },
+    {
+      "name": "390: header layout has no clipped or overlapping actions",
+      "passed": true
+    },
+    {
+      "name": "390: mobile drawer shows the Italy contact and hands off to enquiry",
+      "passed": false,
+      "error": "The input did not match the regular expression /Italy line.*\\+39/i. Input:\n\n'+39 371 176 4350'\n"
+    },
+    {
+      "name": "390: direct contact pairs Italy line with the Arusha location",
+      "passed": false,
+      "error": "The input did not match the regular expression /Italy line.*\\+39/i. Input:\n\n'+39 371 176 4350'\n"
+    },
+    {
+      "name": "390: itinerary action clearly describes printing and PDF saving",
+      "passed": false,
+      "error": "The input did not match the regular expression /print.*pdf/i. Input:\n\n'DOWNLOAD ITINERARY'\n"
+    },
+    {
+      "name": "390: itinerary action expands every day and invokes printing once",
+      "passed": true
+    },
+    {
+      "name": "320: hero planning link opens enquiry immediately",
+      "passed": true
+    },
+    {
+      "name": "320: enquiry invites journey planning",
+      "passed": false,
+      "error": "The input did not match the regular expression /plan.*journey/i. Input:\n\n'Make your booking today with us'\n"
+    },
+    {
+      "name": "320: enquiry fits the viewport",
+      "passed": true
+    },
+    {
+      "name": "320: Escape closes enquiry and restores hero focus",
+      "passed": true
+    },
+    {
+      "name": "320: Italy line is labeled in all homepage contact links",
+      "passed": false,
+      "error": "The input did not match the regular expression /Italy line.*\\+39/i. Input:\n\n'+39 371 176 4350'\n"
+    },
+    {
+      "name": "320: header layout has no clipped or overlapping actions",
+      "passed": true
+    },
+    {
+      "name": "320: mobile drawer shows the Italy contact and hands off to enquiry",
+      "passed": false,
+      "error": "The input did not match the regular expression /Italy line.*\\+39/i. Input:\n\n'+39 371 176 4350'\n"
+    },
+    {
+      "name": "320: direct contact pairs Italy line with the Arusha location",
+      "passed": false,
+      "error": "The input did not match the regular expression /Italy line.*\\+39/i. Input:\n\n'+39 371 176 4350'\n"
+    },
+    {
+      "name": "320: itinerary action clearly describes printing and PDF saving",
+      "passed": false,
+      "error": "The input did not match the regular expression /print.*pdf/i. Input:\n\n'DOWNLOAD ITINERARY'\n"
+    },
+    {
+      "name": "320: itinerary action expands every day and invokes printing once",
+      "passed": true
+    },
+    {
+      "name": "homepage planning action works without JavaScript",
+      "passed": true
+    },
+    {
+      "name": "no browser JavaScript errors",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

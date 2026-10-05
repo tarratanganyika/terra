@@ -3,6 +3,7 @@ import type { Entry } from './index';
 export const coast: Entry[] = [
   {
     slug: 'kilwa-swahili-coast-4-day',
+    bestTime: 'June to October usually offers drier days for exploring Kilwa Kivinje and the island ruins. Kilwa Kisiwani and Songo Mnara visits also depend on tides and boat conditions; March to May rain can interrupt outdoor touring.',
     source: 'sc04-kilwa-the-swahili-coast-culture-and-history-tour',
     ref: 'SC04',
     title: 'Kilwa & the Swahili Coast',
@@ -29,6 +30,7 @@ export const coast: Entry[] = [
   },
   {
     slug: 'songo-mnara-day-tour',
+    bestTime: 'June to October generally suits walking around the Songo Mnara ruins. The island visit needs a suitable tide and sea conditions for the boat from Kilwa, so confirm the departure locally rather than relying on the month alone.',
     source: 'songo-mnara-day-tour-historic-swahili-ruins',
     title: 'Songo Mnara in a Day',
     days: 1,
@@ -54,6 +56,7 @@ export const coast: Entry[] = [
   },
   {
     slug: 'swahili-coast-10-day',
+    bestTime: 'June to October usually gives a good balance for outdoor history visits from Bagamoyo to Mikindani and Stone Town. The Kilwa island excursions depend on tides and sea weather; long rains can slow the coastal road sections.',
     source: 'tanzania-swahili-coast-10-day-historical-cultural-tour',
     title: 'The Swahili Coast in Ten Days',
     days: 10,
@@ -79,6 +82,7 @@ export const coast: Entry[] = [
   },
   {
     slug: 'bagamoyo-kaole-day-trip',
+    bestTime: 'Bagamoyo and Kaole can be visited throughout the year, with June to October usually giving drier walking conditions. Plan the outdoor ruins and town walk around the heat and showers; there is no wildlife season to wait for.',
     source: 'bagamoyo-day-trip-explore-historical-tanzania',
     title: 'Bagamoyo & the Kaole Ruins',
     days: 1,
@@ -104,6 +108,7 @@ export const coast: Entry[] = [
   },
   {
     slug: 'dar-es-salaam-city-day',
+    bestTime: 'The city tour can run year-round. June to October generally brings drier weather for walking between Dar es Salaam sights; in the wetter months, allow flexibility for showers and confirm museum and market opening times.',
     source: 'dar-es-salaam-city-tours-best-day-tours-tz',
     title: 'Dar es Salaam in a Day',
     days: 1,
@@ -128,6 +133,7 @@ export const coast: Entry[] = [
   },
   {
     slug: 'zanzibar-2-day',
+    bestTime: 'June to October and January to February generally suit Stone Town walking and the Menai Bay boat day. March to May is usually wetter; tides, wind and sea conditions determine the boat and snorkelling plans on the day.',
     source: 'explore-zanzibar-2-day-island-safari-spice-tour',
     title: 'Zanzibar in Two Days',
     days: 2,
@@ -153,6 +159,7 @@ export const coast: Entry[] = [
   },
   {
     slug: 'zanzibar-3-day',
+    bestTime: 'June to October and January to February usually offer a good balance for Zanzibar history visits, the spice farms and time on the water. Menai Bay and Prison Island trips remain dependent on tides and sea weather, even during the dry months.',
     source: 'three-days-in-paradise-exploring-zanzibar-island',
     title: 'Zanzibar in Three Days',
     days: 3,
