@@ -10,14 +10,14 @@ import { regionNames, regions } from '../content/site';
 const heroSlides = [
   { name: 'wildlife/lion-in-grassland.jpg', alt: 'A young lion walking through sunlit grassland toward the camera', position: '50% 45%' },
   { name: 'trekking/kilimanjaro.jpg', alt: 'The snow-capped peak of Kilimanjaro rising above forested slopes', position: '50% 45%' },
-  { name: 'wildlife/elephants-baobabs-sunset.jpg', alt: 'Elephants and calves among large baobab trees in warm evening light', position: '60% 55%' },
+  { name: 'destinations/north/ngorongoro-herds-fever-trees.png', alt: 'Wildebeest and zebra grazing among fever trees on the Ngorongoro Crater floor, the caldera wall behind them', position: '50% 70%' },
   { name: 'wildlife/wildebeest-zebra-herd.jpg', alt: 'Wildebeest and zebras gathered along a shallow river, with herds stretching across the grassland beyond', position: '55% 60%' },
 ];
 
 const chapters = [
-  { chapter: regionNames.northern, region: 'northern', name: 'Migration, Kilimanjaro & Ngorongoro', note: 'The Tanzania of legendary safaris, volcanic landscapes and Africa’s highest mountain.', href: '/destinations/northern-tanzania/', img: 'destinations/north/wildebeest-serengeti.jpg', alt: 'A column of wildebeest raising dust as it descends a dry riverbank during the migration', position: '50% 50%' },
-  { chapter: regionNames.southern, region: 'southern', name: 'Ruaha, Nyerere & Wild Tanzania', note: 'Vast wilderness, fewer vehicles and some of Tanzania’s most rewarding wildlife experiences.', href: '/destinations/southern-tanzania/', img: 'destinations/south/zebra-mikumi.jpg', alt: 'A zebra standing in golden grass in Mikumi National Park', position: '46% 50%' },
-  { chapter: regionNames.western, region: 'western', name: 'Chimpanzees & Lake Tanganyika', note: 'Remote forests, extraordinary primates and the shores of one of the world’s great lakes.', href: '/destinations/western-tanzania/', img: 'destinations/west/hippo-mahale.jpg', alt: 'A hippo surfacing in the shallows at Mahale Mountains National Park', position: '50% 55%' },
+  { chapter: regionNames.northern, region: 'northern', name: 'Migration, Kilimanjaro & Ngorongoro', note: 'The Tanzania of legendary safari, volcanic landscapes and Africa’s highest mountain.', href: '/destinations/northern-tanzania/', img: 'destinations/north/wildebeest-serengeti.jpg', alt: 'A column of wildebeest raising dust as it descends a dry riverbank during the migration', position: '50% 50%' },
+  { chapter: regionNames.southern, region: 'southern', name: 'Ruaha, Nyerere & Wild Tanzania', note: 'Vast wilderness and some of Tanzania’s most rewarding wildlife experiences.', href: '/destinations/southern-tanzania/', img: 'destinations/south/zebra-mikumi.jpg', alt: 'A zebra standing in golden grass in Mikumi National Park', position: '46% 50%' },
+  { chapter: regionNames.western, region: 'western', name: 'Chimpanzees & Lake Tanganyika', note: 'Remote forests, extraordinary primates and the shores of one of the world’s great lakes.', href: '/destinations/western-tanzania/', img: 'destinations/west/chimpanzees-grooming-forest.png', alt: 'A group of chimpanzees grooming one another on the forest floor', position: '50% 70%' },
 ];
 
 const panels = [
@@ -42,7 +42,7 @@ const filters = [
   { value: 'across', label: regionLabels.across },
 ];
 ---
-<SiteLayout hero title="Remarkable Safaris" description="Three Tanzanias, planned from an office in Arusha by the people who drive the routes. Safaris and treks through Northern Tanzania, Southern Tanzania and Western Tanzania.">
+<SiteLayout hero title="Remarkable Safari" description="Three Tanzanias, planned from an office in Arusha by the people who drive the routes. Safari and trekking through Northern Tanzania, Southern Tanzania and Western Tanzania.">
   <main id="main" data-home>
 
     <section class="hero home-hero">
@@ -57,7 +57,7 @@ const filters = [
         <button type="button" class="hero-toggle playback on-image" aria-label="Pause slideshow" aria-pressed="false" hidden>Pause</button>
       </div>
       <div class="hero-copy">
-        <h1>Remarkable <em>Safaris</em></h1>
+        <h1>Remarkable <em>Safari</em></h1>
         <div class="hero-actions">
           <a class="pill" href="/contacts/" data-enquire aria-haspopup="dialog" aria-controls="enquiry">Plan my journey</a>
           <a class="rule-link light" href="#regions">Explore Tanzania <span aria-hidden="true">↓</span></a>
@@ -72,9 +72,10 @@ const filters = [
       <h2 data-reveal style="margin-bottom:36px">Three Tanzanias, and they are <em>not alike</em></h2>
       <div class="chapters">
         {chapters.map(chapter => (
-          <a class="chapter" href={chapter.href} data-reveal="photo">
-            <Photo name={chapter.img} alt={chapter.alt} class="cover" position={chapter.position} sizes="100vw" />
-            <span class="chapter-scrim"></span>
+          <a class="chapter" href={chapter.href}>
+            <span class="chapter-media" data-reveal="photo">
+              <Photo name={chapter.img} alt={chapter.alt} class="cover" position={chapter.position} sizes="(max-width:1280px) 100vw, 1280px" />
+            </span>
             <span class="chapter-copy">
               <span>
                 <span class="kicker on-image">{chapter.chapter}</span>
@@ -138,7 +139,7 @@ const filters = [
           </div>
           <div data-reveal>
             <p class="prose">When you travel with us, part of your journey gives back to the places that make Tanzania extraordinary.</p>
-            <p class="prose">Through our Saving the Mountains and Their Cultural Heritages initiative, a portion of every booking supports mountain communities across Tanzania — protecting watersheds, preserving traditional knowledge, supporting local agriculture such as coffee and banana farming, and creating sustainable livelihoods.</p>
+            <p class="prose">Through our Save the Mountains and Their Cultural Heritage initiative, a portion of every booking supports mountain communities across Tanzania — protecting watersheds, preserving traditional knowledge, supporting local agriculture such as coffee and banana farming, and creating sustainable livelihoods.</p>
             <p class="prose">Your journey creates an impact that lasts beyond the trip.</p>
             <a class="rule-link light" href="/travel-with-purpose/save-the-mountains/" style="margin-top:26px">Our commitment to communities →</a>
           </div>
@@ -168,7 +169,7 @@ const filters = [
 
     <section id="plan" class="cta">
       <h2 data-reveal>Tell us where you want to <em>wake up</em></h2>
-      <p class="lede" data-reveal style="max-width:50ch">On the Serengeti plains. Beneath Kilimanjaro. Beside Lake Tanganyika. Tell us that much and we will shape the journey around it.</p>
+      <p class="lede" data-reveal style="max-width:50ch">On the Serengeti plains. Beneath Kilimanjaro. Beside the Great Ruaha. On the shore of Lake Tanganyika. Tell us that much and we will shape the journey around it.</p>
       <div data-reveal><button type="button" class="pill" data-enquire aria-haspopup="dialog" aria-controls="enquiry">Plan my journey</button></div>
     </section>
 
@@ -198,12 +199,12 @@ const filters = [
   .home-hero .hero-actions{margin-top:30px}
   .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
 
-  .chapters{display:grid;gap:12px}
-  .chapter{position:relative;min-height:420px;border-radius:6px;overflow:hidden;display:flex;align-items:flex-end;color:#f1f1f1}
+  .chapters{display:grid;gap:24px}
+  .chapter{position:relative;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;background:var(--slate);color:#f1f1f1}
   .chapter:hover{color:#f1f1f1}
+  .chapter-media{position:relative;display:block;width:100%;height:clamp(260px,34vw,420px);overflow:hidden}
   .chapter :global(img){position:absolute;inset:0;transition:transform 600ms var(--ease-out)}
-  .chapter-scrim{position:absolute;inset:0;background:linear-gradient(to top,rgb(22 26 29 / .92) 0%,rgb(22 26 29 / .82) 45%,rgb(22 26 29 / .72) 70%,rgb(22 26 29 / .65) 100%)}
-  .chapter-copy{position:relative;width:100%;padding:clamp(28px,4vw,56px);display:grid;gap:20px clamp(32px,5vw,96px);align-items:end}
+  .chapter-copy{position:relative;width:100%;padding:clamp(24px,3vw,40px);display:grid;gap:20px clamp(32px,5vw,96px);align-items:end}
   @media(min-width:900px){.chapter-copy{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}}
   .chapter-copy .kicker{display:block;margin-bottom:10px}
   .chapter-name{display:block;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-h2);line-height:1.12;text-wrap:balance}
@@ -253,7 +254,6 @@ const filters = [
     .home-hero h1 em{display:block;margin-top:4px}
     .home-hero .hero-actions{margin-top:26px}
     .hero-actions{gap:10px}
-    .chapter{min-height:400px}
     .chapter-name{font-size:var(--text-h3)}
     .chapter-note{font-size:var(--text-body);line-height:1.6}
     .purpose-card{padding:28px 24px}

@@ -42,7 +42,9 @@ const priceTiers = tiers(journey);
 const others = related(journey);
 
 const stay = [
-  journey.accommodation?.description ?? (journey.comfort === 'budget'
+  journey.accommodation?.description ?? (journey.days === 1
+    ? 'A day trip, so there is no overnight stay. You start and finish at the agreed pick-up point.'
+    : journey.comfort === 'budget'
     ? 'Camping and simple lodges or park bandas, with a cook travelling with the group.'
     : journey.comfort === 'luxury'
       ? 'Premium camps and lodges, chosen for where they sit rather than how many rooms they have.'

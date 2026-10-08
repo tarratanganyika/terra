@@ -2,28 +2,25 @@
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import Photo from '../../components/Photo.astro';
 import JourneyCard from '../../components/JourneyCard.astro';
+import PlaceRail from '../../components/PlaceRail.astro';
 import '../../styles/reveal.css';
 import { regionNames } from '../../content/site';
 import { published, recommended } from '../../content/itineraries';
 
-/** Page order is the brief's, not the map's: the lake first, then the two forests standing
-    in it, then the town that explains the geography, then Katavi inland to open it up. */
-const places = ['tanganyika', 'mahale', 'gombe', 'kigoma', 'katavi'];
-const mark = (id: string) => String(places.indexOf(id) + 1).padStart(2, '0');
-
-
-/** Not a timetable — the transfers each place actually costs, which is the whole argument. */
-const arrivals = [
-  ['Kigoma', 'Fly from Dar es Salaam, about two and a half hours. Or take the Central Line train, which is two nights when it runs to time.', '1 night'],
-  ['Gombe', 'A boat north along the shore from Kigoma, one to two hours. There is no road in. You land on the beach and walk up.', '2 nights'],
-  ['Mahale', 'Light aircraft to the airstrip, then a boat down the shore. Nothing inside the park moves on wheels, including you.', '3–4 nights'],
-  ['Katavi', 'Light aircraft, on the same scheduled flight route that serves Mahale — which is why the two are almost always flown together.', '3 nights'],
+/** The rail order is the page order, and it is the brief's rather than the map's: the lake first,
+    then the two forests standing in it, then Katavi inland to open it up. */
+const places = [
+  { id: 'tanganyika', name: 'Tanganyika' },
+  { id: 'mahale', name: 'Mahale' },
+  { id: 'gombe', name: 'Gombe' },
+  { id: 'katavi', name: 'Katavi' },
 ];
+const mark = (id: string) => String(places.findIndex(place => place.id === id) + 1).padStart(2, '0');
 
 const journeys = recommended.filter(journey => journey.region === 'western').slice(0, 3);
 const journeyCount = published.filter(journey => journey.region === 'western').length;
 ---
-<SiteLayout hero title={regionNames.western} description="Lake Tanganyika, Mahale, Gombe, Kigoma and Katavi — chimpanzees tracked on foot in a park with no roads, the second-deepest lake in the world, and a floodplain almost nobody reaches.">
+<SiteLayout hero title={regionNames.western} description="Lake Tanganyika, Mahale, Gombe and Katavi — chimpanzees tracked on foot in a park with no roads, the second-deepest lake in the world, and a floodplain almost nobody reaches.">
   <main id="main">
 
     <section class="hero west-hero">
@@ -31,146 +28,138 @@ const journeyCount = published.filter(journey => journey.region === 'western').l
       <div class="hero-scrim"></div>
       <div class="hero-copy">
         <p class="kicker on-image">Chapter three — {regionNames.western}</p>
-        <h1 style="max-width:22ch">The road ends before the journey <em>does</em></h1>
+        <h1 style="max-width:15ch">When the bush meets the <em>beach</em></h1>
+        <p class="lede" style="max-width:34ch">Forest down to the sand, chimpanzees on the slopes above it, and the second-deepest lake on earth in front of both.</p>
+        <a class="hero-index" href="#west-atlas">Explore {regionNames.western} <span aria-hidden="true">↓</span></a>
       </div>
     </section>
 
     <section class="shell-narrow pt-md">
-      <p class="lede strong" style="max-width:52ch">Nothing out here is on the way to anything. You fly, then you drive, then in one case you get into a boat, and the difficulty is not incidental — it is why the west still feels like this.</p>
+      <p class="lede strong" style="max-width:52ch">Nothing out here is on the way to anything. Every place on this page takes a flight, a boat or both to reach, and the difficulty is not incidental — it is why the west still feels like this.</p>
     </section>
 
-    <!-- 01 — water. The one drawn plate on the page, and it points downwards: it waits with only the surface showing (the top 40%), then sounds down to the floor. -->
-    <section id="tanganyika" class="shell pt-md">
-      <div class="section-water">
-        <figure class="depth-plate">
-          <div data-reveal="plate" style="--reveal-from:40%"><Photo name="destinations/west/lake-tanganyika-section.png" alt="A section down the length of Lake Tanganyika from the Burundi end to the Zambian end, showing the northern and southern basins, their depths, and the shore positions of Gombe, Kigoma and Mahale" class="depth-map" sizes="(max-width:900px) 100vw, 1140px" widths={[800, 1200, 1774]} /></div>
-          <figcaption class="caption">The depths and the positions are real. The vertical is exaggerated around four hundred times — 673 km against 1.47 km would otherwise draw as a straight line.</figcaption>
-        </figure>
-
-        <div class="water-copy" data-reveal>
-          <p class="kicker place-mark"><span>{mark('tanganyika')}</span>Lake Tanganyika</p>
-          <h2 class="h-md" style="margin-top:14px">The mountains and the depth are <em>the same event</em></h2>
-          <p class="prose" style="margin-top:20px">The lake sits in a trough the African rift pulled open somewhere between nine and twelve million years ago. It runs 673 km from the Burundi end to the Zambian end and reaches 1,470 m in the southern basin — second in the world for both depth and age, behind Baikal. The fault that dropped the floor lifted the shoulders at the same time, which is why the shore is mountains rather than beach, and why the parks on it have no roads.</p>
-          <p class="prose">Only the top layer holds oxygen. Below a couple of hundred metres nothing lives, so everything the lake is known for is crowded into that thin band: something close to 250 cichlid species, almost all of them found here and nowhere else. It has been separate for long enough to have made its own fish.</p>
-        </div>
-      </div>
-
-      <div class="arrivals">
-        {arrivals.map(([place, how, nights]) => (
+    <section id="west-atlas" class="shell pt-md">
+      <div data-reveal>
+        <p class="kicker">Why it takes the time</p>
+        <div class="split" style="margin-top:14px">
+          <h2 style="max-width:20ch">The lake is <em>the road</em></h2>
           <div>
-            <p class="arrival-name">{place}</p>
-            <p class="note" style="margin-top:10px">{how}</p>
-            <p class="kicker gold" style="margin-top:14px">{nights}</p>
+            <p class="prose">Kigoma is where the Central Line railway reaches Lake Tanganyika. Gombe lies up the shore from it and Mahale a long way down, and neither park has a road in: the last leg is a boat, as it is for the fishing villages in between.</p>
+            <p class="prose">Katavi is the exception, a floodplain well inland that you reach by light aircraft. Those flights are what make it possible to see the forest and the plain in a single trip.</p>
           </div>
-        ))}
-      </div>
-      <p class="caption" style="max-width:58ch">Four places, and what each one costs to reach. Two of them cannot be driven to at all.</p>
-    </section>
-
-    <!-- 02 — Mahale. Lake, forested shore and wildlife beneath the canopy. -->
-    <div class="approach-wide">
-      <div class="shot" data-reveal="wide"><Photo name="destinations/west/mahale-mountains-from-lake.jpg" alt="Clouds above the Mahale Mountains seen across the open water of Lake Tanganyika" sizes="100vw" position="50% 36%" /></div>
-    </div>
-
-    <section id="mahale" class="band-deep mahale-band">
-      <div class="shell on-dark" data-reveal>
-        <p class="kicker place-mark on-dark"><span>{mark('mahale')}</span>Mahale Mountains</p>
-        <h2 class="mahale-title">Forest, then beach, then <em>no road at all</em></h2>
-        <div class="mahale-copy">
-          <p class="prose">Mahale is 1,613 km² of mountain standing straight out of the water. Nkungwe reaches 2,462 m, about seventeen hundred metres above the lake surface, and the forest runs from the shoreline most of the way up it. There are no roads in the park and no vehicles of any kind. You arrive by boat, and after that everything happens on foot.</p>
-          <p class="prose">The chimpanzee community here has been followed since the 1960s by researchers from Kyoto University, which is the only reason any of this is possible — sixty years of daily observation is what it takes before a wild animal will let you stand ten metres away and carry on with its morning. Tracking takes an hour some days and most of the day on others. The forest is steep and humid and the climb is real.</p>
-          <p class="prose">Afterwards there is the lake, which at this end is clear enough to see the bottom from a boat, and warm enough to swim in from the sand.</p>
         </div>
-      </div>
-
-      <div class="shell">
-        <div class="approach">
-          <div class="shot" data-reveal="photo"><Photo name="destinations/west/mahale-forested-shore.jpg" alt="Forested slopes of the Mahale Mountains rising above a narrow beach on Lake Tanganyika" sizes="(max-width:800px) 50vw, 22vw" /></div>
-          <div class="shot" data-reveal="photo"><Photo name="destinations/west/hippo-mahale.jpg" alt="A hippo surfacing in the shallows at Mahale Mountains National Park" sizes="(max-width:800px) 50vw, 22vw" /></div>
-          <div class="shot" data-reveal="photo"><Photo name="destinations/west/mahale-chimpanzee-forest-floor.jpg" alt="A chimpanzee resting on the leaf-covered forest floor in Mahale" sizes="(max-width:800px) 50vw, 22vw" position="50% 62%" /></div>
-          <div class="shot" data-reveal="photo"><Photo name="destinations/west/mahale-chimpanzee-mother-and-young.jpg" alt="A chimpanzee holding its young among leaves in Mahale, photographed in black and white" sizes="(max-width:800px) 50vw, 22vw" position="62% 50%" /></div>
-        </div>
-        <p class="caption on-dark-caption" style="max-width:54ch">Mountains above open water, forest at the shoreline, and wildlife beneath the canopy.</p>
-      </div>
-
-      <div class="shell">
-        <figure class="chimps">
-          <div class="chimp-pair">
-            <div class="shot ratio-43" data-reveal="photo"><Photo name="destinations/west/chimpanzee-adult-mahale.jpg" alt="An adult chimpanzee sitting in the forest on the slopes of Mahale" sizes="(max-width:640px) 100vw, (max-width:900px) 50vw, 270px" /></div>
-            <div class="shot ratio-43" data-reveal="photo"><Photo name="destinations/west/chimpanzee-mahale.jpg" alt="A chimpanzee sitting in the forest at Mahale Mountains National Park" sizes="(max-width:640px) 100vw, (max-width:900px) 50vw, 270px" /></div>
-          </div>
-          <figcaption class="caption on-dark-caption">The group moves when it decides to. An hour is the usual limit on a visit, and the limit is theirs.</figcaption>
-        </figure>
       </div>
     </section>
 
-    <!-- 03 — Gombe. Deliberately narrow. It is a small park and the page says so. -->
-    <section id="gombe" class="shell pt-md">
-      <div class="gombe">
-        <div class="gombe-copy" data-reveal>
-          <p class="kicker place-mark"><span>{mark('gombe')}</span>Gombe</p>
-          <h2>Twelve valleys, <em>one long study</em></h2>
-          <p class="lede">Twelve valleys running down to the water, thirty-five square kilometres in total, and the longest continuous study of wild chimpanzees anywhere.</p>
-          <p class="prose" style="margin-top:24px">Jane Goodall started work here in July 1960, and the Kasekela community has been watched almost daily since. That record is the park's real subject — the individuals are known by name across five generations, and the behaviour that rewrote the textbooks was first written down on this hillside.</p>
-          <p class="prose">It is the smallest national park in Tanzania and there is still no road into it. The boat drops you on the beach, and the walking starts immediately and goes uphill. The chimpanzees range where they want to; some mornings they are twenty minutes from the shore and some mornings they are not.</p>
-        </div>
-        <div class="gombe-frames">
-          <div class="shot" data-reveal="photo"><Photo name="destinations/west/chimpanzee-gombe.jpg" alt="A young chimpanzee holding on to a branch in the forest canopy at Gombe" sizes="(max-width:900px) 90vw, 28vw" /></div>
-          <div class="shot" data-reveal="photo"><Photo name="destinations/west/gombe-beach-landing.jpg" alt="The beach at Gombe where the boat lands, forest wall rising behind it" sizes="(max-width:900px) 90vw, 28vw" /></div>
-        </div>
-      </div>
-      <p class="caption" style="max-width:56ch">Gombe is not a smaller Mahale. It is a specific place with a specific record, and the walking is the same either way.</p>
-    </section>
+    <div class="places">
+      <PlaceRail label={`Places in ${regionNames.western}`} places={places} />
 
-    <!-- 04 — Kigoma. The human and geographic orientation, kept documentary. -->
-    <section id="kigoma" class="band mt-lg kigoma-band">
-      <div class="shell">
-        <div class="kigoma">
+      <!-- 01 — water. The one drawn plate on the page, and it points downwards: it waits with only the surface showing (the top 40%), then sounds down to the floor. -->
+      <section id="tanganyika" class="shell pt-md">
+        <div class="section-water">
+          <figure class="depth-plate">
+            <div data-reveal="plate" style="--reveal-from:40%"><Photo name="destinations/west/lake-tanganyika-section.png" alt="A section down the length of Lake Tanganyika from Bujumbura to Mpulungu, showing the northern and southern basins split by a submerged ridge, their depths of 1,310 m and 1,470 m, the oxygenated surface layer, and the shore positions of Gombe, Kigoma and Mahale, with a map of the section line beside it" class="depth-map" sizes="(max-width:900px) 100vw, 1140px" widths={[800, 1200, 1800, 2400]} /></div>
+            <figcaption class="caption">The depths and the positions are real. The vertical is exaggerated a hundred and fifty times — 673 km against 1.47 km would otherwise draw as a straight line.</figcaption>
+          </figure>
+
           <div data-reveal>
-            <p class="kicker place-mark"><span>{mark('kigoma')}</span>Kigoma and Ujiji</p>
-            <h2 class="h-sm" style="max-width:22ch;margin-top:14px">The last tarmac, and <em>the end of the line</em></h2>
-            <p class="prose" style="margin-top:20px;max-width:46ch">Kigoma is a working lake port, not a gateway. The Central Line railway from Dar es Salaam was pushed through to here and finished in 1914, and the town has faced the water ever since — cargo, fishing boats, and the ferries that run the shore. Everything in this chapter of the country passes through it.</p>
-            <p class="prose" style="max-width:46ch">The MV Liemba is still on the lake. She was built in Germany in 1913, sunk here in 1916, raised in 1924, and has spent most of the century since working her way up and down the same shore.</p>
-            <p class="prose" style="max-width:46ch">Ujiji is ten kilometres south. It was the inland end of the caravan route from the coast, which carried ivory and carried people, and it was where Stanley found Livingstone in 1871. The town is older than the port and considerably older than the border.</p>
-          </div>
-          <div class="kigoma-frames">
-            <div class="shot ratio-1610" data-reveal="photo"><Photo name="safari/safari-aircraft.jpg" alt="A light safari aircraft parked on a red-earth bush airstrip at sunset" position="50% 55%" sizes="(max-width:1100px) 100vw, 42vw" /></div>
-            <div class="kigoma-pair">
-              <div class="shot" data-reveal="photo"><Photo name="destinations/west/kigoma-harbour.jpg" alt="Kigoma harbour, working boats at the jetty with Lake Tanganyika behind" sizes="(max-width:640px) 100vw, (max-width:1100px) 50vw, 21vw" /></div>
-              <div class="shot" data-reveal="photo"><Photo name="destinations/west/kigoma-railway.jpg" alt="The railway line at Kigoma running down towards the water" sizes="(max-width:640px) 100vw, (max-width:1100px) 50vw, 21vw" /></div>
+            <p class="kicker place-mark"><span>{mark('tanganyika')}</span>Lake Tanganyika — a rift full of water</p>
+            <div class="split" style="margin-top:14px">
+              <h2 style="max-width:20ch">The mountains and the depth are <em>the same event</em></h2>
+              <div>
+                <p class="prose">The lake sits in a trough the African rift pulled open somewhere between nine and twelve million years ago. It runs 673 km from the Burundi end to the Zambian end and reaches 1,470 m in the southern basin — second in the world for both depth and age, behind Baikal. The fault that dropped the floor lifted the shoulders at the same time, which is why the mountains come straight down to the water, and why the parks on it have no roads.</p>
+                <p class="prose">Only the top layer holds oxygen. Below a couple of hundred metres almost nothing lives, so everything the lake is known for is crowded into that thin band: something close to 250 cichlid species, almost all of them found here and nowhere else. It has been separate for long enough to have made its own fish.</p>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- 05 — Katavi. Everything opens: one enormous frame, and the text gets out of the way. -->
-    <figure class="katavi-wide">
-      <div data-reveal="wide"><Photo name="destinations/west/katavi.jpg" alt="Giraffes crossing open grass in Katavi, borassus palms and woodland behind them" class="ratio-249" sizes="100vw" widths={[800, 1280, 1920]} /></div>
-      <figcaption class="caption shell">Katavi in the green season, when the plain carries water and the animals are spread across all of it. What follows is the other half of the year.</figcaption>
-    </figure>
+      <!-- 02 — Mahale. Edge to edge first, then four frames that close in from the shallows to the chimpanzees. -->
+      <section id="mahale">
+        <div class="approach-wide">
+          <div class="shot" data-reveal="wide"><Photo name="destinations/west/mahale-mountains-from-lake.jpg" alt="A thatched lodge on a white beach at the foot of the forested Mahale Mountains, seen from the clear water of Lake Tanganyika" sizes="100vw" position="50% 54%" /></div>
+        </div>
 
-    <section id="katavi" class="band-night katavi-band">
-      <div class="shell on-dark">
-        <div data-reveal>
-          <div class="katavi-head">
-            <p class="kicker place-mark on-dark"><span>{mark('katavi')}</span>Katavi</p>
-            <h2 class="h-md" style="margin-top:12px">A floodplain, and <em>hardly anyone</em></h2>
+        <div class="band-deep mahale-band">
+          <div class="shell on-dark" data-reveal>
+            <p class="kicker place-mark on-dark"><span>{mark('mahale')}</span>Mahale — straight out of the water</p>
+            <h2 class="mahale-title">Forest, then beach, then <em>no road at all</em></h2>
+            <div class="mahale-copy">
+              <p class="prose">Mahale is 1,613 km² of mountain standing straight out of the water. Nkungwe reaches 2,462 m, about seventeen hundred metres above the lake surface, and the forest runs from the shoreline most of the way up it. There are no roads in the park and no vehicles of any kind. You arrive by boat, and after that everything happens on foot.</p>
+              <p class="prose">The chimpanzee community here has been followed since the 1960s by researchers from Kyoto University, which is the only reason any of this is possible — it took years of daily contact before a wild chimpanzee would let a person stand ten metres away and carry on with its morning. Tracking takes an hour some days and most of the day on others. The forest is steep and humid and the climb is real.</p>
+              <p class="prose">Afterwards there is the lake, which at this end is clear enough to see the bottom from a boat, and warm enough to swim in from the sand.</p>
+            </div>
           </div>
-          <div class="katavi-copy">
-            <p class="prose">Roughly four and a half thousand square kilometres, and a visitor count for the whole year that the northern parks pass in a week.</p>
-            <p class="prose">As the Katuma dries, hippo and crocodile compress into whatever water is left, and the buffalo cross the Katisunga plain in herds of several hundred. There is not much more to say about it than that, which is the point.</p>
+
+          <div class="shell">
+            <div class="approach">
+              <div class="shot" data-reveal="photo"><Photo name="destinations/west/hippo-mahale.jpg" alt="A hippo surfacing in the shallows at Mahale Mountains National Park" sizes="(max-width:800px) 50vw, 22vw" /></div>
+              <div class="shot" data-reveal="photo"><Photo name="destinations/west/mahale-chimpanzee-on-branch.jpg" alt="A chimpanzee sitting on a mossy branch in the Mahale forest, one hand gripping a trunk as it looks up into the canopy" sizes="(max-width:800px) 50vw, 22vw" position="62% 50%" /></div>
+              <div class="shot" data-reveal="photo"><Photo name="destinations/west/mahale-chimpanzee-portrait.jpg" alt="Close portrait of a chimpanzee in Mahale looking up past a tree trunk, the canopy soft green behind it" sizes="(max-width:800px) 50vw, 22vw" position="62% 50%" /></div>
+              <div class="shot" data-reveal="photo"><Photo name="destinations/west/mahale-chimpanzee-mother-and-young.jpg" alt="A chimpanzee holding its young among leaves in Mahale, photographed in black and white" sizes="(max-width:800px) 50vw, 22vw" position="62% 50%" /></div>
+            </div>
+            <p class="caption on-dark-caption" style="max-width:54ch">From the shallows into the forest, and closer each time.</p>
+          </div>
+
+          <div class="shell">
+            <figure class="chimps">
+              <div class="chimp-pair">
+                <div class="shot ratio-43" data-reveal="photo"><Photo name="destinations/west/chimpanzee-adult-mahale.jpg" alt="An adult chimpanzee sitting in the forest on the slopes of Mahale" sizes="(max-width:640px) 100vw, (max-width:900px) 50vw, 270px" /></div>
+                <div class="shot ratio-43" data-reveal="photo"><Photo name="destinations/west/chimpanzee-mahale.jpg" alt="A chimpanzee sitting in the forest at Mahale Mountains National Park" sizes="(max-width:640px) 100vw, (max-width:900px) 50vw, 270px" /></div>
+              </div>
+              <figcaption class="caption on-dark-caption">The group moves when it decides to. An hour with them is the park's limit, and it is set for their sake.</figcaption>
+            </figure>
           </div>
         </div>
-        <div class="katavi-grid">
-          <div class="shot" data-reveal="photo"><Photo name="wildlife/hippos-on-sandy-riverbank.jpg" alt="Hippos resting on a sandy riverbank and in the shallow water beside it" position="55% 55%" sizes="(max-width:640px) 100vw, 30vw" /></div>
-          <div class="shot" data-reveal="photo"><Photo name="wildlife/buffalo-herd-at-river.jpg" alt="A buffalo herd gathering to drink along a shallow river in dry woodland" position="55% 50%" sizes="(max-width:640px) 100vw, 30vw" /></div>
-          <div class="shot" data-reveal="photo"><Photo name="destinations/west/katavi-camp-dusk.jpg" alt="A small camp at dusk in Katavi, tents low and far apart with the plain running past" sizes="(max-width:640px) 100vw, 30vw" /></div>
-        </div>
-      </div>
+      </section>
 
-      <p class="resolve" data-reveal>Nothing out here got easier. That is the whole of why it is still like this.</p>
-    </section>
+      <!-- 03 — Gombe. Deliberately narrow. It is a small park and the page says so. -->
+      <section id="gombe" class="shell pt-md">
+        <div class="gombe">
+          <div class="gombe-copy" data-reveal>
+            <p class="kicker place-mark"><span>{mark('gombe')}</span>Gombe — where the record started</p>
+            <h2>Steep valleys, <em>one long study</em></h2>
+            <p class="lede">A strip of steep valleys running down to the water, thirty-five square kilometres in total, and the longest continuous study of wild chimpanzees anywhere.</p>
+            <p class="prose" style="margin-top:24px">Jane Goodall started work here in July 1960, and the Kasekela community has been watched almost daily since. That record is the park's real subject — the individuals are known by name across five generations, and the behaviour that rewrote the textbooks was first written down on this hillside.</p>
+            <p class="prose">It is one of the smallest national parks in Tanzania, and there is still no road into it. The boat drops you on the beach, and the walking starts immediately and goes uphill. The chimpanzees range where they want to; some mornings they are twenty minutes from the shore and some mornings they are not.</p>
+          </div>
+          <div class="gombe-frames">
+            <div class="shot" data-reveal="photo"><Photo name="destinations/west/gombe-chimpanzee-mother-and-infant.jpg" alt="A chimpanzee mother at Gombe holding her infant against her chest, the infant looking out over her arm" sizes="(max-width:900px) 45vw, 26vw" position="10% 50%" /></div>
+            <div class="shot" data-reveal="photo"><Photo name="destinations/west/gombe-beach-landing.jpg" alt="The beach at Gombe where the boat lands, forest wall rising behind it" sizes="(max-width:900px) 45vw, 26vw" /></div>
+          </div>
+        </div>
+        <p class="caption" style="max-width:56ch">Gombe is not a smaller Mahale. It is a specific place with a specific record, and the walking is the same either way.</p>
+      </section>
+
+      <!-- 04 — Katavi. Everything opens: one enormous frame, and the text gets out of the way. -->
+      <section id="katavi">
+        <figure class="katavi-wide">
+          <div data-reveal="wide"><Photo name="destinations/west/katavi.jpg" alt="Giraffes crossing open grass in Katavi, borassus palms and woodland behind them" class="ratio-249" sizes="100vw" widths={[800, 1280, 1920]} /></div>
+          <figcaption class="shell"><p class="caption" style="max-width:56ch">Katavi in the green season, when the plain carries water and the animals are spread across all of it. What follows is the other half of the year.</p></figcaption>
+        </figure>
+
+        <div class="band-night katavi-band">
+          <div class="shell on-dark">
+            <div class="katavi-head" data-reveal>
+              <div>
+                <p class="kicker place-mark on-dark"><span>{mark('katavi')}</span>Katavi — away from the lake</p>
+                <h2 class="h-md" style="max-width:20ch;margin-top:14px">A floodplain, and <em>hardly anyone</em></h2>
+              </div>
+              <div class="katavi-copy">
+                <p class="prose">Roughly four and a half thousand square kilometres, and a visitor count for the whole year that the northern parks pass in a week.</p>
+                <p class="prose">As the Katuma dries, hippo and crocodile crowd into whatever water is left, and the buffalo cross the Katisunga plain in herds of several hundred. There is not much more to say about it than that, which is the point.</p>
+              </div>
+            </div>
+            <div class="katavi-grid">
+              <div class="shot" data-reveal="photo"><Photo name="destinations/west/katavi-hippo-pod.jpg" alt="Hundreds of hippos packed into the last shallow water of a Katavi river in the dry season, a few standing on the mud bank" position="55% 50%" sizes="(max-width:640px) 100vw, 30vw" /></div>
+              <div class="shot" data-reveal="photo"><Photo name="destinations/west/katavi-lioness-and-cubs.jpg" alt="A lioness lying on sandy ground in Katavi while a cub climbs across her, a second cub walking away behind" position="60% 50%" sizes="(max-width:640px) 100vw, 30vw" /></div>
+              <div class="shot" data-reveal="photo"><Photo name="destinations/west/katavi-zebra-and-giraffe.jpg" alt="Zebra grazing on the dry Katavi plain with two giraffes standing among the herd behind them" sizes="(max-width:640px) 100vw, 30vw" /></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
 
     <section class="shell pt-md">
       <div class="split" data-reveal>
@@ -185,7 +174,7 @@ const journeyCount = published.filter(journey => journey.region === 'western').l
 
     <section class="cta" data-reveal>
       <h2 style="max-width:20ch">The distance is <em>the point</em></h2>
-      <p class="lede">Eleven nights is a realistic minimum for Mahale and Katavi together. Tell us the days you have and we will say what actually fits inside them.</p>
+      <p class="lede">Mahale and Katavi together need at least a week, built around the light-aircraft schedule. Tell us the days you have and we will say what actually fits inside them.</p>
       <div class="cta-row">
         <button type="button" class="pill" data-enquire>Plan {regionNames.western}</button>
         <a class="rule-link" href="/#regions">Explore all three Tanzanias <span aria-hidden="true">→</span></a>
@@ -195,12 +184,24 @@ const journeyCount = published.filter(journey => journey.region === 'western').l
   </main>
 </SiteLayout>
 
+<script>
+  import { initReveals } from '../../scripts/reveal';
+
+  initReveals(document.querySelector<HTMLElement>('#main')!);
+</script>
+
 <style>
   .west-hero{min-height:var(--hero-page)}
-  .west-hero .hero-copy{padding-bottom:50px}
+  .west-hero .hero-copy{padding-bottom:clamp(32px,4vw,58px)}
+  /* Arrows lean on to what's next. */
+  .journeys+.rule-link span,.cta-row a span{transition:transform 200ms var(--ease-out)}
+  @media(hover:hover) and (pointer:fine){.journeys+.rule-link:hover span,.cta-row a:hover span{transform:translateX(4px)}}
+  .places{position:relative;margin-top:var(--space-section-md)}
+  .places [id]{scroll-margin-top:64px}
 
+  /* A number against each place, so the order still reads as a sequence on a phone. */
   .place-mark{display:flex;align-items:baseline;gap:12px}
-  .place-mark span{flex-shrink:0;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-body);font-weight:400;letter-spacing:0;color:var(--accent)}
+  .place-mark span{flex-shrink:0;min-width:1.5em;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-body);font-weight:400;letter-spacing:0;color:var(--slate)}
   .place-mark.on-dark span{color:var(--accent)}
 
   /* ---- the depth section: the north's map is a line and the south's is an area.
@@ -208,13 +209,6 @@ const journeyCount = published.filter(journey => journey.region === 'western').l
   .section-water{display:grid;gap:clamp(28px,5vw,48px)}
   .depth-plate{margin:0}
   .depth-map{display:block;width:100%;height:auto}
-  .water-copy .prose{max-width:62ch}
-
-  /* Arrival, not a timetable: one column per place, in the order you would do them. */
-  .arrivals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.6vw,40px);margin-top:var(--space-section-half)}
-  .arrivals>div{padding-top:16px}
-  .arrival-name{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-card);line-height:1.2;color:var(--slate)}
-  .arrivals+.caption{margin-top:20px}
 
   /* Mahale runs edge to edge before it says anything, and the type is the largest on the page. */
   .approach-wide{margin-top:var(--space-chapter)}
@@ -223,7 +217,6 @@ const journeyCount = published.filter(journey => journey.region === 'western').l
   .mahale-title{font-size:var(--text-h2);line-height:1.05;max-width:16ch;margin-top:16px;color:#f1f1f1}
   .mahale-copy{margin-top:clamp(24px,3.4vw,44px);columns:2;column-gap:clamp(28px,5vw,72px)}
   .mahale-copy .prose{color:var(--rule)}
-  .mahale-copy .prose+.prose{margin-top:18px}
   .on-dark-caption{color:var(--rule)}
 
   /* Four frames, each one larger than the last, aligned along the bottom. You are getting closer. */
@@ -236,73 +229,56 @@ const journeyCount = published.filter(journey => journey.region === 'western').l
   .chimp-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 
   /* Gombe holds one narrow column and two tall frames. Nothing here is wide. */
-  .gombe{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,.55fr);gap:clamp(28px,5vw,80px);align-items:start}
+  .gombe{display:grid;grid-template-columns:minmax(0,46ch) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
   .gombe-copy{max-width:46ch}
-  .gombe h2{max-width:20ch;margin-top:16px}
+  .gombe h2{max-width:20ch;margin-top:14px}
   .gombe .lede{max-width:43ch;margin-top:20px}
-  /* Two tall frames stacked, not a row: Gombe is a narrow park and the column says so. */
-  .gombe-frames{display:grid;gap:clamp(10px,1.6vw,16px)}
+  /* Two tall frames side by side, the second dropped: up from the beach into the valley. */
+  .gombe-frames{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.6vw,16px);align-items:start}
+  .gombe-frames>.shot:nth-child(2){margin-top:clamp(40px,8vw,120px)}
   .gombe-frames>.shot{aspect-ratio:4/5}
   .gombe+.caption{margin-top:26px}
-
-  .kigoma-band{padding:var(--space-section-half) 0}
-  .kigoma{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
-  .kigoma-frames{display:grid;gap:clamp(10px,1.6vw,16px)}
-  .kigoma-pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.6vw,16px)}
-  .kigoma-pair>.shot{aspect-ratio:4/3}
 
   /* Katavi: the widest frame on the page, then the fewest words. */
   .katavi-wide{margin:var(--space-chapter) 0 0}
   .katavi-wide :global(img){border-radius:0}
-  .katavi-wide figcaption{max-width:56ch;margin:14px 0 0}
   .katavi-band{padding:var(--space-section-half) 0}
-  .katavi-head{max-width:30ch}
-  .katavi-copy{margin-top:clamp(20px,2.6vw,32px);max-width:44ch}
-  .katavi-copy .prose{color:var(--rule)}
+  /* Desktop: the heading on the left, the two paragraphs side by side across the rest of the row. */
+  .katavi-head{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(28px,5vw,72px);align-items:end}
+  .katavi-copy{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,3vw,48px)}
+  .katavi-copy .prose{color:var(--rule);margin-top:0}
   .katavi-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:var(--space-section-half)}
   .katavi-grid>*{aspect-ratio:1/1}
-  .resolve{max-width:34ch;margin:var(--space-chapter) auto 0;padding:0 var(--pad);text-align:center;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-h3);line-height:1.25;color:#f1f1f1}
 
   .journeys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px;margin-top:34px}
+  .journeys+.rule-link{min-height:44px;display:inline-flex;align-items:center;gap:8px}
 
-  /* Link arrows lean the way they lead. */
-  a>span[aria-hidden]{display:inline-block;transition:transform 200ms var(--ease-out)}
-  @media(hover:hover) and (pointer:fine){a:hover>span[aria-hidden]{transform:translateX(4px)}}
-
+  /* Tablets: the three journeys run as a strip, instead of leaving the third alone on a row. */
+  @media(min-width:641px) and (max-width:1000px){
+    .journeys{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(min(280px,40vw),42%);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:var(--pad);margin-inline:calc(var(--pad) * -1);padding:2px var(--pad) 14px;scrollbar-width:thin}
+    .journeys>:global(*){scroll-snap-align:start}
+  }
   @media(max-width:1100px){
     .mahale-copy{columns:1}
-    .kigoma{grid-template-columns:1fr}
-  }
-  @media(max-width:1000px){
-    .journeys{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .katavi-head{grid-template-columns:1fr;gap:clamp(20px,2.6vw,32px)}
+    .katavi-copy{grid-template-columns:1fr;max-width:44ch}
+    .katavi-copy .prose+.prose{margin-top:18px}
   }
   @media(max-width:900px){
-    .arrivals{grid-template-columns:1fr 1fr}
     .gombe{grid-template-columns:1fr;gap:clamp(24px,5vw,40px)}
-    .gombe-frames{max-width:440px}
   }
   @media(max-width:800px){
     .approach{grid-template-columns:1fr 1fr;align-items:stretch}
     .approach>*:nth-child(3),.approach>*:nth-child(4){aspect-ratio:4/5}
     .chimps{align-items:flex-start}
   }
-  @media(max-width:700px){
-    .journeys{grid-template-columns:1fr}
-  }
   @media(max-width:640px){
-    .arrivals{grid-template-columns:1fr;gap:24px}
+    .journeys{grid-template-columns:1fr}
     .chimp-pair{grid-template-columns:1fr}
     /* Phones keep the approach as one two-by-two sequence, not four screens of frames. */
     .approach>*{aspect-ratio:4/5}
-    .kigoma-pair{grid-template-columns:1fr}
     .katavi-wide :global(img){aspect-ratio:16/9}
     .katavi-grid{grid-template-columns:1fr}
     .katavi-grid>*{aspect-ratio:3/2}
   }
 </style>
-
-<script>
-  import { initReveals } from '../../scripts/reveal';
-
-  initReveals(document.querySelector<HTMLElement>('#main')!);
-</script>

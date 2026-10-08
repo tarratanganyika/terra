@@ -13,7 +13,11 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
       {primaryNav.map(item => <a href={item.href} aria-current={current(item.href) ? 'page' : undefined}>{item.name}</a>)}
     </nav>
     <div class="actions">
-      <a class="phone" href={site.phoneHref}>{site.phoneLabel}: {site.phone}</a>
+      <button type="button" class="contact-toggle" popovertarget="contact-pop">Contact us</button>
+      <div id="contact-pop" class="contact-pop" popover>
+        <span>Message us on WhatsApp</span>
+        {site.phones.map(p => <a href={p.href} target="_blank" rel="noopener"><small>{p.label}</small>{p.number}</a>)}
+      </div>
       <button type="button" class="pill" data-enquire>Enquire</button>
     </div>
   </div>
@@ -30,7 +34,7 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
     </nav>
     <div class="drawer-contact">
       <span>{site.location}</span>
-      <a href={site.phoneHref}>{site.phoneLabel}: {site.phone}</a>
+      {site.phones.map(p => <a href={p.href} target="_blank" rel="noopener">{p.label}: {p.number}</a>)}
       <a href={`mailto:${site.email}`}>{site.email}</a>
     </div>
     <div class="drawer-cta"><button type="button" class="pill" data-enquire>Plan a journey</button></div>
@@ -110,7 +114,16 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
   .brand img{width:160px;height:auto}
   .primary{display:none}
   .actions{grid-column:3;justify-self:end;display:flex;align-items:center;gap:24px}
-  .phone{display:none;font-size:var(--text-ui);line-height:1.3889;white-space:nowrap;color:#fff}
+  .contact-toggle{display:none;min-height:44px;padding:0;border:0;background:none;color:#fff;font-size:var(--text-ui);line-height:1.3889;white-space:nowrap;anchor-name:--contact;transition:color 160ms ease}
+  .actions:has(.contact-pop:popover-open) .contact-toggle{color:var(--accent)}
+  /* Sits under the header; browsers with anchor positioning line its right edge up with the button. */
+  .contact-pop{position:fixed;inset:calc(var(--header-h) + 8px) max(var(--pad),calc((100vw - var(--shell)) / 2 + var(--pad))) auto auto;margin:0;padding:16px 22px 10px;border:0;border-radius:6px;background:var(--slate);color:#fff;box-shadow:0 14px 34px rgb(0 0 0 / .24);opacity:0;transform:translateY(-6px);transition:opacity 160ms var(--ease-out),transform 220ms var(--ease-out),display 220ms allow-discrete,overlay 220ms allow-discrete}
+  .contact-pop:popover-open{display:flex;flex-direction:column;opacity:1;transform:none}
+  @starting-style{.contact-pop:popover-open{opacity:0;transform:translateY(-6px)}}
+  @supports (anchor-name:--contact){.contact-pop{position-anchor:--contact;right:anchor(right)}}
+  .contact-pop>span{margin-bottom:4px;font-size:var(--text-label);color:rgb(255 255 255 / .6)}
+  .contact-pop a{display:flex;flex-direction:column;justify-content:center;min-height:44px;padding:6px 0;font-size:var(--text-ui);line-height:1.4;white-space:nowrap;color:#fff;transition:color 160ms ease}
+  .contact-pop small{font-size:var(--text-label);color:rgb(255 255 255 / .6)}
   .actions .pill{min-width:0}
   @media(max-width:400px){.bar{gap:10px}.brand img{width:clamp(96px,30vw,120px)}}
   @media(min-width:1241px){
@@ -124,7 +137,7 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
     .primary a[aria-current]{color:var(--accent)}
     .primary a[aria-current]::after{transform:scaleX(1)}
   }
-  @media(min-width:1800px){.phone{display:block}.phone:hover{color:var(--accent)}}
+  @media(min-width:1541px){.contact-toggle{display:block}}
 
   .drawer{position:fixed;inset:0 auto 0 0;margin:0;width:min(440px,calc(100vw - 24px));max-width:100%;height:100dvh;max-height:none;padding:0;border:0;background:var(--slate);color:#fff;overflow:hidden;transform:translateX(-100%);transition:transform 260ms var(--ease-drawer)}
   .drawer:not([open]){display:none}
@@ -154,10 +167,10 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
   @media(hover:hover) and (pointer:fine){
     .primary a:hover{color:var(--accent)}
     .primary a:hover::after{transform:scaleX(1)}
-    .drawer-links a:hover,.drawer-contact a:hover{color:var(--accent)}
+    .drawer-links a:hover,.drawer-contact a:hover,.contact-toggle:hover,.contact-pop a:hover{color:var(--accent)}
     .drawer-close:hover{background:rgb(255 255 255 / .08);color:var(--accent)}
   }
   @media(max-height:500px){.drawer-head{padding-block:8px}.drawer-brand img{width:148px}.drawer-links a{min-height:52px;padding-block:10px;font-size:var(--text-lede)}}
-  @media(prefers-reduced-motion:reduce){.drawer-toggle:active,.drawer-close:active{transform:none}}
+  @media(prefers-reduced-motion:reduce){.drawer-toggle:active,.drawer-close:active{transform:none}.contact-pop{transition:none}}
   @media print{.site-header,.drawer{display:none!important}}
 </style>

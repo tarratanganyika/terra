@@ -1,9 +1,10 @@
 export const site = {
   name: 'Terra Tanganyika Safaris',
   email: 'info@terratanganyikasafaris.com',
-  phone: '+39 371 176 4350',
-  phoneHref: 'tel:+393711764350',
-  phoneLabel: 'Italy line',
+  phones: [
+    { label: 'Tanzania line', number: '+255 787 929 161', href: 'https://wa.me/255787929161' },
+    { label: 'Italy line', number: '+39 371 176 4350', href: 'https://wa.me/393711764350' },
+  ],
   location: 'Arusha, Tanzania',
 };
 
@@ -25,9 +26,9 @@ export const navigation = [
   { name: 'Our story', href: '/terra-tanganyika/' },
 ];
 
-// Primary navigation: three regions, itineraries, then why travel with us.
+// Primary navigation: three regions, itineraries, then travel with purpose.
 export const primaryNav = [
   ...regions.map(({ name, href }) => ({ name, href })),
   { name: 'Itineraries', href: '/itineraries/' },
-  { name: 'Why Travel With Us', href: '/travel-with-purpose/save-the-mountains/' },
+  { name: 'Travel With Purpose', href: '/travel-with-purpose/save-the-mountains/' },
 ];

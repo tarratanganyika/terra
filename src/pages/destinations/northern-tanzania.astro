@@ -2,6 +2,7 @@
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import Photo from '../../components/Photo.astro';
 import JourneyCard from '../../components/JourneyCard.astro';
+import PlaceRail from '../../components/PlaceRail.astro';
 import '../../styles/reveal.css';
 import { regionNames } from '../../content/site';
 import { published, recommended } from '../../content/itineraries';
@@ -30,16 +31,6 @@ const atlas = [
   { id: 'tarangire', name: 'Tarangire', x: 320, y: 420, height: '≈1,100 m', anchor: 'start' },
   { id: 'kilimanjaro', name: 'Kilimanjaro', x: 590, y: 234, height: '5,895 m', anchor: 'start' },
   { id: 'mkomazi', name: 'Mkomazi', x: 730, y: 450, height: '≈700 m', anchor: 'end' },
-];
-
-const practical = [
-  ['Serengeti', 'All year. Where you sleep changes with the herds.', '3–4', 'Fly to Seronera, Kogatende or Ndutu, or drive up from the crater.'],
-  ['Ngorongoro', 'All year. April and May are the long rains and the rim sits in cloud.', '1–2', 'Drive. Three hours from Manyara, and you descend at first light.'],
-  ['Lake Natron', 'June to March. The flamingos breed on the water level, not the calendar.', '2', 'Drive from Ngorongoro or Arusha. Rough road, most of a day.'],
-  ['Tarangire', 'June to October, when the river is the only water for a long way.', '2', 'Drive. Two hours from Arusha.'],
-  ['Lake Manyara', 'All year. The groundwater forest is at its best after rain.', '1', 'Drive. Ninety minutes from Arusha.'],
-  ['Mkomazi', 'June to October, when the bush thins and animals come to water.', '2', 'Drive from Moshi or Same. Two to three hours.'],
-  ['Kilimanjaro', 'January to mid-March, and June to October.', '6–9 on the mountain', 'Drive from Arusha or Moshi to the gate.'],
 ];
 
 const seasons = [
@@ -82,7 +73,7 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
       <div class="hero-scrim"></div>
       <div class="hero-copy">
         <p class="kicker on-image">Chapter one — {regionNames.northern}</p>
-        <h1 style="max-width:20ch">You know the <em>names</em></h1>
+        <h1 style="max-width:20ch">Tanzania, the whole <em>book</em></h1>
         <p class="lede" style="max-width:34ch">Serengeti, Ngorongoro, Kilimanjaro. Not the whole story.</p>
         <a class="hero-index" href="#north-atlas">Explore {regionNames.northern} <span aria-hidden="true">↓</span></a>
       </div>
@@ -149,30 +140,10 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
           <p class="prose">Six hundred metres at the Natron flats. Five thousand eight hundred and ninety-five at Uhuru Peak. Under two hundred kilometres between them.</p>
         </div>
       </div>
-
-      <div class="facts-scroll">
-        <table class="facts-table">
-          <caption class="caption">Seven places, and what each one asks of you.</caption>
-          <thead>
-            <tr><th scope="col">Place</th><th scope="col">When it works</th><th scope="col">Nights</th><th scope="col">Getting there</th></tr>
-          </thead>
-          <tbody>
-            {practical.map(([place, when, nights, reach], index) => (
-              <tr><th scope="row"><a href={`#${places[index].id}`}>{place}<span aria-hidden="true">↓</span></a></th><td><span class="facts-mobile-label" aria-hidden="true">When it works</span>{when}</td><td class="num"><span class="facts-mobile-label" aria-hidden="true">Nights</span>{nights}</td><td><span class="facts-mobile-label" aria-hidden="true">Getting there</span>{reach}</td></tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
     </section>
 
     <div class="places">
-      <nav class="place-rail" aria-label={`Places in ${regionNames.northern}`}>
-        <ol class="shell">
-          {places.map(place => (
-            <li><a href={`#${place.id}`} data-place-link={place.id}><span aria-hidden="true">{mark(place.id)}</span>{place.name}</a></li>
-          ))}
-        </ol>
-      </nav>
+      <PlaceRail label={`Places in ${regionNames.northern}`} places={places} />
 
       <section id="serengeti">
         <div data-reveal="photo"><Photo name="destinations/north/serengeti-safari.jpg" alt="A safari vehicle among a herd of buffalo on the open Serengeti plains, sunlight breaking through cloud" class="ratio-249" position="50% 46%" sizes="100vw" widths={[800, 1280, 1920]} /></div>
@@ -180,7 +151,7 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
           <div data-reveal>
             <p class="kicker place-mark"><span>{mark('serengeti')}</span>Serengeti — a system, not a place</p>
             <div class="split" style="margin-top:14px">
-              <h2 style="max-width:24ch">Grass, then rain, then everything <em>following both</em></h2>
+              <h2 style="max-width:24ch">Rain, then grass, then everything <em>following both</em></h2>
               <p class="prose" style="max-width:50ch">The Serengeti is not one place you visit but a system you intercept. Where the herds are in any given week decides where you sleep, and that is a decision made a fortnight out, not a year ahead.</p>
             </div>
           </div>
@@ -190,8 +161,8 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
         </div>
         <div class="plains">
           <div class="shot" data-reveal="photo"><Photo name="wildlife/lions-resting-on-kopje.jpg" alt="Lions resting together on a granite outcrop in the shade of a tree" position="50% 45%" sizes="(max-width:900px) 50vw, 28vw" /></div>
-          <div class="shot" data-reveal="photo"><Photo name="wildlife/wildebeest-river-crossing.jpg" alt="Wildebeest crowding a river crossing, with dust rising above the herd on the far bank" sizes="(max-width:900px) 50vw, 25vw" widths={[480, 800, 1200]} /></div>
-          <div class="shot" data-reveal="photo"><Photo name="destinations/north/wildebeest-migration-serengeti.jpg" alt="A column of wildebeest crossing a shallow stream on the open plain, dust rising behind the herd" sizes="(max-width:900px) 50vw, 25vw" /></div>
+          <div class="shot" data-reveal="photo"><Photo name="destinations/north/wildebeest-swimming-river-crossing.png" alt="Wildebeest plunging down a dusty bank and swimming a brown river in a long line" position="35% 50%" sizes="(max-width:900px) 50vw, 25vw" widths={[480, 800, 1200]} /></div>
+          <div class="shot" data-reveal="photo"><Photo name="destinations/north/wildebeest-leaping-into-river.png" alt="A wildebeest leaping from a steep, dusty riverbank into the water as the herd follows behind" position="70% 50%" sizes="(max-width:900px) 50vw, 25vw" /></div>
           <div class="shot" data-reveal="photo"><Photo name="wildlife/cheetah-pair-on-termite-mound.jpg" alt="Two cheetahs watching the grassland from a termite mound" position="60% 50%" sizes="(max-width:900px) 50vw, 22vw" widths={[480, 800, 1200]} /></div>
           <div class="shot" data-reveal="photo"><Photo name="destinations/north/serengeti-elephants.jpg" alt="A family group of elephants bunched together in long grass, adults and calves among acacia" position="50% 45%" sizes="(max-width:900px) 50vw, 22vw" widths={[480, 800, 1200]} /></div>
         </div>
@@ -212,7 +183,7 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
             </dl>
           </div>
           <figure>
-            <div class="shot ratio-43" data-reveal="photo"><Photo name="culture/maasai-guided-walk.jpg" alt="A Maasai guide and two visitors looking out over the Ngorongoro highlands from a grassy ridge" sizes="(max-width:900px) 100vw, 560px" /></div>
+            <div class="shot ratio-43" data-reveal="photo"><Photo name="destinations/north/ngorongoro-highland-giraffes.png" alt="Five Maasai giraffe crossing the green highland grass above the crater, a red track and herded cattle behind them" sizes="(max-width:900px) 100vw, 560px" /></div>
             <figcaption class="caption">The highlands above the rim are grazing land, and have been for a long time. The crater is one part of a conservation area people still live and herd in.</figcaption>
           </figure>
         </div>
@@ -220,10 +191,10 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
 
       <div class="shell pt-half">
         <div class="caldera">
-          <div class="shot ratio-34" data-reveal="photo"><Photo name="destinations/north/zebras-ngorongoro.jpg" alt="Zebras grazing on the floor of Ngorongoro, the crater wall rising behind them" sizes="(max-width:900px) 100vw, 340px" /></div>
+          <div class="shot ratio-34" data-reveal="photo"><Photo name="destinations/north/ngorongoro-zebras-wetland.png" alt="Zebras at the edge of a crater-floor pool as birds lift off, the forested crater wall rising behind them" position="50% 80%" sizes="(max-width:900px) 100vw, 340px" /></div>
           <figure>
-            <div class="shot" style="aspect-ratio:21/9" data-reveal="photo"><Photo name="destinations/north/ngorongoro-crater-floor.jpg" alt="The floor of Ngorongoro seen from the crater rim, lake and grassland below" /></div>
-            <figcaption class="caption">Six hundred metres of descent between the two.</figcaption>
+            <div class="shot" style="aspect-ratio:21/9" data-reveal="photo"><Photo name="destinations/north/ngorongoro-herds-fever-trees.png" alt="Wildebeest and zebra grazing among fever trees on the crater floor, the caldera wall behind them" position="50% 70%" /></div>
+            <figcaption class="caption">The wall rises up to six hundred metres from the floor, and most of the animals below never leave.</figcaption>
           </figure>
         </div>
         <div class="shared" style="margin-top:var(--space-section-half)">
@@ -231,7 +202,7 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
             <div class="shot ratio-1610" data-reveal="photo"><Photo name="culture/maasai-ngorongoro.jpg" alt="A Maasai man with a spear walking the Ngorongoro crater rim, the caldera floor and far rim wall behind him under low cloud" sizes="(max-width:900px) 100vw, 46vw" /></div>
           </figure>
           <figure>
-            <div class="shot" style="aspect-ratio:16/10" data-reveal="photo"><Photo name="culture/maasai-cattle-highland.jpg" alt="Cattle grazing the highland grass alongside wild grazers" /></div>
+            <div class="shot" style="aspect-ratio:16/10" data-reveal="photo"><Photo name="destinations/north/ngorongoro-zebras-under-cloud.png" alt="A family of zebra with a foal crossing the green crater floor under heavy cloud, the rim on the horizon" /></div>
           </figure>
         </div>
         <p class="caption" style="max-width:64ch">Ngorongoro is not a national park. It is a conservation area, and the only protected landscape in Tanzania where grazing, settlement and wildlife are held on the same ground by law rather than separated from each other. What that arrangement should look like is argued over continuously, and by the people who live in it.</p>
@@ -240,14 +211,14 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
 
       <section id="natron" class="band-night mt-lg">
         <div class="shell">
-          <div class="shot lengai" data-reveal="photo"><Photo name="destinations/north/ol-doinyo-lengai.jpg" alt="The cone of Ol Doinyo Lengai rising from the flats, lake bed in the foreground" sizes="100vw" /></div>
+          <div class="shot lengai" data-reveal="photo"><Photo name="destinations/north/ol-doinyo-lengai-dusk.jpg" alt="The cone of Ol Doinyo Lengai at dusk under pink-lit cloud, dry gold grass and dark ash flats in the foreground" position="50% 40%" sizes="100vw" /></div>
         </div>
         <div class="shell natron on-dark">
           <div data-reveal>
             <p class="kicker place-mark on-dark"><span>{mark('natron')}</span>Natron — the caustic end of the rift</p>
             <h2 class="h-md" style="margin-top:14px">The coolest lava <em>on earth</em></h2>
             <p class="prose" style="margin-top:20px">Ol Doinyo Lengai is the only volcano anywhere still erupting natrocarbonatite — a sodium-rich lava that leaves the vent at around half the temperature of ordinary basalt. It runs almost like water, reads black rather than orange in daylight, and turns chalk white within a day or two of stopping.</p>
-            <p class="prose">The lake below it is what that chemistry does to standing water. Ash and hot springs load it with sodium carbonate until it reaches a pH closer to ammonia than to seawater, and shallow water sitting on a black crust can climb past 40 °C. Almost nothing lives in it. That is exactly why East Africa's lesser flamingos nest there and nowhere else — the water that keeps everything else off the flats keeps their eggs safe.</p>
+            <p class="prose">The lake below it is what that chemistry does to standing water. Ash and hot springs load it with sodium carbonate until it reaches a pH closer to ammonia than to seawater, and shallow water sitting on a black crust can climb past 40&nbsp;°C. Almost nothing lives in it. That is exactly why East Africa's lesser flamingos nest there and nowhere else — the water that keeps everything else off the flats keeps their eggs safe.</p>
           </div>
           <dl class="on-dark">
             {natron.map(([term, value]) => <><dt>{term}</dt><dd>{value}</dd></>)}
@@ -256,46 +227,48 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
         <div class="shell">
           <div class="natron-row">
             <div class="natron-flam" data-reveal="photo"><Photo name="destinations/north/flamingos-lake-natron.jpg" alt="A massed flock of lesser flamingos standing in the shallows of Lake Natron, one bird in flight, an escarpment ridge behind" class="cover" position="50% 58%" sizes="(max-width:900px) 100vw, 62vw" widths={[800, 1280, 1800]} /> </div>
-            <div class="shot natron-crust" data-reveal="photo"><Photo name="destinations/north/lake-natron-shallows.jpg" alt="The textured shallows along the southern shore of Lake Natron, with flamingos beyond" sizes="(max-width:900px) 50vw, 24vw" /></div>
-            <div class="shot natron-steps" data-reveal="photo"><Photo name="destinations/north/engare-sero-footprints.jpg" alt="Preserved human footprints in the hardened ash at Engare Sero, with Ol Doinyo Lengai beyond" sizes="(max-width:900px) 100vw, 36vw" /></div>
+            <div class="shot natron-crust" data-reveal="photo"><Photo name="destinations/north/natron-lesser-flamingo.png" alt="A single lesser flamingo wading mid-stride through rippled water" sizes="(max-width:900px) 50vw, 24vw" /></div>
+            <div class="shot natron-steps" data-reveal="photo"><Photo name="destinations/north/engare-sero-waterfall.png" alt="The Engare Sero waterfall falling into a rock gorge, the river running over boulders below" position="50% 38%" sizes="(max-width:900px) 50vw, 62vw" /></div>
           </div>
-          <p class="caption on-dark-caption">On the southern shore at Engare Sero, an ash flow set around a few hundred human footprints and held them. Dating puts them somewhere between six and nineteen thousand years old — the largest set of ancient footprints found anywhere in Africa, left by people crossing the same flats.</p>
+          <p class="caption on-dark-caption">The waterfall is at Engare Sero, on the southern shore. Nearby, an ash flow set around a few hundred human footprints and held them. Dating puts them somewhere between six and nineteen thousand years old — the largest set of ancient footprints found anywhere in Africa, left by people crossing the same flats.</p>
         </div>
       </section>
 
       <section id="tarangire" class="shell pt-md">
         <p class="kicker place-mark"><span>{mark('tarangire')}</span>Tarangire — vertical country</p>
         <div class="tarangire" style="margin-top:20px">
-          <div class="shot ratio-34" data-reveal="photo"><Photo name="wildlife/giraffe-on-grassland-path.jpg" alt="A lone giraffe standing on a path through open grassland beneath a wide cloudy sky" position="50% 75%" sizes="(max-width:900px) 100vw, 400px" /></div>
           <div class="tarangire-copy" style="padding-bottom:8px" data-reveal>
             <h2 class="h-md">Baobabs, and a river that <em>decides things</em></h2>
             <p class="prose" style="margin-top:18px;max-width:40ch">Where the Serengeti runs flat, Tarangire stands up: baobab trunks, termite mounds, elephants in the middle distance. Through the dry months the Tarangire River is the only reliable water for a long way, and the park fills up accordingly.</p>
           </div>
-          <div class="shot ratio-34" data-reveal="photo"><Photo name="destinations/north/elephants-tarangire.jpg" alt="A family of elephants crossing the shallows in Tarangire National Park" sizes="(max-width:900px) 100vw, 400px" /></div>
-        </div>
-        <div class="baobabs">
-          <div class="shot" data-reveal="photo"><Photo name="wildlife/giraffe-beside-baobab.jpg" alt="A giraffe reaching toward the branches of a baobab in dry grassland" position="28% 50%" sizes="(max-width:640px) 50vw, 30vw" /></div>
-          <div class="shot" data-reveal="photo"><Photo name="destinations/north/elephants-baobab-tarangire.jpg" alt="Elephants standing at the foot of a baobab in Tarangire, the whole tree in frame above them" sizes="(max-width:640px) 50vw, 30vw" /></div>
-          <div class="shot" data-reveal="photo"><Photo name="wildlife/elephant-and-calf-by-river.jpg" alt="An elephant and calf standing in golden grass beside a river and exposed sandbanks" position="48% 55%" sizes="(max-width:640px) 100vw, 30vw" /></div>
+          <div class="shot ratio-34" data-reveal="photo"><Photo name="wildlife/giraffe-on-grassland-path.jpg" alt="A lone giraffe standing on a path through open grassland beneath a wide cloudy sky" position="50% 75%" sizes="(max-width:640px) 50vw, (max-width:1000px) 33vw, 290px" /></div>
+          <div class="shot ratio-34 tarangire-baobab" data-reveal="photo"><Photo name="destinations/north/elephants-baobab-waterhole.png" alt="Elephants drinking at a waterhole beneath two great baobabs, zebra grazing in the dry grass beyond" sizes="(max-width:640px) 100vw, (max-width:1000px) 33vw, 290px" /></div>
+          <div class="shot ratio-34" data-reveal="photo"><Photo name="destinations/north/cheetah-acacia-grassland.png" alt="A cheetah standing alert in long green grass beneath acacia trees" sizes="(max-width:640px) 50vw, (max-width:1000px) 33vw, 290px" /></div>
+          <div class="tarangire-band">
+            <div class="shot" data-reveal="photo"><Photo name="destinations/north/elephant-red-dust.png" alt="An elephant striding toward the camera through red dust and acacia scrub" sizes="(max-width:640px) 100vw, (max-width:1000px) 58vw, 42vw" /></div>
+            <div class="shot" data-reveal="photo"><Photo name="wildlife/elephant-and-calf-by-river.jpg" alt="An elephant and calf standing in golden grass beside a river and exposed sandbanks" sizes="(max-width:640px) 100vw, (max-width:1000px) 44vw, 32vw" /></div>
+          </div>
         </div>
       </section>
 
       <section id="manyara" class="shell pt-md">
-        <div class="manyara" data-reveal>
-          <div>
-            <p class="kicker place-mark"><span>{mark('manyara')}</span>Manyara — the transition</p>
-            <h2>From the rift wall <em>to the lake</em></h2>
-            <p class="lede">Escarpment on one side, groundwater forest at its foot, a soda lake below full of birds. Twenty minutes changes the vegetation entirely.</p>
+        <div data-reveal>
+          <p class="kicker place-mark"><span>{mark('manyara')}</span>Manyara — the transition</p>
+          <div class="manyara">
+            <div>
+              <h2>From the rift wall <em>to the lake</em></h2>
+              <p class="lede">Escarpment on one side, groundwater forest at its foot, and below that a soda lake full of birds. Twenty minutes changes the vegetation entirely.</p>
+            </div>
+            <p class="prose" style="max-width:44ch">Manyara is narrow. The park is a strip caught between the rift wall and the water, and the whole sequence — rock, forest, floodplain, lake — happens across a few kilometres. It is the one place in the north where you can watch the geology change the vegetation in front of you, which is why it belongs between the crater and the plains rather than competing with either.</p>
           </div>
-          <p class="prose" style="max-width:44ch">Manyara is narrow. The park is a strip caught between the rift wall and the water, and the whole sequence — rock, forest, floodplain, lake — happens across a few kilometres. It is the one place in the north where you can watch the geology change the vegetation in front of you, and the reason it belongs between the crater and the plains rather than competing with either.</p>
         </div>
         <div class="cross" data-reveal="drawn">
-          <div class="shot" data-frame style="--order:0"><Photo name="destinations/north/rift-wall-manyara.jpg" alt="The rift escarpment above Lake Manyara, forest at its base" /></div>
-          <div class="shot" data-frame style="--order:1"><Photo name="destinations/north/manyara-groundwater-forest.jpg" alt="The groundwater forest floor at Lake Manyara, fig roots in deep shade" /></div>
-          <div class="shot" data-frame style="--order:2"><Photo name="destinations/north/manyara-floodplain.jpg" alt="Open floodplain grass at Lake Manyara with buffalo grazing in the distance" /></div>
-          <div class="shot" data-frame style="--order:3"><Photo name="destinations/north/flamingos-lake-manyara.jpg" alt="Lesser flamingos massed in the pale shallows at the edge of Lake Manyara, the rift wall behind" sizes="(max-width:640px) 50vw, 260px" /></div>
+          <div class="shot" data-frame style="--order:0"><Photo name="destinations/north/manyara-lion-in-acacia.png" alt="A young male lion lying along the branch of an acacia at Lake Manyara" sizes="(max-width:560px) 50vw, 25vw" /></div>
+          <div class="shot" data-frame style="--order:1"><Photo name="destinations/north/manyara-zebras-dead-trees.png" alt="Zebra grazing the floodplain in front of drowned trees and the groundwater forest, the rift wall in haze behind" sizes="(max-width:560px) 50vw, 25vw" /></div>
+          <div class="shot" data-frame style="--order:2"><Photo name="destinations/north/manyara-lioness-cubs-tree.png" alt="A lioness resting on a fallen trunk in the groundwater forest while two cubs climb the branches towards her" sizes="(max-width:560px) 50vw, 25vw" /></div>
+          <div class="shot" data-frame style="--order:3"><Photo name="destinations/north/manyara-giraffes-woodland.png" alt="Three Maasai giraffe on the grass at the edge of the Manyara woodland" sizes="(max-width:560px) 50vw, 25vw" /></div>
         </div>
-        <p class="caption">West to east: the whole park in one section, rift wall to lake shore.</p>
+        <p class="caption">Manyara’s lions climb. Nobody has settled why.</p>
       </section>
 
       <section id="mkomazi" class="pt-md">
@@ -309,28 +282,28 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
           <div data-reveal>
             <h2 class="h-md">Where {regionNames.northern} <em>runs out</em></h2>
             <p class="prose" style="margin-top:20px;max-width:44ch">Mkomazi is the argument against everything else on this page. Dry Nyika thornbush, no crowd, no busy safari route, running east until it becomes Tsavo on the Kenyan side of an unmarked boundary — together one of the largest connected protected landscapes left in East Africa.</p>
-            <p class="prose" style="max-width:44ch">The animals are different here because the country is. Gerenuk standing on their hind legs to browse, lesser kudu, oryx — dry-country antelope you will not meet in the Serengeti. Black rhino were brought back into a fenced sanctuary inside the park from the late nineties, and a wild dog programme has run alongside it since. Neither is a game drive. Both are the reason the park exists in its current form.</p>
+            <p class="prose" style="max-width:44ch">The animals are different here because the country is. Gerenuk standing on their hind legs to browse, lesser kudu, oryx — dry-country antelope you will not meet in the Serengeti. Black rhino were brought back into a fenced sanctuary inside the park from the late nineties, and a wild dog programme runs alongside it. Neither is a game drive. Both are the reason the park exists in its current form.</p>
           </div>
           <figure>
-            <div class="shot" style="aspect-ratio:4/3" data-reveal="photo"><Photo name="destinations/north/mkomazi-black-rhino.jpg" alt="A black rhino browsing in dense commiphora thornbush" /></div>
+            <div class="shot" style="aspect-ratio:4/3" data-reveal="photo"><Photo name="destinations/north/mkomazi-black-rhino.jpg" alt="A black rhino standing in dry grass below bare thornbush" /></div>
             <figcaption class="caption">Rhino here live inside a fenced sanctuary rather than loose in the park.</figcaption>
           </figure>
         </div>
         <div class="shell">
           <div class="nyika-pair">
-            <div class="shot" data-reveal="photo"><Photo name="destinations/north/gerenuk-browsing.jpg" alt="A gerenuk standing on its hind legs to browse an acacia" /></div>
+            <div class="shot" data-reveal="photo"><Photo name="destinations/north/gerenuk-browsing.jpg" alt="A gerenuk standing in dry bush, looking toward the camera" /></div>
             <div class="shot" data-reveal="photo"><Photo name="destinations/north/mkomazi-river-pool.jpg" alt="A pool beside an exposed sandy bank and green woodland in Mkomazi National Park" sizes="(max-width:800px) 100vw, 50vw" /></div>
           </div>
-          <p class="caption">A quiet pool and wooded banks in Mkomazi, alongside the dry-country wildlife.</p>
+          <p class="caption">A gerenuk in the dry bush, and a pool below a sandy bank in the park's woodland.</p>
         </div>
       </section>
 
       <section id="kilimanjaro" class="band-slate mt-lg">
         <div class="shell kili on-dark">
           <div data-reveal>
-            <p class="kicker place-mark on-dark"><span>{mark('kilimanjaro')}</span>Kilimanjaro — {regionNames.northern}</p>
+            <p class="kicker place-mark on-dark"><span>{mark('kilimanjaro')}</span>Kilimanjaro — the north also rises</p>
             <h2 class="h-md" style="margin-top:14px">Five ecosystems, <em>one walk</em></h2>
-            <p class="prose" style="margin-top:20px;max-width:42ch">The mountain is not a safari add-on. You leave farmland in the morning and are in alpine desert three days later, having crossed more vegetation zones than most countries contain. Uhuru Peak stands at 5,895 m.</p>
+            <p class="prose" style="margin-top:20px;max-width:42ch">The mountain is not a safari add-on. You leave farmland in the morning and are in alpine desert three days later, having crossed more vegetation zones than most countries contain. Uhuru Peak stands at 5,895&nbsp;m.</p>
           </div>
           <div class="shot ratio-34" data-reveal="photo"><Photo name="trekking/kilimanjaro.jpg" alt="The snow-capped peak of Kilimanjaro rising above forested slopes" position="50% 35%" sizes="(max-width:900px) 100vw, 520px" /></div>
         </div>
@@ -375,67 +348,15 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
   import { initReveals } from '../../scripts/reveal';
 
   initReveals(document.querySelector<HTMLElement>('#main')!);
-
-  const rail = document.querySelector<HTMLElement>('.place-rail')!;
-  const railList = rail.querySelector<HTMLOListElement>('ol')!;
-  const places = document.querySelector<HTMLElement>('.places')!;
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const links = new Map(
-    [...document.querySelectorAll<HTMLAnchorElement>('[data-place-link]')].map(link => [link.dataset.placeLink!, link]),
-  );
-  const sections = [...links.keys()].map(id => document.getElementById(id)).filter((el): el is HTMLElement => !!el);
-
-  if (sections.length) {
-    let frame = 0;
-    let currentId: string | undefined;
-    let refreshRail = false;
-    const sync = () => {
-      frame = 0;
-      const readingLine = parseFloat(getComputedStyle(rail).top) + rail.offsetHeight + 40;
-      const bounds = places.getBoundingClientRect();
-      // Keep the chapter selected through its photos and the space before the next chapter.
-      const current = bounds.top <= readingLine && bounds.bottom > readingLine
-        ? [...sections].reverse().find(section => section.getBoundingClientRect().top <= readingLine)
-        : undefined;
-      if (current?.id === currentId && !refreshRail) return;
-      refreshRail = false;
-      currentId = current?.id;
-      for (const [id, link] of links) {
-        if (id === currentId) link.setAttribute('aria-current', 'location');
-        else link.removeAttribute('aria-current');
-      }
-      const active = currentId && links.get(currentId);
-      if (active) {
-        const item = active.getBoundingClientRect();
-        const track = railList.getBoundingClientRect();
-        // The strip glides to the place being read; reduced motion jumps.
-        if (item.left < track.left + 16 || item.right > track.right - 16) {
-          railList.scrollTo({ left: railList.scrollLeft + item.left - track.left - (track.width - item.width) / 2, behavior: reduced.matches ? 'instant' : 'smooth' });
-        }
-      }
-    };
-    const schedule = () => { if (!frame) frame = requestAnimationFrame(sync); };
-    addEventListener('scroll', schedule, { passive: true });
-    addEventListener('resize', () => { refreshRail = true; schedule(); });
-    addEventListener('pageshow', schedule);
-    document.fonts.ready.then(schedule);
-    sync();
-  }
 </script>
 
 <style>
   .north-hero{min-height:var(--hero-page)}
   .north-hero .hero-copy{padding-bottom:clamp(32px,4vw,58px)}
   .north-hero h1{font-size:var(--text-h1);letter-spacing:-.025em}
-  .hero-index{display:flex;align-items:center;justify-content:space-between;gap:36px;align-self:flex-start;min-height:44px;margin-top:24px;border-bottom:1px solid rgb(255 255 255 / .5);color:var(--paper);font-size:var(--text-label);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
-  .hero-index:hover{color:var(--accent);border-color:currentColor}
-  .hero-index span{font-size:20px;font-weight:400}
-  /* Arrows lean the way their links lead: down the page, or on to what's next. */
-  .hero-index span,.facts-table tbody th a span,.journeys+.rule-link span,.cta-row a span{transition:transform 200ms var(--ease-out)}
-  @media(hover:hover) and (pointer:fine){
-    .hero-index:hover span,.facts-table tbody th a:hover span{transform:translateY(3px)}
-    .journeys+.rule-link:hover span,.cta-row a:hover span{transform:translateX(4px)}
-  }
+  /* Arrows lean on to what's next. */
+  .journeys+.rule-link span,.cta-row a span{transition:transform 200ms var(--ease-out)}
+  @media(hover:hover) and (pointer:fine){.journeys+.rule-link:hover span,.cta-row a:hover span{transform:translateX(4px)}}
   .places [id]{scroll-margin-top:64px}
   #ngorongoro{margin-top:var(--space-section-half)}
 
@@ -470,33 +391,7 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
   .atlas-plate[data-reveal-state="visible"] :is(.atlas-note,.atlas-pin,.atlas-marker){transition:opacity 400ms var(--ease-out) calc(var(--reveal-delay,0ms) + 600ms + var(--order,0) * 90ms)}
   .atlas-marker,.atlas-key,.atlas-fault-key{display:none}
 
-  .facts-scroll{margin-top:var(--space-section-md)}
-  .facts-table{width:100%;border-collapse:collapse;text-align:left}
-  .facts-table caption{caption-side:top;margin:0 0 24px;text-align:left;color:var(--slate);font-family:var(--font-display);font-size:var(--text-h3);line-height:1.2;text-wrap:balance}
-  .facts-table th,.facts-table td{padding:14px 20px 14px 0;vertical-align:top;font-size:var(--text-small);line-height:1.6;font-weight:400;color:var(--muted)}
-  .facts-table thead th{padding-top:0;font-size:var(--text-label);line-height:2;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
-  .facts-table tbody th{width:17%;font-weight:600;color:var(--slate)}
-  .facts-table tbody th a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
-  .facts-table tbody th a:hover{color:var(--slate);text-decoration:underline;text-underline-offset:4px}
-  .facts-table tbody th a span{font-weight:400;color:var(--muted)}
-  .facts-table .num{width:12%;font-variant-numeric:tabular-nums}
-  .facts-table td:last-child{width:32%;padding-right:0}
-  .facts-mobile-label{display:none}
-
   .places{position:relative;margin-top:var(--space-section-md)}
-  .place-rail{position:sticky;top:var(--header-h);z-index:10;background:var(--paper)}
-  .place-rail ol{display:flex;justify-content:space-between;gap:24px;margin-block:0;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;list-style:none}
-  .place-rail ol::-webkit-scrollbar{display:none}
-  .place-rail li{flex:0 0 auto}
-  .place-rail a{position:relative;display:flex;align-items:center;gap:8px;min-height:54px;padding-block:8px;font-size:var(--text-label);line-height:1.5;font-weight:600;text-transform:uppercase;letter-spacing:.045em;white-space:nowrap;color:var(--muted);transition:color 150ms ease}
-  .place-rail a span{font-size:var(--text-label);font-weight:400;font-variant-numeric:tabular-nums}
-  /* The gold rule draws in under the place being read. */
-  .place-rail a::after{content:'';position:absolute;inset:auto 0 0;height:2px;background:var(--tt-gold);transform:scaleX(0);transform-origin:left;transition:transform 250ms var(--ease-out)}
-  .place-rail a[aria-current]{color:var(--slate)}
-  .place-rail a[aria-current]::after{transform:none}
-  @media(hover:hover) and (pointer:fine){.place-rail a:hover{color:var(--slate)}.place-rail a:hover::after{transform:none}}
-  @media(prefers-reduced-motion:reduce){.place-rail a::after{transition:none}}
-  .place-rail a:focus-visible{outline-offset:-4px}
   #serengeti .fact .kicker{color:var(--accent)}
 
   /* Serengeti reads across: one edge-to-edge row, every crop wider than it is tall. */
@@ -527,27 +422,29 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
   .lengai{height:clamp(200px,28vw,480px)}
   .natron{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(240px,.7fr);gap:clamp(28px,5vw,72px);align-items:start;padding-top:var(--space-section-half)}
   .natron dl{margin-top:0}
+  .natron .prose{max-width:62ch}
   .natron-row{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:clamp(210px,23vw,390px) clamp(150px,15vw,250px);gap:clamp(10px,1.6vw,18px);margin-top:var(--space-section-half)}
   .natron-row>*{min-width:0;min-height:0}
   .natron-flam{grid-column:1/3;grid-row:1;overflow:hidden;border-radius:6px}
   .natron-crust{grid-column:3;grid-row:1/3}
   .natron-steps{grid-column:1/3;grid-row:2}
 
-  .tarangire{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;align-items:end}
-  /* Against the Serengeti row: three tall frames, none of them level with its neighbour. */
-  .baobabs{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,24px);align-items:start;margin-top:clamp(26px,4vw,52px)}
-  .baobabs>:global(*){aspect-ratio:2/3}
-  .baobabs>:global(:nth-child(2)){margin-top:clamp(18px,4vw,56px)}
-  .baobabs>:global(:nth-child(3)){margin-top:clamp(9px,2vw,28px)}
+  /* Vertical country: what stands is framed upright, the ground it stands on lies flat beneath, the copy alongside both.
+     Any height the copy needs beyond the photos goes under the band (1fr), not between the tiers. */
+  .tarangire{display:grid;grid-template-columns:minmax(0,1.25fr) repeat(3,minmax(0,1fr));grid-template-rows:auto 1fr;gap:clamp(12px,1.6vw,20px);align-items:start}
+  .tarangire-copy{grid-row:1/3}
+  /* Grow in proportion to 16:9 and 4:3 so both frames land at the same height uncropped. */
+  .tarangire-band{grid-column:2/-1;display:flex;gap:inherit}
+  .tarangire-band>:first-child{flex:16 1 0;aspect-ratio:16/9}
+  .tarangire-band>:last-child{flex:12 1 0;aspect-ratio:4/3}
 
-  .manyara{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(24px,5vw,72px);align-items:center}
-  .manyara h2{max-width:20ch;margin-top:16px}
+  .manyara{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(24px,5vw,72px);align-items:start;margin-top:14px}
+  .manyara h2{max-width:20ch}
   .manyara .lede{max-width:43ch;margin-top:20px}
   /* One cut through the park, read left to right, and opened west to east. Level, where Kilimanjaro's strip climbs. */
-  .cross{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-width:1040px;margin-top:clamp(26px,4vw,52px)}
-  .cross>*{aspect-ratio:3/4}
+  .cross{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:clamp(26px,4vw,52px)}
+  .cross>*{aspect-ratio:4/5}
   .cross[data-reveal-state="pending"] [data-frame]{clip-path:inset(0 100% 0 0)}
-  .cross+.caption{max-width:1040px}
 
   /* Mkomazi gets the emptiest frame on the page, and it runs edge to edge. */
   .nyika{margin-top:20px}
@@ -573,8 +470,6 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
   .places :global(img){outline:1px solid rgb(0 0 0 / .1);outline-offset:-1px}
   .band-slate :global(img),.band-night :global(img){outline-color:rgb(255 255 255 / .1)}
   .placeholder.night span{color:#bcb8b0}
-  /* The footprint photograph is licensed for unaltered use: preserve its full frame. */
-  .natron-steps :global(img){object-fit:contain;background:var(--slate)}
 
   @media(max-width:1200px){
     .atlas{grid-template-columns:1fr;gap:clamp(24px,5vw,40px)}
@@ -590,16 +485,10 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
   @media(max-width:1000px){
     .caldera{grid-template-columns:minmax(0,.65fr) minmax(0,1fr)}
     .natron{grid-template-columns:1fr;gap:clamp(24px,5vw,40px)}
-  }
-  @media(max-width:760px){
-    .facts-table,.facts-table tbody{display:block}
-    .facts-table caption{display:block;margin-bottom:24px}
-    .facts-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-    .facts-table tr{display:grid;grid-template-columns:minmax(0,1fr) 105px;gap:14px 24px;padding:14px 0 24px}
-    .facts-table th,.facts-table td,.facts-table .num,.facts-table td:last-child{border:0;padding:0;width:auto}
-    .facts-table tbody th{width:auto;font-size:var(--text-body);grid-column:1/-1}
-    .facts-table td:last-child{grid-column:1/-1}
-    .facts-mobile-label{display:block;margin-bottom:5px;font-size:var(--text-label);font-weight:600;letter-spacing:.06em;line-height:1.5;text-transform:uppercase;color:var(--slate)}
+    .tarangire{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:none}
+    .tarangire-copy{grid-column:1/-1;grid-row:auto}
+    .tarangire-band{grid-column:1/-1}
+    .tarangire-copy .prose{max-width:60ch!important}
   }
   @media(max-width:800px){
     .plains{grid-template-columns:repeat(2,minmax(0,1fr));height:auto;grid-auto-rows:auto;gap:8px}
@@ -610,9 +499,6 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
     /* The summit takes the rest of the last row instead of standing alone; 41/30 keeps it level with the step beside it. */
     .ascent li:last-child{grid-column:span 2}
     .ascent li:last-child [data-frame]{aspect-ratio:41/30}
-    .tarangire{grid-template-columns:1fr 1fr;gap:24px 12px}
-    .tarangire-copy{grid-column:1/-1;grid-row:1}
-    .tarangire-copy .prose{max-width:60ch!important}
   }
   @media(max-width:700px){
     .atlas-pin{display:none}
@@ -641,8 +527,10 @@ const journeyCount = published.filter(journey => journey.region === 'northern').
   }
   @media(max-width:640px){
     .journeys{grid-template-columns:1fr}
-    .baobabs{grid-template-columns:1fr 1fr}
-    .baobabs>:global(:nth-child(3)){grid-column:span 2;aspect-ratio:4/3;margin-top:0}
+    .tarangire{grid-template-columns:1fr 1fr}
+    .tarangire-baobab{grid-column:1/-1;grid-row:3;aspect-ratio:4/5}
+    .tarangire-band{flex-direction:column}
+    .tarangire-band>*{flex:none!important}
     .natron-row{grid-template-columns:1fr 1fr;grid-template-rows:auto auto}
     .natron-flam{grid-column:1/3;height:54vw}
     .natron-crust{grid-column:1;grid-row:2;aspect-ratio:1/1}

@@ -15,7 +15,7 @@ import { regions, site } from '../content/site';
       <h4>Get in touch</h4>
       <div class="links">
         <span>{site.location}</span>
-        <a href={site.phoneHref}>{site.phoneLabel}: {site.phone}</a>
+        {site.phones.map(p => <a href={p.href} target="_blank" rel="noopener">{p.label}: {p.number}</a>)}
         <a class="break" href={`mailto:${site.email}`}>{site.email}</a>
       </div>
     </div>

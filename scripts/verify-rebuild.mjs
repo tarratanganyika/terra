@@ -58,7 +58,7 @@ try {
       await page.screenshot({ path: `${artifactDir}/${slug}-${width}.png`, fullPage: true });
       if (route === '/') await page.screenshot({ path: `${artifactDir}/home-hero-${width}.png` });
       if (route === '/') {
-        for (const scene of ['kilimanjaro', 'natron', 'mahale', 'ruaha']) {
+        for (const scene of ['kilimanjaro', 'natron', 'mahale', 'ruaha', 'kitulo', 'mafia']) {
           await page.locator(`[data-manifesto-scene="${scene}"]`).click();
           await page.waitForFunction(id => document.querySelector(`[data-manifesto-image="${id}"]`)?.getAttribute('data-active') === 'true', scene);
           assert.equal(await page.locator(`[data-manifesto-image="${scene}"] img`).evaluate(img => img.complete && img.naturalWidth > 0), true, `${scene} photograph loads at ${width}px`);
@@ -103,17 +103,19 @@ try {
     if (width === 1440) {
       await page.goto(base);
       const header = page.locator('.site-header');
-      assert.equal(await page.locator('.site-header nav.primary a').count(), 5, 'Primary navigation lists three regions, itineraries and why travel with us');
+      assert.equal(await page.locator('.site-header nav.primary a').count(), 5, 'Primary navigation lists three regions, itineraries and travel with purpose');
       assert.equal(await header.evaluate(el => el.classList.contains('stuck')), false, 'Header starts transparent over the hero');
       await page.evaluate(() => window.scrollTo(0, 400));
       await page.waitForFunction(() => document.querySelector('.site-header').classList.contains('stuck'));
       await page.evaluate(() => window.scrollTo(0, 0));
       await page.getByRole('button', { name: 'Enquire' }).first().click();
-      const enquiry = page.getByRole('dialog', { name: 'Make an enquiry' });
+      const enquiry = page.getByRole('dialog', { name: 'Let’s plan your journey' });
       assert.equal(await enquiry.isVisible(), true, 'Enquire opens the booking dialog');
       await page.keyboard.press('Escape');
       assert.equal(await enquiry.isVisible(), false, 'Escape closes the booking dialog');
       await page.locator('[data-panel-dot="2"]').click();
+      // The swap waits for the next photograph to decode, so read it once the dot says it landed.
+      await page.waitForFunction(() => document.querySelector('[data-panel-dot="2"]')?.getAttribute('aria-current') === 'true');
       assert.equal(await page.locator('.panel-media [data-panel="2"]').isVisible(), true, 'Experience panels cycle');
       // The media layer keeps panel 0 painted underneath as the base of the crossfade, so the copy is what proves the swap.
       assert.equal(await page.locator('.panel-copy [data-panel="0"]').isVisible(), false, 'Only one experience shows at a time');

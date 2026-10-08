@@ -7,7 +7,7 @@
       "headings": [
         {
           "tag": "H1",
-          "text": "Remarkable Safaris",
+          "text": "Remarkable Safari",
           "size": 80,
           "color": "rgb(241, 241, 241)",
           "weight": "500",
@@ -127,14 +127,6 @@
         }
       ],
       "labels": [
-        {
-          "tag": "P",
-          "text": "TANZANIA · THE WHOLE BOOK",
-          "size": 15,
-          "color": "rgb(128, 89, 0)",
-          "weight": "600",
-          "tracking": "1.2px"
-        },
         {
           "tag": "P",
           "text": "Explore",
@@ -271,7 +263,7 @@
         "content": 104,
         "footer": 104
       },
-      "words": 678,
+      "words": 673,
       "brokenImages": [],
       "contrastRuns": 122,
       "contrastFailures": [],
@@ -294,8 +286,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.16,
-            "worst": 14.16
+            "ratio": 13.95,
+            "worst": 13.95
           },
           {
             "text": "Southern Tanzania",
@@ -311,8 +303,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.16,
-            "worst": 14.16
+            "ratio": 13.95,
+            "worst": 13.81
           },
           {
             "text": "Western Tanzania",
@@ -328,8 +320,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.19,
-            "worst": 14.16
+            "ratio": 14,
+            "worst": 13.95
           },
           {
             "text": "Itineraries",
@@ -345,8 +337,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.16,
-            "worst": 14.16
+            "ratio": 13.95,
+            "worst": 13.95
           },
           {
             "text": "Why Travel With Us",
@@ -362,8 +354,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.16,
-            "worst": 14.16
+            "ratio": 13.96,
+            "worst": 13.95
           },
           {
             "text": "Remarkable",
@@ -379,11 +371,11 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 11,
-            "worst": 9.5
+            "ratio": 10.85,
+            "worst": 6.71
           },
           {
-            "text": "Safaris",
+            "text": "Safari",
             "colour": "rgb(199, 140, 0)",
             "rgba": [
               199,
@@ -396,8 +388,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 4.08,
-            "worst": 3.63
+            "ratio": 4.16,
+            "worst": 3.85
           },
           {
             "text": "Explore Tanzania",
@@ -413,8 +405,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 13.58,
-            "worst": 11.99
+            "ratio": 13.53,
+            "worst": 11.63
           },
           {
             "text": "↓",
@@ -430,8 +422,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 14.46,
-            "worst": 12.99
+            "ratio": 14.26,
+            "worst": 12.64
           },
           {
             "text": "Northern Tanzania",
@@ -447,8 +439,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 9.62,
-            "worst": 9.07
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "Migration, Kilimanjaro & Ngorongoro",
@@ -464,8 +456,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 10.58,
-            "worst": 9.11
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "The Tanzania of legendary safaris, volcani",
@@ -481,8 +473,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 9.39,
-            "worst": 8.85
+            "ratio": 10.67,
+            "worst": 10.67
           },
           {
             "text": "30 itineraries",
@@ -498,8 +490,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 10.25,
-            "worst": 9.4
+            "ratio": 10.67,
+            "worst": 10.67
           },
           {
             "text": "Explore Northern Tanzania",
@@ -515,8 +507,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 12.74,
-            "worst": 12.24
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "→",
@@ -532,8 +524,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 12.92,
-            "worst": 12.73
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "Southern Tanzania",
@@ -549,8 +541,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 10.72,
-            "worst": 7.9
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "Ruaha, Nyerere & Wild Tanzania",
@@ -566,8 +558,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 11.63,
-            "worst": 8.97
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "Vast wilderness, fewer vehicles and some o",
@@ -583,8 +575,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 8.38,
-            "worst": 6.73
+            "ratio": 10.67,
+            "worst": 10.67
           },
           {
             "text": "36 itineraries",
@@ -600,8 +592,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 8.85,
-            "worst": 8.23
+            "ratio": 10.67,
+            "worst": 10.67
           },
           {
             "text": "Explore Southern Tanzania",
@@ -617,8 +609,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 11.13,
-            "worst": 10.62
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "→",
@@ -634,8 +626,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 15.62,
-            "worst": 15.62
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "Western Tanzania",
@@ -651,8 +643,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 9.85,
-            "worst": 8.29
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "Chimpanzees & Lake Tanganyika",
@@ -668,8 +660,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 11.22,
-            "worst": 9.05
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "Remote forests, extraordinary primates and",
@@ -685,8 +677,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 8.73,
-            "worst": 6.84
+            "ratio": 10.67,
+            "worst": 10.67
           },
           {
             "text": "4 itineraries",
@@ -702,8 +694,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 9.67,
-            "worst": 8.81
+            "ratio": 10.67,
+            "worst": 10.67
           },
           {
             "text": "Explore Western Tanzania",
@@ -719,8 +711,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 12.33,
-            "worst": 11.15
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "→",
@@ -736,8 +728,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 12.48,
-            "worst": 11.98
+            "ratio": 12.71,
+            "worst": 12.71
           }
         ]
       },
@@ -750,7 +742,7 @@
       "headings": [
         {
           "tag": "H1",
-          "text": "You know the names",
+          "text": "Tanzania, the whole book",
           "size": 80,
           "color": "rgb(241, 241, 241)",
           "weight": "500",
@@ -1029,8 +1021,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 4.84,
-            "worst": 4.84
+            "ratio": 4.76,
+            "worst": 4.76
           },
           {
             "text": "Southern Tanzania",
@@ -1046,8 +1038,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.16,
-            "worst": 14.16
+            "ratio": 13.96,
+            "worst": 13.96
           },
           {
             "text": "Western Tanzania",
@@ -1063,8 +1055,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.16,
-            "worst": 14.16
+            "ratio": 13.96,
+            "worst": 13.93
           },
           {
             "text": "Itineraries",
@@ -1080,8 +1072,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.17,
-            "worst": 14.16
+            "ratio": 13.96,
+            "worst": 13.93
           },
           {
             "text": "Why Travel With Us",
@@ -1097,8 +1089,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.16,
-            "worst": 14.16
+            "ratio": 13.96,
+            "worst": 13.93
           },
           {
             "text": "Chapter one — Northern Tanzania",
@@ -1114,11 +1106,11 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 9.67,
-            "worst": 8.81
+            "ratio": 11.4,
+            "worst": 11.22
           },
           {
-            "text": "You know the",
+            "text": "Tanzania, the whole",
             "colour": "rgb(241, 241, 241)",
             "rgba": [
               241,
@@ -1131,11 +1123,11 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 10.1,
-            "worst": 9.04
+            "ratio": 6.82,
+            "worst": 4.94
           },
           {
-            "text": "names",
+            "text": "book",
             "colour": "rgb(199, 140, 0)",
             "rgba": [
               199,
@@ -1148,8 +1140,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 3.78,
-            "worst": 3.71
+            "ratio": 3.86,
+            "worst": 3.52
           },
           {
             "text": "Serengeti, Ngorongoro, Kilimanjaro. Not th",
@@ -1165,8 +1157,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 9.29,
-            "worst": 8.9
+            "ratio": 9.69,
+            "worst": 9.42
           },
           {
             "text": "Explore Northern Tanzania",
@@ -1182,8 +1174,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 12.23,
-            "worst": 11.88
+            "ratio": 12.07,
+            "worst": 11.73
           },
           {
             "text": "↓",
@@ -1199,8 +1191,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 12.23,
-            "worst": 12.11
+            "ratio": 11.94,
+            "worst": 11.73
           }
         ]
       },
@@ -1436,8 +1428,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 13.96,
-            "worst": 13.96
+            "ratio": 13.58,
+            "worst": 13.58
           },
           {
             "text": "Southern Tanzania",
@@ -1453,8 +1445,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 4.77,
-            "worst": 4.77
+            "ratio": 4.64,
+            "worst": 4.64
           },
           {
             "text": "Western Tanzania",
@@ -1470,8 +1462,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 13.96,
-            "worst": 13.96
+            "ratio": 13.58,
+            "worst": 13.58
           },
           {
             "text": "Itineraries",
@@ -1487,8 +1479,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 13.96,
-            "worst": 13.96
+            "ratio": 13.58,
+            "worst": 13.58
           },
           {
             "text": "Why Travel With Us",
@@ -1504,8 +1496,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 13.96,
-            "worst": 13.96
+            "ratio": 13.58,
+            "worst": 13.58
           },
           {
             "text": "Chapter two — Southern Tanzania",
@@ -1521,8 +1513,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 9.68,
-            "worst": 7.91
+            "ratio": 11.11,
+            "worst": 10.48
           },
           {
             "text": "The quiet",
@@ -1538,8 +1530,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 12.73,
-            "worst": 8.21
+            "ratio": 11.72,
+            "worst": 5.54
           },
           {
             "text": "half",
@@ -1555,8 +1547,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 4.86,
-            "worst": 4.24
+            "ratio": 5.02,
+            "worst": 4.5
           },
           {
             "text": "Nine in ten visitors go north. This is the",
@@ -1572,8 +1564,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 11.08,
-            "worst": 8.89
+            "ratio": 10.94,
+            "worst": 8.55
           }
         ]
       },
@@ -1586,7 +1578,7 @@
       "headings": [
         {
           "tag": "H1",
-          "text": "The road ends before the journey does",
+          "text": "When the bush meets the beach",
           "size": 80,
           "color": "rgb(241, 241, 241)",
           "weight": "500",
@@ -1794,7 +1786,7 @@
         "content": 104,
         "footer": 104
       },
-      "words": 1205,
+      "words": 1204,
       "brokenImages": [],
       "contrastRuns": 104,
       "contrastFailures": [],
@@ -1817,8 +1809,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.16,
-            "worst": 14.16
+            "ratio": 13.96,
+            "worst": 13.77
           },
           {
             "text": "Southern Tanzania",
@@ -1834,8 +1826,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 13.98,
-            "worst": 13.96
+            "ratio": 13.74,
+            "worst": 13.6
           },
           {
             "text": "Western Tanzania",
@@ -1851,8 +1843,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 4.77,
-            "worst": 4.77
+            "ratio": 4.65,
+            "worst": 4.64
           },
           {
             "text": "Itineraries",
@@ -1868,8 +1860,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 13.96,
-            "worst": 13.96
+            "ratio": 13.58,
+            "worst": 13.58
           },
           {
             "text": "Why Travel With Us",
@@ -1885,8 +1877,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.19,
-            "worst": 14.19
+            "ratio": 14,
+            "worst": 13.98
           },
           {
             "text": "Chapter three — Western Tanzania",
@@ -1902,11 +1894,11 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 8.4,
-            "worst": 8.13
+            "ratio": 14.2,
+            "worst": 12.78
           },
           {
-            "text": "The road ends before the journey",
+            "text": "When the bush meets the",
             "colour": "rgb(241, 241, 241)",
             "rgba": [
               241,
@@ -1919,11 +1911,11 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 12.27,
-            "worst": 9.45
+            "ratio": 12.8,
+            "worst": 9.54
           },
           {
-            "text": "does",
+            "text": "beach",
             "colour": "rgb(199, 140, 0)",
             "rgba": [
               199,
@@ -1936,8 +1928,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 5.26,
-            "worst": 5.12
+            "ratio": 5.33,
+            "worst": 5.19
           }
         ]
       },
@@ -2245,8 +2237,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.16,
-            "worst": 14.16
+            "ratio": 13.96,
+            "worst": 13.96
           },
           {
             "text": "Southern Tanzania",
@@ -2262,8 +2254,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.16,
-            "worst": 14.16
+            "ratio": 13.96,
+            "worst": 13.79
           },
           {
             "text": "Western Tanzania",
@@ -2279,8 +2271,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.16,
-            "worst": 14.16
+            "ratio": 13.96,
+            "worst": 13.96
           },
           {
             "text": "Itineraries",
@@ -2296,8 +2288,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 4.84,
-            "worst": 4.84
+            "ratio": 4.77,
+            "worst": 4.76
           },
           {
             "text": "Why Travel With Us",
@@ -2313,8 +2305,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.16,
-            "worst": 14.16
+            "ratio": 13.96,
+            "worst": 13.96
           },
           {
             "text": "Itineraries",
@@ -2330,8 +2322,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 7.39,
-            "worst": 4.52
+            "ratio": 11.48,
+            "worst": 10.23
           },
           {
             "text": "Find your way through",
@@ -2347,8 +2339,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 8.28,
-            "worst": 5.2
+            "ratio": 9.37,
+            "worst": 7.91
           },
           {
             "text": "Tanzania",
@@ -2364,7 +2356,7 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 3.15,
+            "ratio": 3.47,
             "worst": 1.01
           },
           {
@@ -2381,8 +2373,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 7.65,
-            "worst": 6.95
+            "ratio": 8.28,
+            "worst": 7.66
           },
           {
             "text": "Explore the journeys",
@@ -2398,8 +2390,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 11.88,
-            "worst": 11.21
+            "ratio": 11.03,
+            "worst": 10.41
           },
           {
             "text": "↓",
@@ -2415,8 +2407,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 11.59,
-            "worst": 11.24
+            "ratio": 11.07,
+            "worst": 10.64
           }
         ]
       },
@@ -3195,9 +3187,9 @@
         "content": 104,
         "footer": 104
       },
-      "words": 849,
+      "words": 859,
       "brokenImages": [],
-      "contrastRuns": 223,
+      "contrastRuns": 226,
       "contrastFailures": [],
       "media": {
         "sections": 1,
@@ -3859,8 +3851,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 13.96,
-            "worst": 13.96
+            "ratio": 13.58,
+            "worst": 13.58
           },
           {
             "text": "Southern Tanzania",
@@ -3876,8 +3868,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 13.96,
-            "worst": 13.96
+            "ratio": 13.58,
+            "worst": 13.58
           },
           {
             "text": "Western Tanzania",
@@ -3893,8 +3885,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 13.96,
-            "worst": 13.96
+            "ratio": 13.58,
+            "worst": 13.58
           },
           {
             "text": "Itineraries",
@@ -3910,8 +3902,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.14,
-            "worst": 14
+            "ratio": 13.76,
+            "worst": 13.76
           },
           {
             "text": "Why Travel With Us",
@@ -3927,8 +3919,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.14,
-            "worst": 14.14
+            "ratio": 13.76,
+            "worst": 13.76
           },
           {
             "text": "Kilimanjaro and Meru",
@@ -3944,8 +3936,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 6.27,
-            "worst": 5.48
+            "ratio": 9.67,
+            "worst": 9.31
           },
           {
             "text": "Six ways up, and they are",
@@ -3961,8 +3953,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 8.17,
-            "worst": 6.57
+            "ratio": 8.81,
+            "worst": 3.91
           },
           {
             "text": "not equal",
@@ -3978,7 +3970,7 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 4.01,
+            "ratio": 4.17,
             "worst": 1.01
           },
           {
@@ -3995,8 +3987,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 9.33,
-            "worst": 7.88
+            "ratio": 9.13,
+            "worst": 8.34
           }
         ]
       },
@@ -4249,7 +4241,7 @@
         },
         {
           "tag": "H3",
-          "text": "Building the partnership",
+          "text": "Building the collaboration",
           "size": 32,
           "color": "rgb(36, 43, 48)",
           "weight": "500",
@@ -4400,8 +4392,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.18,
-            "worst": 14.18
+            "ratio": 13.82,
+            "worst": 13.82
           },
           {
             "text": "Southern Tanzania",
@@ -4417,8 +4409,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.18,
-            "worst": 14.18
+            "ratio": 13.82,
+            "worst": 13.82
           },
           {
             "text": "Western Tanzania",
@@ -4434,8 +4426,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.18,
-            "worst": 14.18
+            "ratio": 13.82,
+            "worst": 13.82
           },
           {
             "text": "Itineraries",
@@ -4451,8 +4443,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 14.18,
-            "worst": 14.18
+            "ratio": 13.82,
+            "worst": 13.82
           },
           {
             "text": "Why Travel With Us",
@@ -4468,8 +4460,8 @@
             "component": "?",
             "inHeader": true,
             "marker": "photograph or header surface",
-            "ratio": 4.85,
-            "worst": 4.85
+            "ratio": 4.73,
+            "worst": 4.73
           },
           {
             "text": "Travel with purpose",
@@ -4485,8 +4477,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 6.97,
-            "worst": 6.16
+            "ratio": 10.08,
+            "worst": 9.69
           },
           {
             "text": "Save the mountains. Preserve",
@@ -4502,8 +4494,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 8.32,
-            "worst": 6.97
+            "ratio": 7.8,
+            "worst": 5.65
           },
           {
             "text": "the stories",
@@ -4519,8 +4511,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 3.65,
-            "worst": 3.36
+            "ratio": 3.94,
+            "worst": 3.74
           },
           {
             "text": "Kilimanjaro is more than a summit. It is w",
@@ -4536,8 +4528,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 9.89,
-            "worst": 9.34
+            "ratio": 9.72,
+            "worst": 9.24
           }
         ]
       },
@@ -4550,7 +4542,7 @@
       "headings": [
         {
           "tag": "H1",
-          "text": "Remarkable Safaris",
+          "text": "Remarkable Safari",
           "size": 48,
           "color": "rgb(241, 241, 241)",
           "weight": "500",
@@ -4670,14 +4662,6 @@
         }
       ],
       "labels": [
-        {
-          "tag": "P",
-          "text": "TANZANIA · THE WHOLE BOOK",
-          "size": 15,
-          "color": "rgb(128, 89, 0)",
-          "weight": "600",
-          "tracking": "1.2px"
-        },
         {
           "tag": "P",
           "text": "Explore",
@@ -4814,7 +4798,7 @@
         "content": 24,
         "footer": 24
       },
-      "words": 678,
+      "words": 673,
       "brokenImages": [],
       "contrastRuns": 122,
       "contrastFailures": [],
@@ -4837,11 +4821,11 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 10.08,
-            "worst": 9.04
+            "ratio": 10.91,
+            "worst": 10.13
           },
           {
-            "text": "Safaris",
+            "text": "Safari",
             "colour": "rgb(199, 140, 0)",
             "rgba": [
               199,
@@ -4854,8 +4838,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 3.99,
-            "worst": 3.69
+            "ratio": 4.23,
+            "worst": 3.99
           },
           {
             "text": "Explore Tanzania",
@@ -4871,8 +4855,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 14.51,
-            "worst": 11.77
+            "ratio": 14.53,
+            "worst": 11.61
           },
           {
             "text": "↓",
@@ -4889,7 +4873,7 @@
             "inHeader": false,
             "marker": "photograph or header surface",
             "ratio": 15,
-            "worst": 12.96
+            "worst": 12.75
           },
           {
             "text": "Northern Tanzania",
@@ -4905,8 +4889,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 8.64,
-            "worst": 7.99
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "Migration, Kilimanjaro & Ngorongoro",
@@ -4922,8 +4906,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 8.88,
-            "worst": 7.92
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "The Tanzania of legendary safaris, volcani",
@@ -4939,8 +4923,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 9.12,
-            "worst": 8.22
+            "ratio": 10.67,
+            "worst": 10.67
           },
           {
             "text": "30 itineraries",
@@ -4956,8 +4940,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 10.28,
-            "worst": 9.99
+            "ratio": 10.67,
+            "worst": 10.67
           },
           {
             "text": "Explore Northern Tanzania",
@@ -4973,8 +4957,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 13.12,
-            "worst": 12.92
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "→",
@@ -4990,8 +4974,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 13.26,
-            "worst": 13.25
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "Southern Tanzania",
@@ -5007,8 +4991,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 8.48,
-            "worst": 5.94
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "Ruaha, Nyerere & Wild Tanzania",
@@ -5024,8 +5008,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 8.08,
-            "worst": 6.09
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "Vast wilderness, fewer vehicles and some o",
@@ -5041,8 +5025,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 7.89,
-            "worst": 6.15
+            "ratio": 10.67,
+            "worst": 10.67
           },
           {
             "text": "36 itineraries",
@@ -5058,8 +5042,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 8.81,
-            "worst": 8.5
+            "ratio": 10.67,
+            "worst": 10.67
           },
           {
             "text": "Explore Southern Tanzania",
@@ -5075,8 +5059,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 11.62,
-            "worst": 11.08
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "→",
@@ -5092,8 +5076,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 11.63,
-            "worst": 11.41
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "Western Tanzania",
@@ -5109,8 +5093,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 6.63,
-            "worst": 6.34
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "Chimpanzees & Lake Tanganyika",
@@ -5126,8 +5110,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 7.29,
-            "worst": 6.3
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "Remote forests, extraordinary primates and",
@@ -5143,8 +5127,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 8.75,
-            "worst": 7.42
+            "ratio": 10.67,
+            "worst": 10.67
           },
           {
             "text": "4 itineraries",
@@ -5160,8 +5144,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 9.61,
-            "worst": 8.8
+            "ratio": 10.67,
+            "worst": 10.67
           },
           {
             "text": "Explore Western Tanzania",
@@ -5177,8 +5161,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 12.8,
-            "worst": 11.48
+            "ratio": 12.71,
+            "worst": 12.71
           },
           {
             "text": "→",
@@ -5194,8 +5178,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 13.55,
-            "worst": 13.38
+            "ratio": 12.71,
+            "worst": 12.71
           }
         ]
       },
@@ -5208,7 +5192,7 @@
       "headings": [
         {
           "tag": "H1",
-          "text": "You know the names",
+          "text": "Tanzania, the whole book",
           "size": 48,
           "color": "rgb(241, 241, 241)",
           "weight": "500",
@@ -5487,11 +5471,11 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 8.62,
-            "worst": 8.13
+            "ratio": 10.88,
+            "worst": 10.4
           },
           {
-            "text": "You know the",
+            "text": "Tanzania, the whole",
             "colour": "rgb(241, 241, 241)",
             "rgba": [
               241,
@@ -5504,11 +5488,11 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 9.93,
-            "worst": 8.92
+            "ratio": 11.07,
+            "worst": 10.7
           },
           {
-            "text": "names",
+            "text": "book",
             "colour": "rgb(199, 140, 0)",
             "rgba": [
               199,
@@ -5521,8 +5505,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 3.84,
-            "worst": 3.72
+            "ratio": 4.32,
+            "worst": 1.06
           },
           {
             "text": "Serengeti, Ngorongoro, Kilimanjaro. Not th",
@@ -5538,8 +5522,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 9.68,
-            "worst": 9.27
+            "ratio": 10.09,
+            "worst": 9.68
           },
           {
             "text": "Explore Northern Tanzania",
@@ -5555,8 +5539,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 12.76,
-            "worst": 12.07
+            "ratio": 12.48,
+            "worst": 11.53
           },
           {
             "text": "↓",
@@ -5572,8 +5556,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 12.74,
-            "worst": 12.24
+            "ratio": 12.27,
+            "worst": 11.87
           }
         ]
       },
@@ -5809,8 +5793,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 11.9,
-            "worst": 8.06
+            "ratio": 12.62,
+            "worst": 9.3
           },
           {
             "text": "The quiet",
@@ -5826,8 +5810,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 13.67,
-            "worst": 11.31
+            "ratio": 13.99,
+            "worst": 12.43
           },
           {
             "text": "half",
@@ -5843,8 +5827,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 5.3,
-            "worst": 4.95
+            "ratio": 5.43,
+            "worst": 5.04
           },
           {
             "text": "Nine in ten visitors go north. This is the",
@@ -5860,8 +5844,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 11.19,
-            "worst": 9.42
+            "ratio": 11.09,
+            "worst": 9.16
           }
         ]
       },
@@ -5874,7 +5858,7 @@
       "headings": [
         {
           "tag": "H1",
-          "text": "The road ends before the journey does",
+          "text": "When the bush meets the beach",
           "size": 48,
           "color": "rgb(241, 241, 241)",
           "weight": "500",
@@ -6082,7 +6066,7 @@
         "content": 24,
         "footer": 24
       },
-      "words": 1205,
+      "words": 1204,
       "brokenImages": [],
       "contrastRuns": 104,
       "contrastFailures": [],
@@ -6105,11 +6089,11 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 11.33,
-            "worst": 9.36
+            "ratio": 12.13,
+            "worst": 10.37
           },
           {
-            "text": "The road ends before the journey",
+            "text": "When the bush meets the",
             "colour": "rgb(241, 241, 241)",
             "rgba": [
               241,
@@ -6122,11 +6106,11 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 12.67,
-            "worst": 12.11
+            "ratio": 13.13,
+            "worst": 12.77
           },
           {
-            "text": "does",
+            "text": "beach",
             "colour": "rgb(199, 140, 0)",
             "rgba": [
               199,
@@ -6139,8 +6123,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 5.44,
-            "worst": 5.32
+            "ratio": 5.51,
+            "worst": 5.49
           }
         ]
       },
@@ -6448,8 +6432,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 6.46,
-            "worst": 5.22
+            "ratio": 11.6,
+            "worst": 10.61
           },
           {
             "text": "Find your way through",
@@ -6465,8 +6449,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 6.47,
-            "worst": 3.79
+            "ratio": 9.76,
+            "worst": 8.81
           },
           {
             "text": "Tanzania",
@@ -6482,7 +6466,7 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 3.31,
+            "ratio": 3.55,
             "worst": 1.01
           },
           {
@@ -6499,8 +6483,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 6.86,
-            "worst": 5.66
+            "ratio": 8.88,
+            "worst": 7.64
           },
           {
             "text": "Explore the journeys",
@@ -6516,8 +6500,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 11.86,
-            "worst": 11.09
+            "ratio": 11.51,
+            "worst": 10.79
           },
           {
             "text": "↓",
@@ -6533,8 +6517,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 12,
-            "worst": 11.51
+            "ratio": 11.36,
+            "worst": 11.07
           }
         ]
       },
@@ -7055,9 +7039,9 @@
         "content": 24,
         "footer": 24
       },
-      "words": 849,
+      "words": 859,
       "brokenImages": [],
-      "contrastRuns": 223,
+      "contrastRuns": 226,
       "contrastFailures": [],
       "media": {
         "sections": 1,
@@ -7547,8 +7531,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 6.19,
-            "worst": 4.68
+            "ratio": 10.94,
+            "worst": 8.81
           },
           {
             "text": "Six ways up, and they are",
@@ -7564,8 +7548,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 8.89,
-            "worst": 4.87
+            "ratio": 11.26,
+            "worst": 9.08
           },
           {
             "text": "not equal",
@@ -7581,8 +7565,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 3.77,
-            "worst": 1.07
+            "ratio": 4.09,
+            "worst": 1.08
           },
           {
             "text": "The route decides how well you acclimatise",
@@ -7598,8 +7582,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 8.59,
-            "worst": 7.38
+            "ratio": 9.02,
+            "worst": 8.33
           }
         ]
       },
@@ -7766,7 +7750,7 @@
         },
         {
           "tag": "H3",
-          "text": "Building the partnership",
+          "text": "Building the collaboration",
           "size": 32,
           "color": "rgb(36, 43, 48)",
           "weight": "500",
@@ -7917,8 +7901,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 7.29,
-            "worst": 7.21
+            "ratio": 10.94,
+            "worst": 10.84
           },
           {
             "text": "Save the mountains. Preserve",
@@ -7934,8 +7918,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 7.78,
-            "worst": 5.99
+            "ratio": 9.74,
+            "worst": 8.82
           },
           {
             "text": "the stories",
@@ -7951,8 +7935,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 4,
-            "worst": 3.7
+            "ratio": 4.31,
+            "worst": 4.23
           },
           {
             "text": "Kilimanjaro is more than a summit. It is w",
@@ -7968,8 +7952,8 @@
             "component": "?",
             "inHeader": false,
             "marker": "photograph or header surface",
-            "ratio": 10.67,
-            "worst": 9.25
+            "ratio": 11.23,
+            "worst": 10.37
           }
         ]
       },
@@ -7982,7 +7966,7 @@
       "headings": [
         {
           "tag": "H1",
-          "text": "Remarkable Safaris",
+          "text": "Remarkable Safari",
           "size": 48,
           "color": "rgb(241, 241, 241)",
           "weight": "500",
@@ -8102,14 +8086,6 @@
         }
       ],
       "labels": [
-        {
-          "tag": "P",
-          "text": "TANZANIA · THE WHOLE BOOK",
-          "size": 15,
-          "color": "rgb(128, 89, 0)",
-          "weight": "600",
-          "tracking": "1.2px"
-        },
         {
           "tag": "P",
           "text": "Explore",
@@ -8246,7 +8222,7 @@
         "content": 24,
         "footer": 24
       },
-      "words": 678,
+      "words": 673,
       "brokenImages": [],
       "contrastRuns": 122,
       "contrastFailures": [],
@@ -8260,7 +8236,7 @@
       "headings": [
         {
           "tag": "H1",
-          "text": "You know the names",
+          "text": "Tanzania, the whole book",
           "size": 48,
           "color": "rgb(241, 241, 241)",
           "weight": "500",
@@ -8744,7 +8720,7 @@
       "headings": [
         {
           "tag": "H1",
-          "text": "The road ends before the journey does",
+          "text": "When the bush meets the beach",
           "size": 48,
           "color": "rgb(241, 241, 241)",
           "weight": "500",
@@ -8952,7 +8928,7 @@
         "content": 24,
         "footer": 24
       },
-      "words": 1205,
+      "words": 1204,
       "brokenImages": [],
       "contrastRuns": 104,
       "contrastFailures": [],
@@ -9745,9 +9721,9 @@
         "content": 24,
         "footer": 24
       },
-      "words": 849,
+      "words": 859,
       "brokenImages": [],
-      "contrastRuns": 223,
+      "contrastRuns": 226,
       "contrastFailures": [],
       "media": null,
       "errors": []
@@ -10367,7 +10343,7 @@
         },
         {
           "tag": "H3",
-          "text": "Building the partnership",
+          "text": "Building the collaboration",
           "size": 32,
           "color": "rgb(36, 43, 48)",
           "weight": "500",

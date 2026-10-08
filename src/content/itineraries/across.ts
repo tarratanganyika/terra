@@ -150,7 +150,7 @@ export const across: Entry[] = [
       'Two full days in Katavi, one of the least-visited parks in Africa',
       'Three days at Mahale tracking chimpanzees',
       'A night game drive in Ruaha',
-      'Boat and walking safaris on the Rufiji at Nyerere',
+      'Boat and walking safari on the Rufiji at Nyerere',
       'Three days on Pemba, quieter than Zanzibar by an order of magnitude',
     ],
   },

@@ -121,11 +121,11 @@ export const southern: Entry[] = [
     image: 'destinations/south/rufiji-channel-dusk.jpg',
     alt: 'A channel of the Rufiji at dusk',
     summary: 'A riverfront lodge with a plunge pool, private drives, and the Rufiji at the end of the veranda. Four days built for two people and nobody else.',
-    overview: 'The same park as our budget route, approached completely differently: a private vehicle, a room on the river, and a pace that assumes you would rather stay put than move. Boat safaris happen when you want them, not on a schedule.',
+    overview: 'The same park as our budget route, approached completely differently: a private vehicle, a room on the river, and a pace that assumes you would rather stay put than move. Boat safari happens when you want it, not on a schedule.',
     highlights: [
       'A riverfront room with a private plunge pool',
       'Private game drives — your vehicle, your timing',
-      'Boat safaris on the Rufiji at dawn and dusk',
+      'Boat safari on the Rufiji at dawn and dusk',
       'A walking safari and an evening drive on the third day',
       'Four days, which is the least that a place like this deserves',
     ],

@@ -4,28 +4,33 @@ import kilimanjaro from '../assets/images/manifesto/snow-on-kilimanjaro.png';
 import mahale from '../assets/images/manifesto/chimpanzees-in-mahale.png';
 import ruaha from '../assets/images/manifesto/wild-ruaha.png';
 import natron from '../assets/images/manifesto/lake-natron.png';
+import kitulo from '../assets/images/manifesto/flower-filled-kitulo.png';
+import mafia from '../assets/images/manifesto/whale-sharks-in-mafia.png';
 
 const scenes = [
-  { id: 'kilimanjaro', image: kilimanjaro, line: 'It’s snow on Kilimanjaro', caption: 'Snow on Kilimanjaro.', alt: 'Aerial view of snow and glaciers along Kilimanjaro’s rocky summit', position: '50% 30%' },
-  { id: 'natron', image: natron, line: 'It’s flamingos on Lake Natron', caption: 'Flamingos on Lake Natron.', alt: 'Flamingos gathered in the shallows of Lake Natron, with one in flight above the mountains beyond', position: '50% 65%' },
-  { id: 'mahale', image: mahale, line: 'It’s chimpanzees in Mahale on Lake Tanganyika', caption: 'Chimpanzees in Mahale.', alt: 'Three chimpanzees sitting together on a branch in the forest at Mahale', position: '50% 72%' },
-  { id: 'ruaha', image: ruaha, line: 'It’s wild Ruaha', caption: 'Wild Ruaha.', alt: 'A herd of elephants drinking and gathering along a river in Ruaha', position: '50% 85%' },
+  { id: 'kilimanjaro', image: kilimanjaro, line: 'It’s snow on Kilimanjaro.', caption: 'Snow on Kilimanjaro.', alt: 'Aerial view of snow and glaciers along Kilimanjaro’s rocky summit', position: '50% 30%' },
+  { id: 'natron', image: natron, line: 'It’s flamingos on Lake Natron.', caption: 'Flamingos on Lake Natron.', alt: 'Flamingos gathered in the shallows of Lake Natron, with one in flight above the mountains beyond', position: '50% 65%' },
+  { id: 'mahale', image: mahale, line: 'It’s chimpanzees in Mahale on Lake Tanganyika.', caption: 'Chimpanzees in Mahale.', alt: 'Three chimpanzees sitting together on a branch in the forest at Mahale', position: '50% 72%' },
+  { id: 'ruaha', image: ruaha, line: 'It’s wild Ruaha,', after: ' ', caption: 'Wild Ruaha.', alt: 'A herd of elephants drinking and gathering along a river in Ruaha', position: '50% 85%' },
+  { id: 'kitulo', image: kitulo, line: 'flower-filled Kitulo', after: ' and ', caption: 'Flower-filled Kitulo.', alt: 'Buffalo grazing through a meadow of yellow wildflowers below rolling green hills', position: '50% 62%' },
+  { id: 'mafia', image: mafia, line: 'whale sharks in Mafia.', caption: 'Whale sharks in Mafia.', alt: 'Aerial view of a whale shark gliding through turquoise water between two snorkellers', position: '50% 60%' },
 ];
+/** One sentence per line, except Kitulo and Mafia, which finish Ruaha’s. */
+const lines = [['kilimanjaro'], ['natron'], ['mahale'], ['ruaha', 'kitulo', 'mafia']].map(ids => ids.map(id => scenes.find(scene => scene.id === id)!));
 const initialScene = 'natron';
 ---
 
 <section class="shell pt-lg manifesto" aria-labelledby="manifesto-heading" data-manifesto>
   <div class="intro">
     <div data-reveal>
-      <p class="kicker">TANZANIA · THE WHOLE BOOK</p>
       <h2 id="manifesto-heading">Tanzania is <em>beyond</em></h2>
     </div>
     <div class="intro-copy lede" data-reveal>
       <p>Tanzania is not only Serengeti and Zanzibar.</p>
       <div class="manifesto-lines" role="group" aria-label="Explore the manifesto photographs">
-        {scenes.map(scene => (
+        {lines.map(line => (
           <p>
-            <button type="button" class="manifesto-line" data-manifesto-scene={scene.id} aria-pressed={scene.id === initialScene ? 'true' : 'false'} aria-controls="manifesto-photograph" disabled>{scene.line}{scene.id === 'ruaha' ? ',' : '.'}</button>{scene.id === 'ruaha' && ' flower-filled Kitulo and whale sharks in Mafia.'}
+            {line.map(scene => <><button type="button" class="manifesto-line" data-manifesto-scene={scene.id} aria-pressed={scene.id === initialScene ? 'true' : 'false'} aria-controls="manifesto-photograph" disabled>{scene.line}</button>{scene.after}</>)}
           </p>
         ))}
       </div>

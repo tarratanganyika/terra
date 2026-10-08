@@ -1,12 +1,22 @@
 ---
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import Photo from '../../components/Photo.astro';
+import PlaceRail from '../../components/PlaceRail.astro';
 import '../../styles/reveal.css';
+
+/** The rail order is the page order: the mountain, what it is up against, what the collaboration is for, and how it came about. */
+const chapters = [
+  { id: 'mountain', name: 'The mountain' },
+  { id: 'pressures', name: 'Pressures' },
+  { id: 'objectives', name: 'Objectives' },
+  { id: 'story', name: 'The story so far' },
+];
+const mark = (id: string) => String(chapters.findIndex(chapter => chapter.id === id) + 1).padStart(2, '0');
 
 // Source: KINAPA's presentation to CAI Corsico–Milano ("Kinapa report – Italian Embassy"), translated from Italian.
 const facts = [
   { head: '5,895 m', body: 'Africa’s highest point and the largest free-standing mountain in the world, built from three volcanic cones: Shira, Mawenzi and Kibo.' },
-  { head: '1,712 km²', body: 'Of national park since 2005, when the boundary came down the slopes to take in the whole montane forest reserve.' },
+  { head: '1,712 km²', body: 'The national park since 2005, when its boundary came down the slopes to take in the whole montane forest reserve.' },
   { head: '2,500+ plants', body: 'Alongside some 140 mammal species and 179 highland birds. A UNESCO World Heritage Site.' },
 ];
 
@@ -14,15 +24,16 @@ const gives = [
   { head: 'Water', body: 'For homes, hydroelectric power and irrigation across the land below.' },
   { head: 'Coffee', body: 'A real economic opportunity on the lower slopes, especially for young people and women.' },
   { head: 'Work', body: 'Direct and indirect jobs, and TZS 84 billion in park revenue in 2023/24.' },
-  { head: 'Knowledge', body: 'Support for the communities around it, and a field site for local and international research.' },
+  { head: 'Knowledge', body: 'A field site for local and international research, and support for the communities around it.' },
 ];
 
+/** Notes are trusted HTML so the botanical names can be set in italic. */
 const zones = [
   { height: '5,690–5,895 m', name: 'Crater and ice', note: 'The summit and its ice cap, which is shrinking.' },
-  { height: '4,100 m +', name: 'Alpine desert' },
-  { height: '4,000 m', name: 'Alpine cushions', note: 'Low Helichrysum cushion plants.' },
-  { height: '3,500 m', name: 'Subalpine heath', note: 'Erica bush and the giant lobelia, Lobelia deckenii.' },
-  { height: '1,700–3,200 m', name: 'Montane rainforest', note: 'Ocotea forest thick with epiphytes around 2,400 m, Podocarpus near 2,700 m. The national park begins here.' },
+  { height: 'Above 4,100 m', name: 'Alpine desert' },
+  { height: 'Around 4,000 m', name: 'Alpine cushions', note: 'Low <i>Helichrysum</i> cushion plants.' },
+  { height: 'Around 3,500 m', name: 'Subalpine heath', note: '<i>Erica</i> bush and the giant lobelia, <i>Lobelia deckenii</i>.' },
+  { height: '1,700–3,200 m', name: 'Montane rainforest', note: '<i>Ocotea</i> forest thick with epiphytes around 2,400 m, <i>Podocarpus</i> near 2,700 m. The national park begins here.' },
   { height: '1,100–1,700 m', name: 'Coffee and banana', note: 'Agroforestry farms, watered by the forest above.' },
   { height: '700–1,100 m', name: 'Savanna and farmland' },
 ];
@@ -71,8 +82,8 @@ const story = [
   },
   {
     when: 'Moshi · Dar es Salaam · Bergamo',
-    title: 'Building the partnership',
-    body: 'A meeting at Moshi Co-operative University. An evening in Dar es Salaam with Italy’s Ambassador, Giuseppe Coppola, celebrating Italian sport. Then Tanzania’s new ambassador, Hon. Mbarouk Nassor Mbarouk, at the University of Bergamo and CAI Bergamo’s Palamonti.',
+    title: 'Building the collaboration',
+    body: 'A meeting at Moshi Co-operative University. An evening in Dar es Salaam with Italy’s Ambassador, Giuseppe Coppola, celebrating Italian sport. Then Tanzania’s new Ambassador to Italy, Hon. Mbarouk Nassor Mbarouk, at the University of Bergamo and CAI Bergamo’s Palamonti.',
     image: 'purpose/palamonti-bergamo.jpg',
     alt: 'The project team and guests holding the Save the Mountains banner in front of a climbing wall in Bergamo',
     position: '50% 100%',
@@ -80,7 +91,7 @@ const story = [
   {
     when: '2025 · Kilimanjaro and Tarangire',
     title: 'The official expedition',
-    body: 'Kilimanjaro Expedition 2025 climbs by the Umbwe route, visits the Materuni waterfalls and Tarangire National Park, and meets TANAPA, KINAPA and Ambassador Coppola officially.',
+    body: 'Kilimanjaro Expedition 2025 climbs by the Umbwe route, visits the Materuni waterfalls and Tarangire National Park, and holds official meetings with TANAPA, KINAPA and Ambassador Coppola.',
     team: 'The team: Dario Nisoli, President of CAI Bergamo; Paolo Valoti, expedition leader; Damiano Carrara, CNSAS alpine rescue delegate for the IV Orobica zone; Benigno Carrara, President of the CAI Bergamo medical commission; with Elisabetta Valoti, Francesca Masper, Laura Ruberti, Lorenzo Cuni and Monica Brembilla.',
     image: 'purpose/marangu-gate-2025.jpg',
     alt: 'The 2025 expedition and park rangers holding the Save the Mountains banner at the Marangu route starting point',
@@ -88,103 +99,111 @@ const story = [
   },
 ];
 ---
-<SiteLayout hero title="Save the Mountains" description="Save the Mountains and Their Cultural Heritage: Terra Tanganyika’s partnership with CAI Bergamo, TANAPA and KINAPA for Kilimanjaro’s forest, water, farms and living culture.">
+<SiteLayout hero title="Save the Mountains" description="Save the Mountains and Their Cultural Heritage: Terra Tanganyika’s collaboration with CAI Bergamo, TANAPA and KINAPA for Kilimanjaro’s forest, water, farms and living culture.">
   <main id="main">
 
     <section class="hero purpose-hero">
       <Photo name="trekking/kilimanjaro.jpg" alt="The snow-capped summit of Kilimanjaro above its green slopes" class="cover" eager sizes="100vw" widths={[800, 1280, 1920]} />
       <div class="hero-scrim"></div>
       <div class="hero-copy">
-        <p class="kicker on-image">Travel with purpose</p>
-        <h1 style="max-width:18ch">Save the mountains. Preserve <em>the stories</em></h1>
-        <p class="lede" style="max-width:44ch">Kilimanjaro is more than a summit. It is water, forest, livelihood and home.</p>
+        <p class="kicker on-image">Travel with purpose — Kilimanjaro</p>
+        <h1 style="max-width:18ch">Save the mountains, preserve <em>the stories</em></h1>
+        <p class="lede" style="max-width:34ch">Kilimanjaro is more than a summit. It is water, forest, livelihood and home.</p>
+        <a class="hero-index" href="#purpose-overview">Explore the project <span aria-hidden="true">↓</span></a>
       </div>
     </section>
 
     <section class="shell-narrow pt-md">
-      <p class="lede strong" data-reveal style="max-width:56ch">Save the Mountains and Their Cultural Heritage is a partnership between Terra Tanganyika, CAI Bergamo — the Bergamo section of the Club Alpino Italiano — and Tanzania National Parks, through Kilimanjaro National Park (KINAPA). Its premise is simple: care for the mountain is care for everyone who lives below it.</p>
+      <p class="lede strong" style="max-width:56ch">Save the Mountains and Their Cultural Heritage is a collaboration between Terra Tanganyika, CAI Bergamo — the Bergamo section of the Club Alpino Italiano — and Tanzania National Parks (TANAPA), through Kilimanjaro National Park (KINAPA). Its premise is simple: care for the mountain is care for everyone who lives below it.</p>
     </section>
 
-    <section class="shell pt-md">
-      <div class="split">
-        <h2 class="h-md" data-reveal style="max-width:20ch">What happens on the mountain <em>reaches far beyond it</em></h2>
-        <p class="prose" data-reveal style="max-width:46ch">Kilimanjaro’s forests feed the rivers that sustain farms and communities below, and its landscapes are inseparable from the lives and traditions of the people on its slopes.</p>
-      </div>
-      <div class="facts three" style="margin-top:34px">
-        {facts.map(item => <div class="fact" data-reveal><p class="fact-head">{item.head}</p><p class="prose">{item.body}</p></div>)}
-      </div>
-    </section>
-
-    <section class="band mt-lg">
-      <div class="shell">
-        <p class="kicker" data-reveal>Why it matters</p>
-        <h2 class="h-md" data-reveal style="max-width:24ch;margin-top:12px">What the mountain <em>gives back</em></h2>
-        <div class="facts four" style="margin-top:34px">
-          {gives.map(item => <div class="fact" data-reveal><p class="fact-head">{item.head}</p><p class="prose">{item.body}</p></div>)}
+    <section id="purpose-overview" class="shell pt-md">
+      <div data-reveal>
+        <p class="kicker">Why it matters</p>
+        <div class="split" style="margin-top:14px">
+          <h2 style="max-width:20ch">What happens on the mountain <em>reaches far beyond it</em></h2>
+          <p class="prose" style="max-width:50ch">Kilimanjaro’s forests feed the rivers that sustain the farms and communities below, and its landscapes are inseparable from the lives and traditions of the people on its slopes.</p>
         </div>
       </div>
+      <div class="facts three" style="margin-top:44px">
+        {facts.map(item => <div class="fact"><p class="fact-head">{item.head}</p><p class="prose">{item.body}</p></div>)}
+      </div>
+      <h3 class="gives-title">What the mountain gives back</h3>
+      <div class="facts four">
+        {gives.map(item => <div class="fact"><p class="kicker gold">{item.head}</p><p class="prose">{item.body}</p></div>)}
+      </div>
     </section>
 
-    <section class="shell pt-md pair flip">
-      <div class="shot sticky" data-reveal="photo"><Photo name="trekking/kilimanjaro-montane-forest.jpg" alt="Closed montane forest on Kilimanjaro, moss along a wet trail" sizes="(max-width: 900px) 100vw, 45vw" /></div>
-      <div>
-        <p class="kicker" data-reveal>From the plains to Uhuru Peak</p>
-        <h2 class="h-md" data-reveal style="max-width:18ch;margin-top:12px">Seven climates on <em>one mountain</em></h2>
-        <p class="prose" data-reveal style="margin-top:20px;max-width:52ch">KINAPA looks after everything above about 1,700 m. The farms below that line depend on the forest it protects.</p>
-        <ul class="zones">
-          {zones.map(zone => (
-            <li data-reveal>
-              <span class="zone-height">{zone.height}</span>
-              <span class="zone-name">{zone.name}</span>
-              {zone.note && <span class="zone-note">{zone.note}</span>}
+    <div class="places">
+      <PlaceRail places={chapters} label="Chapters of Save the Mountains" />
+
+      <section id="mountain" class="shell pt-md pair flip">
+        <div class="shot sticky" data-reveal="photo"><Photo name="trekking/kilimanjaro-montane-forest.jpg" alt="Closed montane forest on Kilimanjaro, moss along a wet trail" sizes="(max-width: 900px) 100vw, 45vw" /></div>
+        <div>
+          <div data-reveal>
+            <p class="kicker place-mark"><span>{mark('mountain')}</span>The mountain — from the plains to Uhuru Peak</p>
+            <h2 class="h-md" style="max-width:18ch;margin-top:14px">Seven climates on <em>one mountain</em></h2>
+            <p class="prose" style="margin-top:20px;max-width:52ch">KINAPA looks after everything above about 1,700 m. The farms below that line depend on the forest it protects.</p>
+          </div>
+          <ul class="zones">
+            {zones.map(zone => (
+              <li>
+                <span class="zone-height">{zone.height}</span>
+                <span class="zone-name">{zone.name}</span>
+                {zone.note && <span class="zone-note" set:html={zone.note} />}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section id="pressures" class="shell pt-md pair">
+        <div class="shot sticky" data-reveal="photo"><Photo name="trekking/kilimanjaro-glacier.jpg" alt="A glacier wall on the Kilimanjaro crater rim at first light" sizes="(max-width: 900px) 100vw, 45vw" /></div>
+        <div>
+          <div data-reveal>
+            <p class="kicker place-mark"><span>{mark('pressures')}</span>Pressures — what the park is up against</p>
+            <h2 class="h-md" style="max-width:20ch;margin-top:14px">Well protected, and <em>still fragile</em></h2>
+            <p class="prose" style="margin-top:20px;max-width:52ch">KINAPA works within Tanzania’s national park, forest, wildlife and environmental laws, under the TANAPA Strategic Plan 2020–2025 and its own General Management Plan 2016–2026. Its teams cover resource protection, ecological monitoring, community outreach and tourism. The pressures are real all the same.</p>
+          </div>
+          <ul class="ticks">{pressures.map(item => <li>{item}</li>)}</ul>
+          <h3 class="h-card" style="margin-top:40px">What the park is doing</h3>
+          <ul class="ticks">{practices.map(item => <li>{item}</li>)}</ul>
+        </div>
+      </section>
+
+      <section id="objectives" class="band-slate mt-lg">
+        <div class="shell on-dark">
+          <div data-reveal>
+            <p class="kicker place-mark on-dark"><span>{mark('objectives')}</span>Objectives — from Italy to the world</p>
+            <h2 class="h-md" style="max-width:22ch;margin-top:14px">Objectives <em>we share</em></h2>
+          </div>
+          <ol class="objectives">{objectives.map(item => <li>{item}</li>)}</ol>
+        </div>
+      </section>
+
+      <section id="story" class="shell pt-md">
+        <div data-reveal>
+          <p class="kicker place-mark"><span>{mark('story')}</span>The story so far — 2024 and 2025</p>
+          <div class="split" style="margin-top:14px">
+            <h2 style="max-width:20ch">From Bergamo <em>to the Marangu gate</em></h2>
+            <p class="prose" style="max-width:46ch">Two expeditions, and the meetings in Italy and Tanzania that built the collaboration around them.</p>
+          </div>
+        </div>
+        <ol class="story">
+          {story.map(entry => (
+            <li>
+              <div class="shot" data-reveal="photo"><Photo name={entry.image} alt={entry.alt} position={entry.position} sizes="(max-width: 900px) 100vw, 45vw" /></div>
+              <div data-reveal>
+                <p class="kicker">{entry.when}</p>
+                <h3 class="h-card" style="margin-top:6px">{entry.title}</h3>
+                <p class="prose" style="margin-top:14px;max-width:52ch">{entry.body}</p>
+                {entry.team && <p class="team">{entry.team}</p>}
+              </div>
             </li>
           ))}
-        </ul>
-      </div>
-    </section>
-
-    <section class="shell pt-md pair">
-      <div class="shot sticky" data-reveal="photo"><Photo name="trekking/kilimanjaro-glacier.jpg" alt="A glacier wall on the Kilimanjaro crater rim at first light" sizes="(max-width: 900px) 100vw, 45vw" /></div>
-      <div>
-        <p class="kicker" data-reveal>Under pressure</p>
-        <h2 class="h-md" data-reveal style="max-width:20ch;margin-top:12px">Well protected, and <em>still fragile</em></h2>
-        <p class="prose" data-reveal style="margin-top:20px;max-width:52ch">KINAPA works under Tanzania’s national parks, forest, wildlife and environmental laws, the TANAPA Strategic Plan 2020–2025 and its own General Management Plan 2016–2026, with teams for resource protection, ecological monitoring, community outreach and tourism. The pressures are real all the same.</p>
-        <ul class="ticks">{pressures.map(item => <li data-reveal><span>{item}</span></li>)}</ul>
-        <h3 class="h-card" data-reveal style="margin-top:40px">What the park is doing</h3>
-        <ul class="ticks">{practices.map(item => <li data-reveal><span>{item}</span></li>)}</ul>
-      </div>
-    </section>
-
-    <section class="band-slate on-dark mt-lg">
-      <div class="shell">
-        <p class="kicker on-dark" data-reveal>From Italy to the world</p>
-        <h2 class="h-md" data-reveal style="max-width:22ch;margin-top:12px">Objectives <em>we share</em></h2>
-        <ol class="objectives">{objectives.map(item => <li data-reveal><span>{item}</span></li>)}</ol>
-      </div>
-    </section>
-
-    <section class="shell pt-md">
-      <div class="split">
-        <div data-reveal>
-          <p class="kicker">The story so far</p>
-          <h2 class="h-md" style="max-width:20ch;margin-top:12px">From Bergamo <em>to the Marangu gate</em></h2>
-        </div>
-        <p class="prose" data-reveal style="max-width:46ch">Two expeditions, and the meetings in Italy and Tanzania that built the partnership around them.</p>
-      </div>
-      <ol class="story">
-        {story.map(entry => (
-          <li>
-            <div class="shot" data-reveal="photo"><Photo name={entry.image} alt={entry.alt} position={entry.position} sizes="(max-width: 900px) 100vw, 45vw" /></div>
-            <div data-reveal>
-              <p class="kicker">{entry.when}</p>
-              <h3 class="h-card" style="margin-top:6px">{entry.title}</h3>
-              <p class="prose" style="margin-top:14px;max-width:52ch">{entry.body}</p>
-              {entry.team && <p class="team">{entry.team}</p>}
-            </div>
-          </li>
-        ))}
-      </ol>
-    </section>
+        </ol>
+      </section>
+    </div>
 
     <section class="band mt-lg">
       <div class="shell pair centred">
@@ -197,12 +216,12 @@ const story = [
       </div>
     </section>
 
-    <section class="cta">
-      <h2 data-reveal>Know the place <em>you’re travelling to</em></h2>
-      <p class="lede" data-reveal>Ask us about the project, our partners and how your journey connects to the work.</p>
-      <div class="cta-row" data-reveal>
+    <section class="cta" data-reveal>
+      <h2 style="max-width:20ch">Know the place <em>you’re travelling to</em></h2>
+      <p class="lede">Ask us about the project, our partners and how your journey connects to the work.</p>
+      <div class="cta-row">
         <button type="button" class="pill" data-enquire>Ask about the project</button>
-        <a class="rule-link" href="/mt-trekking/">Compare the routes <span aria-hidden="true">→</span></a>
+        <a class="rule-link" href="/mt-trekking/">Next: the Kilimanjaro routes <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
@@ -216,11 +235,22 @@ const story = [
 
 <style>
   .purpose-hero{min-height:var(--hero-page)}
-  .split{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 40px}
-  .fact-head,.h-card{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-card);line-height:1.1667;color:var(--slate)}
+  .purpose-hero .hero-copy{padding-bottom:clamp(32px,4vw,58px)}
+  /* The hero index lives in global.css; the CTA arrow leans on to what's next, as on the region pages. */
+  .cta-row a span{transition:transform 200ms var(--ease-out)}
+  @media(hover:hover) and (pointer:fine){.cta-row a:hover span{transform:translateX(4px)}}
+  .places{position:relative;margin-top:var(--space-section-md)}
+  .places [id]{scroll-margin-top:64px}
+  .place-mark{display:flex;align-items:baseline;gap:12px}
+  .place-mark span{flex-shrink:0;min-width:1.5em;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-body);font-weight:400;letter-spacing:0;color:var(--slate)}
+  .place-mark.on-dark span{color:var(--accent)}
+
+  .fact-head,.h-card,.gives-title{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-card);line-height:1.1667;color:var(--slate)}
+  .gives-title{margin-top:var(--space-section-half)}
   /* Keep fact rows whole: no single fact stranded beneath a full row. */
   @media(max-width:763px){.facts.three{grid-template-columns:1fr}}
   @media(min-width:764px) and (max-width:1011px){.facts.four{grid-template-columns:1fr 1fr}}
+
   .pair{display:grid;gap:clamp(24px,4vw,56px);align-items:start}
   .sticky{aspect-ratio:4/3}
   .zones,.ticks,.objectives,.story{list-style:none;margin:0;padding:0}
@@ -244,8 +274,8 @@ const story = [
   @media(min-width:900px){
     .pair,.story>li{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
     .pair.centred{align-items:center}
-    /* Laptop screens are shorter than a 4:5 photo; keep the whole frame in view while it sticks. */
-    .sticky{position:sticky;top:calc(var(--header-h) + 24px);aspect-ratio:4/5;max-height:calc(100svh - var(--header-h) - 48px)}
+    /* Laptop screens are shorter than a 4:5 photo; keep the whole frame in view while it sticks below the rail. */
+    .sticky{position:sticky;top:calc(var(--header-h) + 78px);aspect-ratio:4/5;max-height:calc(100svh - var(--header-h) - 102px)}
     .flip>.shot{order:2}
   }
 </style>

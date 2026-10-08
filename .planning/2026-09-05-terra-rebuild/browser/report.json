@@ -1,32 +1,32 @@
 {
-  "base": "http://127.0.0.1:4321",
+  "base": "http://127.0.0.1:4377",
   "results": [
     {
       "width": 390,
       "route": "/",
-      "title": "Remarkable Safaris | Terra Tanganyika Safaris",
+      "title": "Remarkable Safari | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
       "overflowElements": [
         {
-          "tag": "A",
-          "class": "card journey"
+          "tag": "ARTICLE",
+          "class": "jcard journey"
         },
         {
-          "tag": "SPAN",
-          "class": "journey-media"
+          "tag": "A",
+          "class": ""
+        },
+        {
+          "tag": "DIV",
+          "class": "jcard-media"
         },
         {
           "tag": "IMG",
-          "class": "cover"
+          "class": "jcard-image"
         },
         {
           "tag": "SPAN",
-          "class": "journey-scrim"
-        },
-        {
-          "tag": "SPAN",
-          "class": "card-tag"
+          "class": "jcard-duration"
         }
       ],
       "images": [],
@@ -35,7 +35,7 @@
     {
       "width": 390,
       "route": "/destinations/northern-tanzania/",
-      "title": "The North | Terra Tanganyika Safaris",
+      "title": "Northern Tanzania | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
       "overflowElements": [
@@ -66,7 +66,7 @@
     {
       "width": 390,
       "route": "/destinations/southern-tanzania/",
-      "title": "The South | Terra Tanganyika Safaris",
+      "title": "Southern Tanzania | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
       "overflowElements": [],
@@ -76,41 +76,10 @@
     {
       "width": 390,
       "route": "/destinations/western-tanzania/",
-      "title": "The West | Terra Tanganyika Safaris",
+      "title": "Western Tanzania | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
       "overflowElements": [],
-      "images": [],
-      "horizontalWidth": 390
-    },
-    {
-      "width": 390,
-      "route": "/destinations/coast-and-islands/",
-      "title": "Islands & the Coast | Terra Tanganyika Safaris",
-      "headings": 1,
-      "overflow": false,
-      "overflowElements": [
-        {
-          "tag": "A",
-          "class": ""
-        },
-        {
-          "tag": "A",
-          "class": ""
-        },
-        {
-          "tag": "SPAN",
-          "class": ""
-        },
-        {
-          "tag": "TR",
-          "class": ""
-        },
-        {
-          "tag": "TH",
-          "class": ""
-        }
-      ],
       "images": [],
       "horizontalWidth": 390
     },
@@ -229,29 +198,29 @@
     {
       "width": 768,
       "route": "/",
-      "title": "Remarkable Safaris | Terra Tanganyika Safaris",
+      "title": "Remarkable Safari | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
       "overflowElements": [
         {
-          "tag": "A",
-          "class": "card journey"
+          "tag": "ARTICLE",
+          "class": "jcard journey"
         },
         {
-          "tag": "SPAN",
-          "class": "journey-media"
+          "tag": "A",
+          "class": ""
+        },
+        {
+          "tag": "DIV",
+          "class": "jcard-media"
         },
         {
           "tag": "IMG",
-          "class": "cover"
+          "class": "jcard-image"
         },
         {
-          "tag": "SPAN",
-          "class": "journey-scrim"
-        },
-        {
-          "tag": "SPAN",
-          "class": "card-body"
+          "tag": "DIV",
+          "class": "jcard-body"
         }
       ],
       "images": [],
@@ -260,7 +229,7 @@
     {
       "width": 768,
       "route": "/destinations/northern-tanzania/",
-      "title": "The North | Terra Tanganyika Safaris",
+      "title": "Northern Tanzania | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
       "overflowElements": [
@@ -291,7 +260,7 @@
     {
       "width": 768,
       "route": "/destinations/southern-tanzania/",
-      "title": "The South | Terra Tanganyika Safaris",
+      "title": "Southern Tanzania | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
       "overflowElements": [],
@@ -301,17 +270,7 @@
     {
       "width": 768,
       "route": "/destinations/western-tanzania/",
-      "title": "The West | Terra Tanganyika Safaris",
-      "headings": 1,
-      "overflow": false,
-      "overflowElements": [],
-      "images": [],
-      "horizontalWidth": 768
-    },
-    {
-      "width": 768,
-      "route": "/destinations/coast-and-islands/",
-      "title": "Islands & the Coast | Terra Tanganyika Safaris",
+      "title": "Western Tanzania | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
       "overflowElements": [],
@@ -404,29 +363,29 @@
     {
       "width": 1440,
       "route": "/",
-      "title": "Remarkable Safaris | Terra Tanganyika Safaris",
+      "title": "Remarkable Safari | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
       "overflowElements": [
         {
-          "tag": "A",
-          "class": "card journey"
+          "tag": "ARTICLE",
+          "class": "jcard journey"
         },
         {
-          "tag": "SPAN",
-          "class": "journey-media"
+          "tag": "A",
+          "class": ""
+        },
+        {
+          "tag": "DIV",
+          "class": "jcard-media"
         },
         {
           "tag": "IMG",
-          "class": "cover"
+          "class": "jcard-image"
         },
         {
-          "tag": "SPAN",
-          "class": "journey-scrim"
-        },
-        {
-          "tag": "SPAN",
-          "class": "card-body"
+          "tag": "DIV",
+          "class": "jcard-body"
         }
       ],
       "images": [],
@@ -435,7 +394,7 @@
     {
       "width": 1440,
       "route": "/destinations/northern-tanzania/",
-      "title": "The North | Terra Tanganyika Safaris",
+      "title": "Northern Tanzania | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
       "overflowElements": [],
@@ -445,7 +404,7 @@
     {
       "width": 1440,
       "route": "/destinations/southern-tanzania/",
-      "title": "The South | Terra Tanganyika Safaris",
+      "title": "Southern Tanzania | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
       "overflowElements": [],
@@ -455,17 +414,7 @@
     {
       "width": 1440,
       "route": "/destinations/western-tanzania/",
-      "title": "The West | Terra Tanganyika Safaris",
-      "headings": 1,
-      "overflow": false,
-      "overflowElements": [],
-      "images": [],
-      "horizontalWidth": 1440
-    },
-    {
-      "width": 1440,
-      "route": "/destinations/coast-and-islands/",
-      "title": "Islands & the Coast | Terra Tanganyika Safaris",
+      "title": "Western Tanzania | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
       "overflowElements": [],
@@ -543,7 +492,7 @@
       "horizontalWidth": 1440
     }
   ],
-  "linksChecked": 144,
+  "linksChecked": 125,
   "staticAssetsChecked": 5,
   "failures": []
 }

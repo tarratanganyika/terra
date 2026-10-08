@@ -251,7 +251,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "Ngorongoro crater service fee"
     ],
     "alsoExcluded": [],
@@ -372,7 +372,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "Hot air balloon flight",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
@@ -450,7 +450,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],
@@ -548,7 +548,7 @@ export const programmes: Record<string, Programme> = {
     "kind": "days",
     "entries": [],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "Hot air balloon flight",
       "TANAPA armed ranger where the park requires one"
     ],
@@ -596,9 +596,8 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
-      "TANAPA armed ranger where the park requires one",
-      "Ngorongoro crater service fee"
+      "Boat safari and transfers",
+      "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
     "priceTiers": null
@@ -644,7 +643,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],
@@ -778,7 +777,7 @@ export const programmes: Record<string, Programme> = {
     ],
     "alsoIncluded": [
       "Internal flights on the routed sectors",
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],
@@ -858,7 +857,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],
@@ -949,7 +948,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "Mountain crew, including porters",
       "Bottled oxygen and a pulse oximeter",
       "TANAPA armed ranger where the park requires one",
@@ -1091,7 +1090,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "Mountain crew, including porters",
       "Summit certificate",
       "TANAPA armed ranger where the park requires one",
@@ -1117,7 +1116,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],
@@ -1183,7 +1182,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],
@@ -1237,7 +1236,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],
@@ -1297,7 +1296,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],
@@ -1333,7 +1332,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],
@@ -1369,7 +1368,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],
@@ -1399,7 +1398,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],
@@ -1483,7 +1482,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],
@@ -1516,9 +1515,8 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
-      "TANAPA armed ranger where the park requires one",
-      "Ngorongoro crater service fee"
+      "Boat safari and transfers",
+      "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
     "priceTiers": null
@@ -1624,7 +1622,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],
@@ -1711,7 +1709,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],
@@ -1756,7 +1754,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -1887,7 +1885,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -1939,9 +1937,8 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
-      "TANAPA armed ranger where the park requires one",
-      "Ngorongoro crater service fee"
+      "Boat safari and transfers",
+      "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
     "priceTiers": null
@@ -2008,7 +2005,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -2060,7 +2057,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -2307,7 +2304,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -2448,7 +2445,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -2561,9 +2558,8 @@ export const programmes: Record<string, Programme> = {
     ],
     "alsoIncluded": [
       "Internal flights on the routed sectors",
-      "Boat safaris and transfers",
-      "TANAPA armed ranger where the park requires one",
-      "Ngorongoro crater service fee"
+      "Boat safari and transfers",
+      "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
     "priceTiers": null
@@ -2615,9 +2611,8 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
-      "TANAPA armed ranger where the park requires one",
-      "Ngorongoro crater service fee"
+      "Boat safari and transfers",
+      "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
     "priceTiers": [
@@ -2698,9 +2693,8 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
-      "TANAPA armed ranger where the park requires one",
-      "Ngorongoro crater service fee"
+      "Boat safari and transfers",
+      "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
     "priceTiers": null
@@ -2820,7 +2814,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -2843,7 +2837,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -2895,7 +2889,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -2981,7 +2975,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -3057,7 +3051,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -3124,9 +3118,8 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
-      "TANAPA armed ranger where the park requires one",
-      "Ngorongoro crater service fee"
+      "Boat safari and transfers",
+      "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
     "priceTiers": null
@@ -3202,7 +3195,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 5 — Ruaha National Park",
-        "text": "Morning game drives offer chances to spot lions, leopards, and a variety of bird species. Guests may choose guided walking safaris or cultural village visits. An afternoon game drive captures sunset views over the vast savannah.",
+        "text": "Morning game drives offer chances to spot lions, leopards, and a variety of bird species. Guests may choose guided walking safari or cultural village visits. An afternoon game drive captures sunset views over the vast savannah.",
         "stay": "Ikuka Safari Camp",
         "meals": "Breakfast, lunch, dinner"
       },
@@ -3250,7 +3243,7 @@ export const programmes: Record<string, Programme> = {
     ],
     "alsoIncluded": [
       "Internal flights on the routed sectors",
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -3351,7 +3344,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -3441,7 +3434,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -3557,9 +3550,8 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
-      "TANAPA armed ranger where the park requires one",
-      "Ngorongoro crater service fee"
+      "Boat safari and transfers",
+      "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
     "priceTiers": null
@@ -3587,7 +3579,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -3651,7 +3643,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -3680,7 +3672,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -3808,7 +3800,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 2 — Chimpanzee tracking and forest walk",
-        "text": "After breakfast, morning chimpanzee tracking. Gombe Stream National Park's main attraction is obviously the chimpanzee families that live and are protected inside the park's boundaries. Beyond chimpanzees, the park hosts colobus monkeys, baboons, forest pigs, dik-dik and diverse tropical birds.",
+        "text": "After breakfast, morning chimpanzee tracking. Gombe Stream National Park's main attraction is the chimpanzee families that live and are protected inside the park's boundaries. Beyond chimpanzees, the park hosts colobus monkeys, baboons, forest pigs, dik-dik and diverse tropical birds.",
         "stay": "Gombe Forest Lodge",
         "meals": "Breakfast, lunch, dinner"
       },
@@ -3825,9 +3817,8 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
-      "TANAPA armed ranger where the park requires one",
-      "Ngorongoro crater service fee"
+      "Boat safari and transfers",
+      "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
     "priceTiers": null
@@ -3850,7 +3841,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 3 — Chimpanzee tracking in Mahale",
-        "text": "Morning and afternoon chimpanzee tracking in the forest. Mahale houses 700 to 1,000 chimps in different communities; the habituated Mimikere community has roughly 80 individuals studied since 1965. Evening hikes search for other forest primates including vervet, blue, red-tailed and red colobus monkeys. Over 200 bird species have been recorded here.",
+        "text": "Morning and afternoon chimpanzee tracking in the forest. Mahale houses 700 to 1,000 chimps in different communities; the habituated Mimikire community has roughly 80 individuals studied since 1965. Evening hikes search for other forest primates including vervet, blue, red-tailed and red colobus monkeys. Over 200 bird species have been recorded here.",
         "stay": "Mahale Tanapa Bandas / Chimpanzee Safari Camp / Nomad Camp",
         "meals": "Breakfast, lunch, dinner"
       },
@@ -3879,9 +3870,8 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
-      "TANAPA armed ranger where the park requires one",
-      "Ngorongoro crater service fee"
+      "Boat safari and transfers",
+      "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
     "priceTiers": null
@@ -3897,7 +3887,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 2 — Chimpanzee tracking in Mahale Mountains National Park",
-        "text": "Morning and afternoon chimpanzee tracking featuring the habituated Mimikere community (roughly 80 individuals, studied since 1965). An evening mountain hike seeks vervet, blue, red-tailed, red colobus and the endemic Angolan black-and-white colobus. Over 200 bird species documented.",
+        "text": "Morning and afternoon chimpanzee tracking featuring the habituated Mimikire community (roughly 80 individuals, studied since 1965). An evening mountain hike seeks vervet, blue, red-tailed, red colobus and the Angolan black-and-white colobus. Over 200 bird species documented.",
         "stay": "Mahale Tanapa Bandas / Chimpanzee Safari Camp / Nomad Camp",
         "meals": "Breakfast, lunch, dinner"
       },
@@ -3909,12 +3899,12 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 4 — Mahale Mountains National Park to Kigoma town",
-        "text": "Boat transfer to the headquarters, meet the driver, and return to Kigoma Town, concluding at home, the airport or the railway station.",
+        "text": "Boat transfer to the headquarters, meet the driver, and return to Kigoma Town, ending at your hotel, the airport or the railway station.",
         "meals": "Breakfast, lunch, dinner"
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -3943,7 +3933,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -3984,7 +3974,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Day 3 — Chimpanzee tracking in Mahale",
-        "text": "Morning and afternoon chimpanzee tracking. The park houses 700–1,000 chimpanzees in different communities; the habituated Mimikere community (studied since 1965) has roughly 80 individuals. The evening includes mountain hiking to observe vervet, blue, red-tailed and red colobus primates. Over 200 bird species inhabit the park.",
+        "text": "Morning and afternoon chimpanzee tracking. The park houses 700–1,000 chimpanzees in different communities; the habituated Mimikire community (studied since 1965) has roughly 80 individuals. The evening includes mountain hiking to observe vervet, blue, red-tailed and red colobus primates. Over 200 bird species inhabit the park.",
         "stay": "Tanapa Bandas",
         "meals": "Breakfast, lunch, dinner"
       },
@@ -4002,7 +3992,7 @@ export const programmes: Record<string, Programme> = {
     ],
     "alsoIncluded": [
       "Internal flights on the routed sectors",
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -4012,7 +4002,7 @@ export const programmes: Record<string, Programme> = {
     "ref": 80,
     "kind": "prose",
     "entries": [],
-    "prose": "Pickup at 06:00 from Kigoma accommodation for transfer to the ferry station. Guests board a private speedboat for the two-hour journey across Lake Tanganyika, the longest lake in Africa and the deepest lake in the World, before reaching the park for breakfast. The primary activity is guided chimpanzee trekking into the forest seeking close encounters with habituated troops. With roughly 100 eastern chimpanzees in the park, sightings are guaranteed (although you may have to trek for a few hours to find them). These animals share over 98 per cent of the same genetic code as humans, with observable personalities and family interactions. Observation time with a located troop extends up to one hour. Additional wildlife includes olive baboons foraging for food on the lakeshore and endangered ashy red colobus and red-tailed monkeys. Blue and vervet monkeys appear frequently, alongside bushpigs, hippos and leopards. The park hosts over 200 bird species and 250 butterfly varieties. The evening concludes with the speedboat return to Kigoma and a hotel transfer. *Meals: Lunch. Accommodation: none.*",
+    "prose": "Pickup at 06:00 from Kigoma accommodation for transfer to the ferry station. Guests board a private speedboat for the two-hour journey across Lake Tanganyika, the longest freshwater lake in the world and the second deepest, before reaching the park for breakfast. The primary activity is guided chimpanzee trekking into the forest seeking close encounters with habituated troops. With roughly 100 eastern chimpanzees in the park, sightings are likely, though you may have to trek for a few hours to find them. These animals share over 98 per cent of the same genetic code as humans, with observable personalities and family interactions. Observation time with a located troop extends up to one hour. Additional wildlife includes olive baboons foraging for food on the lakeshore and endangered ashy red colobus and red-tailed monkeys. Blue and vervet monkeys appear frequently, alongside bushpigs, hippos and leopards. The park hosts over 200 bird species and 250 butterfly varieties. The evening concludes with the speedboat return to Kigoma and a hotel transfer. Lunch is included.",
     "alsoIncluded": [],
     "alsoExcluded": [],
     "priceTiers": null
@@ -4043,7 +4033,7 @@ export const programmes: Record<string, Programme> = {
     "entries": [],
     "alsoIncluded": [
       "Internal flights on the routed sectors",
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -4066,7 +4056,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -4086,7 +4076,7 @@ export const programmes: Record<string, Programme> = {
       },
       {
         "label": "Morning",
-        "text": "— Embark on a scenic boat excursion along the Wami River, renowned as one of Tanzania's best boat safaris, observing flamingos, hippos, crocodiles and bird varieties."
+        "text": "— Embark on a scenic boat excursion along the Wami River, renowned for some of Tanzania's best boat safari, observing flamingos, hippos, crocodiles and bird varieties."
       },
       {
         "label": "Lunch",
@@ -4154,7 +4144,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -4212,7 +4202,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],
@@ -4225,7 +4215,7 @@ export const programmes: Record<string, Programme> = {
     "entries": [],
     "alsoIncluded": [
       "Internal flights on the routed sectors",
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
@@ -4338,9 +4328,8 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
-      "TANAPA armed ranger where the park requires one",
-      "Ngorongoro crater service fee"
+      "Boat safari and transfers",
+      "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
     "priceTiers": null
@@ -4464,7 +4453,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],
@@ -4548,7 +4537,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],
@@ -4650,9 +4639,8 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
-      "TANAPA armed ranger where the park requires one",
-      "Ngorongoro crater service fee"
+      "Boat safari and transfers",
+      "TANAPA armed ranger where the park requires one"
     ],
     "alsoExcluded": [],
     "priceTiers": null
@@ -4794,7 +4782,7 @@ export const programmes: Record<string, Programme> = {
       }
     ],
     "alsoIncluded": [
-      "Boat safaris and transfers",
+      "Boat safari and transfers",
       "TANAPA armed ranger where the park requires one",
       "Ngorongoro crater service fee"
     ],

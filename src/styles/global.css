@@ -41,6 +41,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 28px);-webkit-font-smoothing:antialiased}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:var(--text-body);line-height:1.75;text-wrap:pretty}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(/assets/brand/terra-tanganyika-on-light.png) center/min(80vw,880px) auto no-repeat;opacity:.07}
 body.no-scroll{overflow:hidden}
 h1,h2,h3,h4,blockquote{font-family:var(--font-display);font-weight:500;color:var(--slate);font-variation-settings:'opsz' 11;line-height:1.15;margin:0;text-wrap:balance}
 h1{font-size:var(--text-h1)}
@@ -153,11 +154,24 @@ button{cursor:pointer}
 /* ---- hero ---- */
 .hero{position:relative;display:grid;overflow:hidden;background:var(--slate)}
 .hero>picture>img,.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero-scrim{position:absolute;inset:0;background:linear-gradient(to top,rgba(22,26,29,.9) 0%,rgba(22,26,29,.76) 50%,rgba(22,26,29,.4) 100%)}
-.hero-copy{position:relative;min-height:0;width:100%;max-width:var(--shell);margin-inline:auto;padding:calc(var(--header-h) + 40px) var(--pad) 50px;display:flex;flex-direction:column;justify-content:flex-end}
+.hero-scrim{position:absolute;inset:0;background:linear-gradient(to top,rgb(22 26 29 / .25),transparent 50%);pointer-events:none}
+/* Keep an open photographic area above the copy; shade only its reading area. */
+.hero-copy{position:relative;isolation:isolate;align-self:end;min-height:0;width:100%;max-width:var(--shell);margin:calc(var(--header-h) + 160px) auto 0;padding:40px var(--pad) 50px;display:flex;flex-direction:column;justify-content:flex-end}
+.hero-copy::before{content:'';position:absolute;inset:-40px calc(-1 * var(--gutter)) 0;z-index:-1;pointer-events:none;background:linear-gradient(to right,rgb(22 26 29 / .84) 0%,rgb(22 26 29 / .8) 60%,transparent 100%);mask-image:linear-gradient(to bottom,transparent,#000 64px)}
+@media(max-width:700px){.hero-copy::before{background:rgb(22 26 29 / .82)}}
 .hero-copy h1{color:#f1f1f1}
+.hero-copy>.kicker{align-self:flex-start;max-width:100%}
+.hero-copy :is(h1,.kicker,.lede,.rule-link){text-shadow:0 2px 12px rgb(0 0 0 / .5)}
 .hero-copy h1 em{font-size:inherit;line-height:1.1;color:var(--accent)}
 .hero-copy .lede{color:#dedede;font-size:var(--text-lede);line-height:1.6;margin-top:20px}
+/* The region pages' way down into their own index. */
+.hero-index{display:flex;align-items:center;justify-content:space-between;gap:36px;align-self:flex-start;min-height:44px;margin-top:24px;border-bottom:1px solid rgb(255 255 255 / .5);color:var(--paper);font-size:var(--text-label);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.hero-index:hover{color:var(--accent);border-color:currentColor}
+.hero-index span{font-size:20px;font-weight:400}
+
+/* It points down the page, so the arrow leans down. */
+.hero-index span{transition:transform 200ms var(--ease-out)}
+@media(hover:hover) and (pointer:fine){.hero-index:hover span{transform:translateY(3px)}}
 
 /* ---- stats ---- */
 .stat-figure{font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-h2);line-height:1.15;color:var(--slate);margin:0}
