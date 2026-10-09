@@ -182,9 +182,12 @@ const filters = [
 
 <style>
   .home-hero{min-height:var(--hero-lead);min-height:max(560px,min(86svh,900px))}
-  .slide{position:absolute;inset:0;transition:opacity var(--image-fade-duration) var(--image-fade-easing)}
+  .slide{position:absolute;inset:0;transition:opacity var(--image-fade-duration) var(--image-fade-easing),display var(--image-fade-duration) allow-discrete}
   .slide:not([data-slide="0"]){opacity:0}
+  /* Out of layout until shown, or the browser fetches every hidden slide's lazy photograph with the first. */
+  .slide:not([data-slide="0"]):not([data-active="true"]){display:none}
   .slide[data-active="true"]{opacity:1}
+  @starting-style{.slide:not([data-slide="0"])[data-active="true"]{opacity:0}}
   .slide :global(.drift){animation:tt-drift 20s ease-in-out infinite alternate;animation-play-state:paused}
   .home-hero[data-playing="true"] .slide[data-active="true"] :global(.drift){animation-play-state:running}
   .home-hero[data-instant="true"] .slide{transition:none}

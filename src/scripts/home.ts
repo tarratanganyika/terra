@@ -21,7 +21,10 @@ function slideshow(root: HTMLElement, groups: HTMLElement[][], dots: HTMLButtonE
     clearTimeout(timer);
     cycle++;
     root.dataset.playing = String(canPlay());
-    if (canPlay()) timer = setTimeout(() => void show((index + 1) % groups.length, false, true), 5000);
+    if (!canPlay()) return;
+    // Fetch only the next photograph while this one shows, so the crossfade does not wait on the network.
+    groups[(index + 1) % groups.length].forEach(part => part.querySelectorAll('img').forEach(photo => { photo.loading = 'eager'; }));
+    timer = setTimeout(() => void show((index + 1) % groups.length, false, true), 5000);
   };
   const show = async (next: number, immediate = false, automatic = false) => {
     const request = ++revision;

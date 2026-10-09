@@ -1,5 +1,5 @@
 {
-  "base": "http://127.0.0.1:4377",
+  "base": "http://127.0.0.1:8788",
   "results": [
     {
       "width": 390,
@@ -69,7 +69,28 @@
       "title": "Southern Tanzania | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
-      "overflowElements": [],
+      "overflowElements": [
+        {
+          "tag": "LI",
+          "class": ""
+        },
+        {
+          "tag": "A",
+          "class": ""
+        },
+        {
+          "tag": "SPAN",
+          "class": ""
+        },
+        {
+          "tag": "LI",
+          "class": ""
+        },
+        {
+          "tag": "A",
+          "class": ""
+        }
+      ],
       "images": [],
       "horizontalWidth": 390
     },
@@ -79,7 +100,20 @@
       "title": "Western Tanzania | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
-      "overflowElements": [],
+      "overflowElements": [
+        {
+          "tag": "LI",
+          "class": ""
+        },
+        {
+          "tag": "A",
+          "class": ""
+        },
+        {
+          "tag": "SPAN",
+          "class": ""
+        }
+      ],
       "images": [],
       "horizontalWidth": 390
     },
@@ -191,7 +225,28 @@
       "title": "Save the Mountains | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
-      "overflowElements": [],
+      "overflowElements": [
+        {
+          "tag": "LI",
+          "class": ""
+        },
+        {
+          "tag": "A",
+          "class": ""
+        },
+        {
+          "tag": "LI",
+          "class": ""
+        },
+        {
+          "tag": "A",
+          "class": ""
+        },
+        {
+          "tag": "SPAN",
+          "class": ""
+        }
+      ],
       "images": [],
       "horizontalWidth": 390
     },
@@ -263,7 +318,28 @@
       "title": "Southern Tanzania | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
-      "overflowElements": [],
+      "overflowElements": [
+        {
+          "tag": "ARTICLE",
+          "class": "jcard"
+        },
+        {
+          "tag": "A",
+          "class": ""
+        },
+        {
+          "tag": "DIV",
+          "class": "jcard-media"
+        },
+        {
+          "tag": "IMG",
+          "class": "jcard-image"
+        },
+        {
+          "tag": "DIV",
+          "class": "jcard-body"
+        }
+      ],
       "images": [],
       "horizontalWidth": 768
     },
@@ -273,7 +349,28 @@
       "title": "Western Tanzania | Terra Tanganyika Safaris",
       "headings": 1,
       "overflow": false,
-      "overflowElements": [],
+      "overflowElements": [
+        {
+          "tag": "ARTICLE",
+          "class": "jcard"
+        },
+        {
+          "tag": "A",
+          "class": ""
+        },
+        {
+          "tag": "DIV",
+          "class": "jcard-media"
+        },
+        {
+          "tag": "IMG",
+          "class": "jcard-image"
+        },
+        {
+          "tag": "DIV",
+          "class": "jcard-body"
+        }
+      ],
       "images": [],
       "horizontalWidth": 768
     },
@@ -492,7 +589,7 @@
       "horizontalWidth": 1440
     }
   ],
-  "linksChecked": 125,
-  "staticAssetsChecked": 5,
+  "linksChecked": 136,
+  "staticAssetsChecked": 6,
   "failures": []
 }
