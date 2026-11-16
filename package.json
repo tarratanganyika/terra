@@ -16,12 +16,13 @@
     "deploy": "npm run check && npm run build && wrangler deploy"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.5",
     "astro": "^6.4.8"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.6",
-    "typescript": "^5.9.3",
     "playwright": "^1.62.1",
+    "typescript": "^5.9.3",
     "wrangler": "^4.118.0"
   },
   "engines": {
