@@ -41,6 +41,17 @@ const alsoExcluded = programme.alsoExcluded;
 const priceTiers = tiers(journey);
 const others = related(journey);
 
+// Mirrors the visible crumbs below so Google can show the trail in results.
+const breadcrumbs = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Itineraries', item: new URL('/itineraries/', Astro.site) },
+    { '@type': 'ListItem', position: 2, name: journey.regionLabel, item: new URL(`/itineraries/?region=${journey.region}`, Astro.site) },
+    { '@type': 'ListItem', position: 3, name: journey.title },
+  ],
+};
+
 const stay = [
   journey.accommodation?.description ?? (journey.days === 1
     ? 'A day trip, so there is no overnight stay. You start and finish at the agreed pick-up point.'
@@ -60,6 +71,7 @@ const stay = [
 ];
 ---
 <SiteLayout title={journey.title} description={journey.summary}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(breadcrumbs)} />
   <main id="main" class="detail">
 
     <nav class="shell crumbs" aria-label="Breadcrumb">

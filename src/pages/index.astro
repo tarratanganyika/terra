@@ -5,7 +5,26 @@ import Manifesto from '../components/Manifesto.astro';
 import JourneyCard from '../components/JourneyCard.astro';
 import '../styles/reveal.css';
 import { published, regionLabels } from '../content/itineraries';
-import { regionNames, regions } from '../content/site';
+import { regionNames, regions, site } from '../content/site';
+
+// Site name + business details for Google (site name in results, knowledge panel, logo).
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebSite', name: site.name, url: Astro.site },
+    {
+      '@type': 'TravelAgency',
+      name: site.name,
+      url: Astro.site,
+      logo: new URL('/assets/brand/terra-tanganyika-on-light.png', Astro.site),
+      image: new URL('/assets/social/terra-tanganyika.jpg', Astro.site),
+      email: site.email,
+      telephone: site.phones.map(phone => phone.number),
+      address: { '@type': 'PostalAddress', addressLocality: 'Arusha', addressCountry: 'TZ' },
+      areaServed: 'Tanzania',
+    },
+  ],
+};
 
 const heroSlides = [
   { name: 'wildlife/lion-in-grassland.jpg', alt: 'A young lion walking through sunlit grassland toward the camera', position: '50% 45%' },
@@ -42,7 +61,8 @@ const filters = [
   { value: 'across', label: regionLabels.across },
 ];
 ---
-<SiteLayout hero title="Remarkable Safari" description="Three Tanzanias, planned from an office in Arusha by the people who drive the routes. Safari and trekking through Northern Tanzania, Southern Tanzania and Western Tanzania.">
+<SiteLayout hero title="Tanzania Safaris from Arusha" description="Three Tanzanias, planned from an office in Arusha by the people who drive the routes. Safari and trekking through Northern, Southern and Western Tanzania.">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(schema)} />
   <main id="main" data-home>
 
     <section class="hero home-hero">

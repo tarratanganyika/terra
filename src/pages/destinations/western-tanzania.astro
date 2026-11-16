@@ -20,7 +20,7 @@ const mark = (id: string) => String(places.findIndex(place => place.id === id) +
 const journeys = recommended.filter(journey => journey.region === 'western').slice(0, 3);
 const journeyCount = published.filter(journey => journey.region === 'western').length;
 ---
-<SiteLayout hero title={regionNames.western} description="Lake Tanganyika, Mahale, Gombe and Katavi — chimpanzees tracked on foot in a park with no roads, the second-deepest lake in the world, and a floodplain almost nobody reaches.">
+<SiteLayout hero title={`${regionNames.western} Safaris`} description="Lake Tanganyika, Mahale, Gombe and Katavi — chimpanzees tracked on foot, the second-deepest lake in the world, and a floodplain almost nobody reaches.">
   <main id="main">
 
     <section class="hero west-hero">
