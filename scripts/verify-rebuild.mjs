@@ -88,7 +88,7 @@ try {
       await page.getByLabel('What would make this your kind of journey?').fill('Lake & forest, with time to walk.');
       await page.getByRole('button', { name: 'Prepare my email' }).click();
       const mailto = await page.getByRole('link', { name: 'Open email draft' }).getAttribute('href');
-      assert(mailto.startsWith('mailto:info@terratanganyikasafaris.com?'));
+      assert(mailto.startsWith('mailto:info@terratanganyikasafari.com?'));
       assert(decodeURIComponent(mailto).includes('Lake & forest, with time to walk.'));
       assert.equal(await page.locator('#enquiry-form').isVisible(), false);
       await page.screenshot({ path: `${artifactDir}/enquiry-draft.png`, fullPage: true });

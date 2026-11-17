@@ -26,7 +26,7 @@ import { regions, site } from '../content/site';
     const value = (key: string) => String(data.get(key) || '').trim();
     const body = `Hello Terra Tanganyika,\n\nI’d like to plan a journey to Tanzania.\n\nName: ${value('name')}\nEmail: ${value('email')}\nRegion: ${value('region')}\nWhen: ${value('when') || 'Flexible'}\nTravellers: ${value('travellers') || 'To discuss'}\n\n${value('message')}\n\nThank you,\n${value('name')}`;
     draftText.value = body;
-    draftLink.href = `mailto:info@terratanganyikasafaris.com?subject=${encodeURIComponent(`Tanzania journey enquiry — ${value('region')}`)}&body=${encodeURIComponent(body)}`;
+    draftLink.href = `mailto:info@terratanganyikasafari.com?subject=${encodeURIComponent(`Tanzania journey enquiry — ${value('region')}`)}&body=${encodeURIComponent(body)}`;
     form.hidden = true;
     result.hidden = false;
     draftLink.focus();
