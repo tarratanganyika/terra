@@ -40,7 +40,7 @@ const legend: Season[] = ['best', 'good', 'showers', 'rain'];
         {item.facts && <ul class="facts-list">{item.facts.map(fact => <li>{fact}</li>)}</ul>}
         {season && (
           <div class="season" data-reveal>
-            <h2 class="aside-title">When to go</h2>
+            <p class="aside-title">When to go</p>
             <SeasonStrip row={season} />
             <ul class="legend">{legend.map(key => <li data-season={key}><span class="swatch"></span>{seasonLabels[key]}</li>)}</ul>
             <a class="text-link" href="/when-to-go/">All parks, month by month <span aria-hidden="true">→</span></a>
@@ -73,7 +73,7 @@ const legend: Season[] = ['best', 'good', 'showers', 'rain'];
   .facts-list{margin:0;padding:0;list-style:none;display:grid;gap:10px;font-size:var(--text-small);line-height:1.55;color:var(--slate)}
   .facts-list li{padding-left:18px;position:relative}
   .facts-list li::before{content:'';position:absolute;left:0;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--collection)}
-  .aside-title{font-family:var(--font-sans);font-size:var(--text-label);font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+  .aside-title{font-size:var(--text-lede);font-weight:500;letter-spacing:-.01em;margin-bottom:14px}
   .legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:14px 0 6px;padding:0;list-style:none;font-size:var(--text-label);color:var(--muted)}
   .legend li{display:inline-flex;align-items:center;gap:6px}
   .swatch{width:12px;height:12px;border-radius:3px;background:var(--season)}

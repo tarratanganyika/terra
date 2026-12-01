@@ -49,15 +49,18 @@ import { site } from '../content/site';
 </script>
 
 <style>
-  .enquiry{border:0;padding:clamp(24px,4vw,42px);padding-top:56px;background:var(--paper);color:var(--ink);border-radius:6px;max-width:520px;width:calc(100% - 48px);position:fixed;margin:auto}
-  .enquiry::backdrop{background:rgb(22 26 29 / .72)}
-  .close{position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;border:1px solid var(--rule);background:transparent;color:var(--slate)}
-  h2{font-size:var(--text-h3);max-width:16ch}
-  .note{margin:14px 0 22px}
-  form{display:flex;flex-direction:column;gap:12px}
-  input,textarea{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;font-size:var(--text-body);background:#fff;color:var(--ink);width:100%}
+  .enquiry{border:0;padding:clamp(28px,4vw,44px);padding-top:60px;background:#fff;color:var(--ink);border-radius:var(--radius);max-width:540px;width:calc(100% - 32px);position:fixed;margin:auto;box-shadow:var(--shadow)}
+  .enquiry::backdrop{background:rgb(28 6 0 / .6)}
+  .close{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:var(--band);color:var(--ink);transition:background-color 160ms ease}
+  .close:hover{background:#efe8e5}
+  h2{font-size:var(--text-h3);font-weight:500;max-width:16ch}
+  .note{margin:14px 0 18px}
+  form{display:flex;flex-direction:column;gap:8px}
+  /* Escapora's form: underline-only fields. */
+  input,textarea{border:0;border-bottom:1px solid var(--rule);border-radius:0;padding:14px 0;min-height:48px;font-size:var(--text-body);background:transparent;color:var(--ink);width:100%}
+  input:focus-visible,textarea:focus-visible{outline:0;border-bottom-color:var(--ink);box-shadow:0 1px 0 var(--ink)}
   textarea{resize:vertical}
-  input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
-  form .pill{align-self:flex-start;border:0}
+  input::placeholder,textarea::placeholder{color:#767676;opacity:1}
+  form .pill{align-self:flex-start;margin-top:16px}
   .draft-note{margin:0}
 </style>

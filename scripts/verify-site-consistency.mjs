@@ -27,7 +27,7 @@ try {
         await document.fonts.ready;
         for (const image of document.querySelectorAll('main img')) image.loading = 'eager';
         await Promise.all([...document.querySelectorAll('main img')].map(img => img.decode().catch(() => {})));
-        for (const root of document.querySelectorAll('.hero, .chapter, .site-header')) root.setAttribute('data-over-media', 'photograph or header surface');
+        for (const root of document.querySelectorAll('.hero, .chapter, .site-header, .place, .photo-band')) root.setAttribute('data-over-media', 'photograph or header surface');
       });
       const report = await page.evaluate(() => {
         const details = el => { const cs = getComputedStyle(el); return { tag: el.tagName, text: el.textContent.trim().slice(0, 100), size: parseFloat(cs.fontSize), color: cs.color, weight: cs.fontWeight, tracking: cs.letterSpacing }; };
@@ -55,8 +55,8 @@ try {
         if (row.status !== 200 || row.overflow || row.brokenImages.length || errors.length) failures.push({ route, width, type: 'page health', row });
         if (width === 1440 && Math.abs(row.edges.header - row.edges.footer) > 1) failures.push({ route, width, type: 'footer alignment', edges: row.edges });
         if (width === 1440 && report.headings.some(h => h.tag === 'H1' && h.size !== 80)) failures.push({ route, width, type: 'page title', headings: report.headings.filter(h => h.tag === 'H1') });
-        if (width === 1440 && report.headings.some(h => h.tag === 'H2' && h.size !== 60)) failures.push({ route, width, type: 'section heading', headings: report.headings.filter(h => h.tag === 'H2' && h.size !== 60) });
-        if (report.labels.some(label => label.size !== 15 || label.weight !== '600' || label.tracking !== '1.2px')) failures.push({ route, width, type: 'eyebrow typography', labels: report.labels.filter(label => label.size !== 15 || label.weight !== '600' || label.tracking !== '1.2px') });
+        if (width === 1440 && report.headings.some(h => h.tag === 'H2' && h.size !== 64)) failures.push({ route, width, type: 'section heading', headings: report.headings.filter(h => h.tag === 'H2' && h.size !== 64) });
+        if (report.labels.some(label => label.size !== 15 || label.weight !== '500' || label.tracking !== 'normal')) failures.push({ route, width, type: 'eyebrow typography', labels: report.labels.filter(label => label.size !== 15 || label.weight !== '500' || label.tracking !== 'normal') });
         if (contrastFailures.length) failures.push({ route, width, type: 'flat text contrast', runs: contrastFailures });
         if (media?.failures.length) failures.push({ route, width, type: 'photo text contrast', runs: media.failures });
       }
@@ -72,7 +72,7 @@ try {
   if (!baseline) {
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, reducedMotion: 'no-preference' });
     await page.goto(base, { waitUntil: 'networkidle' });
-    const controls = ['.hero-toggle', '[data-manifesto-playback]', '[data-panel-playback]', '[data-journey-playback]'];
+    const controls = ['.hero-toggle'];
     const controlStyles = [];
     for (const selector of controls) {
       const control = page.locator(selector);
@@ -86,29 +86,18 @@ try {
       }));
     }
     for (const style of controlStyles) assert.deepEqual(style, controlStyles[0], 'All four playback controls share dimensions and type');
-    await page.locator('[data-panel-dot="2"]').click();
-    await page.waitForFunction(() => document.querySelector('.panel-copy [data-panel="2"]')?.dataset.active === 'true');
-    await page.locator('[data-filter="western"]').click();
-    assert.equal(await page.locator('.journey:not([hidden])').count(), 1);
-    assert.match(await page.locator('#browse-journeys').getAttribute('href'), /region=western/);
-    await page.locator('[data-filter="All"]').click();
-    await page.locator('#journey-search').fill('Ruaha');
-    assert.ok(await page.locator('.journey:not([hidden])').count() > 0);
-    assert.equal(await page.locator('#featured-journeys .jcard-duration').first().evaluate(el => getComputedStyle(el).textTransform), 'none');
-    await page.locator('#journey-search').fill('no matching journey');
-    assert.equal(await page.locator('.journey:not([hidden])').count(), 0);
-    await page.locator('#journey-search').fill('');
-    await page.locator('.hero-actions [data-enquire]').click();
+    assert.equal(await page.locator('#journeys .jcard').count(), 8, 'Home lists all eight journeys');
+    await page.locator('#plan [data-enquire]').click();
     assert.equal(await page.locator('#enquiry').isVisible(), true);
     await page.keyboard.press('Escape');
     await page.setViewportSize({ width: 390, height: 844 });
-    await page.goto(`${base}/contacts/?region=western`, { waitUntil: 'networkidle' });
+    await page.goto(`${base}/contacts/?journey=katavi-gombe`, { waitUntil: 'networkidle' });
     const toggle = page.getByRole('button', { name: 'Open menu' });
     await toggle.click();
     assert.equal(await page.getByRole('dialog', { name: 'Site menu' }).isVisible(), true);
     await page.keyboard.press('Escape');
     await page.waitForFunction(() => document.querySelector('.drawer-toggle').getAttribute('aria-expanded') === 'false');
-    assert.equal(await page.getByLabel('Where are you drawn to?').inputValue(), 'Western Tanzania');
+    assert.equal(await page.getByLabel('Which journey?').inputValue(), 'Katavi and Gombe');
     await page.getByLabel('Your name').fill('Test Traveller');
     await page.getByLabel('Email address').fill('traveller@example.com');
     await page.getByLabel('What would make this your kind of journey?').fill('Forest walks and time at the lake.');
@@ -118,7 +107,7 @@ try {
     await page.getByRole('button', { name: 'Edit your details' }).click();
     assert.equal(await page.getByLabel('Your name').inputValue(), 'Test Traveller');
     await page.close();
-    console.log('Playback states/styles, featured journey filters/search, enquiry dialog, mobile menu and email draft: PASS');
+    console.log('Hero playback, home journeys, enquiry dialog, mobile menu, journey preselect and email draft: PASS');
   }
 } catch (error) {
   failures.push({ type: 'verification exception', message: error.message });

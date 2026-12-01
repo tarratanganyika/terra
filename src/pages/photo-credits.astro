@@ -47,10 +47,9 @@ const groups = [...sections].sort((a, b) => (labels[a[0]] ?? a[0]).localeCompare
   </main>
 </SiteLayout>
 <style>
-  em{color:var(--gold)}
   .credit-layout{padding-bottom:var(--space-page-end)}
   .credit-group{margin-bottom:44px}
-  .credit-group h2{font-size:var(--text-title);margin-bottom:18px}
+  .credit-group h2{font-size:var(--text-h2);margin-bottom:18px}
   ul{list-style:none;margin:0;padding:0}
   li{display:grid;grid-template-columns:1.6fr 1fr auto;gap:18px;align-items:baseline;padding:14px 0;font-size:var(--text-ui);line-height:1.6}
   li>a:first-child{overflow-wrap:anywhere}
@@ -61,6 +60,5 @@ const groups = [...sections].sort((a, b) => (labels[a[0]] ?? a[0]).localeCompare
   .note{font-size:var(--text-small);color:var(--muted);max-width:70ch;margin-top:10px}
   @media(max-width:700px){
     li{grid-template-columns:1fr;gap:4px;padding:16px 0}
-    .credit-group h2{font-size:var(--text-title)}
   }
 </style>

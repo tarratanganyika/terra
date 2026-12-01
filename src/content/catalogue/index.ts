@@ -40,6 +40,9 @@ export const whyTanzania = [
   { title: 'Easy and safe', body: 'Good flight connections to the north, the south and the islands; excellent hygiene in camps and lodges; and one of the most stable and safe countries in Africa.' },
 ];
 
+/** Park name without its designation, for lists: "Katavi", "Mafia Island", "Selous". */
+export const shortName = (name: string): string => name.replace(/ (National Park|Game Reserve.*|Conservation Area|Marine Park)$/, '');
+
 export const journeysIn = (collection: Collection): Journey[] => journeys.filter(journey => journey.collection === collection);
 export const journeysVisiting = (parkSlug: string): Journey[] => journeys.filter(journey => journey.parks.includes(parkSlug));
 export const seasonFor = (parkSlug: string): SeasonRow | undefined => seasons.find(row => row.park === parkSlug);

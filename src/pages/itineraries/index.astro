@@ -28,11 +28,9 @@ const order: Collection[] = ['undiscovered', 'classic'];
 
     {order.map((key, chapter) => (
       <section id={key} class="shell collection" data-collection={key} aria-labelledby={`${key}-title`}>
-        <div class="collection-head" data-reveal>
-          <div>
-            <p class="collection-label">{collections[key].tagline}</p>
-            <h2 class="h-md" id={`${key}-title`}>{collections[key].name}</h2>
-          </div>
+        <div class="section-head" data-reveal>
+          <p class="collection-label">{collections[key].tagline}</p>
+          <h2 class="h-md" id={`${key}-title`}>{collections[key].name}</h2>
           <div class="collection-intro">{collections[key].intro.map(line => <p>{line}</p>)}</div>
         </div>
         <div class="grid-journeys">
@@ -56,16 +54,14 @@ const order: Collection[] = ['undiscovered', 'classic'];
 
 <style>
   .cat-hero{min-height:var(--hero-page)}
-  .hero-links{display:flex;flex-wrap:wrap;gap:12px 36px}
+  .hero-links{display:flex;flex-wrap:wrap;justify-content:center;gap:0 36px}
   .collection{padding-block:var(--space-section-half)}
-  .collection + .collection{padding-top:var(--space-section-lg)}
-  .collection-head{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:20px 60px;align-items:end;margin-bottom:36px}
-  .collection-head h2{margin-top:6px}
-  .collection-intro p{font-size:var(--text-body);line-height:1.7;color:var(--muted);max-width:62ch}
+  .collection h2{margin-top:14px}
+  .collection-intro p{margin-top:20px;font-size:var(--text-body);line-height:1.7;color:var(--muted)}
   .collection-intro p+p{margin-top:12px}
-  .grid-journeys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px}
-  .cta .cta-row{align-items:center;gap:20px 32px}
-  @media(max-width:1100px){.grid-journeys{grid-template-columns:repeat(2,minmax(0,1fr))}}
-  @media(max-width:900px){.collection-head{grid-template-columns:1fr}}
-  @media(max-width:700px){.cat-hero{min-height:min(80svh,680px)}.grid-journeys{grid-template-columns:1fr;gap:24px}}
+  /* Three across, the last row centred, as on the home page. */
+  .grid-journeys{display:flex;flex-wrap:wrap;justify-content:center;gap:32px 24px}
+  .grid-journeys>:global(*){flex:0 1 calc((100% - 48px) / 3)}
+  @media(max-width:1100px){.grid-journeys>:global(*){flex-basis:calc((100% - 24px) / 2)}}
+  @media(max-width:700px){.cat-hero{min-height:min(80svh,680px)}.grid-journeys>:global(*){flex-basis:100%}}
 </style>

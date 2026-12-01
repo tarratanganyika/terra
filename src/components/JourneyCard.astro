@@ -1,40 +1,46 @@
 ---
 import Photo from './Photo.astro';
-import { collections, type Journey } from '../content/catalogue';
+import { collections, park, shortName, type Journey } from '../content/catalogue';
 
 interface Props { journey: Journey; index: number }
 const { journey, index } = Astro.props;
+// Escapora's package card lists three or four inclusions; ours lists the parks, and the journey page has the rest.
+const stops = journey.parks.map(slug => shortName(park(slug).name));
+const shown = stops.length > 4 ? [...stops.slice(0, 3), `and ${stops.length - 3} more`] : stops;
 ---
 <article class="jcard" data-collection={journey.collection}>
   <a href={`/itineraries/${journey.slug}/`}>
     <div class="jcard-media" data-reveal="photo">
       <Photo name={journey.image} alt={journey.alt} position={journey.position} class="jcard-image" eager={index < 3} sizes="(max-width:700px) 92vw, (max-width:1100px) 46vw, 31vw" widths={[400, 640, 900]} />
-      <span class="jcard-duration">{journey.days} days · {journey.nights} nights</span>
+      <span class="jcard-badge"><span class="collection-label">{collections[journey.collection].name}</span></span>
     </div>
     <div class="jcard-body">
-      <p class="collection-label">{collections[journey.collection].name}</p>
+      <p class="jcard-duration">{journey.days} Days / {journey.nights} Nights</p>
       <h3 class="card-name">{journey.title}</h3>
-      <p class="jcard-nickname">{journey.nickname}</p>
-      <p class="jcard-summary">{journey.intro}</p>
-      <span class="jcard-action">View itinerary <span aria-hidden="true">→</span></span>
+      <ul class="ticks jcard-stops">{shown.map(name => <li>{name}</li>)}</ul>
+      <span class="pill jcard-action">View itinerary <span aria-hidden="true">→</span></span>
     </div>
   </a>
 </article>
 
 <style>
-  .jcard{min-width:0;background:var(--card);border-radius:6px;box-shadow:0 0 0 1px rgb(0 0 0 / .08),0 2px 4px rgb(0 0 0 / .025)}
-  .jcard a{display:flex;flex-direction:column;height:100%;color:inherit;border-radius:6px}
+  .jcard{min-width:0;background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .jcard a{display:flex;flex-direction:column;height:100%;color:inherit;border-radius:var(--radius)}
   .jcard a:hover{color:inherit}
-  .jcard-media{position:relative;border-radius:6px 6px 0 0;overflow:hidden}
-  .jcard :global(.jcard-image){width:100%;aspect-ratio:3/2;object-fit:cover}
-  .jcard-duration{position:absolute;top:14px;left:14px;padding:6px 11px;border-radius:3px;background:var(--paper);color:var(--slate);font-size:var(--text-label);line-height:1.5;font-weight:600;font-variant-numeric:tabular-nums}
-  .jcard-body{display:flex;flex:1;flex-direction:column;padding:22px 24px 20px}
-  .jcard .card-name{margin-top:6px;font-size:var(--text-card);line-height:1.2}
-  .jcard a:hover .card-name{color:var(--collection)}
-  .jcard-nickname{margin-top:10px;font-family:var(--font-display);font-style:italic;font-size:var(--text-body);line-height:1.4;color:var(--slate)}
-  .jcard-summary{margin-top:14px;margin-bottom:22px;font-size:var(--text-small);line-height:1.65;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-  .jcard-action{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;font-size:var(--text-label);font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
-  .jcard-action>span{font-size:1.25rem;font-weight:400;transition:transform 200ms var(--ease-out)}
-  @media(hover:hover) and (pointer:fine){.jcard a:hover .jcard-action>span{transform:translateX(4px)}}
-  @media(max-width:700px){.jcard-body{padding:20px}}
+  .jcard-media{position:relative;border-radius:var(--radius) var(--radius) 0 0;overflow:hidden}
+  .jcard :global(.jcard-image){width:100%;aspect-ratio:8/5;object-fit:cover;transition:transform 600ms var(--ease-out)}
+  .jcard-badge{position:absolute;top:16px;left:16px;padding:4px 14px;border-radius:100px;background:#fff}
+  .jcard-body{display:flex;flex:1;flex-direction:column;padding:28px 32px 32px}
+  .jcard-duration{font-size:var(--text-small);color:var(--muted);font-variant-numeric:tabular-nums}
+  .jcard .card-name{margin-top:12px}
+  .jcard-stops{margin:22px 0 28px}
+  .jcard-action{align-self:flex-start;margin-top:auto}
+  .jcard-action>span{transition:transform 200ms var(--ease-out)}
+  @media(hover:hover) and (pointer:fine){
+    .jcard a:hover :global(.jcard-image){transform:scale(1.04)}
+    .jcard a:hover .jcard-action{background:var(--tt-gold-hover)}
+    .jcard a:hover .jcard-action>span{transform:translateX(3px)}
+  }
+  @media(prefers-reduced-motion:reduce){.jcard a:hover :global(.jcard-image){transform:none}}
+  @media(max-width:700px){.jcard-body{padding:24px}}
 </style>

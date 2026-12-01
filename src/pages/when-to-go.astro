@@ -66,11 +66,11 @@ const legend: Season[] = ['best', 'good', 'showers', 'rain'];
   .legend li{display:inline-flex;align-items:center;gap:8px}
   .swatch{width:14px;height:14px;border-radius:3px;background:var(--season)}
   /* Positioned, so the visually hidden cell labels are clipped by the scroll box instead of widening the page. */
-  .chart-scroll{position:relative;overflow-x:auto;border-radius:6px;background:var(--card);box-shadow:0 0 0 1px rgb(0 0 0 / .06)}
+  .chart-scroll{position:relative;overflow-x:auto;border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow)}
   .chart-scroll:focus-visible{outline-offset:2px}
   .chart{width:100%;min-width:720px;border-collapse:separate;border-spacing:3px;font-size:var(--text-small)}
-  .chart th{font-weight:600;color:var(--slate);text-align:left;padding:8px 12px;white-space:nowrap}
-  .chart thead th{font-size:var(--text-label);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:center}
+  .chart th{font-weight:500;color:var(--slate);text-align:left;padding:8px 12px;white-space:nowrap}
+  .chart thead th{font-size:var(--text-label);font-weight:500;color:var(--muted);text-align:center}
   .chart thead th:first-child{text-align:left}
   .chart abbr{text-decoration:none}
   .chart tbody th{position:sticky;left:0;background:var(--card);z-index:1}

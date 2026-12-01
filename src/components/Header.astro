@@ -103,7 +103,8 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
 
 <style>
   .site-header{position:fixed;left:0;right:0;top:0;z-index:1001;height:var(--header-h);color:#fff;isolation:isolate}
-  .site-header::before{content:'';position:absolute;inset:0;z-index:-1;background:var(--slate);box-shadow:0 1px 0 rgb(255 255 255 / .08),0 4px 18px rgb(0 0 0 / .1);opacity:.98;transition:opacity 250ms var(--ease-out)}
+  /* Transparent over a hero photograph, as Escapora's header is; a dark bar once the page scrolls or has no hero. */
+  .site-header::before{content:'';position:absolute;inset:0;z-index:-1;background:var(--slate);box-shadow:0 8px 24px rgb(0 0 0 / .12);opacity:0;transition:opacity 250ms var(--ease-out)}
   .site-header.stuck::before,.site-header.solid::before{opacity:1}
   .bar{margin-inline:auto;height:100%;max-width:var(--shell);padding-inline:var(--pad);display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:0 12px}
   .drawer-toggle{grid-column:1;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:rgb(255 255 255 / .15);color:#fff;transition:background-color 200ms ease,color 200ms ease,transform 160ms var(--ease-out)}
@@ -117,7 +118,7 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
   .contact-toggle{display:none;min-height:44px;padding:0;border:0;background:none;color:#fff;font-size:var(--text-ui);line-height:1.3889;white-space:nowrap;anchor-name:--contact;transition:color 160ms ease}
   .actions:has(.contact-pop:popover-open) .contact-toggle{color:var(--accent)}
   /* Sits under the header; browsers with anchor positioning line its right edge up with the button. */
-  .contact-pop{position:fixed;inset:calc(var(--header-h) + 8px) max(var(--pad),calc((100vw - var(--shell)) / 2 + var(--pad))) auto auto;margin:0;padding:16px 22px 10px;border:0;border-radius:6px;background:var(--slate);color:#fff;box-shadow:0 14px 34px rgb(0 0 0 / .24);opacity:0;transform:translateY(-6px);transition:opacity 160ms var(--ease-out),transform 220ms var(--ease-out),display 220ms allow-discrete,overlay 220ms allow-discrete}
+  .contact-pop{position:fixed;inset:calc(var(--header-h) + 8px) max(var(--pad),calc((100vw - var(--shell)) / 2 + var(--pad))) auto auto;margin:0;padding:16px 22px 10px;border:0;border-radius:var(--radius);background:var(--slate);color:#fff;box-shadow:0 14px 34px rgb(0 0 0 / .24);opacity:0;transform:translateY(-6px);transition:opacity 160ms var(--ease-out),transform 220ms var(--ease-out),display 220ms allow-discrete,overlay 220ms allow-discrete}
   .contact-pop:popover-open{display:flex;flex-direction:column;opacity:1;transform:none}
   @starting-style{.contact-pop:popover-open{opacity:0;transform:translateY(-6px)}}
   @supports (anchor-name:--contact){.contact-pop{position-anchor:--contact;right:anchor(right)}}
@@ -127,15 +128,14 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
   .actions .pill{min-width:0}
   @media(max-width:400px){.bar{gap:10px}.brand img{width:clamp(96px,30vw,120px)}}
   @media(min-width:1241px){
-    .bar{grid-template-columns:215px minmax(0,1fr) auto;gap:16px}
+    .bar{grid-template-columns:200px minmax(0,1fr) auto;gap:24px}
     .drawer-toggle{display:none}
     .brand{grid-column:1;justify-self:start}
-    .brand img{width:211px}
-    .primary{grid-column:2;display:flex;justify-content:center;gap:0;text-align:center}
-    .primary a{position:relative;display:inline-flex;align-items:center;min-height:44px;margin:0 2px;padding:6px;font-size:var(--text-label);line-height:2;font-weight:600;text-transform:uppercase;white-space:nowrap;color:#fff;transition:color 160ms ease}
-    .primary a::after{content:'';position:absolute;left:6px;right:6px;bottom:3px;height:1px;background:var(--tt-gold-hover);transform:scaleX(0);transform-origin:left;transition:transform 200ms var(--ease-out)}
-    .primary a[aria-current]{color:var(--accent)}
-    .primary a[aria-current]::after{transform:scaleX(1)}
+    .brand img{width:196px}
+    .primary{grid-column:2;display:flex;justify-content:flex-end;gap:8px;text-align:center}
+    .primary a{display:inline-flex;align-items:center;min-height:44px;padding:6px 10px;font-size:var(--text-ui);line-height:1.5;font-weight:400;white-space:nowrap;color:#fff;transition:color 160ms ease}
+    /* White over photographs too; the gold underline marks the page. */
+    .primary a[aria-current]{font-weight:500;text-decoration:underline 2px var(--tt-gold);text-underline-offset:8px}
   }
   @media(min-width:1541px){.contact-toggle{display:block}}
 
@@ -143,7 +143,7 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
   .drawer:not([open]){display:none}
   .drawer[open]{display:flex;flex-direction:column}
   .drawer[data-visible]{transform:translateX(0)}
-  .drawer::backdrop{background:rgb(22 26 29 / .65);opacity:0;transition:opacity 260ms var(--ease-out)}
+  .drawer::backdrop{background:rgb(28 6 0 / .6);opacity:0;transition:opacity 260ms var(--ease-out)}
   .drawer[data-visible]::backdrop{opacity:1}
   .drawer[data-instant],.drawer[data-instant]::backdrop{transition:none}
   .drawer-head{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:calc(12px + env(safe-area-inset-top)) 20px 12px 24px;background:var(--slate)}
@@ -155,8 +155,8 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
   .drawer-close span::after{transform:rotate(-45deg)}
   .drawer-body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:8px 24px calc(24px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
   .drawer-links{flex:0 0 auto;padding-bottom:24px}
-  .drawer-links a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;padding:12px 0;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-weight:500;font-size:var(--text-card);line-height:1.2;color:#f1f1f1;transition:color 160ms ease}
-  .drawer-links a span{font-family:var(--font-sans);font-size:var(--text-ui);color:rgb(255 255 255 / .45)}
+  .drawer-links a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;padding:12px 0;font-weight:500;font-size:var(--text-card);line-height:1.2;letter-spacing:-.02em;color:#fff;transition:color 160ms ease}
+  .drawer-links a span{font-size:var(--text-ui);color:rgb(255 255 255 / .45)}
   .drawer-links a[aria-current],.drawer-links a[aria-current] span{color:var(--accent)}
   .drawer-contact{margin-top:auto;padding:16px 0;display:flex;flex-direction:column;gap:0;font-size:var(--text-ui);line-height:1.6;color:rgb(255 255 255 / .85)}
   .drawer-contact>span{margin-bottom:6px;color:rgb(255 255 255 / .6)}
@@ -166,7 +166,6 @@ const current = (href: string) => !href.includes('#') && (path === href || path.
   .drawer-toggle:active,.drawer-close:active{transform:scale(.96)}
   @media(hover:hover) and (pointer:fine){
     .primary a:hover{color:var(--accent)}
-    .primary a:hover::after{transform:scaleX(1)}
     .drawer-links a:hover,.drawer-contact a:hover,.contact-toggle:hover,.contact-pop a:hover{color:var(--accent)}
     .drawer-close:hover{background:rgb(255 255 255 / .08);color:var(--accent)}
   }
