@@ -24,7 +24,7 @@ import { startStaticServer } from './lib/server.mjs';
 
 const PORT = 3141;
 const BASE = `http://127.0.0.1:${PORT}`;
-const ROUTES = ['/', '/terra-tanganyika/', '/faqs/', '/cultural/', '/destinations/southern-tanzania/'];
+const ROUTES = ['/', '/itineraries/', '/itineraries/katavi-gombe/', '/parks/kitulo/', '/when-to-go/', '/travel-information/', '/terra-tanganyika/'];
 const PAPER_RGB = 'rgb(252, 246, 236)';
 const HOME_PAPER_ROOTS = [
   ['destinations ground', '[data-home-section="destinations"] > section'],

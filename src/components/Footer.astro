@@ -1,15 +1,21 @@
 ---
-import { regions, site } from '../content/site';
+import { site } from '../content/site';
+import { collections } from '../content/catalogue';
 ---
 <footer>
   <div class="footer-grid">
     <div>
       <a class="footer-brand" href="/" aria-label="Terra Tanganyika — home"><img src="/assets/brand/terra-tanganyika.png" alt="Terra Tanganyika Safaris" width="629" height="170" /></a>
-      <p>At Terra Tanganyika, we specialize in crafting extraordinary and authentic safari adventures that immerse you in the heart of Tanzania’s stunning landscapes, rich wildlife, and diverse cultures.</p>
+      <p>Undiscovered Tanzania and Classic: safari meets sea. Our journeys … dream them, live them, remember them.</p>
     </div>
-    <nav aria-label="Regions">
-      <h4>Regions</h4>
-      <div class="links">{regions.map(region => <a href={region.href}>{region.name}</a>)}</div>
+    <nav aria-label="Journeys">
+      <h4>Journeys</h4>
+      <div class="links">
+        {Object.values(collections).map(collection => <a href={collection.href}>{collection.name}</a>)}
+        <a href="/parks/">Parks and reserves</a>
+        <a href="/when-to-go/">When to go</a>
+        <a href="/travel-information/">Travel information</a>
+      </div>
     </nav>
     <div>
       <h4>Get in touch</h4>

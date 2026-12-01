@@ -5,7 +5,9 @@
 
 :root{
   --tt-gold:#c78c00;--tt-gold-hover:var(--tt-gold);--gold-text:#805900;--accent:var(--gold-text);
-  --paper:#f1f1f1;--ink:#161a1d;--slate:#242b30;--muted:#5a5a5a;--rule:#b1a7a6;--band:#dedede;--card:#fff;
+  --paper:#f1f1f1;
+  /* The catalogue's two collection colours, darkened to read as text on paper (≥ 5:1). Small labels and markers only. */
+  --undiscovered:#1f5c99;--classic:#a8431c;--ink:#161a1d;--slate:#242b30;--muted:#5a5a5a;--rule:#b1a7a6;--band:#dedede;--card:#fff;
   --brown:var(--slate);--brown-deep:var(--slate);
   --font-display:'Bodoni Moda TT',Georgia,'Times New Roman',serif;
   --font-script:'Sacramento TT','Segoe Script',cursive;
@@ -99,6 +101,18 @@ button{cursor:pointer}
 .on-dark,.on-dark h1,.on-dark h2,.on-dark h3{color:#f1f1f1}
 .on-dark .prose,.on-dark .lede{color:#dedede}
 .on-dark em{color:var(--accent)}
+
+/* Collection label: the catalogue's colour coding, as a marker and a word. */
+.collection-label{display:inline-flex;align-items:center;gap:10px;font-size:var(--text-label);line-height:2;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--collection,var(--accent));margin:0}
+.collection-label::before{content:'';width:9px;height:9px;border-radius:50%;background:currentColor;flex:none}
+[data-collection=undiscovered]{--collection:var(--undiscovered)}
+[data-collection=classic]{--collection:var(--classic)}
+
+/* Season chart colours, after the catalogue's legend: green best, yellow good, orange some rain, red heavy rain. */
+[data-season=best]{--season:#287a48;--season-ink:#fff}
+[data-season=good]{--season:#f2d64b;--season-ink:#3b3200}
+[data-season=showers]{--season:#e9973a;--season-ink:#2b1a05}
+[data-season=rain]{--season:#c4502a;--season-ink:#fff}
 
 /* ---- controls ---- */
 .pill{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--tt-gold);color:var(--ink);border:0;font-size:var(--text-ui);line-height:1.3;font-weight:600;text-transform:uppercase;min-width:130px;min-height:44px;text-align:center;padding:12px 20px;border-radius:40px;transition:background-color 250ms,color 250ms,transform 160ms var(--ease-out)}

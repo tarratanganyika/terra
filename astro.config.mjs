@@ -6,5 +6,5 @@ export default defineConfig({
   output: 'static',
   trailingSlash: 'always',
   devToolbar: { enabled: false },
-  integrations: [sitemap({ filter: page => !page.includes('/destinations/coast-and-islands/') })],
+  integrations: [sitemap()],
 });

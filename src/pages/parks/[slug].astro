@@ -1,0 +1,85 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import Photo from '../../components/Photo.astro';
+import JourneyCard from '../../components/JourneyCard.astro';
+import SeasonStrip from '../../components/SeasonStrip.astro';
+import '../../styles/reveal.css';
+import { collections, collectionsOf, journeysVisiting, parks, seasonFor, seasonLabels, type Park, type Season } from '../../content/catalogue';
+
+export function getStaticPaths() {
+  return parks.map(item => ({ params: { slug: item.slug }, props: { item } }));
+}
+
+interface Props { item: Park }
+const { item } = Astro.props;
+const visiting = journeysVisiting(item.slug);
+const primary = collectionsOf(item.slug)[0];
+const season = seasonFor(item.slug);
+const legend: Season[] = ['best', 'good', 'showers', 'rain'];
+---
+<SiteLayout hero={!!item.image} title={item.name} description={item.summary}>
+  <main id="main" data-collection={primary}>
+    {item.image
+      ? <section class="hero park-hero">
+          <Photo name={item.image} alt={item.alt ?? item.name} position={item.position} class="cover" eager sizes="100vw" widths={[800, 1280, 1920]} />
+          <div class="hero-scrim"></div>
+          <div class="hero-copy">
+            <a class="kicker on-image" href="/parks/">Parks and reserves</a>
+            <h1>{item.name}</h1>
+            <p class="lede">{item.summary}</p>
+          </div>
+        </section>
+      : <section class="shell page-intro" data-enter><a class="kicker" href="/parks/">Parks and reserves</a><h1>{item.name}</h1><p>{item.summary}</p></section>}
+
+    <div class="shell park-layout">
+      <div class="park-body">
+        {item.body.map(line => <p data-reveal>{line}</p>)}
+      </div>
+      <aside class="park-aside">
+        <p class="collection-label">{collectionsOf(item.slug).map(key => collections[key].name).join(' · ')}</p>
+        {item.facts && <ul class="facts-list">{item.facts.map(fact => <li>{fact}</li>)}</ul>}
+        {season && (
+          <div class="season" data-reveal>
+            <h2 class="aside-title">When to go</h2>
+            <SeasonStrip row={season} />
+            <ul class="legend">{legend.map(key => <li data-season={key}><span class="swatch"></span>{seasonLabels[key]}</li>)}</ul>
+            <a class="text-link" href="/when-to-go/">All parks, month by month <span aria-hidden="true">→</span></a>
+          </div>
+        )}
+      </aside>
+    </div>
+
+    <section class="shell block" aria-labelledby="visit-title">
+      <h2 class="h-sm" id="visit-title" data-reveal>{visiting.length === 1 ? 'The journey that visits' : 'Journeys that visit'} {item.name}</h2>
+      <div class="visit-grid">{visiting.map((journey, index) => <JourneyCard journey={journey} index={9 + index} />)}</div>
+    </section>
+  </main>
+</SiteLayout>
+
+<script>
+  import { initReveals } from '../../scripts/reveal';
+  initReveals(document.querySelector<HTMLElement>('#main')!);
+</script>
+
+<style>
+  .park-hero{min-height:var(--hero-page)}
+  .park-hero h1{max-width:18ch}
+  .hero-copy .kicker:hover{color:var(--accent)}
+  .park-layout{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:clamp(32px,5vw,88px);align-items:start;padding-top:var(--space-section-half)}
+  .park-body p{max-width:64ch;color:var(--muted);font-size:var(--text-body)}
+  .park-body p:first-child{color:var(--slate);font-size:var(--text-lede);line-height:1.6}
+  .park-body p+p{margin-top:20px}
+  .park-aside{position:sticky;top:calc(var(--header-h) + 24px);display:grid;gap:22px}
+  .facts-list{margin:0;padding:0;list-style:none;display:grid;gap:10px;font-size:var(--text-small);line-height:1.55;color:var(--slate)}
+  .facts-list li{padding-left:18px;position:relative}
+  .facts-list li::before{content:'';position:absolute;left:0;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--collection)}
+  .aside-title{font-family:var(--font-sans);font-size:var(--text-label);font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+  .legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:14px 0 6px;padding:0;list-style:none;font-size:var(--text-label);color:var(--muted)}
+  .legend li{display:inline-flex;align-items:center;gap:6px}
+  .swatch{width:12px;height:12px;border-radius:3px;background:var(--season)}
+  .block{padding-block:var(--space-section-half) var(--space-page-end)}
+  .visit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:20px}
+  @media(max-width:1100px){.visit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:1000px){.park-layout{grid-template-columns:1fr}.park-aside{position:static}}
+  @media(max-width:700px){.park-hero{min-height:min(80svh,680px)}.visit-grid{grid-template-columns:1fr}}
+</style>

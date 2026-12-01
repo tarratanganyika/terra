@@ -2,10 +2,9 @@
 import SiteLayout from '../layouts/SiteLayout.astro';
 import Photo from '../components/Photo.astro';
 import Manifesto from '../components/Manifesto.astro';
-import JourneyCard from '../components/JourneyCard.astro';
 import '../styles/reveal.css';
-import { published, regionLabels } from '../content/itineraries';
-import { regionNames, regions, site } from '../content/site';
+import { collections, journeysIn, whyTanzania, type Collection } from '../content/catalogue';
+import { site } from '../content/site';
 
 // Site name + business details for Google (site name in results, knowledge panel, logo).
 const schema = {
@@ -22,46 +21,24 @@ const schema = {
       telephone: site.phones.map(phone => phone.number),
       address: { '@type': 'PostalAddress', addressLocality: 'Arusha', addressCountry: 'TZ' },
       areaServed: 'Tanzania',
+      foundingDate: '2014',
     },
   ],
 };
 
 const heroSlides = [
-  { name: 'wildlife/lion-in-grassland.jpg', alt: 'A young lion walking through sunlit grassland toward the camera', position: '50% 45%' },
-  { name: 'trekking/kilimanjaro.jpg', alt: 'The snow-capped peak of Kilimanjaro rising above forested slopes', position: '50% 45%' },
-  { name: 'destinations/north/ngorongoro-herds-fever-trees.png', alt: 'Wildebeest and zebra grazing among fever trees on the Ngorongoro Crater floor, the caldera wall behind them', position: '50% 70%' },
-  { name: 'wildlife/wildebeest-zebra-herd.jpg', alt: 'Wildebeest and zebras gathered along a shallow river, with herds stretching across the grassland beyond', position: '55% 60%' },
+  { name: 'destinations/north/wildebeest-swimming-river-crossing.png', alt: 'Wildebeest plunging down a dusty bank and swimming a brown river in a long line', position: '50% 50%' },
+  { name: 'destinations/west/katavi-zebra-and-giraffe.jpg', alt: 'Zebra grazing on the dry Katavi plain with two giraffes standing among the herd behind them', position: '50% 55%' },
+  { name: 'destinations/coast/mafia-beach.jpg', alt: 'A quiet beach on Mafia Island', position: '50% 60%' },
+  { name: 'destinations/north/ngorongoro-zebras-under-cloud.png', alt: 'A family of zebra with a foal crossing the green crater floor under heavy cloud, the rim on the horizon', position: '50% 60%' },
 ];
 
-const chapters = [
-  { chapter: regionNames.northern, region: 'northern', name: 'Migration, Kilimanjaro & Ngorongoro', note: 'The Tanzania of legendary safari, volcanic landscapes and Africa’s highest mountain.', href: '/destinations/northern-tanzania/', img: 'destinations/north/wildebeest-serengeti.jpg', alt: 'A column of wildebeest raising dust as it descends a dry riverbank during the migration', position: '50% 50%' },
-  { chapter: regionNames.southern, region: 'southern', name: 'Ruaha, Nyerere & Wild Tanzania', note: 'Vast wilderness and some of Tanzania’s most rewarding wildlife experiences.', href: '/destinations/southern-tanzania/', img: 'destinations/south/zebra-mikumi.jpg', alt: 'A zebra standing in golden grass in Mikumi National Park', position: '46% 50%' },
-  { chapter: regionNames.western, region: 'western', name: 'Chimpanzees & Lake Tanganyika', note: 'Remote forests, extraordinary primates and the shores of one of the world’s great lakes.', href: '/destinations/western-tanzania/', img: 'destinations/west/chimpanzees-grooming-forest.png', alt: 'A group of chimpanzees grooming one another on the forest floor', position: '50% 70%' },
-];
-
-const panels = [
-  { kicker: 'Mahale Mountains', title: 'Walk with chimpanzees in Mahale', body: 'Hike through the forests above Lake Tanganyika and meet one of Africa’s most remarkable chimpanzee populations.', link: 'Explore Mahale →', href: '/destinations/western-tanzania/', img: 'destinations/west/chimpanzee-mahale.jpg', alt: 'A chimpanzee sitting in the forest at Mahale Mountains National Park' },
-  { kicker: 'Ruaha', title: 'See wild Ruaha without the crowds', body: 'Big landscapes, elephants, lions and some of Tanzania’s most rewarding game viewing — far from the busiest safari routes.', link: 'Explore Ruaha →', href: '/destinations/southern-tanzania/', img: 'wildlife/lion-pride-on-safari-track.jpg', alt: 'A pride of lions walking together along a sandy track beside green grass' },
-  { kicker: 'Kilimanjaro', title: 'Walk above the clouds on Kilimanjaro', body: 'Follow the mountain trails through forest and moorland towards Africa’s highest summit, with time to acclimatise along the way.', link: 'Explore Kilimanjaro →', href: '/mt-trekking/', img: 'trekking/kilimanjaro.jpg', alt: 'The snow-capped peak of Kilimanjaro rising above forested slopes' },
-];
-
-const journeySlugs = [
-  'wildebeest-migration-10-day', 'kilimanjaro-lemosho-9-day',
-  'mahale-4-day', 'ruaha-fly-in-3-day', 'south-and-mafia-17-day',
-  'mikumi-ruaha-udzungwa-7-day', 'northern-circuit-8-day-mid-range',
-];
-const journeys = journeySlugs.map(slug => {
-  const journey = published.find(journey => journey.slug === slug);
-  if (!journey?.image) throw new Error(`Homepage journey needs a published itinerary and photograph: ${slug}`);
-  return journey;
-});
-const filters = [
-  { value: 'All', label: 'All' },
-  ...regions.map(region => ({ value: region.key, label: region.name })),
-  { value: 'across', label: regionLabels.across },
+const chapters: { key: Collection; img: string; alt: string; position: string }[] = [
+  { key: 'undiscovered', img: 'destinations/south/great-ruaha-riverbed.jpg', alt: 'Baobab trees standing above a dry, rocky riverbed in Ruaha under a blue sky', position: '50% 45%' },
+  { key: 'classic', img: 'destinations/north/ngorongoro-herds-fever-trees.png', alt: 'Wildebeest and zebra grazing among fever trees on the Ngorongoro Crater floor, the caldera wall behind them', position: '50% 60%' },
 ];
 ---
-<SiteLayout hero title="Tanzania Safaris from Arusha" description="Three Tanzanias, planned from an office in Arusha by the people who drive the routes. Safari and trekking through Northern, Southern and Western Tanzania.">
+<SiteLayout hero title="Undiscovered Tanzania and Classic — safari meets sea" description="Terra Tanganyika: eight safari journeys in two collections — the little-known parks of Undiscovered Tanzania and the Classic north and Zanzibar. Safari meets sea.">
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(schema)} />
   <main id="main" data-home>
 
@@ -77,120 +54,87 @@ const filters = [
         <button type="button" class="hero-toggle playback on-image" aria-label="Pause slideshow" aria-pressed="false" hidden>Pause</button>
       </div>
       <div class="hero-copy">
-        <h1>Remarkable <em>Safari</em></h1>
+        <p class="kicker on-image">Safari meets sea</p>
+        <h1>Undiscovered Tanzania <em>and Classic</em></h1>
+        <p class="lede">Our journeys … dream them, live them, remember them.</p>
         <div class="hero-actions">
-          <a class="pill" href="/contacts/" data-enquire aria-haspopup="dialog" aria-controls="enquiry">Plan my journey</a>
-          <a class="rule-link light" href="#regions">Explore Tanzania <span aria-hidden="true">↓</span></a>
+          <a class="pill" href="/itineraries/">See the journeys</a>
+          <a class="rule-link light" href="#collections">The two collections <span aria-hidden="true">↓</span></a>
         </div>
+      </div>
+    </section>
+
+    <section class="shell about">
+      <div data-reveal>
+        <p class="kicker">Terra Tanganyika, since 2014</p>
+        <h2 class="h-md">Beyond <em>the standard</em></h2>
+      </div>
+      <div class="about-copy" data-reveal>
+        <p>We set out to share the character of a place through eyes that are not merely touristic: its history, culture, territory and the identity of a people. Our journeys are for travellers who, like us, are curious to go beyond the standard.</p>
+        <p>Then, in 2019, a conversation with the Tanzania Tourist Board gave us a strong desire to show the parks of the most authentic, profound Tanzania — the Tanzania of “Africa fever”. It is not a mass-market product, but it offers countless emotions to anyone who seeks the beauty of unspoilt nature.</p>
+        <a class="text-link" href="/terra-tanganyika/">Our story <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
     <Manifesto />
 
-    <section id="regions" class="shell pt-md">
-      <p class="kicker" data-reveal>Explore</p>
-      <h2 data-reveal style="margin-bottom:36px">Three Tanzanias, and they are <em>not alike</em></h2>
+    <section id="collections" class="shell collections">
+      <p class="kicker" data-reveal>Two collections, eight journeys</p>
+      <h2 data-reveal style="margin-bottom:36px">Where will Tanzania <em>take you?</em></h2>
       <div class="chapters">
         {chapters.map(chapter => (
-          <a class="chapter" href={chapter.href}>
-            <span class="chapter-media" data-reveal="photo">
-              <Photo name={chapter.img} alt={chapter.alt} class="cover" position={chapter.position} sizes="(max-width:1280px) 100vw, 1280px" />
-            </span>
-            <span class="chapter-copy">
-              <span>
-                <span class="kicker on-image">{chapter.chapter}</span>
-                <span class="chapter-name">{chapter.name}</span>
-              </span>
-              <span>
-                <span class="chapter-note">{chapter.note}</span>
-                <span class="chapter-count">{published.filter(journey => journey.region === chapter.region).length} itineraries</span>
-                <span class="chapter-link rule-link light">Explore {chapter.chapter} <span aria-hidden="true">→</span></span>
-              </span>
-            </span>
-          </a>
+          <article class="chapter" data-collection={chapter.key}>
+            <a class="chapter-media" href={collections[chapter.key].href} data-reveal="photo" tabindex="-1" aria-hidden="true">
+              <Photo name={chapter.img} alt="" class="cover" position={chapter.position} sizes="(max-width:1280px) 100vw, 1280px" />
+            </a>
+            <div class="chapter-copy">
+              <div>
+                <p class="kicker on-image">{collections[chapter.key].tagline}</p>
+                <h3 class="chapter-name"><a href={collections[chapter.key].href}>{collections[chapter.key].name}</a></h3>
+                <p class="chapter-note">{collections[chapter.key].intro[0]}</p>
+              </div>
+              <ol class="chapter-journeys">
+                {journeysIn(chapter.key).map(journey => (
+                  <li><a href={`/itineraries/${journey.slug}/`}><span class="cj-title">{journey.title}</span><span class="cj-meta">{journey.days} days · {journey.nickname}</span></a></li>
+                ))}
+              </ol>
+            </div>
+          </article>
         ))}
       </div>
     </section>
 
-    <section class="band mt-lg experiences">
+    <section class="band mt-lg why">
       <div class="shell">
-        <p class="kicker" data-reveal>Go further</p>
-        <h2 class="h-lg" data-reveal style="max-width:24ch;margin-bottom:34px">Tanzania beyond the <em>classic safari</em></h2>
-        <div class="panel">
-          <div class="panel-media" data-reveal="photo">
-            {panels.map((panel, index) => (
-              <div data-panel={index} data-off={index > 0 ? "" : undefined} aria-hidden={index > 0 ? 'true' : 'false'}>
-                <Photo name={panel.img} alt={panel.alt} class="ratio-43 round" sizes="(max-width:900px) 100vw, 560px" />
-              </div>
-            ))}
-          </div>
-          <div data-reveal>
-            <div class="panel-copy">
-            {panels.map((panel, index) => (
-              <div data-panel={index} data-off={index > 0 ? "" : undefined} aria-hidden={index > 0} inert={index > 0}>
-                <p class="kicker gold">{panel.kicker}</p>
-                <h3 style="max-width:26ch;margin-top:12px">{panel.title}</h3>
-                <p class="prose" style="margin-top:18px;max-width:44ch">{panel.body}</p>
-              </div>
-            ))}
-            </div>
-            <div class="panel-foot">
-              <span class="panel-links">
-                {panels.map((panel, index) => <a class="rule-link" data-panel={index} href={panel.href} data-off={index > 0 ? "" : undefined} aria-hidden={index > 0} inert={index > 0}>{panel.link}</a>)}
-              </span>
-              <span class="panel-dots">
-                {panels.map((_, dot) => <button type="button" data-panel-dot={dot} aria-label={`Experience ${dot + 1}`} aria-current={dot === 0 ? 'true' : 'false'}></button>)}
-                <button type="button" class="playback" data-panel-playback aria-label="Pause experiences" aria-pressed="false" hidden>Pause</button>
-              </span>
-            </div>
-          </div>
-        </div>
+        <p class="kicker" data-reveal>Why Tanzania</p>
+        <h2 class="h-md" data-reveal style="max-width:20ch">The best safari destination <em>in Africa</em></h2>
+        <ol class="why-grid">
+          {whyTanzania.map((point, index) => (
+            <li data-reveal>
+              <span class="why-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+              <h3>{point.title}</h3>
+              <p>{point.body}</p>
+            </li>
+          ))}
+        </ol>
       </div>
     </section>
 
-    <section id="purpose" class="purpose mt-lg">
-      <Photo name="trekking/rongai-route.jpg" alt="Porters and trekkers crossing the rocky alpine desert of Kilimanjaro with the summit ahead" class="cover purpose-bg" position="30% 50%" sizes="100vw" widths={[800, 1280, 1920]} />
-      <div class="shell purpose-inner">
-        <div class="purpose-card on-dark">
-          <div data-reveal>
-            <p class="kicker on-dark">Why travel with us</p>
-            <h2 class="h-md" style="margin-top:14px">Travel with <em>purpose</em></h2>
-            <p class="purpose-sub">Saving the Mountains. Preserving the Stories.</p>
-          </div>
-          <div data-reveal>
-            <p class="prose">When you travel with us, part of your journey gives back to the places that make Tanzania extraordinary.</p>
-            <p class="prose">Through our Save the Mountains and Their Cultural Heritage initiative, a portion of every booking supports mountain communities across Tanzania — protecting watersheds, preserving traditional knowledge, supporting local agriculture such as coffee and banana farming, and creating sustainable livelihoods.</p>
-            <p class="prose">Your journey creates an impact that lasts beyond the trip.</p>
-            <a class="rule-link light" href="/travel-with-purpose/save-the-mountains/" style="margin-top:26px">Our commitment to communities →</a>
-          </div>
-        </div>
+    <section class="shell seasons-teaser">
+      <div data-reveal>
+        <p class="kicker">When to go</p>
+        <h2 class="h-md">Every month <em>has its park</em></h2>
       </div>
-    </section>
-
-    <section id="journeys" class="shell pt-sm">
-      <p class="kicker" data-reveal>What we offer</p>
-      <h2 class="h-lg" data-reveal style="max-width:22ch;margin-bottom:26px">Ways to <em>start</em></h2>
-      <div class="journey-bar" data-reveal>
-        {filters.map(filter => <button type="button" class="chip" data-filter={filter.value} aria-pressed={filter.value === 'All' ? 'true' : 'false'}>{filter.label}</button>)}
-        <label class="search">
-          <span aria-hidden="true">⌕</span>
-          <input type="search" id="journey-search" placeholder="Search journeys or places" aria-label="Search journeys" />
-        </label>
-      </div>
-      <div class="journey-grid" id="featured-journeys" data-reveal>
-        {journeys.map((journey, index) => <JourneyCard journey={journey} index={index + 3} featured />)}
-      </div>
-      <div class="journey-footer">
-        <p class="note" id="journey-count" aria-live="polite">{journeys.length} journeys to inspire your own.</p>
-        <button type="button" class="playback" data-journey-playback aria-label="Pause journeys" aria-controls="featured-journeys" aria-pressed="false" hidden>Pause</button>
-        <a class="rule-link" id="browse-journeys" href="/itineraries/">Browse every journey <span aria-hidden="true">→</span></a>
+      <div data-reveal>
+        <p class="lede">July to September is the classic season, and December to February is ideal for the coast. But the rains bring the greenest land and the most animals — and Kitulo flowers only then.</p>
+        <a class="text-link" href="/when-to-go/">The season chart, park by park <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
     <section id="plan" class="cta">
-      <h2 data-reveal>Tell us where you want to <em>wake up</em></h2>
-      <p class="lede" data-reveal style="max-width:50ch">On the Serengeti plains. Beneath Kilimanjaro. Beside the Great Ruaha. On the shore of Lake Tanganyika. Tell us that much and we will shape the journey around it.</p>
-      <div data-reveal><button type="button" class="pill" data-enquire aria-haspopup="dialog" aria-controls="enquiry">Plan my journey</button></div>
+      <h2 data-reveal>Dream it, live it, <em>remember it</em></h2>
+      <p class="lede" data-reveal style="max-width:50ch">Solo, as a couple, as a family or a group, in tented camps or lodges. Tell us which journey calls you, and when.</p>
+      <div data-reveal><button type="button" class="pill" data-enquire aria-haspopup="dialog" aria-controls="enquiry">Enquire</button></div>
     </section>
 
   </main>
@@ -217,88 +161,60 @@ const filters = [
   .dot[aria-current="true"]::before{opacity:1;transform:scale(1.25)}
   .hero-toggle{margin-left:8px}
   .home-hero .hero-copy{padding-bottom:88px}
-  .home-hero h1{max-width:18ch;letter-spacing:-.025em}
+  .home-hero h1{max-width:16ch;letter-spacing:-.025em}
   .home-hero h1 em{letter-spacing:0}
-  .home-hero .hero-actions{margin-top:30px}
-  .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+  .home-hero .lede{font-family:var(--font-display);font-style:italic}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:30px}
 
+  .about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:24px clamp(40px,7vw,120px);align-items:start;padding-block:var(--space-section-lg) 0}
+  .about h2{margin-top:8px}
+  .about-copy p{font-size:var(--text-body);color:var(--muted);max-width:60ch}
+  .about-copy p:first-child{font-size:var(--text-lede);line-height:1.6;color:var(--slate)}
+  .about-copy p+p{margin-top:18px}
+  .about-copy .text-link{margin-top:24px}
+
+  .collections{padding-top:var(--space-section-lg)}
   .chapters{display:grid;gap:24px}
   .chapter{position:relative;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;background:var(--slate);color:#f1f1f1}
-  .chapter:hover{color:#f1f1f1}
-  .chapter-media{position:relative;display:block;width:100%;height:clamp(260px,34vw,420px);overflow:hidden}
-  .chapter :global(img){position:absolute;inset:0;transition:transform 600ms var(--ease-out)}
-  .chapter-copy{position:relative;width:100%;padding:clamp(24px,3vw,40px);display:grid;gap:20px clamp(32px,5vw,96px);align-items:end}
-  @media(min-width:900px){.chapter-copy{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}}
-  .chapter-copy .kicker{display:block;margin-bottom:10px}
-  .chapter-name{display:block;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-h2);line-height:1.12;text-wrap:balance}
-  .chapter-note{display:block;max-width:40ch;font-size:var(--text-body);line-height:1.6;color:#dedede}
-  .chapter-count{display:block;margin-top:12px;font-size:var(--text-ui);color:#dedede}
-  .chapter-link{gap:12px;margin-top:24px}
-  .chapter:focus-visible{outline-offset:-5px}
+  .chapter-media{position:relative;display:block;width:100%;height:clamp(240px,30vw,400px);overflow:hidden}
+  .chapter-media :global(img){position:absolute;inset:0;transition:transform 600ms var(--ease-out)}
+  .chapter-copy{position:relative;padding:clamp(24px,3vw,40px);display:grid;gap:28px clamp(32px,5vw,96px);align-items:start}
+  @media(min-width:900px){.chapter-copy{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}}
+  .chapter .kicker{display:block;margin-bottom:10px;color:#f1f1f1}
+  .chapter .kicker::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--collection);box-shadow:0 0 0 2px #f1f1f1;margin-right:10px;vertical-align:1px}
+  .chapter-name{font-size:var(--text-h2);line-height:1.12;color:#f1f1f1}
+  .chapter-name a:hover{color:var(--tt-gold)}
+  .chapter-note{margin-top:16px;max-width:46ch;font-size:var(--text-body);line-height:1.6;color:#dedede}
+  .chapter-journeys{list-style:none;margin:0;padding:0;display:grid;gap:4px;counter-reset:j}
+  .chapter-journeys a{display:grid;gap:2px;padding:10px 0;color:#f1f1f1}
+  .cj-title{font-family:var(--font-display);font-size:var(--text-card);line-height:1.25;transition:color 200ms ease}
+  .cj-meta{font-size:var(--text-small);color:#b9b9b9}
+  .chapter-journeys a:hover .cj-title{color:var(--tt-gold)}
 
-  .panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(24px,4vw,56px);align-items:center}
-  .panel-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 20px;margin-top:30px}
+  .why h2{margin-top:8px}
+  .why-grid{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 32px}
+  .why-number{display:block;font-family:var(--font-display);font-size:var(--text-h3);line-height:1;color:var(--gold-text)}
+  .why-grid h3{margin-top:14px;font-size:var(--text-card);line-height:1.25}
+  .why-grid p{margin-top:10px;font-size:var(--text-small);line-height:1.65;color:var(--muted)}
 
-  /* Crossfade: the three panels share one grid cell, so the box never resizes between them. */
-  .panel-media,.panel-copy,.panel-links{display:grid;justify-items:start}
-  .panel-media>[data-panel],.panel-copy>[data-panel],.panel-links>[data-panel]{grid-area:1/1;width:100%;transition:opacity 250ms var(--ease-out),transform 250ms var(--ease-out),visibility 0s}
-  .panel-links>[data-panel]{width:auto}
-  .experiences [data-panel][data-off]{opacity:0;visibility:hidden;transition-delay:0s,0s,250ms}
-  .panel-media{isolation:isolate}
-  .panel-media{border-radius:6px;overflow:hidden}
-  .panel-media>[data-panel]{z-index:1;transition:opacity var(--image-fade-duration) var(--image-fade-easing)}
-  .panel-media>[data-panel][data-off]{visibility:visible;pointer-events:none;transition-delay:0s}
-  .experiences .panel-media>[data-panel="0"]{z-index:0;opacity:1}
-  .panel-copy>[data-panel][data-off]{transform:translateY(10px)}
-  /* Retire the old text immediately so two headings never ghost over each other. */
-  .panel-copy>[data-panel][data-off],.panel-links>[data-panel][data-off]{transition:none}
-  .experiences[data-instant="true"] [data-panel]{transition:none}
-  .panel-dots{display:flex;align-items:center;gap:0}
-  [data-panel-dot]{width:44px;height:44px;padding:0;border:0;background:transparent;display:grid;place-items:center}
-  [data-panel-dot]::before{content:'';width:10px;height:10px;border-radius:50%;border:1px solid #7a7a7a;background:transparent;transition:background-color 200ms ease,transform 200ms var(--ease-out)}
-  [data-panel-dot][aria-current="true"]::before{background:var(--slate);transform:scale(1.15)}
+  .seasons-teaser{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:24px clamp(40px,7vw,120px);align-items:end;padding-top:var(--space-section-lg)}
+  .seasons-teaser h2{margin-top:8px}
+  .seasons-teaser .text-link{margin-top:22px}
 
-  .journey-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-bottom:20px;margin-bottom:30px}
-  .chip{font-size:var(--text-ui);line-height:2;font-weight:600;padding:5px 20px;border-radius:40px;border:1px solid var(--rule);background:transparent;color:var(--muted);transition:background-color 250ms,color 250ms,border-color 250ms}
-  .chip[aria-pressed="true"]{background:var(--slate);border-color:var(--slate);color:var(--paper)}
-  .search{margin-left:auto;display:flex;align-items:center;gap:10px;border:1px solid var(--rule);border-radius:40px;padding:5px 18px;background:#fff;min-width:230px}
-  .search span{font-size:var(--text-ui);color:var(--muted)}
-  .search:focus-within{outline:2px solid var(--tt-gold);outline-offset:3px}
-  .search input{border:0;outline:0;background:transparent;font-size:var(--text-small);color:var(--ink);width:100%;min-width:0;min-height:32px}
-  .journey-grid{display:flex;gap:20px;padding:2px;overflow-x:auto;scrollbar-width:none;overflow-anchor:none;overscroll-behavior-x:contain}
-  .journey-grid::-webkit-scrollbar{display:none}
-  .journey-grid :global(.journey){flex:0 0 clamp(280px,30vw,380px)}
-  .journey-footer{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-top:22px}
-  .journey-footer .rule-link{min-height:44px;display:inline-flex;align-items:center;gap:8px}
-  #journey-count{font-variant-numeric:tabular-nums}
-  @media(max-width:700px){.journey-bar{gap:8px}.chip{padding:6px 16px;min-height:44px}.search{margin-left:0;width:100%;margin-top:6px}.journey-grid :global(.journey){flex-basis:min(82vw,340px)}}
+  [data-home] :is(.pill,.pill-ghost){transition:background-color 200ms ease,color 200ms ease,transform 160ms var(--ease-out)}
+  [data-home] .hero-toggle:active{transform:scale(.96)}
+  @media(hover:hover) and (pointer:fine){
+    .chapter:hover .chapter-media :global(img){transform:scale(1.035)}
+    .dot:hover::before{opacity:1}
+  }
+  @media(max-width:1100px){.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:800px){.about,.seasons-teaser{grid-template-columns:1fr}}
   @media(max-width:700px){
     .home-hero h1{line-height:1.1}
     .home-hero h1 em{display:block;margin-top:4px}
-    .home-hero .hero-actions{margin-top:26px}
-    .hero-actions{gap:10px}
     .chapter-name{font-size:var(--text-h3)}
-    .chapter-note{font-size:var(--text-body);line-height:1.6}
-    .purpose-card{padding:28px 24px}
-    .purpose-card .prose{font-size:var(--text-body);line-height:1.7}
+    .why-grid{grid-template-columns:1fr;gap:28px}
   }
-
-  .purpose{position:relative;min-height:540px;display:flex;align-items:center;overflow:hidden;background:var(--slate)}
-  .purpose :global(.purpose-bg){position:absolute;inset:0}
-  .purpose-inner{position:relative;width:100%;padding-block:clamp(48px,6vw,88px)}
-  .purpose-card{background:var(--slate);border-radius:6px;padding:clamp(26px,4vw,52px);max-width:940px;margin-left:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:clamp(22px,4vw,48px)}
-  .purpose-sub{margin-top:16px;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-h3);line-height:1.25;color:#f1f1f1}
-  [data-home] :is(.pill,.pill-ghost){transition:background-color 200ms ease,color 200ms ease,transform 160ms var(--ease-out)}
-  [data-home] :is(.hero-toggle,.playback):active{transform:scale(.96)}
-  [data-home] .rule-link{transition:color 200ms ease,border-color 200ms ease}
-  @media(hover:hover) and (pointer:fine){
-    .chapter:hover :global(img){transform:scale(1.035)}
-    .chapter:hover .chapter-link{color:var(--tt-gold);border-bottom-color:var(--tt-gold)}
-    .dot:hover::before{opacity:1}
-  }
-  @media(prefers-reduced-motion:reduce){
-    [data-home] :is(.hero-toggle,.playback):active{transform:none}
-    .chapter:hover :global(img){transform:none}
-  }
-  @media print{.hero-controls,.panel-dots,.playback{display:none}}
+  @media(prefers-reduced-motion:reduce){[data-home] .hero-toggle:active{transform:none}.chapter:hover .chapter-media :global(img){transform:none}}
+  @media print{.hero-controls,.playback{display:none}}
 </style>

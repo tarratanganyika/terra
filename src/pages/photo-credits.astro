@@ -1,7 +1,6 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
 import { credits } from '../content/credits';
-import { regionNames } from '../content/site';
 
 /** Group by the folder each photograph sits in, so the list reads by subject. */
 const sections = new Map<string, typeof credits>();
@@ -11,10 +10,10 @@ for (const credit of credits) {
 }
 const labels: Record<string, string> = {
   'destinations/coast': 'Indian Ocean photographs',
-  'destinations/north': regionNames.northern,
-  'destinations/south': regionNames.southern,
-  'destinations/west': regionNames.western,
-  'trekking': 'Kilimanjaro & Meru',
+  'destinations/north': 'Northern parks',
+  'destinations/south': 'Southern parks',
+  'destinations/west': 'Western parks',
+  'trekking': 'Kilimanjaro',
   'culture': 'People & culture',
   'wildlife': 'Wildlife',
 };

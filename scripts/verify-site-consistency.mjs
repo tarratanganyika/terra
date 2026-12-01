@@ -10,8 +10,8 @@ const widths = widthFlag ? widthFlag.slice(9).split(',').map(Number) : [1440, 39
 assert.ok(widths.every(width => Number.isInteger(width) && width >= 300 && width <= 2000), 'Viewport widths must be between 300 and 2000px');
 const base = process.env.CONSISTENCY_URL ?? 'http://127.0.0.1:3000';
 const routeFlag = process.argv.find(arg => arg.startsWith('--routes='));
-const routes = routeFlag ? routeFlag.slice(9).split(',') : ['/', '/destinations/northern-tanzania/', '/destinations/southern-tanzania/', '/destinations/western-tanzania/', '/itineraries/', '/itineraries/mahale-4-day/', '/terra-tanganyika/', '/contacts/', '/photo-credits/', '/cultural/', '/mt-trekking/', '/faqs/', '/travel-with-purpose/save-the-mountains/'];
-const dir = `.planning/2026-10-02-site-consistency/${baseline ? 'before' : routeFlag ? routes.includes('/coast-consistency-preview/') ? 'coast-preview' : 'route-audit' : widthFlag ? 'intermediate' : 'after'}`;
+const routes = routeFlag ? routeFlag.slice(9).split(',') : ['/', '/itineraries/', '/itineraries/katavi-gombe/', '/parks/', '/parks/kitulo/', '/when-to-go/', '/travel-information/', '/terra-tanganyika/', '/contacts/', '/photo-credits/'];
+const dir = `.planning/2026-12-01-catalogue-retransform/consistency-${baseline ? 'before' : routeFlag ? routes.includes('/coast-consistency-preview/') ? 'coast-preview' : 'route-audit' : widthFlag ? 'intermediate' : 'after'}`;
 await mkdir(dir, { recursive: true });
 const browser = await chromium.launch({ headless: true });
 const reports = [];

@@ -4,7 +4,7 @@ import { site } from '../content/site';
 <dialog id="enquiry" class="enquiry" aria-labelledby="enquiry-title">
   <button type="button" class="close" aria-label="Close">✕</button>
   <h2 id="enquiry-title" class="h-md">Let’s plan <em>your journey</em></h2>
-  <p class="note">Tell us the shape of the trip and we will come back with a route, not a catalogue.</p>
+  <p class="note">Tell us which journey, when you would like to travel and who is coming. We will come back to you with the details.</p>
   <form data-email={site.email}>
     <input name="name" placeholder="Name" aria-label="Name" autocomplete="name" required maxlength="100" />
     <input name="email" type="email" placeholder="Email" aria-label="Email" autocomplete="email" required maxlength="160" />
@@ -23,6 +23,11 @@ import { site } from '../content/site';
     if (!trigger) return;
     event.preventDefault();
     document.querySelector<HTMLDialogElement>('#site-drawer')?.close();
+    // A journey page names its journey, so the draft starts from it.
+    const journey = (trigger as HTMLElement).dataset.enquire ?? '';
+    form.dataset.journey = journey;
+    const message = form.querySelector<HTMLTextAreaElement>('textarea')!;
+    if (journey && !message.value.trim()) message.value = `I'd like to know more about the journey "${journey}".`;
     dialog.showModal();
     document.body.classList.add('no-scroll');
   });
@@ -37,7 +42,8 @@ import { site } from '../content/site';
     const data = new FormData(form);
     const value = (key: string) => String(data.get(key) || '').trim();
     const body = `Hello Terra Tanganyika,\n\n${value('message') || 'I would like to plan a journey to Tanzania.'}\n\n${value('name')}\n${value('email')}`;
-    location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent('Tanzania journey enquiry')}&body=${encodeURIComponent(body)}`;
+    const subject = form.dataset.journey ? `Enquiry: ${form.dataset.journey}` : 'Tanzania journey enquiry';
+    location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     close();
   });
 </script>

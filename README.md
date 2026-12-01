@@ -1,6 +1,6 @@
 # Terra Tanganyika Safaris
 
-A static Astro website with 12 main pages, a journey catalogue with 90 individual itinerary pages, a custom 404 page, locally hosted fonts and responsive WebP photographs. Page content is rendered at build time; small browser scripts handle navigation, catalogue filtering and email drafts.
+A static Astro website built around the Terra Tanganyika catalogue (*Undiscovered Tanzania and Classic — safari meets sea*): 8 journey pages in two collections, 17 park pages, a season chart, travel information, our story and contacts, plus a custom 404 page, locally hosted fonts and responsive WebP photographs. Page content is rendered at build time; small browser scripts handle navigation, the home slideshow and email drafts.
 
 ## Develop
 
@@ -61,36 +61,33 @@ All current image placements are filled. Any future design placeholder awaiting 
 
 Original website downloads, design screenshots and documents outside `src` and `public` are reference material, not build inputs. Duplicate public photographs and the retired WordPress `copy-assets.mjs` script are preserved locally under `old/assets-before-organization-2026-09-07/` (git-ignored). That script belongs to the archived migration workflow and should not be used to populate the current site.
 
-## Itineraries
+## Catalogue content
 
-The catalogue at `/itineraries/` and every `/itineraries/<slug>/` page are built from `src/content/itineraries`:
+Every journey, park, lodge, season and travel-information page is built from `src/content/catalogue`, transcribed from the English catalogue (`Terra_Tanganyika_Safari_Catalogue_EN.pdf`; the `…_Final.pdf` is the Italian edition of the same pages):
 
 ```text
-src/content/itineraries/
-├── index.ts        # Types, filter vocabulary, shared inclusions, derived helpers
-├── programmes.ts   # GENERATED — day-by-day, inclusions and price tiers, keyed by source slug
-├── northern.ts     # Editorial records: title, summary, overview, highlights, tags, image
-├── southern.ts
-├── western.ts
-├── coast.ts
-└── across.ts
+src/content/catalogue/
+├── index.ts        # Collections, "Why Tanzania", lookups, and build-time integrity checks
+├── journeys.ts     # The 8 journeys: collection, nickname, day-by-day, parks, lodges
+├── parks.ts        # The 17 park profiles
+├── lodges.ts       # The 16 hotels and lodges named in the journeys
+├── seasons.ts      # The park-by-month chart (catalogue p. 3)
+└── travel-info.ts  # Technical and useful information
 ```
 
-The region files are hand-written and are where copy changes belong. `programmes.ts` is rebuilt from
-the sourced catalogue by `npm run itineraries:data` (`scripts/build-itineraries.mjs`), which also holds
-the copy-correction rewrite table; edit the script rather than the generated file. A record carrying
-`status: 'draft'` is deliberately withheld — it appears in neither the catalogue nor the routes — and
-its `hold` field records why.
+Copy is edited from the catalogue only — no new facts — and written for travellers from anywhere (no Italy-specific flights, guides or visa lines). `index.ts` throws at build time on a broken park or lodge slug, a missing photograph, a season row without 12 months, or Italy-specific/weekday wording, so `npm run build` fails rather than shipping it.
+
+Removed pages (the regional destination pages, the 90 earlier itineraries, Kilimanjaro trekking, cultural encounters, FAQs, Save the Mountains) redirect with 301s from `public/_redirects`. The rules were generated from the previous build's route list; the generator is kept at `.planning/2026-12-01-catalogue-retransform/redirects-generator.mjs`.
 
 ## Verify
 
 ```sh
 npm run check
 npm run build
-npm run start
+npm run verify
 ```
 
-In another terminal, run `npm run verify`. The browser audit requires Playwright Chromium (`npx playwright install chromium` on a fresh machine). It checks all 12 main pages at phone, tablet and desktop widths, image loading, all four manifesto scenes, font/favicon/social image URLs, internal routes and anchors, navigation keyboard behavior, FAQs and the enquiry draft flow. Screenshots and a JSON report are saved under `.planning/2026-09-05-terra-rebuild/browser`. Set `TERRA_URL` to audit a different local preview URL and `TERRA_ARTIFACT_DIR` to choose a different report directory.
+`npm run verify` (`scripts/verify-catalogue.mjs`) reads `dist/` and fails on a broken internal link, a redirect whose target is missing or whose source is still a live page, old-story or Italy-specific copy, or anything other than 8 journey and 17 park pages. To test the redirects themselves, serve `dist/` with `npx wrangler dev` and request an old URL such as `/mt-trekking/`.
 
 ## Deploy
 
@@ -100,7 +97,7 @@ The existing Cloudflare Worker name is `terra`; `wrangler.toml` serves static as
 
 ## Enquiries
 
-The contact form prepares an email draft addressed to the team. Visitors review and send it in their email app, or copy the message. It does not submit to a backend or send mail automatically.
+The contact form prepares an email draft addressed to the team. On a journey page, Enquire starts the draft from that journey's name; `/contacts/?journey=<slug>` preselects it. Visitors review and send it in their email app, or copy the message. It does not submit to a backend or send mail automatically.
 
 ## Migration archive
 
