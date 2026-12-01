@@ -1,0 +1,81 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import '../styles/reveal.css';
+import { seasons, seasonLabels, type Season } from '../content/catalogue';
+
+const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const full = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const legend: Season[] = ['best', 'good', 'showers', 'rain'];
+---
+<SiteLayout title="When to go: Tanzania’s seasons, park by park" description="The best time to visit Tanzania, and a month-by-month season chart for every park and island on our journeys.">
+  <main id="main">
+    <section class="shell page-intro" data-enter>
+      <p class="kicker">Climate and seasons</p>
+      <h1>When to go <em>to Tanzania</em></h1>
+      <p>Tanzania has a tropical climate and can be visited comfortably all year round.</p>
+    </section>
+
+    <section class="shell climate">
+      <div class="climate-text" data-reveal>
+        <p>The best time to visit is <strong>July, August and September</strong>, the long dry season: the coolest, sunniest and least rainy months. From late <strong>December to February</strong>, the short dry season, travel is also excellent, especially to the coast, thanks to slightly higher temperatures.</p>
+        <p>The months in between are not to be avoided. Expect longer or shorter spells of rain during the day, especially in the parks, and come prepared. The long rains roughly cover <strong>April and May</strong>, when temperatures are a little lower; the short rains run from about <strong>October or November to mid-December</strong>.</p>
+        <p>In fact the months of heavy rain are when the land is at its greenest and the concentration of animals reaches its peak — especially during the long rains.</p>
+      </div>
+    </section>
+
+    <section class="shell chart-section" aria-labelledby="chart-title">
+      <div class="chart-head" data-reveal>
+        <h2 class="h-sm" id="chart-title">Park by park, month by month</h2>
+        <ul class="legend">{legend.map(key => <li data-season={key}><span class="swatch"></span>{seasonLabels[key]}</li>)}</ul>
+      </div>
+      <div class="chart-scroll" tabindex="0" role="region" aria-labelledby="chart-title">
+        <table class="chart">
+          <thead><tr><th scope="col">Park</th>{months.map((month, index) => <th scope="col"><abbr title={full[index]}>{month}</abbr></th>)}</tr></thead>
+          <tbody>
+            {seasons.map(row => (
+              <tr>
+                <th scope="row">{row.park ? <a href={`/parks/${row.park}/`}>{row.name}</a> : row.name}</th>
+                {row.months.map(season => <td data-season={season}><span class="visually-hidden">{seasonLabels[season]}</span></td>)}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="note chart-note">Kitulo is the exception that proves the rule: its wildflowers bloom in the rains, from December to April, and mist covers the plateau from June to August.</p>
+    </section>
+
+    <section class="cta">
+      <h2 class="h-md">Found <em>your month?</em></h2>
+      <div class="cta-row"><a class="pill" href="/itineraries/">See the journeys</a><button type="button" class="pill-ghost" data-enquire>Enquire</button></div>
+    </section>
+  </main>
+</SiteLayout>
+
+<script>
+  import { initReveals } from '../scripts/reveal';
+  initReveals(document.querySelector<HTMLElement>('#main')!);
+</script>
+
+<style>
+  .climate-text{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px}
+  .climate-text p{font-size:var(--text-body);color:var(--muted)}
+  .climate-text strong{color:var(--slate);font-weight:600}
+  .chart-section{padding-block:var(--space-section-half)}
+  .chart-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 40px;margin-bottom:20px}
+  .legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0;padding:0;list-style:none;font-size:var(--text-label);color:var(--muted)}
+  .legend li{display:inline-flex;align-items:center;gap:8px}
+  .swatch{width:14px;height:14px;border-radius:3px;background:var(--season)}
+  /* Positioned, so the visually hidden cell labels are clipped by the scroll box instead of widening the page. */
+  .chart-scroll{position:relative;overflow-x:auto;border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow)}
+  .chart-scroll:focus-visible{outline-offset:2px}
+  .chart{width:100%;min-width:720px;border-collapse:separate;border-spacing:3px;font-size:var(--text-small)}
+  .chart th{font-weight:500;color:var(--slate);text-align:left;padding:8px 12px;white-space:nowrap}
+  .chart thead th{font-size:var(--text-label);font-weight:500;color:var(--muted);text-align:center}
+  .chart thead th:first-child{text-align:left}
+  .chart abbr{text-decoration:none}
+  .chart tbody th{position:sticky;left:0;background:var(--card);z-index:1}
+  .chart tbody th a:hover{color:var(--accent)}
+  .chart td{background:var(--season);height:34px;min-width:38px;border-radius:3px}
+  .chart-note{margin-top:16px;max-width:70ch}
+  @media(max-width:900px){.climate-text{grid-template-columns:1fr}}
+</style>

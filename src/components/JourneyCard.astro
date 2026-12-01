@@ -1,70 +1,46 @@
 ---
 import Photo from './Photo.astro';
-import { shortLabels, priceLabel, comfortLabels, type Journey } from '../content/itineraries';
+import { collections, park, shortName, type Journey } from '../content/catalogue';
 
-interface Props { journey: Journey; index: number; hidden?: boolean; featured?: boolean }
-const { journey, index, hidden = false, featured = false } = Astro.props;
-
-// Blueprint: never more than two tags on a card.
-const tags = journey.experience.slice(0, 2).map(tag => shortLabels[tag]).join(' & ');
-const meta = [
-  `Starts ${journey.startLabel}`,
-  journey.accommodation?.label ?? comfortLabels[journey.comfort],
-].join(' · ');
+interface Props { journey: Journey; index: number }
+const { journey, index } = Astro.props;
+// Escapora's package card lists three or four inclusions; ours lists the parks, and the journey page has the rest.
+const stops = journey.parks.map(slug => shortName(park(slug).name));
+const shown = stops.length > 4 ? [...stops.slice(0, 3), `and ${stops.length - 3} more`] : stops;
 ---
-<article
-  class:list={['jcard', { journey: featured }]}
-  hidden={hidden}
-  data-journey
-  data-region={journey.region}
-  data-experience={journey.experience.join(' ')}
-  data-duration={journey.durationBand}
-  data-start={journey.start}
-  data-comfort={journey.comfort}
-  data-transport={journey.transport.join(' ')}
-  data-days={journey.days}
-  data-text={featured ? `${journey.title} ${journey.regionLabel} ${journey.destinations.join(' ')} ${journey.summary}`.toLowerCase() : undefined}
->
+<article class="jcard" data-collection={journey.collection}>
   <a href={`/itineraries/${journey.slug}/`}>
     <div class="jcard-media" data-reveal="photo">
-    {journey.image
-      ? <Photo name={journey.image} alt={journey.alt ?? journey.title} position={journey.imagePosition} class="jcard-image" eager={index < 3} sizes="(max-width:700px) 92vw, (max-width:1100px) 46vw, 31vw" widths={[400, 640, 900]} />
-      : <div class="jcard-placeholder jcard-image" aria-hidden="true"><span class="jcard-placeholder-name">{journey.destinations[0]}</span><span class="kicker">{journey.regionLabel}</span></div>}
-      <span class="jcard-duration">{journey.days === 1 ? '1 day' : `${journey.days} days`}</span>
+      <Photo name={journey.image} alt={journey.alt} position={journey.position} class="jcard-image" eager={index < 3} sizes="(max-width:700px) 92vw, (max-width:1100px) 46vw, 31vw" widths={[400, 640, 900]} />
+      <span class="jcard-badge"><span class="collection-label">{collections[journey.collection].name}</span></span>
     </div>
     <div class="jcard-body">
-    <p class="kicker jcard-tags">{journey.regionLabel}</p>
-    <h3 class="card-name">{journey.title}</h3>
-    <p class="jcard-meta">{meta}</p>
-    <p class="jcard-summary">{journey.summary}</p>
-    <p class="jcard-experience">{tags}</p>
-    <div class="jcard-footer"><p class="jcard-price">{priceLabel(journey)}</p>
-    <span class="jcard-action">View itinerary <span aria-hidden="true">→</span></span></div>
+      <p class="jcard-duration">{journey.days} Days / {journey.nights} Nights</p>
+      <h3 class="card-name">{journey.title}</h3>
+      <ul class="ticks jcard-stops">{shown.map(name => <li>{name}</li>)}</ul>
+      <span class="pill jcard-action">View itinerary <span aria-hidden="true">→</span></span>
     </div>
   </a>
 </article>
 
 <style>
-  .jcard{min-width:0;background:var(--card);border-radius:6px;box-shadow:0 0 0 1px rgb(0 0 0 / .08),0 2px 4px rgb(0 0 0 / .025)}
-  .jcard a{display:flex;flex-direction:column;height:100%;color:inherit;border-radius:6px}
+  .jcard{min-width:0;background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .jcard a{display:flex;flex-direction:column;height:100%;color:inherit;border-radius:var(--radius)}
   .jcard a:hover{color:inherit}
-  .jcard-media{position:relative;border-radius:6px 6px 0 0;overflow:hidden;outline:1px solid rgb(0 0 0 / .08);outline-offset:-1px}
-  .jcard :global(.jcard-image){width:100%;aspect-ratio:3/2;object-fit:cover}
-  .jcard-duration{position:absolute;top:14px;left:14px;padding:6px 11px;border-radius:3px;background:var(--paper);color:var(--slate);font-size:var(--text-label);line-height:1.5;font-weight:600;font-variant-numeric:tabular-nums}
-  .jcard-body{display:flex;flex:1;flex-direction:column;padding:22px 24px 20px}
-  .jcard-tags{font-size:var(--text-label);color:var(--accent)}
-  .jcard .card-name{margin-top:7px;font-size:var(--text-card);line-height:1.2}
-  .jcard a:hover .card-name{color:var(--brown)}
-  .jcard-meta{margin-top:12px;font-size:var(--text-label);line-height:1.6;color:var(--muted)}
-  .jcard-summary{margin-top:14px;font-size:var(--text-small);line-height:1.65;color:var(--muted)}
-  .jcard-experience{margin-top:16px;margin-bottom:22px;font-size:var(--text-label);color:var(--muted)}
-  .jcard-footer{margin-top:auto;padding-top:16px}
-  .jcard-price{font-size:var(--text-label);color:var(--muted)}
-  .jcard-action{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;font-size:var(--text-label);font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
-  .jcard-action>span{font-size:1.25rem;font-weight:400;transition:transform 200ms var(--ease-out)}
-  @media(hover:hover) and (pointer:fine){.jcard a:hover .jcard-action>span{transform:translateX(4px)}}
-  .jcard-placeholder{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:50px 24px 24px;text-align:center;background:repeating-linear-gradient(135deg,transparent,transparent 20px,rgb(82 58 20 / .035) 20px,rgb(82 58 20 / .035) 21px),#e9e4da;color:var(--brown)}
-  .jcard-placeholder-name{font-family:var(--font-display);font-size:var(--text-card);line-height:1.2;text-wrap:balance}
-  .jcard-placeholder .kicker{font-size:var(--text-label);color:var(--accent)}
-  @media(max-width:700px){.jcard-body{padding:20px}.jcard .card-name{font-size:var(--text-card)}}
+  .jcard-media{position:relative;border-radius:var(--radius) var(--radius) 0 0;overflow:hidden}
+  .jcard :global(.jcard-image){width:100%;aspect-ratio:8/5;object-fit:cover;transition:transform 600ms var(--ease-out)}
+  .jcard-badge{position:absolute;top:16px;left:16px;padding:4px 14px;border-radius:100px;background:#fff}
+  .jcard-body{display:flex;flex:1;flex-direction:column;padding:28px 32px 32px}
+  .jcard-duration{font-size:var(--text-small);color:var(--muted);font-variant-numeric:tabular-nums}
+  .jcard .card-name{margin-top:12px}
+  .jcard-stops{margin:22px 0 28px}
+  .jcard-action{align-self:flex-start;margin-top:auto}
+  .jcard-action>span{transition:transform 200ms var(--ease-out)}
+  @media(hover:hover) and (pointer:fine){
+    .jcard a:hover :global(.jcard-image){transform:scale(1.04)}
+    .jcard a:hover .jcard-action{background:var(--tt-gold-hover)}
+    .jcard a:hover .jcard-action>span{transform:translateX(3px)}
+  }
+  @media(prefers-reduced-motion:reduce){.jcard a:hover :global(.jcard-image){transform:none}}
+  @media(max-width:700px){.jcard-body{padding:24px}}
 </style>

@@ -1,0 +1,21 @@
+---
+import { seasonLabels, type SeasonRow } from '../content/catalogue';
+
+interface Props { row: SeasonRow }
+const { row } = Astro.props;
+const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+---
+<ol class="season-strip" aria-label={`${row.name}, month by month`}>
+  {row.months.map((season, index) => (
+    <li data-season={season}>
+      <span class="month" aria-hidden="true">{months[index].slice(0, 1)}</span>
+      <span class="visually-hidden">{months[index]}: {seasonLabels[season]}</span>
+    </li>
+  ))}
+</ol>
+
+<style>
+  .season-strip{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;list-style:none;margin:0;padding:0}
+  .season-strip li{display:grid;place-items:center;height:44px;border-radius:4px;background:var(--season)}
+  .month{font-size:var(--text-label);font-weight:600;color:var(--season-ink)}
+</style>

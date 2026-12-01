@@ -3,264 +3,65 @@ import SiteLayout from '../../layouts/SiteLayout.astro';
 import Photo from '../../components/Photo.astro';
 import JourneyCard from '../../components/JourneyCard.astro';
 import '../../styles/reveal.css';
-import { regions } from '../../content/site';
-import {
-  recommended, regionLabels, experienceLabels, durationLabels,
-  startLabels, comfortLabels, transportLabels,
-  type Region, type Experience, type DurationBand, type Start, type Comfort, type Transport,
-} from '../../content/itineraries';
+import { collections, journeysIn, type Collection } from '../../content/catalogue';
 
-const PAGE = 12;
-
-const shortcuts = [
-  { label: 'The Great Migration', line: 'Follow the herds across the northern plains.', filter: 'experience:migration', image: 'wildlife/wildebeest-river-crossing.jpg', alt: 'Wildebeest crowding a river crossing below a dusty bank' },
-  { label: 'Remote Southern Wild', line: 'Rivers, predators and wide-open wilderness.', filter: 'region:southern', image: 'destinations/south/lion-ruaha.jpg', alt: 'A lion at a waterhole in Ruaha' },
-  { label: 'Mountains & Highlands', line: 'Kilimanjaro, Meru and Tanzania’s green highlands.', filter: 'experience:mountains', image: 'trekking/kilimanjaro.jpg', alt: 'Kilimanjaro above the cloud line' },
-  { label: 'Chimps & Tanganyika', line: 'Forest trails and remote lake shores.', filter: 'experience:chimpanzees', image: 'destinations/west/lake-tanganyika.jpg', alt: 'Forested hills meeting Lake Tanganyika' },
-  { label: 'Grand Journeys', line: 'Combine more than one side of Tanzania.', filter: 'duration:15+', image: 'safari/safari-aircraft.jpg', alt: 'A light aircraft on a bush airstrip' },
-];
-
-const regionTabs: ({ value: 'all'; label: string } | { value: Region; label: string })[] = [
-  { value: 'all', label: 'All journeys' },
-  ...regions.map(region => ({ value: region.key, label: region.name })),
-  { value: 'across', label: regionLabels.across },
-];
-
-const filterGroups = [
-  { name: 'experience', label: 'Experience', options: [...Object.entries(experienceLabels) as [Experience, string][], ['mountains', 'Mountains & highlands']] },
-  { name: 'duration', label: 'Duration', options: Object.entries(durationLabels) as [DurationBand, string][] },
-  { name: 'start', label: 'Starting point', options: Object.entries(startLabels) as [Start, string][] },
-  { name: 'comfort', label: 'Comfort', options: Object.entries(comfortLabels) as [Comfort, string][] },
-  { name: 'transport', label: 'Travel mode', options: Object.entries(transportLabels) as [Transport, string][] },
-];
+const order: Collection[] = ['undiscovered', 'classic'];
 ---
 <SiteLayout
   hero
-  title="Tanzania Safari Itineraries"
-  description="Find your way through Tanzania. Browse every journey we run by region, style and length — from a single day in the wild to mountains, savannah and coast."
+  title="Itineraries: Undiscovered Tanzania and Tanzania Classic"
+  description="Eight journeys in two collections: the little-known parks of Undiscovered Tanzania, and the Classic north and Zanzibar. Safari meets sea."
 >
   <main id="main">
-
     <section class="hero cat-hero">
-      <Photo name="wildlife/leopard-resting-on-rock.jpg" alt="A leopard resting on a rock amid tall grass" class="cover" position="58% 30%" eager sizes="100vw" widths={[800, 1280, 1920]} />
+      <Photo name="safari/vehicle-with-elephants.jpg" alt="A safari vehicle watching elephants in the Tanzanian bush" class="cover" position="50% 55%" eager sizes="100vw" widths={[800, 1280, 1800]} />
       <div class="hero-scrim"></div>
       <div class="hero-copy">
-        <p class="kicker on-image">Itineraries</p>
-        <h1 style="max-width:16ch">Find your way through <em>Tanzania</em></h1>
-        <p class="lede" style="max-width:52ch">From a single day in the wild to a journey across mountains, savannah and coast, explore routes shaped around the way you want to travel.</p>
-        <div class="cta-row hero-actions">
-          <button type="button" class="pill" data-enquire>Plan a private journey</button>
-          <a class="rule-link light" href="#journeys">Explore the journeys <span aria-hidden="true">↓</span></a>
+        <p class="kicker on-image">Our journeys</p>
+        <h1 style="max-width:18ch">Undiscovered Tanzania <em>and Classic</em></h1>
+        <p class="lede" style="max-width:52ch">Safari meets sea. Eight journeys to dream, to live, and to remember — five into the Tanzania few people see, three through the Tanzania everyone dreams of.</p>
+        <nav class="hero-links" aria-label="Collections">
+          {order.map(key => <a class="hero-index" href={`#${key}`}>{collections[key].name}<span aria-hidden="true">↓</span></a>)}
+        </nav>
+      </div>
+    </section>
+
+    {order.map((key, chapter) => (
+      <section id={key} class="shell collection" data-collection={key} aria-labelledby={`${key}-title`}>
+        <div class="section-head" data-reveal>
+          <p class="collection-label">{collections[key].tagline}</p>
+          <h2 class="h-md" id={`${key}-title`}>{collections[key].name}</h2>
+          <div class="collection-intro">{collections[key].intro.map(line => <p>{line}</p>)}</div>
         </div>
-      </div>
-    </section>
-
-    <section class="shell pt-md" aria-labelledby="inspiration-title">
-      <div class="section-heading" data-reveal>
-        <div><p class="kicker">A little inspiration</p><h2 class="h-md" id="inspiration-title">Begin with <em>what calls you</em></h2></div>
-        <p class="note">Follow a feeling. We’ll help you find the route.</p>
-      </div>
-      <div class="shortcuts">
-        {shortcuts.map(shortcut => (
-          <a class="shortcut" data-shortcut={shortcut.filter} href={`?${shortcut.filter.split(':').map(encodeURIComponent).join('=')}#journeys`}>
-            <span class="shortcut-media" data-reveal="photo"><Photo name={shortcut.image} alt={shortcut.alt} class="shortcut-image" sizes="(max-width:700px) 62vw, (max-width:1000px) 30vw, 18vw" widths={[400, 640]} /></span>
-            <span class="shortcut-label">{shortcut.label}<span aria-hidden="true">→</span></span>
-            <span class="shortcut-line">{shortcut.line}</span>
-          </a>
-        ))}
-      </div>
-    </section>
-
-    <section id="journeys" class="shell pt-lg">
-      <div class="section-heading collection-heading" data-reveal>
-        <div><p class="kicker">Your journey, your way</p><h2 class="h-md" id="collection-title">Explore all <em>journeys</em></h2></div>
-        <p class="note">Choose your corner of Tanzania, then find the pace and places that feel right.</p>
-      </div>
-    </section>
-
-    <div class="finder">
-      <div class="shell">
-        <div class="finder-bar">
-          <div class="tabs" role="group" aria-label="Filter journeys by region">
-            {regionTabs.map((tab, index) => (
-              <button type="button" class="tab" data-region-tab={tab.value} aria-pressed={index === 0 ? 'true' : 'false'} aria-controls="journeys-grid"><span>{tab.label}</span><span class="region-count">{tab.value === 'all' ? recommended.length : recommended.filter(journey => journey.region === tab.value).length}</span></button>
-            ))}
-          </div>
-          <button type="button" class="filter-toggle pill-ghost" aria-expanded="false" aria-controls="filter-sheet" aria-haspopup="dialog">Filter & sort <span class="filter-total" hidden></span></button>
-          <div class="filters" id="filters">
-            {filterGroups.map(group => (
-              <label class="field">
-                <span>{group.label}</span>
-                <select name={group.name}>
-                  <option value="all">Any</option>
-                  {group.options.map(([value, label]) => <option value={value}>{label}</option>)}
-                </select>
-              </label>
-            ))}
-            <label class="field">
-              <span>Sort</span>
-              <select name="sort">
-                <option value="recommended">Recommended</option>
-                <option value="short">Shortest first</option>
-                <option value="long">Longest first</option>
-              </select>
-            </label>
-            <button type="button" class="pill sheet-done">Show results</button>
-          </div>
+        <div class="grid-journeys">
+          {journeysIn(key).map((journey, index) => <JourneyCard journey={journey} index={chapter === 0 ? index : 9} />)}
         </div>
-        <div class="finder-status">
-          <p class="note" id="result-count" aria-live="polite">Showing {Math.min(PAGE, recommended.length)} of {recommended.length} journeys</p>
-          <button type="button" class="clear" hidden>Reset filters <span aria-hidden="true">↺</span></button>
-        </div>
-      </div>
-    </div>
+      </section>
+    ))}
 
-    <dialog id="filter-sheet" class="filter-sheet" aria-labelledby="filter-sheet-title">
-      <div class="sheet-header"><h2 class="h-sm" id="filter-sheet-title">Find your journey</h2><button type="button" class="sheet-close" aria-label="Close filters">×</button></div>
-      <div class="sheet-fields"></div>
-    </dialog>
-
-    <section class="shell pt-half">
-      <div class="grid-journeys" id="journeys-grid">
-        {recommended.map((journey, index) => <JourneyCard journey={journey} index={index} hidden={index >= PAGE} />)}
-      </div>
-      <div class="empty" hidden><h3 class="h-sm">A different path?</h3><p class="note">No journey matches this combination. Try fewer filters, or let us shape a route around you.</p><div class="cta-row"><button type="button" class="pill-ghost" data-reset>Reset filters</button><button type="button" class="pill" data-enquire>Plan a private journey</button></div></div>
-      <div class="more-row">
-        <button type="button" class="pill-ghost" id="show-more">Show more journeys</button>
-      </div>
+    <section class="cta">
+      <h2 class="h-md">Your journey, <em>your dates</em></h2>
+      <p class="lede">Every journey runs with a professional local guide. Tell us when you would like to travel and who is coming.</p>
+      <div class="cta-row"><button type="button" class="pill" data-enquire>Enquire</button><a class="text-link" href="/when-to-go/">When to go <span aria-hidden="true">→</span></a></div>
     </section>
-
-    <section class="cta" data-reveal>
-      <p class="kicker gold">Tailor-made Tanzania</p>
-      <h2 style="max-width:22ch;margin-top:12px">The right journey may be the one <em>we build with you</em></h2>
-      <p class="lede">Tell us how long you have, what you want to experience and how you like to travel. We will shape the route, pace and places around you.</p>
-      <div class="cta-row">
-        <button type="button" class="pill" data-enquire>Start planning</button>
-        <a class="rule-link" href="/contacts/">Talk to a travel specialist <span aria-hidden="true">→</span></a>
-      </div>
-    </section>
-
-    <div class="plan-dock" data-hidden>
-      <button type="button" class="pill" data-enquire>Plan my journey</button>
-    </div>
-
   </main>
 </SiteLayout>
 
 <script>
-  import '../../scripts/journey-finder';
   import { initReveals } from '../../scripts/reveal';
-
   initReveals(document.querySelector<HTMLElement>('#main')!);
-
-  // The phone dock repeats the page's own planning buttons, so it stays away while the hero's
-  // are on screen and from the closing call to action onwards.
-  const dock = document.querySelector<HTMLElement>('.plan-dock')!;
-  const heroActions = document.querySelector('.hero-actions')!;
-  let heroShown = true;
-  let closingReached = false;
-  const dockWatch = new IntersectionObserver(entries => {
-    for (const entry of entries) {
-      if (entry.target === heroActions) heroShown = entry.isIntersecting;
-      else closingReached = entry.isIntersecting || entry.boundingClientRect.top < 0;
-    }
-    dock.toggleAttribute('data-hidden', heroShown || closingReached);
-  });
-  dockWatch.observe(heroActions);
-  dockWatch.observe(document.querySelector('.cta .cta-row')!);
 </script>
 
 <style>
   .cat-hero{min-height:var(--hero-page)}
-  .hero-actions{justify-content:flex-start;margin-top:30px}
-  .section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px 40px}
-  .section-heading h2{margin-top:8px}
-  .section-heading>.note{max-width:32ch}
-  .shortcuts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin-top:28px}
-  .shortcut{display:block;min-width:0;color:inherit;border-radius:4px}
-  .shortcut-media{display:block;border-radius:4px;overflow:hidden}
-  .shortcut :global(.shortcut-image){width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px;outline:1px solid rgb(0 0 0 / .1);outline-offset:-1px}
-  .shortcut-label{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:12px;font-family:var(--font-display);font-variation-settings:'opsz' 11;font-size:var(--text-body);line-height:1.3;color:var(--slate)}
-  .shortcut-label>span{font-family:var(--font-sans);font-size:var(--text-ui);color:var(--muted);transition:transform 200ms var(--ease-out)}
-  .shortcut:hover .shortcut-label{color:var(--brown)}
-  @media(hover:hover) and (pointer:fine){.shortcut:hover .shortcut-label>span{transform:translate(2px,-2px)}}
-  .shortcut-line{display:block;margin-top:8px;font-size:var(--text-ui);line-height:1.6;color:var(--muted)}
-  #journeys{scroll-margin-top:20px}
-  .finder{position:sticky;top:var(--header-h);z-index:900;background:var(--paper);margin-top:28px;box-shadow:0 8px 16px rgb(0 0 0 / .025)}
-  .finder-bar{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px}
-  .tabs{display:flex;gap:22px;width:100%;overflow-x:auto;scrollbar-width:thin}
-  .tab{position:relative;display:inline-flex;flex-shrink:0;align-items:center;gap:8px;border:0;background:transparent;min-height:58px;padding:12px 0;font-size:var(--text-ui);line-height:1.4;font-weight:600;white-space:nowrap;color:var(--muted);transition:color 150ms ease}
-  /* The gold rule draws in under the chosen region as it retracts from the last one. */
-  .tab::after{content:'';position:absolute;inset:auto 0 0;height:2px;background:var(--tt-gold);transform:scaleX(0);transform-origin:left;transition:transform 250ms var(--ease-out)}
-  .tab:hover{color:var(--slate)}
-  .tab[aria-pressed='true']{color:var(--slate)}
-  .tab[aria-pressed='true']::after{transform:none}
-  .tab:focus-visible{outline-offset:-3px}
-  .region-count{font-size:var(--text-label);font-weight:400;font-variant-numeric:tabular-nums;color:var(--muted)}
-  .tab[aria-pressed='true'] .region-count{background:var(--slate);color:white;border-radius:20px;padding:2px 6px}
-  .filter-toggle{display:none}
-  .filters{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;width:100%;padding-block:18px 12px}
-  .field{display:flex;min-width:0;flex-direction:column;gap:5px;font-size:var(--text-label);font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-  .field select{width:100%;border:1px solid var(--rule);border-radius:4px;background-color:var(--card);color:var(--slate);font-size:var(--text-ui);font-weight:400;padding:8px 28px 8px 10px;min-height:44px;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:right 13px top 52%,right 8px top 52%;background-size:5px 5px;background-repeat:no-repeat;text-overflow:ellipsis}
-  .finder-status{display:flex;align-items:center;justify-content:space-between;gap:8px 20px;min-height:44px;padding-bottom:10px}
-  #result-count{font-size:var(--text-ui);font-variant-numeric:tabular-nums}
-  .clear{flex-shrink:0;display:inline-flex;align-items:center;gap:6px;min-height:44px;border:0;background:transparent;padding:8px 0;font-size:var(--text-ui);font-weight:600;color:var(--slate);text-decoration:underline;text-underline-offset:4px}
-  .clear:hover{color:var(--brown)}
-  .grid-journeys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px}
-  .empty{padding:clamp(28px,4vw,56px);background:var(--card);border-radius:6px;text-align:center}
-  .empty .note{max-width:48ch;margin:16px auto 0}
-  .empty .cta-row{margin-top:24px}
-  .more-row{margin-top:36px;display:flex;justify-content:center}
-  .sheet-done,.plan-dock{display:none}
-  .filter-sheet{width:100%;max-width:100%;max-height:85dvh;margin:auto 0 0;padding:22px var(--pad) calc(22px + env(safe-area-inset-bottom));border:0;border-top:1px solid var(--rule);border-radius:16px 16px 0 0;background:var(--paper);color:var(--ink);box-shadow:0 -8px 28px rgb(0 0 0 / .15);transition:transform 500ms var(--ease-drawer)}
-  .filter-sheet::backdrop{background:rgb(22 26 29 / .5);transition:opacity 500ms var(--ease-drawer)}
-  /* The sheet rises from the bottom edge. Browsers that keep a closing dialog on top also let it leave that way. */
-  @starting-style{
-    .filter-sheet[open]{transform:translateY(100%)}
-    .filter-sheet[open]::backdrop{opacity:0}
-  }
-  @supports (overlay:auto){
-    .filter-sheet{transition:transform 500ms var(--ease-drawer),overlay 500ms allow-discrete,display 500ms allow-discrete}
-    .filter-sheet::backdrop{transition:opacity 500ms var(--ease-drawer),overlay 500ms allow-discrete,display 500ms allow-discrete}
-    .filter-sheet:not([open]){transform:translateY(100%)}
-    .filter-sheet:not([open])::backdrop{opacity:0}
-  }
-  .sheet-header{display:flex;align-items:center;justify-content:space-between;gap:14px}
-  .sheet-header h2{font-size:var(--text-h3)}
-  .sheet-close{display:grid;place-items:center;flex-shrink:0;width:44px;height:44px;border:1px solid var(--rule);border-radius:50%;background:transparent;color:var(--slate);font-size:var(--text-h3);line-height:1}
-  @media(max-width:1100px){.tabs{gap:18px}.tab{font-size:var(--text-label)}.filters{gap:10px}.field select{font-size:var(--text-label)}}
-  @media(max-width:1000px){
-    .section-heading{display:block}
-    .section-heading>.note{margin-top:14px;max-width:36ch}
-    .shortcuts{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-    /* Run the region strip to the screen edge, so a clipped tab reads as more to scroll. */
-    .tabs{flex:0 0 calc(100% + var(--pad) * 2);width:calc(100% + var(--pad) * 2);margin-inline:calc(var(--pad) * -1);padding-inline:var(--pad);scroll-padding-inline:var(--pad)}
-    .grid-journeys{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .filters{grid-template-columns:repeat(3,minmax(0,1fr))}
-  }
-  @media(max-width:700px){
-    .cat-hero{min-height:min(80svh,680px)}
-    .hero-actions .pill,.hero-actions .pill-ghost{flex:1 1 auto}
-    .shortcuts{display:flex;gap:16px;overflow-x:auto;margin-inline:calc(var(--pad) * -1);padding:2px var(--pad) 14px;scroll-snap-type:x mandatory;scroll-padding-inline:var(--pad);scrollbar-width:thin}
-    .shortcut{flex:0 0 62vw;scroll-snap-align:start}
-    .shortcut-label{font-size:var(--text-body)}
-    .shortcut-line{font-size:var(--text-small)}
-    .finder>.shell{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:12px}
-    .finder-bar{display:contents}
-    .tabs{order:0;gap:20px;scrollbar-width:none}
-    .tab{min-height:52px;font-size:var(--text-ui)}
-    .filter-toggle{order:1;display:inline-flex;align-items:center;gap:8px;min-width:0;min-height:44px;padding:8px 12px;margin-block:10px;font-size:var(--text-label)}
-    .filter-total{display:grid;place-items:center;min-width:20px;height:20px;border-radius:50%;background:var(--slate);color:white;font-variant-numeric:tabular-nums}
-    .finder-status{order:2;display:contents}
-    #result-count{order:2;font-size:var(--text-label)}
-    .clear{order:3;margin-left:auto;min-height:40px;font-size:var(--text-label);padding-top:0}
-    .filters{display:none}
-    .filter-sheet .filters{display:grid;grid-template-columns:1fr 1fr;gap:18px 16px;padding-top:20px;padding-bottom:0}
-    .filter-sheet .field select{font-size:var(--text-small);min-height:46px}
-    .sheet-done{display:inline-flex;grid-column:1 / -1;width:100%;margin-top:8px}
-    .grid-journeys{grid-template-columns:1fr;gap:24px}
-    .plan-dock{display:block;position:fixed;right:var(--pad);bottom:calc(14px + env(safe-area-inset-bottom));z-index:800;transition:transform 400ms var(--ease-drawer),visibility 0s}
-    .plan-dock[data-hidden]:not(:focus-within){visibility:hidden;transform:translateY(calc(100% + 14px + env(safe-area-inset-bottom)));transition:transform 400ms var(--ease-drawer),visibility 0s 400ms}
-    .plan-dock .pill{min-width:0;padding:12px 20px;font-size:var(--text-ui);box-shadow:0 4px 16px rgb(22 26 29 / .3)}
-  }
+  .hero-links{display:flex;flex-wrap:wrap;justify-content:center;gap:0 36px}
+  .collection{padding-block:var(--space-section-half)}
+  .collection h2{margin-top:14px}
+  .collection-intro p{margin-top:20px;font-size:var(--text-body);line-height:1.7;color:var(--muted)}
+  .collection-intro p+p{margin-top:12px}
+  /* Three across, the last row centred, as on the home page. */
+  .grid-journeys{display:flex;flex-wrap:wrap;justify-content:center;gap:32px 24px}
+  .grid-journeys>:global(*){flex:0 1 calc((100% - 48px) / 3)}
+  @media(max-width:1100px){.grid-journeys>:global(*){flex-basis:calc((100% - 24px) / 2)}}
+  @media(max-width:700px){.cat-hero{min-height:min(80svh,680px)}.grid-journeys>:global(*){flex-basis:100%}}
 </style>

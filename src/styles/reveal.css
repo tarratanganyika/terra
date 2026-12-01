@@ -26,7 +26,7 @@
 
 /* Full-bleed photographs wait framed inside the content column, then open out to the page edges. The picture holds still. */
 [data-reveal="wide"][data-reveal-state] { opacity: 1; transform: none; }
-[data-reveal="wide"][data-reveal-state="pending"] { clip-path: inset(0 max(var(--pad), (100% - var(--shell)) / 2 + var(--pad)) round 6px); }
+[data-reveal="wide"][data-reveal-state="pending"] { clip-path: inset(0 max(var(--pad), (100% - var(--shell)) / 2 + var(--pad)) round var(--radius)); }
 [data-reveal="wide"][data-reveal-state="visible"] { clip-path: inset(0 round 0); transition: clip-path 1200ms var(--ease-out) var(--reveal-delay, 0ms); }
 
 /* Diagrams hold still and draw their own parts (map markers, leader lines) from the shared state. */

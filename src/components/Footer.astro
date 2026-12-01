@@ -1,15 +1,29 @@
 ---
-import { regions, site } from '../content/site';
+import { site } from '../content/site';
+import { collections } from '../content/catalogue';
 ---
 <footer>
   <div class="footer-grid">
     <div>
       <a class="footer-brand" href="/" aria-label="Terra Tanganyika — home"><img src="/assets/brand/terra-tanganyika.png" alt="Terra Tanganyika Safaris" width="629" height="170" /></a>
-      <p>At Terra Tanganyika, we specialize in crafting extraordinary and authentic safari adventures that immerse you in the heart of Tanzania’s stunning landscapes, rich wildlife, and diverse cultures.</p>
+      <p>Undiscovered Tanzania and Classic: safari meets sea. Our journeys … dream them, live them, remember them.</p>
     </div>
-    <nav aria-label="Regions">
-      <h4>Regions</h4>
-      <div class="links">{regions.map(region => <a href={region.href}>{region.name}</a>)}</div>
+    <nav aria-label="Journeys">
+      <h4>Journeys</h4>
+      <div class="links">
+        {Object.values(collections).map(collection => <a href={collection.href}>{collection.name}</a>)}
+        <a href="/parks/">Parks and reserves</a>
+        <a href="/when-to-go/">When to go</a>
+        <a href="/travel-information/">Travel information</a>
+      </div>
+    </nav>
+    <nav aria-label="Company">
+      <h4>Company</h4>
+      <div class="links">
+        <a href="/terra-tanganyika/">Our story</a>
+        <a href="/contacts/">Plan your journey</a>
+        <a href="/photo-credits/">Photograph credits</a>
+      </div>
     </nav>
     <div>
       <h4>Get in touch</h4>
@@ -29,25 +43,26 @@ import { regions, site } from '../content/site';
     </div>
   </div>
 </footer>
-<div class="colophon"><p>Copyright © {new Date().getFullYear()} Terra Tanganyika, All rights reserved. <a href="/photo-credits/">Photograph credits</a></p></div>
+<div class="colophon"><p>© {new Date().getFullYear()} Terra Tanganyika Safaris. All rights reserved.</p><p>Arusha, Tanzania · since 2014</p></div>
 
 <style>
-  footer{width:100%;background:var(--slate);color:#fff}
-  .footer-grid{max-width:var(--shell);margin-inline:auto;padding:var(--space-footer) var(--pad);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:40px}
+  footer{width:100%;background:var(--night);color:#fff}
+  .footer-grid{max-width:var(--shell);margin-inline:auto;padding:var(--space-footer) var(--pad) 48px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.5fr);gap:40px}
   .footer-brand{display:inline-block;margin-bottom:24px}
-  .footer-brand img{width:220px;height:auto}
-  footer p{font-size:var(--text-body);line-height:1.75;color:rgb(255 255 255 / .85);max-width:36ch}
-  h4{font-family:var(--font-sans);font-size:var(--text-ui);font-weight:600;line-height:1.5;color:#fff;margin-bottom:16px}
-  .links{display:flex;flex-direction:column;gap:8px;font-size:var(--text-body);color:rgb(255 255 255 / .85)}
-  .links a{color:rgb(255 255 255 / .85)}
+  .footer-brand img{width:200px;height:auto}
+  footer p{font-size:var(--text-ui);line-height:1.6;color:#fff;max-width:30ch}
+  h4{font-size:var(--text-small);font-weight:400;line-height:1.5;letter-spacing:0;color:rgb(255 255 255 / .72);margin-bottom:18px}
+  .links{display:flex;flex-direction:column;gap:12px;font-size:var(--text-ui);color:#fff}
+  .links a{color:#fff}
   .links a:hover{color:var(--accent)}
+  @media(max-width:1100px){.footer-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.footer-grid>:first-child{grid-column:1/-1}}
+  @media(min-width:1101px){.footer-grid>:last-child{grid-column:1}}
+  @media(max-width:700px){.footer-grid{grid-template-columns:1fr 1fr;gap:36px 24px}}
+  @media(max-width:440px){.footer-grid{grid-template-columns:1fr}}
   .break{word-break:break-word}
-  .regulators{display:flex;flex-wrap:wrap;gap:14px;align-items:center;background:var(--paper);border-radius:6px;padding:12px 14px;max-width:280px}
+  .regulators{display:flex;flex-wrap:wrap;gap:14px;align-items:center;background:#fff;border-radius:var(--radius);padding:12px 14px;max-width:280px}
   .regulators img:nth-child(1){height:42px;width:auto}
   .regulators img:nth-child(2){height:38px;width:auto}
   .regulators img:nth-child(3){height:32px;width:auto}
-  .colophon{width:100%;background:var(--slate);border-top:1px solid rgb(255 255 255 / .15);padding:24px 0}
-  .colophon p{max-width:var(--shell);margin-inline:auto;padding-inline:var(--pad);text-align:left;font-size:var(--text-small);line-height:1.6;color:rgb(255 255 255 / .85)}
-  .colophon a{color:rgb(255 255 255 / .85);border-bottom:1px solid rgb(255 255 255 / .35)}
-  .colophon a:hover{color:var(--accent);border-bottom-color:var(--tt-gold)}
+  .colophon{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;background:var(--night);padding:0 var(--gutter) 40px;font-size:var(--text-small);line-height:1.6;color:rgb(255 255 255 / .72)}
 </style>
